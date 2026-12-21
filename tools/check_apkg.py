@@ -409,7 +409,7 @@ def check_apkg(letter, data, lo, hi):
     for wid, v in list(set(exp_sentence) - seen_sentence)[:10]:
         err('%s: 缺例句卡 %r' % (os.path.basename(path), v[:40]))
 
-    want_deck = '\u200b\u200bSchool\x1f\u200b\u200b\u200b英语\x1f及时雨词汇\x1f%s' % span_label(lo, hi)
+    want_deck = '及时雨\x1f%s' % span_label(lo, hi)
     if want_deck not in decks:
         err('%s: 缺牌组 %r' % (os.path.basename(path), want_deck))
 

@@ -6,7 +6,7 @@
     .venv/bin/python tools/build_apkg.py K              # K 字母全部页
     .venv/bin/python tools/build_apkg.py                # 每个字母按 10 页一段全部生成
 
-牌组：每 10 页一个牌组，命名 ​​School::​​​英语::及时雨词汇::L 181-190
+牌组：每 10 页一个牌组，命名 及时雨::<lo>-<hi>（页段两端补足三位）
 """
 import json
 import os
@@ -23,7 +23,7 @@ REVIEW_DIR = os.path.join(BASE, '.review')
 # 尚未收全的页段，不整理不打包（当前无；171-180 已收全）
 SKIP_SPANS = []
 BOOK_END = 366
-DECK_ROOT = '\u200b\u200bSchool::\u200b\u200b\u200b英语::及时雨词汇'
+DECK_ROOT = '及时雨'
 SPAN = 10
 
 POS_MAP = {
