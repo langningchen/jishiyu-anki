@@ -1,0 +1,5359 @@
+[
+  {
+    "id": "a13c2a79-eaf0-4a83-972f-2ae91008a456",
+    "word": "rabbit",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈræbɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "兔子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "02de1349-b09e-4cf0-bf53-12087b59e61d",
+    "word": "race",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "reɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "赛跑；（速度）比赛；竞争"
+      },
+      {
+        "type": "v",
+        "des": "赛跑；赛速度"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "64ef35c0-1daa-4d4d-ad98-cc24142562d4",
+    "word": "race",
+    "sense": 2,
+    "page": 261,
+    "phonetic": "reɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "人种；种族"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "7e21fdd0-a2b9-4ce8-a5d2-5711e43a100d",
+        "word": "racism",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "种族主义；种族歧视"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1a0f901-9612-4998-b73b-6c2219020331",
+    "word": "racial",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈreɪʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "人种的；种族的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "154da533-3088-4411-85f6-7d62c82389f5",
+        "word": "multiracial",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "多种族的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1b977ebe-0882-4b75-892a-3324a2f5fc29",
+    "word": "radiation",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˌreɪdiˈeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "辐射"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "007a86a5-12af-4e88-9978-862aa8ce2c5f",
+    "word": "radio",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈreɪdiəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "无线电（广播）；收音机",
+        "form": "[pl.] ~s"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "0a0a3441-3927-43f7-945c-ebd9528c2cc7",
+        "word": "radioactive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "放射性的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "7a201015-3d9a-4216-8604-54c1cf5d1b97",
+        "word": "radioactivity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "放射性"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9a9aae76-f557-4791-a184-616cb62b1a15",
+    "word": "radium",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈreɪdiəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "镭"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bffe9b28-116e-4226-8eb9-db028ac3d91a",
+    "word": "railway",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈreɪlweɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "铁路"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "6b95c919-25b8-407a-969b-6587cff6a2eb",
+        "word": "rail",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "铁路，铁轨；栏杆"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "05ce70f2-0ec3-4bcc-99f8-1a67d36b9467",
+    "word": "rain",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "reɪn",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "下雨"
+      },
+      {
+        "type": "n",
+        "des": "雨"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "4d67b09a-95d5-476c-9a1a-ec5c53aef049",
+        "word": "raincoat",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雨衣"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "65e7c89a-71b9-484f-9c3e-a3b1b28b6ea6",
+        "word": "rainfall",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "降雨（量）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a13175ea-4fb1-4f88-8064-e488c488fc1e",
+    "word": "rainbow",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈreɪnbəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "彩虹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1cc3a066-fcd7-40a6-ab94-4ff14279a707",
+    "word": "rainy",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈreɪni",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "下雨的；多雨的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8ef58e74-6634-4e5b-b158-868a1602f1e3",
+    "word": "raise",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "reɪz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "举起；使升高；种植；饲养；养育（子女）；筹（钱）；提出（问题等）"
+      },
+      {
+        "type": "n",
+        "des": "加薪"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a3e13ed8-372f-4ad6-a210-feb83d87156a",
+    "word": "random",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "ˈrændəm",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "任意的；随机的"
+      },
+      {
+        "type": "n",
+        "des": "任意行动；随机过程"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at random",
+        "trans": "任意地；随机地"
+      }
+    ]
+  },
+  {
+    "id": "5aaa1f43-61f5-427a-9253-e98142e31cf9",
+    "word": "range",
+    "sense": 1,
+    "page": 261,
+    "phonetic": "reɪndʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "范围；山脉"
+      },
+      {
+        "type": "vi",
+        "des": "（在一定范围内）变化"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in (within)/out of range",
+        "trans": "在可及的范围内/外"
+      },
+      {
+        "type": "phrase",
+        "value": "a wide range of",
+        "trans": "一系列广泛的……，各种各样的……"
+      },
+      {
+        "type": "phrase",
+        "value": "range (in ...) from ... to ...",
+        "trans": "（在……方面）从……到……（范围内）变化",
+        "example": [
+          {
+            "value": "The novel is specially written for the children ranging in age from 7 to 12.",
+            "trans": "这本小说是专门写给年龄在7至12岁之间的孩子们的。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "56131a8d-3a18-49c7-b1d0-a66c09b1c343",
+    "word": "rank",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "ræŋk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）位列；把……分等"
+      },
+      {
+        "type": "n",
+        "des": "地位；等级"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4e88de9f-062d-4bce-90fe-ea4a1c294a29",
+    "word": "rapid",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "ˈræpɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "快速的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d727a222-2c90-4708-a78e-5011a4b95660",
+    "word": "rare",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "reə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "稀有的；罕见的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "c87bf8ab-f46d-4c50-8991-2c7363f8e556",
+        "word": "rarely",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "（表频率）很少"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "daece80c-74e2-4347-8652-6d16f47d0178",
+    "word": "rate",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "reɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "比率；速度；等级；费用，价格"
+      },
+      {
+        "type": "vt",
+        "des": "评估，评价；估价；定级"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "b4ad8117-323f-492f-b857-6f7c331be845",
+        "word": "birthrate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "出生率"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "55db6f5a-6ad2-4122-af00-6fb9b5a81cc9",
+        "word": "first-rate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "一流的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "70c515c9-3787-4a2e-9231-7878648ac6d5",
+    "word": "rather",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "ˈrɑːðə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "相当；更确切些；而是"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "rather than",
+        "trans": "而不是",
+        "example": [
+          {
+            "value": "International issues should be settled in a peaceful way rather than in a violent one.",
+            "trans": "国际问题应该以和平方式而不是暴力方式来解决。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "would rather (not) do",
+        "trans": "宁愿（不）做",
+        "example": [
+          {
+            "value": "I'd rather see my children playing with wooden toys than with computer games.",
+            "trans": "我宁愿自己的孩子玩木制玩具也不愿他们玩电脑游戏。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "43972b43-27de-48ac-8c49-656d087be633",
+    "word": "rating",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "ˈreɪtɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "等级；级别"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e34f5014-4d69-48ca-b4ab-d2038d155aed",
+    "word": "raw",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "rɔː",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "生的；未加工的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "raw materials/data",
+        "trans": "原料/原始数据"
+      }
+    ]
+  },
+  {
+    "id": "ae77b9a9-38e8-41f6-9c81-aa85058943d3",
+    "word": "ray",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "reɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "射线；光线"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c79886ac-6ba5-4ef7-8122-4ee0feac5916",
+    "word": "reach",
+    "sense": 1,
+    "page": 262,
+    "phonetic": "riːtʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "到达；达到；伸出（肢体等）；伸手够到；延伸"
+      },
+      {
+        "type": "n",
+        "des": "伸出；所及范围"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "reach for",
+        "trans": "伸手去拿"
+      },
+      {
+        "type": "phrase",
+        "value": "within / out of (beyond) (one's) reach",
+        "trans": "在够得着/够不着的地方；力所能及/力所不及",
+        "example": [
+          {
+            "value": "We once saw that the top of the mountain was close at hand, but it was out of reach in fact.",
+            "trans": "我们一度看到山巅近在咫尺，然而它实则遥不可及。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4a9fb307-0bb8-4068-a65c-0eb54afdaad6",
+    "word": "react",
+    "sense": 1,
+    "page": 263,
+    "phonetic": "riˈækt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "反应"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "react to",
+        "trans": "对……作出反应",
+        "example": [
+          {
+            "value": "It is very wise to know how to react properly to unexpected incidents.",
+            "trans": "知道如何对突发事件作出适当的反应是十分明智的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "673bd1db-47f4-4550-ae5e-e71a3f0d051b",
+        "word": "overreact",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "反应过度"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da7d1ce2-1ac2-4c59-96ce-176caddad68e",
+    "word": "reaction",
+    "sense": 1,
+    "page": 263,
+    "phonetic": "riˈækʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "反应"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "reaction to",
+        "trans": "对……的反应"
+      }
+    ]
+  },
+  {
+    "id": "943abc53-3d42-42d5-a029-214b2bd89ad5",
+    "word": "read",
+    "sense": 1,
+    "page": 263,
+    "phonetic": "riːd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "阅读；朗读；写明，读数为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "read about",
+        "trans": "读知……",
+        "example": [
+          {
+            "value": "He was greatly shocked when reading about the air crash in the newspaper.",
+            "trans": "在报上看到飞机失事的消息，他十分震惊。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "read through",
+        "trans": "通读……"
+      },
+      {
+        "type": "word",
+        "id": "95aac4da-3478-40e9-a5dd-197c584740fb",
+        "word": "reading",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "阅读；读物；读数"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "reading room",
+        "trans": "阅览室"
+      },
+      {
+        "type": "phrase",
+        "value": "outside reading",
+        "trans": "课外阅读"
+      },
+      {
+        "type": "word",
+        "id": "ea9d0210-d3ec-44f1-9566-0206ab224532",
+        "word": "reader",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "读者；读物；阅读器"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "7d2d3627-ba4b-4995-a29e-364eb2740339",
+        "word": "readership",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "读者群；读者数"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2d135754-df6b-4e18-988c-f35380a8e7ea",
+    "word": "ready",
+    "sense": 1,
+    "page": 263,
+    "phonetic": "ˈredi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "准备好的；乐意的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be/get ready for sth. / to do",
+        "trans": "为……做好准备",
+        "example": [
+          {
+            "value": "Opportunities and success usually favor those who are ready for them.",
+            "trans": "机遇和成功往往青睐有准备的人。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "get sth. ready",
+        "trans": "准备好某物",
+        "example": [
+          {
+            "value": "The secretary got all the related materials ready before the meeting.",
+            "trans": "开会前，秘书准备好了所有相关材料。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be ready to do",
+        "trans": "乐意做",
+        "example": [
+          {
+            "value": "Everyone should learn to wear a smile and be ready to help others.",
+            "trans": "每个人都应学会面带微笑、乐于助人。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1a03b7f9-7b50-4ece-9ad4-c936eaa9a187",
+    "word": "real",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "rɪəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "真的；真正的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "530e0331-613e-4364-afcd-c3ae21afefa4",
+        "word": "realism",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "现实主义"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6a0f26ce-408c-4190-84cf-e1e0c7f4940f",
+    "word": "realise, realize",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "ˈrɪəlaɪz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "认识到；实现"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fully realize",
+        "trans": "充分意识到"
+      },
+      {
+        "type": "word",
+        "id": "bf632a16-d809-42c2-82f3-f67b70101d37",
+        "word": "realization",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "认识；实现"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1f0fc922-9d2e-487e-9d5f-080f9156ef20",
+    "word": "realistic",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "ˌrɪəˈlɪstɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "现实的；逼真的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "645d5e74-53b5-4121-8761-cccdc93b8f08",
+        "word": "unrealistic",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不现实的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ff85359c-41a0-425b-97b9-b542d9742b3b",
+    "word": "reality",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "riˈæləti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "现实；真实"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in reality",
+        "trans": "实际上，事实上"
+      }
+    ]
+  },
+  {
+    "id": "0359fa87-a112-4668-9565-7da362038f19",
+    "word": "really",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "ˈrɪəli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "真地；真正地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "21b2a958-d3a0-498a-968a-9875d7a11ebe",
+    "word": "reason",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "ˈriːzən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "理由，原因；理智；道理"
+      },
+      {
+        "type": "v",
+        "des": "推理；讲道理"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "for ... reason(s)",
+        "trans": "因为……原因",
+        "example": [
+          {
+            "value": "For various reasons, I stayed awake all night yesterday.",
+            "trans": "由于种种原因，我昨天彻夜难眠。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "reason for / to do",
+        "trans": "……的原因",
+        "example": [
+          {
+            "value": "The reason for his absence is that he was seriously injured in a traffic accident.",
+            "trans": "他缺席的原因是在交通事故中受了重伤。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "The reason why ... is/was that ...",
+        "trans": "……的原因是……",
+        "example": [
+          {
+            "value": "The reason why the book is highly recommended is that it provides us with hope and inspiration.",
+            "trans": "这本书备受推崇的原因是它给人以希望和启迪。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have every reason to do",
+        "trans": "完全有理由做"
+      },
+      {
+        "type": "word",
+        "id": "03480f21-8e50-4fb2-b015-2d4f30635f48",
+        "word": "reasonable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "合理的；（价钱）公道的；讲道理的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "f9925149-710c-4f56-b31f-212685bb3261",
+        "word": "unreasonable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不合理的；不讲理的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c5a5eebd-062b-4b67-9831-439e5f296603",
+    "word": "recall",
+    "sense": 1,
+    "page": 264,
+    "phonetic": "rɪˈkɔːl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "回忆；召回"
+      },
+      {
+        "type": "n",
+        "des": "回忆；召回"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d6b06f45-380f-44ae-8181-4e34d6621735",
+    "word": "receipt",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "rɪˈsiːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "收到；发票，收据"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9858d861-51f0-4b49-a3d3-99c42421decc",
+    "word": "receive",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "rɪˈsiːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "收到；接受；接待"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be well received (by ...)",
+        "trans": "被（……）普遍接受；受到（……）欢迎",
+        "example": [
+          {
+            "value": "Although the singer is not well received by the public, he sticks to his own singing style.",
+            "trans": "虽然不被公众看好，但这位歌手仍然坚持自己的演唱风格。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "10d3fc06-15a6-4d48-b293-dfae5198ed9e",
+        "word": "received",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "被普遍接受的；公认的（置于名词前）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bacad76e-bb5d-401d-a0b0-48abaed35297",
+    "word": "recently",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "ˈriːsəntli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "最近，近来（多与现在完成时连用）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cb1d9413-136a-4578-93cd-55a105f57cb3",
+    "word": "receptionist",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "rɪˈsepʃənɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "接待员"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "730fb2aa-1fc8-4bfb-9cc7-de1d4295e5f4",
+        "word": "reception",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "接收；接待（处）；招待会"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "reception desk",
+        "trans": "接待处，服务台"
+      }
+    ]
+  },
+  {
+    "id": "bc2b182a-60c6-47af-a631-4cbd69287f66",
+    "word": "recipe",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "ˈresɪpi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "烹饪法，食谱；秘诀，诀窍"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f170acab-7202-4e53-90f3-565767d009c6",
+    "word": "recite",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "rɪˈsaɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "背诵"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "7f6fb7bc-bc7b-441e-a396-307938a6bd58",
+        "word": "recitation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "背诵"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8b730a15-ac6d-4147-b393-7ecd0da5b61b",
+    "word": "recognise, recognize",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "ˈrekəɡnaɪz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "认出，识别；承认，认可；认识到"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be recognized as",
+        "trans": "被公认为……",
+        "example": [
+          {
+            "value": "The book is now recognized as a classic.",
+            "trans": "这本书现在是一部公认的经典著作。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "abaaf7e4-5bec-42a8-ac28-f99628b0a9ce",
+        "word": "recognizable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可辨认的；可识别的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f2de4cdf-2585-480a-98a5-1c4e7ef74b35",
+    "word": "recognition",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "ˌrekəɡˈnɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "认出，识别；承认，认可；认识"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "facial recognition",
+        "trans": "面部识别"
+      },
+      {
+        "type": "phrase",
+        "value": "beyond recognition",
+        "trans": "无法辨认"
+      }
+    ]
+  },
+  {
+    "id": "f69bb5c2-d911-4a91-aa40-bbb6dc0b845c",
+    "word": "recommend",
+    "sense": 1,
+    "page": 265,
+    "phonetic": "ˌrekəˈmend",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "推荐；建议"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "recommend sb. sth. = recommend sth. to sb.",
+        "trans": "向某人推荐某物"
+      },
+      {
+        "type": "phrase",
+        "value": "recommend doing",
+        "trans": "建议做",
+        "example": [
+          {
+            "value": "He recommends wearing safety equipment.",
+            "trans": "他建议佩戴安全装备。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "recommend sb. to do",
+        "trans": "建议某人做",
+        "example": [
+          {
+            "value": "Professor Li recommends us to study at our own pace every day.",
+            "trans": "李教授建议我们每天按照自己的节奏学习。"
+          },
+          {
+            "value": "Professor Li recommends that we (should) study at our own pace every day.",
+            "trans": "李教授建议我们每天按照自己的节奏学习。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It is strongly recommended that ...",
+        "trans": "强烈建议……"
+      },
+      {
+        "type": "word",
+        "id": "731fbdbb-a8ab-4097-9b33-91dde6eed6bb",
+        "word": "recommendation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "推荐；建议"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7a104744-0752-4295-ba4a-1908e30d9e3b",
+    "word": "record",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "ˈrekɔːd, rɪˈkɔːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "记录；唱片"
+      },
+      {
+        "type": "v",
+        "des": "记录；录音，录像"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is recorded that ...",
+        "trans": "据记载……",
+        "example": [
+          {
+            "value": "It is recorded that a lot of earthquakes happened in this area in history.",
+            "trans": "据记载，这个地区历史上发生过多次地震。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "set a record",
+        "trans": "创纪录"
+      },
+      {
+        "type": "phrase",
+        "value": "break/hold the record",
+        "trans": "打破/保持纪录"
+      },
+      {
+        "type": "word",
+        "id": "fcf30e09-7fb6-433c-ac49-780ef22e4f1a",
+        "word": "recorder",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "录音机；记录装置；记录者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "14388748-705f-4fba-9757-6d7bf2ade139",
+    "word": "recording",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "rɪˈkɔːdɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "记录；录音，录像"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cec6eb83-38ed-4c32-978b-56dcc7952cde",
+    "word": "recover",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "rɪˈkʌvə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）康复；恢复；寻回"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "recover from",
+        "trans": "从……恢复、康复",
+        "example": [
+          {
+            "value": "Having a bath after working hard for a whole day, you can recover from tiredness.",
+            "trans": "劳累一天后洗个澡可以解乏。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "97114788-f5f5-4038-b37d-1e166b6ac579",
+        "word": "recovery",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "康复；恢复；寻回"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2d8213ce-3780-42f1-ac4d-9cd3d8adec7f",
+    "word": "recreation",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "ˌrekriˈeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "消遣，娱乐（活动）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e0ada473-22e6-4a2b-a002-2872d6f4bc3d",
+        "word": "recreate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "消遣，娱乐"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "627ea9c1-b5d3-42fd-b0f8-e875af06ff60",
+        "word": "recreational",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "消遣的，娱乐的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a02c01e6-49da-47ee-9ee5-33ab1e626b00",
+    "word": "recycle",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "ˌriːˈsaɪkl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "回收利用；（使）再循环"
+      },
+      {
+        "type": "n",
+        "des": "回收利用；（使）再循环"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "2d103780-6ffd-4316-a040-d463fef4a3cc",
+        "word": "recyclable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可回收利用的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d92a25e5-faf4-4e1d-840d-6de8723a78a7",
+    "word": "red",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "red",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "红色（的）"
+      },
+      {
+        "type": "n",
+        "des": "红色（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7c2c35ba-b7b6-438a-bbf6-5e810a84ccca",
+    "word": "reduce",
+    "sense": 1,
+    "page": 266,
+    "phonetic": "rɪˈdjuːs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "减少；降低；缩小"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be reduced to",
+        "trans": "沦落到……",
+        "example": [
+          {
+            "value": "She was reduced to begging for a living.",
+            "trans": "她被迫沦落至乞讨为生。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "5b17dbcf-96aa-4679-b5ea-4e4b303cc124",
+        "word": "reduction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "减少；降低；缩小"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "969f4bae-3ba5-4e4e-862c-80058899d67e",
+    "word": "refer",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "rɪˈfɜː(r)",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "参考，查阅；提及；涉及；指",
+        "form": "-rr-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "refer to",
+        "trans": "参考，查阅；提及；涉及；指",
+        "example": [
+          {
+            "value": "If you don't know how to sort the household wastes, you'd better refer to a relevant website.",
+            "trans": "如果你不清楚如何进行生活垃圾分类，不妨登录相关网站进行查询。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "refer to ... as",
+        "trans": "把……称为……"
+      },
+      {
+        "type": "word",
+        "id": "44fa3971-759c-4003-81d9-a6b271635d6a",
+        "word": "referee",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "裁判"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "44eb48d4-5c72-4071-8b94-4bcefbebe1bc",
+    "word": "reference",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "ˈrefərəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "参考，查阅"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "reference book",
+        "trans": "参考书"
+      },
+      {
+        "type": "phrase",
+        "value": "with reference to",
+        "trans": "关于……"
+      }
+    ]
+  },
+  {
+    "id": "a2511641-bf4f-415a-8ac2-a0f073a060d0",
+    "word": "reflect",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "rɪˈflekt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "反射；反映；反思；映照"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "reflect on/upon",
+        "trans": "反思……",
+        "example": [
+          {
+            "value": "As each New Year's Day approaches, people would often reflect on their gains and losses in the year.",
+            "trans": "随着每年元旦的临近，人们常常会反思这一年的得与失。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "f84ac088-09ae-48e5-a963-ce53f0145b65",
+        "word": "reflection",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "反射；反映；反思；映像，倒影"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "aa846ff3-895d-4d38-9ba1-e8b96b609060",
+        "word": "reflective",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "反射的；反映的；反思的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5232b984-a898-4309-880c-428d5becdebf",
+    "word": "reform",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "rɪˈfɔːm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "改革"
+      },
+      {
+        "type": "n",
+        "des": "改革"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "feeb344e-25d0-4ce7-a118-b7cdb6671cc2",
+    "word": "refresh",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "rɪˈfreʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使恢复活力；使振作精神"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "ee482de5-ca06-4682-82f7-8aa6468cd02c",
+        "word": "refreshing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "使人精神振奋的；令人耳目一新的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "21baa17d-1222-4800-91bf-38ded28a77bb",
+    "word": "refuse",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "rɪˈfjuːz",
+    "trans": [
+      {
+        "type": "v",
+        "des": "拒绝"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "refuse to do",
+        "trans": "拒绝做",
+        "example": [
+          {
+            "value": "If you refuse to eat the vegetables, you'll have to remain hungry.",
+            "trans": "如果你拒绝吃蔬菜，你只好继续饿着。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "b011190a-a4cc-49a1-90a3-9da2f081c0f9",
+        "word": "refusal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "拒绝"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c6a9db7b-f2fb-40a6-8a53-1c8424c5ce65",
+    "word": "regard",
+    "sense": 1,
+    "page": 267,
+    "phonetic": "rɪˈɡɑːd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "把……看作；看待，评价"
+      },
+      {
+        "type": "n",
+        "des": "尊敬，尊重；（用复数）问候"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "regard ... as",
+        "trans": "把……看作……",
+        "example": [
+          {
+            "value": "He has won great honor for us Chinese, and is regarded as a national hero.",
+            "trans": "他为我们中国人赢得了巨大的荣誉，被认为是民族英雄。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "with regard to",
+        "trans": "关于……"
+      },
+      {
+        "type": "word",
+        "id": "e544092e-6008-46e6-ad56-c3a7ef7e70a8",
+        "word": "regarding",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "prep",
+            "des": "关于"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7554f9f9-3ae7-4529-aaf8-8f6bcfc07f69",
+    "word": "regardless",
+    "sense": 1,
+    "page": 268,
+    "phonetic": "rɪˈɡɑːdlɪs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "毫不在意的，毫不顾忌的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "regardless of",
+        "trans": "不管，不顾",
+        "example": [
+          {
+            "value": "Parents shouldn't buy children whatever they want, regardless of the cost.",
+            "trans": "家长不该孩子要什么就买什么，而不管花费如何。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ac919e67-d04b-49e6-b17b-c16feba8ebff",
+    "word": "region",
+    "sense": 1,
+    "page": 268,
+    "phonetic": "ˈriːdʒən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地区"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e86a0cf2-952c-44c2-9f39-5b12c04f8c51",
+        "word": "regional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "地区的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "430e9680-5522-43a4-a7a0-975123b034a1",
+    "word": "register",
+    "sense": 1,
+    "page": 268,
+    "phonetic": "ˈredʒɪstə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "登记，注册；（邮件等的）挂号"
+      },
+      {
+        "type": "v",
+        "des": "登记，注册；（邮件等的）挂号"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "33c18bef-98c1-4b25-a3ba-f91403da139c",
+        "word": "registration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "登记，注册；挂号"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fd320c35-4ae8-4eb6-b9ea-d2d911351731",
+    "word": "regret",
+    "sense": 1,
+    "page": 268,
+    "phonetic": "rɪˈɡret",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "后悔；遗憾",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "后悔；遗憾",
+        "form": "-tt-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "regret doing",
+        "trans": "后悔做过",
+        "example": [
+          {
+            "value": "To tell the truth, I really regret missing the chance of winning the scholarship.",
+            "trans": "说实话，我真后悔失去了获得奖学金的机会。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "regret to do",
+        "trans": "遗憾地去做",
+        "example": [
+          {
+            "value": "I regret to tell you that your proposal was turned down at the meeting.",
+            "trans": "很遗憾地告诉你，你的提议在会上被拒绝了。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "b015aa3d-7b47-4bae-a453-b5692b4171ce",
+        "word": "regretful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "后悔的；遗憾的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0e593640-e50a-4774-8896-e147f7540d85",
+    "word": "regular",
+    "sense": 1,
+    "page": 268,
+    "phonetic": "ˈreɡjələ(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有规律的；定期的；经常的；常规的；固定的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "regular customer",
+        "trans": "老主顾"
+      },
+      {
+        "type": "phrase",
+        "value": "regular price",
+        "trans": "正常价格"
+      },
+      {
+        "type": "word",
+        "id": "05bdeb49-3c7a-4332-bfc9-88676f23f273",
+        "word": "irregular",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不规则的；无规律的；不定期的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1199ad83-d2b7-4f98-b9fd-ac6977505931",
+    "word": "regulate",
+    "sense": 1,
+    "page": 268,
+    "phonetic": "ˈreɡjʊleɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "管理，控制；调节"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "94584a09-78b2-4a8c-bb3b-aceb81da5146",
+        "word": "regulation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "规则，条例；管理，控制；调节"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dcc17436-a1e0-45bb-9ef3-2c608b7b79b5",
+    "word": "reject",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "rɪˈdʒekt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "拒绝（接受、相信、考虑、录取等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "0b22af1b-15cd-41b6-87cd-6b517edd16f3",
+        "word": "rejection",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "拒绝（接受）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "75fdb6e2-cde7-4ea5-a28b-ab511633f02b",
+    "word": "relate",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "rɪˈleit",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）有关联；叙述，讲"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "relate to",
+        "trans": "与……有关；认同，理解，了解"
+      },
+      {
+        "type": "phrase",
+        "value": "relate A to B",
+        "trans": "把 A 和 B 联系起来",
+        "example": [
+          {
+            "value": "People often relate beautiful and innocent girls to angels.",
+            "trans": "人们常常把美丽单纯的女孩与天使联系在一起。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "50a122b4-308e-412e-91ab-bc884fe78632",
+        "word": "related",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有关的，相关的；有亲属关系的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be (closely) related to",
+        "trans": "与……（密切）相关",
+        "example": [
+          {
+            "value": "The problem is well worth discussing because it is closely related to our future life.",
+            "trans": "这问题很值得讨论，它与我们未来的生活息息相关。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "861ec2f3-9dcb-4eff-8c15-5fd7ece4c20e",
+        "word": "unrelated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无关的；无亲属关系的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "0bb65883-dd9e-4b0e-9feb-5b4839025d08",
+        "word": "relation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "关系；（用复数）交往；亲戚；叙述"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in relation to",
+        "trans": "关于；与……相比"
+      }
+    ]
+  },
+  {
+    "id": "a1cac12d-999f-4902-8eb0-25d411d5ac60",
+    "word": "relationship",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "rɪˈleiʃənʃɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "关系；亲属关系"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9dcb7a52-d433-4d49-9efe-1ab5d284b944",
+    "word": "relative",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "ˈrelətɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "亲属，亲戚"
+      },
+      {
+        "type": "adj",
+        "des": "相对的；有关的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "close (near) / distant relative",
+        "trans": "近亲/远亲"
+      },
+      {
+        "type": "phrase",
+        "value": "relative to",
+        "trans": "与……相比；关于"
+      },
+      {
+        "type": "word",
+        "id": "775068ed-51aa-4b96-af91-38345f2766df",
+        "word": "relatively",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "相对而言"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "9c55ccd1-2d62-4637-9464-7733fbe35ab3",
+        "word": "relativity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "相对论；相对性"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c8f77722-563b-43f5-82f4-1859f41fb92e",
+    "word": "relax",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "rɪˈlæks",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）放松；放宽（规则等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "4b76126c-f444-4bae-aa36-34de56691b2c",
+        "word": "relaxed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感到放松的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "5ebad5f1-9f70-409f-91f7-05b9bd8ce793",
+        "word": "relaxing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人放松的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "5d3aad00-26ac-45f0-bd9b-60a35c95f0f1",
+        "word": "relaxation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "放松；消遣"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ebbfc78b-ad6b-463c-8e79-325797c9906a",
+    "word": "relay",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "ˈriːleɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "接力赛；接班的人（或动物）"
+      },
+      {
+        "type": "vt",
+        "des": "转达；转播"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "57e64ef3-eb65-424d-9fcf-72bbe88b3030",
+    "word": "release",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "rɪˈliːs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "释放；发布；发行，上映"
+      },
+      {
+        "type": "n",
+        "des": "释放；发布；发行，上映"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "601f6af5-e5d4-4166-b013-e559014fed3f",
+    "word": "relevant",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "ˈreləvənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有关的；切题的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be relevant to",
+        "trans": "与……有关"
+      },
+      {
+        "type": "word",
+        "id": "379fe52a-4dcf-434d-bfe0-e65ca04a72d6",
+        "word": "irrelevant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不相关的；离题的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "54aadc2a-82dd-4844-a75c-ee63aeb39fd7",
+    "word": "reliable",
+    "sense": 1,
+    "page": 269,
+    "phonetic": "rɪˈlaɪəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "可靠的，可信赖的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "7baf57cc-8049-483c-bb2d-bfee884830f8",
+        "word": "reliability",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "可靠性"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "9a2099ca-875a-4996-89e0-589526e711e9",
+        "word": "unreliable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可靠的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d352904c-4acb-409d-ae73-87d117e52c79",
+    "word": "relief",
+    "sense": 1,
+    "page": 270,
+    "phonetic": "rɪˈliːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "减轻；解除；宽慰；救济"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to one's relief",
+        "trans": "令某人宽慰的是",
+        "example": [
+          {
+            "value": "To our relief, he arrived at the lecture hall at the last moment.",
+            "trans": "他在最后一刻赶到了演讲厅，我们松了一口气。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "34950ae9-9dd6-4393-8e2c-85f9eb04c04b",
+        "word": "relieve",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "减轻；解除；使宽慰；救济"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "relieve pain/pressure",
+        "trans": "减轻痛苦/压力"
+      },
+      {
+        "type": "word",
+        "id": "93de22b9-15c5-48c3-8523-bc8f22f97fdc",
+        "word": "relieved",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感到宽慰的，感到安心的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4732a4fe-d0c4-4bca-a05c-4c0bad1542aa",
+    "word": "reluctant",
+    "sense": 1,
+    "page": 270,
+    "phonetic": "rɪˈlʌktənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "不情愿的；勉强的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be reluctant to do",
+        "trans": "不情愿做……",
+        "example": [
+          {
+            "value": "At the railway station, they were reluctant to part with tears in their eyes.",
+            "trans": "在火车站，他们含着眼泪依依惜别。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "51ba3f8b-3c6b-4248-b122-4d2bf841222f",
+        "word": "reluctance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不情愿；勉强"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "91a9ca5e-519d-47e7-8591-22da264f2831",
+    "word": "rely",
+    "sense": 1,
+    "page": 270,
+    "phonetic": "rɪˈlaɪ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "依靠，依赖"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "rely on ... for sth. / to do / as",
+        "trans": "依靠……以获得/做/作为",
+        "example": [
+          {
+            "value": "High school students needn't rely on their parents for everything.",
+            "trans": "高中生没必要事事靠父母。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "c1fd49f8-b948-4753-b765-459619cc9d28",
+        "word": "reliance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "依靠，依赖"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "aec62b5d-a0fd-41e8-ac93-83daf4773a82",
+        "word": "reliant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "依靠的，依赖的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "935c1c7b-6238-45b8-abcc-1384960cba1e",
+    "word": "remain",
+    "sense": 1,
+    "page": 270,
+    "phonetic": "rɪˈmeɪn",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "仍然是；保持（后接形容词）；留下，剩下"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "remain unknown/unchanged/unsolved",
+        "trans": "仍未可知/仍未改变/仍未解决",
+        "example": [
+          {
+            "value": "It remains unknown whether Mary will attend the English evening.",
+            "trans": "玛丽是否参加这次英语晚会尚不得而知。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "remain to be done",
+        "trans": "有待于被做",
+        "example": [
+          {
+            "value": "Time is limited, so the problem remains to be discussed at the next meeting.",
+            "trans": "时间有限，这个问题留待下一次会议讨论。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "efdd1dcb-cfe3-4fd9-ba0f-3c28f05bcad3",
+        "word": "remaining",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "剩余的（置于名词前）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "bf2307df-0cb0-477c-9789-db0e50d77911",
+        "word": "remains",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "剩余物；遗迹；遗体，遗骸"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "91558a0e-39c6-4960-abac-047b13f6c064",
+        "word": "remainder",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "剩余的人（或物）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "45d4124f-122b-4d9a-8dd0-55f3d36ec92f",
+    "word": "remarkable",
+    "sense": 1,
+    "page": 271,
+    "phonetic": "rɪˈmɑːkəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "显著的；非凡的；引人注目的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "fe5d9ff0-ade2-4651-b966-9281d1dbd3af",
+        "word": "remark",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "陈述；评论"
+          },
+          {
+            "type": "n",
+            "des": "陈述；评论"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "remark on = make remarks on",
+        "trans": "评论……"
+      }
+    ]
+  },
+  {
+    "id": "73357779-654b-48b4-9efd-188428d3e115",
+    "word": "remember",
+    "sense": 1,
+    "page": 271,
+    "phonetic": "rɪˈmembə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "记得；记住；纪念"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "remember doing",
+        "trans": "记得做过",
+        "example": [
+          {
+            "value": "It was three days later that she remembered leaving her raincoat in the language lab.",
+            "trans": "过了三天她才想起把雨衣忘在语言实验室了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "remember to do",
+        "trans": "记得去做",
+        "example": [
+          {
+            "value": "Remember to keep your cell phone on when you're away from home alone.",
+            "trans": "当你独自在外时，记得让手机保持开机状态。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8717a2f3-a5c2-45bc-b687-16596f1a98c5",
+    "word": "remind",
+    "sense": 1,
+    "page": 271,
+    "phonetic": "rɪˈmaɪnd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "提醒；使想起"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "remind sb. of / to do / that / wh-",
+        "trans": "提醒某人……；使某人想起……",
+        "example": [
+          {
+            "value": "This photo reminds me of the days we spent in the summer camp.",
+            "trans": "这张照片使我想起了我们在夏令营里度过的日子。"
+          },
+          {
+            "value": "I have reminded him to study hard, but it hardly works.",
+            "trans": "我提醒过他要用功，但收效甚微。"
+          },
+          {
+            "value": "I have reminded him that he must study hard, but it hardly works.",
+            "trans": "我提醒过他要用功，但收效甚微。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "1a34d44c-cbc8-4851-bf05-11f8e92dffdf",
+        "word": "reminder",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "提醒者；起提醒作用的事物"
+          }
+        ],
+        "example": [
+          {
+            "value": "The mother set the alarm clock to ring every six hours as a reminder to take her baby's temperature.",
+            "trans": "妈妈将闹钟设为每六小时响一次，提醒自己该给宝宝量体温了。"
+          },
+          {
+            "value": "The pandemic is a reminder that human beings are more connected than before, so we should help each other to overcome the difficulties.",
+            "trans": "此次疫情提醒我们，人类比以往更加紧密相连，我们要守望相助，共克时艰。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "17c24fc1-55e8-43ea-b5f8-9e626c86cb7c",
+    "word": "remote",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈməʊt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "遥远的；偏僻的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5cfcf442-bab1-455e-a0d4-544828d8b12f",
+    "word": "remove",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈmuːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "移走；除去"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "7fb9298e-688f-40e8-b23a-89547ff63d8f",
+        "word": "removal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "移走；除去"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3522625f-aa66-4a4c-a27c-65940df7c264",
+    "word": "rent",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rent",
+    "trans": [
+      {
+        "type": "v",
+        "des": "租借；出租"
+      },
+      {
+        "type": "n",
+        "des": "租金"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "715a72e4-01d8-4b66-a541-e56bc0f960e0",
+        "word": "rental",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "租借（物）；出租；租金"
+          },
+          {
+            "type": "adj",
+            "des": "租借的；出租的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "516ee0c9-fe7a-4319-893c-1ac9e36629ad",
+    "word": "repair",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈpeə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "修理；修复"
+      },
+      {
+        "type": "n",
+        "des": "修理；修复"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "beyond repair",
+        "trans": "无法修复"
+      },
+      {
+        "type": "phrase",
+        "value": "under repair",
+        "trans": "修理中的"
+      },
+      {
+        "type": "word",
+        "id": "361367e3-c368-4b2c-909e-4022dc253cd6",
+        "word": "repairman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "修理工",
+            "form": "[pl.] -men"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "60807398-2db6-4d6e-9eca-ccb3d76c74fb",
+    "word": "repeat",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈpiːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "重复；复述"
+      },
+      {
+        "type": "n",
+        "des": "重复；复述"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "1708b77b-e0bf-4eb2-8e12-f2b2826c706e",
+        "word": "repeated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "重复的，再三的（置于名词前）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "6dd344d6-4d22-4780-9aec-0e40327b27ec",
+        "word": "repetition",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "重复"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "ac73938e-0907-4a9e-bd9b-65d4a16228af",
+        "word": "repetitive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "重复的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f9615ab3-07b8-486b-b77e-b4a3903af185",
+    "word": "replace",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈpleɪs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "取代"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "replace A with B",
+        "trans": "用 B 取代 A",
+        "example": [
+          {
+            "value": "The surprise on her face was replaced by joy.",
+            "trans": "她脸上的表情由惊转喜。"
+          },
+          {
+            "value": "We can replace man with robots to do some dangerous jobs.",
+            "trans": "我们可以用机器人代替人类做一些有危险的工作。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "72315f91-993a-405c-a3b1-77eacc37a34e",
+        "word": "replacement",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "替代（物或人）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "6cdc8d64-bf9d-4f90-9158-4b23a89b2dff",
+        "word": "irreplaceable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可替代的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da249b8f-e9dd-4da4-956c-358958ac1c1f",
+    "word": "reply",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈplai",
+    "trans": [
+      {
+        "type": "v",
+        "des": "回答；回复"
+      },
+      {
+        "type": "n",
+        "des": "回答；回复"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "reply to",
+        "trans": "回答；回复",
+        "example": [
+          {
+            "value": "The young man hesitated for a while before he replied to the question.",
+            "trans": "那个年轻人迟疑了一会儿才回答问题。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25f697af-32e0-49c1-9e03-12132ff524ba",
+    "word": "report",
+    "sense": 1,
+    "page": 272,
+    "phonetic": "rɪˈpɔːt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "报告；报道"
+      },
+      {
+        "type": "n",
+        "des": "报告；报道；成绩报告单"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is reported that ... = sth. /sb. be reported to do",
+        "trans": "据报道……",
+        "example": [
+          {
+            "value": "It is reported that the bird flu has been brought under control in this area.",
+            "trans": "据报道，这个地区的禽流感已经得到控制。"
+          },
+          {
+            "value": "The bird flu is reported to have been brought under control in this area.",
+            "trans": "据报道，这个地区的禽流感已经得到控制。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "322d3458-6d10-4e79-8a1a-b3babdb7f427",
+        "word": "reporter",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "记者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "af050ad0-e858-4f50-abfc-ec21d633faca",
+    "word": "represent",
+    "sense": 1,
+    "page": 273,
+    "phonetic": "ˌreprɪˈzent",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "代表；展示，描绘"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "f51d3709-df95-474f-b867-c290f2531be3",
+        "word": "representation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "代表；表现，描绘"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fbed1802-357c-419d-b1b5-2b2097520b1f",
+    "word": "representative",
+    "sense": 1,
+    "page": 273,
+    "phonetic": "ˌreprɪˈzentətɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "代表；代理人"
+      },
+      {
+        "type": "adj",
+        "des": "代表的；有代表性的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3768453b-88ef-44af-8e97-d9157d154995",
+    "word": "republic",
+    "sense": 1,
+    "page": 273,
+    "phonetic": "rɪˈpʌblɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "共和国"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the People’s Republic of China",
+        "trans": "中华人民共和国"
+      }
+    ]
+  },
+  {
+    "id": "1d8d2b91-d61a-4adb-9dda-296b8d26dcdc",
+    "word": "reputation",
+    "sense": 1,
+    "page": 273,
+    "phonetic": "ˌrepjuˈteɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "名声；声誉"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/with a good/bad reputation",
+        "trans": "名声好/坏"
+      },
+      {
+        "type": "phrase",
+        "value": "enjoy/with a high reputation",
+        "trans": "享有盛誉"
+      },
+      {
+        "type": "phrase",
+        "value": "damage one’s reputation",
+        "trans": "损害某人的名声"
+      }
+    ]
+  },
+  {
+    "id": "7ac69a64-ab64-4ccf-a56e-160c37bfac76",
+    "word": "request",
+    "sense": 1,
+    "page": 273,
+    "phonetic": "rɪˈkwest",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "请求"
+      },
+      {
+        "type": "n",
+        "des": "请求"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "request sb. to do",
+        "trans": "请求某人做",
+        "example": [
+          {
+            "value": "They request us to present ten thousand books to their library.",
+            "trans": "他们请求我们向他们图书馆赠送一万册书。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2e87ab78-f816-4b1e-89fd-25e9079368ec",
+    "word": "require",
+    "sense": 1,
+    "page": 273,
+    "phonetic": "rɪˈkwaɪə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "要求；需要"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "require sb. to do",
+        "trans": "要求某人做",
+        "example": [
+          {
+            "value": "The school requires every student to do a piece of housework that they can every day.",
+            "trans": "学校要求每位学生每天为家里做一件力所能及的家务。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "meet the requirements of",
+        "trans": "符合……的要求",
+        "example": [
+          {
+            "value": "We must make sure that these new products meet the requirements of environmental protection.",
+            "trans": "我们必须确保这些新产品符合环保要求。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "fc56ca27-f165-4547-8d9f-2119455a19f2",
+        "word": "requirement",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "要求；需要；必需品"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e9d9158e-b8ce-41e2-96d1-a054121ae208",
+    "word": "rescue",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "ˈreskjuː",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "营救"
+      },
+      {
+        "type": "n",
+        "des": "营救"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "go/come to one’s rescue",
+        "trans": "去/来营救某人"
+      }
+    ]
+  },
+  {
+    "id": "24a4b014-0871-4ed0-ba86-af196c9278c5",
+    "word": "research",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈsɜːtʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "研究"
+      },
+      {
+        "type": "v",
+        "des": "研究"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do/conduct research",
+        "trans": "做研究"
+      },
+      {
+        "type": "word",
+        "id": "9d6aa084-877a-4d62-b1ca-2c41e7d3a836",
+        "word": "researcher",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "研究人员"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "93ca5a48-13fd-4a00-81e0-3f3b11b07d46",
+    "word": "reserve",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈzɜːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "保留；预订"
+      },
+      {
+        "type": "n",
+        "des": "储备；保护区"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "33ab9720-a34c-4a41-8122-a0d6d9b23c90",
+        "word": "reservation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "保留；预订"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "238e7dcc-9f80-4642-b6b4-ebbb1f7d6b7e",
+    "word": "resident",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "ˈrezɪdənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "居民"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "1141c5b9-8b1e-4da7-80a2-9eb84f060264",
+        "word": "residence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "居住；住处"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "1a929aa3-7b57-4019-9d11-333b4785418d",
+        "word": "residential",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "居住的；住宅的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "20fb1c33-597c-4c62-8de8-18f4780d3538",
+    "word": "resign",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈzaɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "辞职"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a74235f6-ac75-4601-8af5-f5fd385c1bcb",
+    "word": "resistance",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈzɪstəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "抵抗（力）；阻力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "49edaa31-3075-4ea2-a200-848e1fdcd22e",
+        "word": "resistant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "抵抗的；有抵抗力的；耐（或抗）……的（构成复合词）"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be resistant to",
+        "trans": "对……有抵抗力",
+        "example": [
+          {
+            "value": "This kind of wallpaper is resistant to water.",
+            "trans": "这种墙纸是防潮的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "6854d848-7936-4284-872a-db751ac64900",
+        "word": "resist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "抵抗；抵制；抵御"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "resist doing",
+        "trans": "抵抗做",
+        "example": [
+          {
+            "value": "These apples look so lovely that I can’t resist trying one.",
+            "trans": "这些苹果看起来如此可爱，我忍不住想尝一个。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "eaf15703-154d-4c9f-ad64-1329acbded0b",
+        "word": "irresistible",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可抵抗的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f0175bd6-9b97-416d-bd71-d78adda68e90",
+    "word": "resolution",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "ˌrezəˈluːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "决心；决定；决议；解决"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a New Year(’s) resolution",
+        "trans": "新年决心，新年计划"
+      }
+    ]
+  },
+  {
+    "id": "b15e6b84-3236-44c2-b33c-3146887586c7",
+    "word": "resolve",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈzɒlv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "决心；决定；解决"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "resolve to do = make a resolution to do",
+        "trans": "决心做"
+      }
+    ]
+  },
+  {
+    "id": "72ae6977-6b47-4491-be21-fb3a958f7e58",
+    "word": "resource",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈsɔːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）资源"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "natural/human resources",
+        "trans": "自然/人力资源"
+      }
+    ]
+  },
+  {
+    "id": "1a36f530-6249-4891-8efe-bc9f7f08955c",
+    "word": "respect",
+    "sense": 1,
+    "page": 274,
+    "phonetic": "rɪˈspekt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "尊敬；尊重；方面"
+      },
+      {
+        "type": "vt",
+        "des": "尊敬；尊重"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be respected for/as",
+        "trans": "因/作为……而受到尊敬",
+        "example": [
+          {
+            "value": "He is respected for rebuilding the city after the war.",
+            "trans": "他因战后重建此城市而受到尊敬。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "show/have respect for",
+        "trans": "尊敬；尊重"
+      },
+      {
+        "type": "phrase",
+        "value": "win one’s respect",
+        "trans": "赢得某人的尊敬"
+      },
+      {
+        "type": "phrase",
+        "value": "in every respect = in all respects",
+        "trans": "在各方面"
+      },
+      {
+        "type": "phrase",
+        "value": "with respect to",
+        "trans": "关于……"
+      },
+      {
+        "type": "word",
+        "id": "3d1e21bb-b3ef-4d85-8f0d-23bf0c532015",
+        "word": "respectable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可敬的，值得尊敬的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "eaf982a2-3ccd-4da8-8c4f-cacaa0187547",
+        "word": "respectful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "表示尊敬的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "4356225e-c1d2-4ef4-a266-34a6043ecb5f",
+        "word": "self-respect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "自尊"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "8878b342-5dbb-453b-9b95-38eeedc38b34",
+        "word": "disrespect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不尊重"
+          },
+          {
+            "type": "vt",
+            "des": "不尊重"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4393cf28-6b75-4357-a771-b435a0349599",
+    "word": "respective",
+    "sense": 1,
+    "page": 275,
+    "phonetic": "rɪˈspektɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "各自的，分别的（置于复数名词之前）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "bccb8ef9-d626-49b9-a133-a05b56b9c054",
+        "word": "respectively",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "各自地，分别地（通常置于句末）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "91ef1d66-c76b-4478-bb1f-5292ddbd4338",
+    "word": "respond",
+    "sense": 1,
+    "page": 275,
+    "phonetic": "rɪˈspɒnd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "回答；回复；回应"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "respond to",
+        "trans": "回答；回复；回应",
+        "example": [
+          {
+            "value": "Unexpectedly, the audience responded badly to our talk show.",
+            "trans": "始料不及的是，观众对我们的访谈节目反应糟糕。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "42298579-9dd7-4de1-bfb1-d48377386bd9",
+        "word": "respondent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "回答者；调查对象"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "96ed900c-abbc-4e87-a21d-a6037cf48dac",
+    "word": "response",
+    "sense": 1,
+    "page": 275,
+    "phonetic": "rɪˈspɒns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "回答；回复；回应"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "(in) response to",
+        "trans": "（作为）对……的回答、回复、回应",
+        "example": [
+          {
+            "value": "The product was developed in response to customer demand.",
+            "trans": "这种产品是为了满足顾客的需要而开发的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "21833b85-82f0-4151-9f02-e6e9d8b4574a",
+        "word": "responsive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "迅速积极反应的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0efe52a3-cbf8-4bab-aba7-25af9957f8ba",
+    "word": "responsibility",
+    "sense": 1,
+    "page": 275,
+    "phonetic": "rɪˌspɒnsəˈbɪləti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "责任"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take/assume/shoulder responsibility for",
+        "trans": "承担……的责任",
+        "example": [
+          {
+            "value": "You should take responsibility for fulfilling your promise once you have signed an agreement.",
+            "trans": "你一旦签下协议，就应该承担履行承诺的责任。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "53b4c822-c5ec-49c0-83f5-a761aa2c73e9",
+    "word": "responsible",
+    "sense": 1,
+    "page": 275,
+    "phonetic": "rɪˈspɒnsəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "负责任的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be responsible for",
+        "trans": "对……负责；是……的原因",
+        "example": [
+          {
+            "value": "As an adult, you should be responsible for what you say and do / your words and behavior.",
+            "trans": "作为一个成年人，你应该对你的言行负责。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "hold sb. responsible for",
+        "trans": "让某人对……负责"
+      },
+      {
+        "type": "word",
+        "id": "8de6826d-c4c8-4035-9389-230ab9eb2f68",
+        "word": "irresponsible",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不负责任的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ce537710-cac7-4138-8465-3f15aa21c819",
+    "word": "rest",
+    "sense": 1,
+    "page": 276,
+    "phonetic": "rest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（使）休息"
+      },
+      {
+        "type": "v",
+        "des": "（使）休息"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "40e8f4c6-0954-4e0c-b237-0b26928950c8",
+        "word": "restless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "焦躁不安的；得不到休息的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9407377a-5a2e-4c5d-b5e0-476014a2ccdc",
+    "word": "rest",
+    "sense": 2,
+    "page": 276,
+    "phonetic": "rest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（用定冠词）其余部分，剩余部分"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the rest of",
+        "trans": "其余的……，剩余的……",
+        "example": [
+          {
+            "value": "He would regret for the rest of his life if he does not grab the chance.",
+            "trans": "如果不抓住机遇，他会后悔一生。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "92884e46-68a1-4de4-8f3f-2c6eff863930",
+    "word": "restaurant",
+    "sense": 1,
+    "page": 276,
+    "phonetic": "ˈrestərɒnt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "餐馆，饭店"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "24a839d5-bc83-452d-b444-8ba0c0a30539",
+    "word": "restore",
+    "sense": 1,
+    "page": 276,
+    "phonetic": "rɪˈstɔː(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "恢复；修复"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "restore ... to",
+        "trans": "使……恢复到……",
+        "example": [
+          {
+            "value": "We hope to restore the garden to its former glory.",
+            "trans": "我们希望把这花园变得和过去一样美丽。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "b5b83a4a-4f52-41e8-944c-648a8214f119",
+        "word": "restoration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "恢复；修复"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "63cf42b6-edfe-4c8b-9a9c-76dd8acaf253",
+    "word": "restrict",
+    "sense": 1,
+    "page": 276,
+    "phonetic": "rɪˈstrɪkt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "限制，约束"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "restrict ... to",
+        "trans": "把……限定在……内",
+        "example": [
+          {
+            "value": "Access to the club is restricted to members only.",
+            "trans": "俱乐部仅对会员开放。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "0645bf00-8be1-4f16-9dc8-6bb421e98c26",
+        "word": "restriction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "限制，约束"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "69647136-6426-45ca-b61e-fc83acbf51b6",
+        "word": "restrictive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "限制的，约束的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bd927262-17f9-4ade-8026-74e7eac45732",
+    "word": "result",
+    "sense": 1,
+    "page": 276,
+    "phonetic": "rɪˈzʌlt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "结果；成果；成绩"
+      },
+      {
+        "type": "vi",
+        "des": "发生，产生；导致"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "as a result",
+        "trans": "作为结果，因此"
+      },
+      {
+        "type": "phrase",
+        "value": "as a result of",
+        "trans": "由于……的结果",
+        "example": [
+          {
+            "value": "As a result of the pilots’ strike, all the flights have to be canceled.",
+            "trans": "由于飞行员罢工，所有航班不得不取消。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "result from",
+        "trans": "由……导致、带来",
+        "example": [
+          {
+            "value": "The economic problem resulted from the gap between the rich and the poor.",
+            "trans": "这个经济问题是由贫富差距导致的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "result in",
+        "trans": "导致，带来",
+        "example": [
+          {
+            "value": "The improvement of the working conditions didn’t result in high efficiency.",
+            "trans": "工作环境的改善并没有带来高效率。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3acec6e5-9f7b-4061-906f-359d4e0f8506",
+    "word": "retire",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈtaɪə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）退休"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "4aae7604-666e-4aed-bfcc-808e6653608d",
+        "word": "retired",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "退休的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "065d4366-a09f-4cf8-a721-a40d2a433293",
+        "word": "retirement",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "退休"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "b820c26e-c0a2-49b4-a737-13680085df03",
+        "word": "retiree",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "退休者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7f3c3fd5-217d-4cd4-a2f0-a883d7e3e638",
+    "word": "return",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈtɜːn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "回归；归还；回报"
+      },
+      {
+        "type": "n",
+        "des": "回归；归还；回报"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "return to",
+        "trans": "回到……",
+        "example": [
+          {
+            "value": "As his strength gradually returned to normal, the amateur cyclist’s dream of winning the championship was no longer hard to achieve.",
+            "trans": "随着体力逐渐恢复正常，那位业余自行车手的夺冠梦想不再遥不可及。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "return sb. sth. = return sth. to sb.",
+        "trans": "归还某物给某人"
+      },
+      {
+        "type": "phrase",
+        "value": "in return/reward (for ...)",
+        "trans": "作为（对……的）回报",
+        "example": [
+          {
+            "value": "The soldiers didn’t expect anything in return for helping the victims.",
+            "trans": "战士们帮助灾民并不期待任何回报。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "de3bfa3f-245e-4244-bbda-af8e4e3b5091",
+    "word": "reveal",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈviːl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "揭示，揭露；暴露，透露；显露出"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2d67d778-c6be-4ec6-ab45-5ee56aea5ec5",
+    "word": "reverse",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈvɜːs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "颠倒的；相反的；逆向的"
+      },
+      {
+        "type": "v",
+        "des": "使颠倒；使逆转；（使）倒退"
+      },
+      {
+        "type": "n",
+        "des": "相反；反面；挫折"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "0296b662-7741-4411-8f9d-df1a4a257aa4",
+        "word": "reversal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "颠倒；逆转；倒退；挫折"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d9c60300-b130-4434-b49b-67e05023372f",
+        "word": "irreversible",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可逆转的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8c4db608-5846-49f1-88b2-3ccf368b54e9",
+    "word": "review",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈvjuː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "复习；审核；回顾；评论"
+      },
+      {
+        "type": "n",
+        "des": "复习；审核；回顾；评论"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "book review",
+        "trans": "书评"
+      }
+    ]
+  },
+  {
+    "id": "abc12dc0-bf7b-4470-85f6-67d8bd210aa8",
+    "word": "revise",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈvaɪz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "修订，校订；修正；复习"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "2d6e4b2c-9f0c-4026-be54-ec09e9224949",
+        "word": "revision",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "修订，校订；修正；复习"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d8ecd804-9459-483d-a046-d58e63225eb5",
+    "word": "reward",
+    "sense": 1,
+    "page": 277,
+    "phonetic": "rɪˈwɔːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "报答；酬谢；奖赏"
+      },
+      {
+        "type": "vt",
+        "des": "报答；酬谢；奖赏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "reward sb. with sth. for",
+        "trans": "因……以某物回报某人",
+        "example": [
+          {
+            "value": "The boy was rewarded with two chocolates for helping the strange travelers.",
+            "trans": "那个男孩因帮助了陌生旅客被奖励两块巧克力。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "84bb0a9b-1195-47b9-ac40-5d9023a28bea",
+        "word": "rewarding",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有回报的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e7a086c7-e971-4d61-9676-1f4364fa8e48",
+    "word": "rhyme",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "raɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "押韵（词或诗）；儿歌，童谣"
+      },
+      {
+        "type": "v",
+        "des": "（使）押韵"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fccae25d-b161-48ad-87fd-828d3c45daf0",
+    "word": "rhythm",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "ˈrɪðəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "节奏，韵律；（身体、季节等的）节律"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "2e24178a-2002-47cd-a0f6-1a4decce3e19",
+        "word": "rhythmic(al)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有节奏的；有规律的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6ee15df6-cf72-4c91-83d8-da22006cbe88",
+    "word": "rice",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "raɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "稻；米；米饭"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7eefd16b-33f6-4ce9-851a-b74ab887ed0f",
+    "word": "rich",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "rɪtʃ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "富的；丰富的；富含的，盛产的；肥沃的，富饶的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be rich in",
+        "trans": "富含……；盛产……",
+        "example": [
+          {
+            "value": "Our country is rich in natural resources.",
+            "trans": "我国富含自然资源。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "9fd5ed40-c340-485d-8834-f6b775a95328",
+        "word": "enrich",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "丰富"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "80fc5518-01d0-4969-bd2f-09cc387fac0e",
+        "word": "riches",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "财富"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "37e3eba8-d5af-425d-a7aa-e1f4f1130653",
+    "word": "riddle",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "ˈrɪdl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "谜；谜语"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c5cc0871-862a-4059-a355-7d64fc52568a",
+    "word": "ride",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "raɪd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "骑马（或车）；乘车"
+      },
+      {
+        "type": "n",
+        "des": "骑马（或车）；乘车"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "ffd977aa-5dc7-4bcb-afad-364714bbe77c",
+        "word": "rider",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "骑马（或车）的人；乘车的人"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da56b19c-6839-4ca9-920f-bdd86f596a3c",
+    "word": "right",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "raɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "右边的；正确的；正当的；合适的"
+      },
+      {
+        "type": "n",
+        "des": "右边；正确；正当；权利"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "right now",
+        "trans": "现在"
+      },
+      {
+        "type": "phrase",
+        "value": "right away",
+        "trans": "立刻"
+      },
+      {
+        "type": "phrase",
+        "value": "have the right to do sth.",
+        "trans": "有权利做某事",
+        "example": [
+          {
+            "value": "Everyone has the right to pursue happiness.",
+            "trans": "人人都有追求幸福的权利。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have every right to do sth.",
+        "trans": "完全有权利做某事"
+      }
+    ]
+  },
+  {
+    "id": "2f66f13d-4e9a-4117-82a3-609da53d80ba",
+    "word": "rigid",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "ˈrɪdʒɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "坚硬的，僵硬的；严格的，死板的，僵化的；顽固的，固执的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9b1133f8-78c3-465e-bfdb-dcb731bfb0a5",
+    "word": "ring",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "rɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "戒指，耳环；圈，环"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5b97d062-78ba-44fd-b414-a512f8a0d363",
+    "word": "ring",
+    "sense": 2,
+    "page": 278,
+    "phonetic": "rɪŋ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（铃等）响，按（铃）；打电话"
+      },
+      {
+        "type": "n",
+        "des": "（铃等）响，按（铃）；打电话"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "42b5ddf5-23b5-4c00-b649-19af773a23b7",
+    "word": "ripe",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "raɪp",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "成熟的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a26e78a0-63f2-4273-a8de-eae407dff9d4",
+    "word": "rise",
+    "sense": 1,
+    "page": 278,
+    "phonetic": "raɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "上升；兴起；加薪"
+      },
+      {
+        "type": "vi",
+        "des": "上升；起立；起床"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "with the rise of",
+        "trans": "随着……的兴起、提高",
+        "example": [
+          {
+            "value": "With the rise of tourism, the life of people in this area is improving.",
+            "trans": "随着旅游业的兴起，该地区人们的生活正在逐步改善。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "give rise to",
+        "trans": "引起，使发生",
+        "example": [
+          {
+            "value": "International aid has given rise to optimism in the company.",
+            "trans": "国际援助使得公司上下处于乐观心态中。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "dffb4641-029d-4656-b0f9-82469e556b31",
+        "word": "high-rise",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "高层建筑"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ba68954e-d6cd-48cb-994d-0550c8585a08",
+    "word": "risk",
+    "sense": 1,
+    "page": 279,
+    "phonetic": "rɪsk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "危险，风险"
+      },
+      {
+        "type": "vt",
+        "des": "冒……的危险；使（生命、财产等）遭受危险"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "risk doing = run/take the risk of doing",
+        "trans": "冒着做……的危险",
+        "example": [
+          {
+            "value": "I don’t want to risk losing money to invest.",
+            "trans": "我不想冒着亏本的风险去投资。"
+          },
+          {
+            "value": "I don’t want to run the risk of losing money to invest.",
+            "trans": "我不想冒着亏本的风险去投资。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "risk one’s life to do sth.",
+        "trans": "冒着生命危险做某事",
+        "example": [
+          {
+            "value": "They risk their life to defend the national dignity at all costs.",
+            "trans": "他们冒着生命危险，不惜一切代价捍卫国家尊严。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at the risk of",
+        "trans": "冒……的危险",
+        "example": [
+          {
+            "value": "She didn’t change her mind even at the risk of being fired.",
+            "trans": "尽管有被解雇的危险，她也没有改变自己的决定。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "96a3a130-6b46-4894-b8fa-f50aa727e1a9",
+        "word": "risky",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "危险的，冒风险的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ecbcdf55-adbf-47f3-a541-f924b42b61ee",
+    "word": "ritual",
+    "sense": 1,
+    "page": 279,
+    "phonetic": "ˈrɪtʃuəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（宗教等的）仪式，典礼；习惯，例行公事"
+      },
+      {
+        "type": "adj",
+        "des": "仪式的；常规的，例行的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f7bb1bf6-07fd-456a-99c8-8bd7b2ff1da5",
+    "word": "river",
+    "sense": 1,
+    "page": 279,
+    "phonetic": "ˈrɪvə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "江，河"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "60b6d930-e828-4a00-bb43-02411e2017a5",
+    "word": "road",
+    "sense": 1,
+    "page": 279,
+    "phonetic": "rəʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "路"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0072991f-cd4c-49fd-a178-d5f26d03113d",
+    "word": "roast",
+    "sense": 1,
+    "page": 279,
+    "phonetic": "rəʊst",
+    "trans": [
+      {
+        "type": "v",
+        "des": "烤"
+      },
+      {
+        "type": "adj",
+        "des": "烤过的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "eceb53ea-473a-411b-85f3-130cd2f24f6f",
+    "word": "robber",
+    "sense": 1,
+    "page": 279,
+    "phonetic": "ˈrɒbə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "强盗；抢劫犯"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "3a47dd41-1c86-4f95-8efd-e7d049b5aefe",
+        "word": "robbery",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "抢劫（案）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "78b13d35-05f8-460f-a52f-8578ee0d24b0",
+        "word": "rob",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "抢劫；剥夺，使丧失",
+            "form": "-bb-"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "rob sb. of sth.",
+        "trans": "剥夺某人的……",
+        "example": [
+          {
+            "value": "Too much pressure of study has robbed many children of a happy childhood.",
+            "trans": "太大的学习压力使许多孩子失去了快乐的童年。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "277ae0b0-c228-406f-84ac-d48661686263",
+    "word": "robot",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "ˈrəʊbɒt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "机器人"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "3827969b-d3da-409b-bdd1-8a2ae1fc6057",
+        "word": "robotic",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "机器人（般）的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "734c2f87-7326-4c4f-9753-e8354c0b2a05",
+        "word": "robotics",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "机器人学；机器人技术"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f32a0bc0-e608-44ac-aaa3-77e7f9fa9bc2",
+    "word": "rock",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "rɒk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "岩石"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "132427c0-9ead-49e9-bc40-8b1132ba8c6f",
+        "word": "rocky",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（多）岩石的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4ff80d4b-53bf-4f8d-8fec-f3df9d7a3195",
+    "word": "rock",
+    "sense": 2,
+    "page": 280,
+    "phonetic": "rɒk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）摇动，（使）摇摆"
+      },
+      {
+        "type": "n",
+        "des": "摇滚乐（或舞）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "rock and roll",
+        "trans": "摇滚乐（或舞）"
+      }
+    ]
+  },
+  {
+    "id": "c6b60583-aefd-4386-954d-5509785db64b",
+    "word": "rocket",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "ˈrɒkɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "火箭"
+      },
+      {
+        "type": "vi",
+        "des": "（价格、地位等）急速上升"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "412355bb-4c48-4e45-8c85-cadd2b056f63",
+    "word": "role",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "rəʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "角色；作用"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "play a role/part in",
+        "trans": "在……中起作用；在……中扮演角色",
+        "example": [
+          {
+            "value": "WeChat, as well as the telephone, plays an important role in daily communication.",
+            "trans": "微信和电话一样，在日常交流中起着重要作用。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f7be2e10-1e44-43dc-8cd3-43a4ac93cfba",
+    "word": "roll",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "rəʊl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）滚动；卷"
+      },
+      {
+        "type": "n",
+        "des": "卷；滚动；名单，花名册"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "call the roll",
+        "trans": "点名"
+      },
+      {
+        "type": "phrase",
+        "value": "enroll (sb.) in",
+        "trans": "（使某人）登记、注册以参加；（使某人）入（学）、入（会）、入（伍）",
+        "example": [
+          {
+            "value": "Despite his busy schedule, he enrolled in the course recommended by his colleague.",
+            "trans": "尽管日程安排很紧，他还是报名参加了同事推荐的那个课程。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "74caa149-5dc0-4fe3-a0f0-235317ee0c29",
+        "word": "enrol(l)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "招（生），吸收（成员）；（使）登记、注册；（使）入学、入会、入伍",
+            "form": "-ll-"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "5a189de0-4fb3-48cf-831b-1473e04575bb",
+        "word": "enroll(l)ment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "登记，注册，入学（人数）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "82a3f456-316d-4759-917d-3cf9e4c39eeb",
+    "word": "romantic",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "rəʊˈmæntɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "浪漫（主义）的"
+      },
+      {
+        "type": "n",
+        "des": "浪漫的人"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "51fa1a46-6f96-40e0-a039-d468a86927e8",
+        "word": "romance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "浪漫"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b06f2105-629e-4245-8101-df51daeb74f5",
+    "word": "roof",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "ruːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "屋顶",
+        "form": "[pl.] ~s"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "302a4dda-4085-4aa9-830c-6baf8f7f6766",
+    "word": "room",
+    "sense": 1,
+    "page": 280,
+    "phonetic": "ruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "房间，室；空间，余地",
+        "form": "[U]"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make room for",
+        "trans": "为……腾出空间",
+        "example": [
+          {
+            "value": "There’s some room for improvement in your work.",
+            "trans": "你的工作还有改进的余地。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "living/sitting room",
+        "trans": "起居室，客厅"
+      },
+      {
+        "type": "word",
+        "id": "58631331-ca0e-48ca-a9fe-187c4f465702",
+        "word": "roommate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "室友"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4b12b7b5-ad67-441a-b901-a3676e093edd",
+    "word": "root",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ruːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "根；根源"
+      },
+      {
+        "type": "v",
+        "des": "（使）生根"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be rooted in",
+        "trans": "扎根于……",
+        "example": [
+          {
+            "value": "His problems are deeply rooted in his childhood experiences.",
+            "trans": "他的问题的祸根在于他童年的经历。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "0ce9d142-a659-4060-a35c-8e7a6ef02eec",
+        "word": "deep-rooted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "根深蒂固的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "75133249-6223-4b75-86be-f0fa21894d0d",
+    "word": "rope",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "rəʊp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "绳索"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a47d0b6f-044d-475c-8002-81db1fe2f04f",
+    "word": "rose",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "rəʊz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "玫瑰"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9b57f708-72bb-478c-a60d-e71d560ab91f",
+    "word": "rough",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "rʌf",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "粗糙的；崎岖的；粗制的；粗略的；粗鲁的；有暴风雨的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6e9b858e-8ac9-44e7-bf86-cadcb124910b",
+    "word": "round",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "raʊnd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "圆（形）的"
+      },
+      {
+        "type": "n",
+        "des": "回合，轮次"
+      },
+      {
+        "type": "prep",
+        "des": "围绕；在……各处；大约"
+      },
+      {
+        "type": "adv",
+        "des": "到处；在四周"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "50614e05-967d-4780-9783-52965d56ba52",
+        "word": "all-round",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "全面的；全能的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5139700f-1e1d-427e-b7c8-3f8a8afcba5c",
+    "word": "route",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ruːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "路线"
+      },
+      {
+        "type": "vt",
+        "des": "为……定路线"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9a38206f-e7e8-4400-b4ef-46e3cc2a19f8",
+    "word": "routine",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ruːˈtiːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "例行公事；惯例"
+      },
+      {
+        "type": "adj",
+        "des": "例行的；常规的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "daily routine",
+        "trans": "每日常规"
+      },
+      {
+        "type": "phrase",
+        "value": "follow/break the routine",
+        "trans": "遵循惯例/打破常规"
+      }
+    ]
+  },
+  {
+    "id": "7d721ff8-388e-4f37-ac54-973f602e0765",
+    "word": "row",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "rəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "排，行"
+      },
+      {
+        "type": "vt",
+        "des": "使成排，使成行"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in a row",
+        "trans": "排成一排地；连续地"
+      }
+    ]
+  },
+  {
+    "id": "714c788f-527a-4c73-9c4d-805995675a27",
+    "word": "row",
+    "sense": 2,
+    "page": 281,
+    "phonetic": "rəʊ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "划船"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c7f28351-fff5-4966-82b0-e10e1405ac55",
+    "word": "royal",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ˈrɔɪəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "王（室）的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4ccc049f-31f4-49a9-b6f1-fa23ef3f9be2",
+    "word": "rub",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "rʌb",
+    "trans": [
+      {
+        "type": "v",
+        "des": "擦；摩擦",
+        "form": "-bb-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2af7a354-3bfc-48b1-b912-e5e61d710dca",
+    "word": "rubber",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ˈrʌbə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "橡胶；橡皮擦"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7ec4a3e5-2e6c-4d16-aef3-bcf1d8db135d",
+    "word": "rubbish",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ˈrʌbɪʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "垃圾，废物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e7a4083b-f609-42b2-bc7e-126ba3ca7a93",
+    "word": "rude",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ruːd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "粗鲁的，无礼的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "0d84af2c-0ff6-4b30-a169-8c9e6daf5aa4",
+        "word": "rudeness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "粗鲁，无礼"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4807644e-b51e-47ef-85a2-4e2ef146682c",
+    "word": "rugby, Rugby",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ˈrʌgbi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "英式橄榄球"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "be81aefe-4d5b-49e2-acc1-200b86b0b201",
+    "word": "ruin",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ˈruɪn, ˈruːɪn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "毁坏，毁灭"
+      },
+      {
+        "type": "n",
+        "des": "毁灭；（用复数）废墟，遗迹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "50f5eb4a-0a72-4659-9cf1-096a93bb843e",
+    "word": "rule",
+    "sense": 1,
+    "page": 281,
+    "phonetic": "ruːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "规则；统治，管辖；尺"
+      },
+      {
+        "type": "v",
+        "des": "统治，管理；控制，支配"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "follow (observe) / break the rules",
+        "trans": "遵守/违反规则"
+      },
+      {
+        "type": "phrase",
+        "value": "make it a rule to do / that",
+        "trans": "形成规律……；规定……",
+        "example": [
+          {
+            "value": "We make it a rule to take part in school club activities every Wednesday afternoon.",
+            "trans": "每周三下午，我们都会雷打不动地参加学校社团活动。"
+          },
+          {
+            "value": "Our school makes it a rule that students mustn’t bring their mobile phones to campus.",
+            "trans": "我校规定学生不可将手机带进校园。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "as a rule",
+        "trans": "通常"
+      },
+      {
+        "type": "phrase",
+        "value": "rule out",
+        "trans": "把……排除在外"
+      }
+    ]
+  },
+  {
+    "id": "1d014c0f-baea-4a7c-9f8e-d182b25bf0a3",
+    "word": "ruler",
+    "sense": 1,
+    "page": 282,
+    "phonetic": "ˈruːlə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "尺；统治者，管理者"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "48932b1f-e225-451f-bdaa-e1d6f316217f",
+    "word": "run",
+    "sense": 1,
+    "page": 282,
+    "phonetic": "rʌn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）跑；运转，操作；经营，管理；（与表示目的的介词连用）竞选",
+        "form": "-nn-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "run across",
+        "trans": "穿越；偶然碰见"
+      },
+      {
+        "type": "phrase",
+        "value": "run after",
+        "trans": "追赶，追逐；追求（异性）"
+      },
+      {
+        "type": "phrase",
+        "value": "run away",
+        "trans": "跑开；逃走；离家出走"
+      },
+      {
+        "type": "phrase",
+        "value": "run into",
+        "trans": "（使）撞在……上；偶然碰见；遭遇（困难等）"
+      },
+      {
+        "type": "phrase",
+        "value": "sth. run out",
+        "trans": "某物用完、耗尽"
+      },
+      {
+        "type": "phrase",
+        "value": "run out of sth.",
+        "trans": "用完某物",
+        "example": [
+          {
+            "value": "I must go home today, for I’m running out of money.",
+            "trans": "今天我一定要回家，因为钱快用完了。"
+          },
+          {
+            "value": "I must go home today, for my money is running out.",
+            "trans": "今天我一定要回家，因为钱快用完了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in the long run",
+        "trans": "从长远来看"
+      },
+      {
+        "type": "word",
+        "id": "c65be4b5-a9bf-42ef-ab92-2d995b5f9415",
+        "word": "runner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "跑动的人；赛跑的人（或马等）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "38732c31-2d7e-42cf-b619-9267b8eb28ea",
+    "word": "rural",
+    "sense": 1,
+    "page": 282,
+    "phonetic": "ˈrʊərəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "农村的；田园的；乡村的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "aa164dbd-c688-4b0b-9e67-ce91e014b69a",
+    "word": "rush",
+    "sense": 1,
+    "page": 282,
+    "phonetic": "rʌʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "猛冲；匆忙；催促"
+      },
+      {
+        "type": "n",
+        "des": "猛冲；匆忙"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "during/in the rush hours",
+        "trans": "在交通高峰时间"
+      }
+    ]
+  }
+]

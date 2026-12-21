@@ -1,0 +1,10191 @@
+[
+ {
+  "id": "9b51977d-d4bc-44ba-9776-7f9ae4cd6bfe",
+  "word": "sacred",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈseɪkrɪd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "神的；神圣的；宗教的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "37eda710-e199-489e-8bc4-680a356585bd",
+  "word": "sacrifice",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈsækrɪfaɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "献祭；牺牲"
+   },
+   {
+    "type": "v",
+    "des": "献祭；牺牲"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "161f156f-b743-4236-9a26-4f0c3cb8162c",
+  "word": "sad",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "sæd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（令人）悲伤的",
+    "form": "-dd-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "9c51f0d3-bd42-43a3-82d7-c3672d3b070f",
+    "word": "sadness",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "悲伤"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "877abd36-e3cf-41d0-b318-3ba32793424e",
+    "word": "sadden",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使悲伤"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4ccc00a1-d76d-457e-8d32-3bab8bbae9e5",
+  "word": "safe",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "seɪf",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "安全的；平安的"
+   },
+   {
+    "type": "n",
+    "des": "保险箱"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "safe and sound",
+    "trans": "安然无恙"
+   },
+   {
+    "type": "word",
+    "id": "540d8732-6d46-445b-bc74-f71cc7819b4a",
+    "word": "unsafe",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不安全的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "db14c1a2-7d63-4a41-b96a-893afc241c52",
+  "word": "safety",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈseɪfti",
+  "trans": [
+   {
+    "type": "n",
+    "des": "安全；平安"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5cec15e1-9b75-41c8-aa4e-9e638b991343",
+  "word": "sail",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "seɪl",
+  "trans": [
+   {
+    "type": "v",
+    "des": "航行；驾驶（船）"
+   },
+   {
+    "type": "n",
+    "des": "帆；航行"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "4e13ef66-edda-42e2-9698-3351e9085a72",
+    "word": "sailing",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "航海；帆船运动"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c8daa9d2-9522-4f8b-bb0a-a71ec01466c7",
+    "word": "sailor",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "水手，海员"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "32347ae6-4ede-454f-b3fc-7786400fc292",
+  "word": "salad",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈsæləd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "色拉，凉拌菜"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e8992e0d-0d6d-43dc-bc1e-b7dd24f9a6d4",
+  "word": "salary",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈsæləri",
+  "trans": [
+   {
+    "type": "n",
+    "des": "薪水"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1ab358da-6a94-4d68-85aa-27fdeb0af360",
+  "word": "sale",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "seɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "销售；廉价出售"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on sale",
+    "trans": "出售，上市；廉价出售",
+    "example": [
+     {
+      "value": "Vegetables and fruit are on sale in the supermarket after 7 p.m. every day.",
+      "trans": "每晚七点后，这家超市都会廉价出售蔬菜和水果。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "for sale",
+    "trans": "待售"
+   }
+  ]
+ },
+ {
+  "id": "17fef56b-b01c-4787-875d-4352c643e746",
+  "word": "salesman",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈseɪlzmən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "推销员；售货员",
+    "form": "[pl.] -men"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "ce15e0d5-2ebf-4352-b3ff-a6fc6222ea91",
+    "word": "salesperson",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "推销员；售货员"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2e469eac-b06d-4ff6-abd4-768643dc82a4",
+  "word": "salt",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "sɔːlt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "盐；食盐"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c318b8e2-d66c-4286-8593-c226a19205b3",
+  "word": "salty",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈsɔːlti",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "含盐的；咸的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2cd1e62d-0dfb-4452-ab5c-5ae5e9574b1b",
+  "word": "same",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "seɪm",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "相同的，同样的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a02e5aec-a50a-475c-9c35-29ab4fadc027",
+  "word": "sample",
+  "sense": 1,
+  "page": 283,
+  "phonetic": "ˈsɑːmpl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "样品；标本；实例"
+   },
+   {
+    "type": "vt",
+    "des": "品尝，试尝；体验；取样，抽样检查"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e030b5a8-db61-48b9-8aaf-b6d2ffd58505",
+  "word": "sand",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "sænd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "沙；（用复数）沙滩，沙漠"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "e0faba7b-a2ea-4589-a9f2-b6f52db08b8e",
+    "word": "sandy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "（多）沙的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ccb98780-ca52-4dce-b34c-a37f7cf14945",
+  "word": "sandwich",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˈsænwɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "三明治"
+   },
+   {
+    "type": "vt",
+    "des": "把……做成三明治；插入，夹入"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "fb458aa9-a71c-4e3b-b81f-a1f0586bc418",
+  "word": "satellite",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˈsætəlaɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "卫星"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3a6df4a2-b7d6-4ae8-a039-8874345482ac",
+  "word": "satisfaction",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˌsætɪsˈfækʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "满意；满足"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "to one’s satisfaction",
+    "trans": "令某人满意的是；到使某人满意的程度",
+    "example": [
+     {
+      "value": "Much to our satisfaction, it is now convenient to go shopping in the downtown area.",
+      "trans": "我们很满意的是，现在到市中心购物很方便。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "955f230f-e223-4952-bca5-6869a1bfe1df",
+    "word": "dissatisfaction",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "不满意；不满足"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "a5b38216-a67d-4701-a357-b1ce92fb5c91",
+    "word": "satisfactory",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "令人满意的；可喜的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "53f023bd-35e8-46e3-bbc0-bb1e09e192c9",
+    "word": "unsatisfactory",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不令人满意的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de603f8b-2b8b-4bc4-b602-c4f7a8e6d1eb",
+  "word": "satisfy",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˈsætɪsfaɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "使满意；满足"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be satisfied with",
+    "trans": "对……感到满意；满足于……",
+    "example": [
+     {
+      "value": "She is never satisfied with what she has achieved.",
+      "trans": "她从不满足自己已经取得的成绩。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "2deb7eae-beb6-41f0-97e3-8f18cbf41d4c",
+    "word": "satisfied",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "感到满意的；满足的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d1f9f062-b002-4b96-8f99-322e92845494",
+    "word": "satisfying",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "令人满意的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "ba37e248-a56c-4808-bca9-3b5055a38edf",
+    "word": "dissatisfy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使不满"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be dissatisfied with",
+    "trans": "对……不满"
+   },
+   {
+    "type": "word",
+    "id": "3bfdafe6-8b78-4aa1-97c3-259af5f70e58",
+    "word": "dissatisfied",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不满的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c8ac40b1-ad1a-4c2f-ba51-5329cdcfe5a2",
+  "word": "sauce",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "sɔːs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "沙司，调味汁"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "eea36b97-1e02-4e05-9e18-f05c8cd8e7bb",
+  "word": "saucer",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˈsɔːsə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "茶碟；碟状物"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "flying saucer",
+    "trans": "飞碟"
+   }
+  ]
+ },
+ {
+  "id": "191ea583-22e9-4afb-8361-2e2d9c5302f7",
+  "word": "sausage",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˈsɒsɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "香肠，腊肠"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7730cabf-42e5-4bce-a3f9-fe3833aa5655",
+  "word": "save",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "seɪv",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "拯救；节省；储蓄；【计】保存（文件）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "579730d0-9266-45eb-85c7-23c9b810b8fa",
+    "word": "labor-saving",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "省力的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "df0a408a-b058-47c4-9c21-ccdcc4db5acb",
+    "word": "time-saving",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "省时的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d60d3b93-5563-4a63-ab34-78674acabc8d",
+    "word": "lifesaver",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "救生员；救助物，救命物"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "09783b84-02a6-4ce6-907e-853a25fd64c6",
+  "word": "saving",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "ˈseɪvɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "救助；节省；（用复数）储蓄（金），存款"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b42dcb9e-46f3-4a79-9a97-ac987f62ad8b",
+  "word": "say",
+  "sense": 1,
+  "page": 284,
+  "phonetic": "seɪ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "说；比如说"
+   },
+   {
+    "type": "n",
+    "des": "发言权；决定权"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "It is said that ... = sth. /sb. be said to do",
+    "trans": "据说……",
+    "example": [
+     {
+      "value": "It is said that the site of an ancient city has been discovered at the bottom of the lake.",
+      "trans": "据说在那个湖底发现了一个古城的遗址。"
+     },
+     {
+      "value": "The site of an ancient city is said to have been discovered at the bottom of the lake.",
+      "trans": "据说在那个湖底发现了一个古城的遗址。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "It goes without saying that ...",
+    "trans": "不言而喻"
+   },
+   {
+    "type": "phrase",
+    "value": "have a say in",
+    "trans": "在……上有发言权、决定权"
+   }
+  ]
+ },
+ {
+  "id": "84619417-ef94-4202-9a08-be2747431fda",
+  "word": "saying",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "ˈseɪɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "谚语；格言，警句"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "as the saying goes",
+    "trans": "常言道，俗话说",
+    "example": [
+     {
+      "value": "As an old Chinese saying goes, “There must be a use for my talent.”",
+      "trans": "古人云：“天生我材必有用。”"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c5302a86-e920-4633-8143-e1c3f0dc0413",
+  "word": "scale",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "skeɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）天平，秤"
+   },
+   {
+    "type": "v",
+    "des": "称得重量（为）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a9d83146-7e4d-44bb-b216-2563de558f9d",
+  "word": "scale",
+  "sense": 2,
+  "page": 285,
+  "phonetic": "skeɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "规模；等级（体系）；刻度；比例"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on a large scale",
+    "trans": "大规模地"
+   }
+  ]
+ },
+ {
+  "id": "8ff9f535-afbb-4df6-8d97-f70c64bedf34",
+  "word": "scan",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "skæn",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "浏览；扫描",
+    "form": "-nn-"
+   },
+   {
+    "type": "n",
+    "des": "浏览；扫描",
+    "form": "-nn-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "5c90c289-25cb-497c-9f3d-966727c330bd",
+    "word": "scanner",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "扫描仪"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d8768086-50fd-45b6-b634-2bc965ef8596",
+  "word": "scare",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "skeə",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "使惊恐，使害怕"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "d38fff00-405d-4d7e-a141-13f7a55f33a0",
+    "word": "scared",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "惊恐的，害怕的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "3ec2b734-8e2a-420a-8be4-d396cd8aac91",
+    "word": "scary",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可怕的，吓人的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c0bf8250-5457-4962-a849-10a2f52b24e3",
+  "word": "scarf",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "skɑːf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "围巾",
+    "form": "[pl.] scarves 或 ~s"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7898430d-851c-4406-b0ca-f0751402b590",
+  "word": "scene",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "siːn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（一幕）景色；场景；布景；现场"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "behind the scenes",
+    "trans": "在幕后；秘密地"
+   },
+   {
+    "type": "phrase",
+    "value": "on the scene",
+    "trans": "在现场"
+   },
+   {
+    "type": "phrase",
+    "value": "at the scene of the accident",
+    "trans": "在事故现场"
+   },
+   {
+    "type": "word",
+    "id": "70fad2ec-ac6a-497d-b0bf-7738b782d39c",
+    "word": "scenery",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（某地区的）风景；舞台布景"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1aeb17d6-769e-4dcb-8935-f43ac0986cd2",
+    "word": "scenic",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "风景优美的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "scenic spot",
+    "trans": "旅游景点"
+   }
+  ]
+ },
+ {
+  "id": "cdee968c-8ac5-41af-8930-701ed8c9e025",
+  "word": "schedule",
+  "sense": 1,
+  "page": 285,
+  "phonetic": "ˈʃedjuːəl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "时刻表；计划（表）；日程安排（表）；课程表"
+   },
+   {
+    "type": "vt",
+    "des": "将……列入计划表（或时间表等）；安排"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on schedule",
+    "trans": "准时；如期"
+   },
+   {
+    "type": "phrase",
+    "value": "ahead of/behind schedule",
+    "trans": "提前/推迟"
+   },
+   {
+    "type": "phrase",
+    "value": "have a full/heavy/tight schedule",
+    "trans": "日程安排得很满、很紧"
+   },
+   {
+    "type": "phrase",
+    "value": "as scheduled",
+    "trans": "如期"
+   },
+   {
+    "type": "word",
+    "id": "2772cf5f-fd6e-48d5-b13a-38a438f57621",
+    "word": "reschedule",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "变更……的日程；重新安排"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "631a458b-f685-4b9d-a7f6-f52ba5fa42af",
+  "word": "scholarship",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˈskɒləʃɪp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "奖学金"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "win a scholarship",
+    "trans": "获得奖学金"
+   },
+   {
+    "type": "word",
+    "id": "e820a2ab-2f5f-45e2-9c2e-24683dd2e7b9",
+    "word": "scholar",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "学者"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "b7b77b25-e71b-4f24-9c1b-19192dce71c2",
+    "word": "scholarly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "好学的；博学的；学术（性）的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3eb2df2d-f54e-4c04-87d4-a18a1a8ea123",
+  "word": "school",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "skuːl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "学校"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "eab6c237-bc94-48e8-a98c-14c9fb490e37",
+    "word": "schooling",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "学校教育"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "095709b9-00aa-48fe-8db7-a134ffba4762",
+    "word": "schoolmate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "同窗，同校同学"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "81087c82-99c0-454d-8b8a-c39c9f5e4260",
+    "word": "preschool",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "学龄前的；入学前的"
+     },
+     {
+      "type": "n",
+      "des": "幼儿园"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c28fa654-ca9d-405c-abe9-ceaad26ee738",
+    "word": "schoolhouse",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "校舍"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0daa1a69-bdc2-46b6-af46-3ef6818eea4d",
+  "word": "schoolbag",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˈskuːlbæɡ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "书包"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "80d5c4f1-cad6-46fa-bac2-a5721824be64",
+  "word": "science",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˈsaɪəns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "科学"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e3d570c8-52fb-40dc-bae2-317de724f0ab",
+  "word": "scientific",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˌsaɪənˈtɪfɪk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "科学的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5270eb9a-15bf-474f-a727-1eac41f2f175",
+  "word": "scientist",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˈsaɪəntɪst",
+  "trans": [
+   {
+    "type": "n",
+    "des": "科学家"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f1af657e-8f87-4f7c-98e5-b7f3e61153db",
+  "word": "scissors",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˈsɪzəz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "剪刀",
+    "form": "[pl.]"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "98814a1b-fcff-4fea-9949-1136c1e4d854",
+  "word": "score",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "skɔː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "得分，比分；二十个"
+   },
+   {
+    "type": "v",
+    "des": "得分；评分"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "scores of",
+    "trans": "几十个"
+   }
+  ]
+ },
+ {
+  "id": "61221afd-2641-4825-82dc-eb77d9a2c39f",
+  "word": "scream",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "skriːm",
+  "trans": [
+   {
+    "type": "v",
+    "des": "尖叫"
+   },
+   {
+    "type": "n",
+    "des": "尖叫"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "17ea6bdb-f820-4a90-9b41-73e9884353bc",
+  "word": "screen",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "skriːn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "屏幕；银幕"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on the screen",
+    "trans": "在屏幕（银幕）上"
+   }
+  ]
+ },
+ {
+  "id": "86e27440-4b00-4ae6-b77c-e66e766007e4",
+  "word": "sculpture",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "ˈskʌlptʃə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "雕刻（术）；雕塑，雕像"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f2873992-0f59-4991-9bf8-c18293d9a220",
+  "word": "sea",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "siː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "海，海洋"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "41482b00-fdc7-4861-8533-ffd35b9fbebb",
+    "word": "seaside",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（常用定冠词）海边，海滨"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "at the seaside",
+    "trans": "在海边"
+   }
+  ]
+ },
+ {
+  "id": "4446c06e-0453-48cc-94b9-af74d7d13386",
+  "word": "seal",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "siːl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "印记；印章；封蜡，封条；海豹"
+   },
+   {
+    "type": "vt",
+    "des": "盖章于；批准；密封"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ec7de93a-275c-47f5-96a4-e043a4ac9435",
+  "word": "search",
+  "sense": 1,
+  "page": 286,
+  "phonetic": "sɜːtʃ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "搜寻"
+   },
+   {
+    "type": "n",
+    "des": "搜寻"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "search (sb. /sp.) for sth.",
+    "trans": "（在某人身上/某地）搜寻某物",
+    "example": [
+     {
+      "value": "I searched my pockets thoroughly, but couldn’t find any change.",
+      "trans": "我将口袋翻遍了也没有找到零钱。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in search of",
+    "trans": "寻找；寻求",
+    "example": [
+     {
+      "value": "In search of a better life, she went to the southern city after graduation from university.",
+      "trans": "为了寻求更好的生活，大学毕业后她去了那座南方城市。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "the search for",
+    "trans": "对……的搜寻、探求"
+   }
+  ]
+ },
+ {
+  "id": "7817ee1d-968c-4d90-b282-33cfaae7d588",
+  "word": "season",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "ˈsiːzən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "季节；时节"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "high/peak season",
+    "trans": "旺季"
+   },
+   {
+    "type": "phrase",
+    "value": "low/off season",
+    "trans": "淡季"
+   },
+   {
+    "type": "phrase",
+    "value": "in / out of season",
+    "trans": "（水果、蔬菜）当令的/不合时令的；在旺季/在淡季"
+   },
+   {
+    "type": "word",
+    "id": "87e30330-1e7f-498b-9f1c-0eb7ab60c094",
+    "word": "seasonal",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "季节（性）的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6ec7e294-7539-4145-b78c-25210f16b036",
+  "word": "seat",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "siːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "座位"
+   },
+   {
+    "type": "vt",
+    "des": "使就座；容纳"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "61e6d91c-4300-4bca-9353-e8456fde14cd",
+  "word": "second",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "ˈsekənd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "第二"
+   },
+   {
+    "type": "adj",
+    "des": "第二"
+   },
+   {
+    "type": "adv",
+    "des": "第二"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in the second place = after this = and then",
+    "trans": "第二，其次（用以叙述理由）"
+   },
+   {
+    "type": "phrase",
+    "value": "be second only to",
+    "trans": "仅次于……",
+    "example": [
+     {
+      "value": "According to the survey, Xi’an is second only to Beijing as a tourist destination in China.",
+      "trans": "根据调查，西安是仅次于北京的中国第二大旅游目的地。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be second to none",
+    "trans": "不亚于任何人或物"
+   }
+  ]
+ },
+ {
+  "id": "faa373d2-41c4-44dd-972b-c4580bbbb71e",
+  "word": "second",
+  "sense": 2,
+  "page": 287,
+  "phonetic": "ˈsekənd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "秒；片刻"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ebfe62e6-190f-48e6-9255-a672735a00d6",
+  "word": "secondary",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "ˈsekəndəri",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（教育、学校等）中等的；第二的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "40ec8985-31ef-4553-a1e4-62d2489b257a",
+  "word": "secret",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "ˈsiːkrɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "秘密（的）"
+   },
+   {
+    "type": "adj",
+    "des": "秘密（的）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "keep/reveal the secret",
+    "trans": "保守/泄露秘密"
+   }
+  ]
+ },
+ {
+  "id": "82798589-f143-46e1-bb2e-fc50b3b43ed4",
+  "word": "secretary",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "ˈsekrətəri",
+  "trans": [
+   {
+    "type": "n",
+    "des": "秘书；书记"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ce7c9b99-1707-4db6-b981-1d1f8a73a604",
+  "word": "section",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "ˈsekʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "部分；部门"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "91082e83-798b-406b-b8e6-6fa78ebf88b5",
+  "word": "secure",
+  "sense": 1,
+  "page": 287,
+  "phonetic": "sɪˈkjʊə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "安全的；可靠的；安心的；牢固的"
+   },
+   {
+    "type": "vt",
+    "des": "使安全，保卫；确保；获得"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "7280def2-b996-4c7a-aae2-821e483c0291",
+    "word": "insecure",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不安全的；不可靠的；感到不安的；不牢固的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "144b0f48-1f79-4680-947d-e28ed0ecb24f",
+  "word": "security",
+  "sense": 1,
+  "page": 288,
+  "phonetic": "sɪˈkjʊərəti",
+  "trans": [
+   {
+    "type": "n",
+    "des": "安全"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "security guard/camera",
+    "trans": "保安人员/监控摄像头"
+   },
+   {
+    "type": "word",
+    "id": "488358a4-bee9-4713-a5de-ea02a7d445c3",
+    "word": "insecurity",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "不安全"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cdae9c8e-69d1-41b1-9515-a1f7c60ce87d",
+  "word": "see",
+  "sense": 1,
+  "page": 288,
+  "phonetic": "siː",
+  "trans": [
+   {
+    "type": "v",
+    "des": "看见；观看；领会；见证"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "see ... as",
+    "trans": "把……看作……",
+    "example": [
+     {
+      "value": "The second half of the 20th century saw great changes in China.",
+      "trans": "20世纪下半叶，中国发生了巨变。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "see sb. off",
+    "trans": "为某人送行",
+    "example": [
+     {
+      "value": "I can’t see you off as I must attend my son’s graduation ceremony.",
+      "trans": "我不能为你送行了，我要参加儿子的毕业典礼。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "see through",
+    "trans": "看穿，识破"
+   },
+   {
+    "type": "phrase",
+    "value": "see to",
+    "trans": "负责；注意；照料",
+    "example": [
+     {
+      "value": "Do you know who will see to the arrangements for the next class meeting?",
+      "trans": "你知道谁负责安排下次班会吗？"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "8954281a-8706-45a4-b659-12f11ebcfee0",
+    "word": "foresee",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "预见，预知"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c6835e2c-ce84-4cc0-9fcb-b1d1a4d62231",
+    "word": "oversee",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "监督"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ac7ae41c-e2a0-476e-9cbb-6d2d75483498",
+  "word": "seed",
+  "sense": 1,
+  "page": 288,
+  "phonetic": "siːd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "种子"
+   },
+   {
+    "type": "v",
+    "des": "播种"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9db90630-28b2-4661-a1e9-5a3e44b585cf",
+  "word": "seek",
+  "sense": 1,
+  "page": 288,
+  "phonetic": "siːk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "寻找；寻求；追求"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "job seeker",
+    "trans": "求职者"
+   }
+  ]
+ },
+ {
+  "id": "2800ab7b-3484-4ca2-957d-f64918691d0b",
+  "word": "seem",
+  "sense": 1,
+  "page": 288,
+  "phonetic": "siːm",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "好像，似乎"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "seem (to be) + adj./n.",
+    "trans": "看起来是……",
+    "example": [
+     {
+      "value": "At first sight, their demands seemed reasonable.",
+      "trans": "乍看之下，他们的要求似乎挺合理的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "It seems (to sb.) that ... = sth. /sb. seem to do",
+    "trans": "（在某人看来）似乎……",
+    "example": [
+     {
+      "value": "It seems that he hasn’t grasped what I meant.",
+      "trans": "他似乎没理解我的意思。"
+     },
+     {
+      "value": "He seems not to have grasped what I meant.",
+      "trans": "他似乎没理解我的意思。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "It seems as if ...",
+    "trans": "看样子似乎……"
+   },
+   {
+    "type": "phrase",
+    "value": "There seem(s) to be ...",
+    "trans": "似乎有……"
+   },
+   {
+    "type": "word",
+    "id": "f04346d2-117a-4b0c-98bf-4e65ceaf8be7",
+    "word": "seemingly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "看起来"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d9781803-68e9-41dd-bb82-7e42c77e2168",
+  "word": "seize",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "siːz",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "抓住；夺取；（疾病、恐怖等）侵袭；理解"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0bfd3656-c4f1-4169-b1e6-c96b058ffb37",
+  "word": "seldom",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "ˈseldəm",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "（表频率）很少"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1a9a7252-e0bf-4fa8-8466-a353699329a8",
+  "word": "select",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "sɪˈlekt",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "选择，挑选"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "068b1041-39d3-49de-81d7-062512c44a99",
+    "word": "selection",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "挑选（的人或物）"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "eba367c9-9efa-408c-99bd-124a680fd60b",
+    "word": "selective",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "选择性的；精挑细选的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4987f4ba-d4f7-4861-ac51-33a3c12dcee9",
+  "word": "sell",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "sel",
+  "trans": [
+   {
+    "type": "v",
+    "des": "卖，出售"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "sell well",
+    "trans": "卖得好，畅销",
+    "example": [
+     {
+      "value": "The newly-released film, which is adapted from a very popular novel, sells well.",
+      "trans": "新上映的电影改编自一部极具人气的小说，非常卖座。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "sell out",
+    "trans": "卖完",
+    "example": [
+     {
+      "value": "To his disappointment, the dictionary he wanted to buy had (been) sold out.",
+      "trans": "令他失望的是，他想要买的字典已卖完了。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "7bc89df3-d309-4ca1-ae6d-f32608c93f5f",
+    "word": "best-seller",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "畅销书；畅销品"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d50842bf-6b57-429f-b12f-3a05b791e9b9",
+  "word": "send",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "send",
+  "trans": [
+   {
+    "type": "v",
+    "des": "送；寄；派遣"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "send sb. to sp. / to do sth.",
+    "trans": "派某人去……",
+    "example": [
+     {
+      "value": "Considering his age, we didn’t send him to the remote mountain area.",
+      "trans": "考虑到他的年龄，我们还是没派他去那个偏远山区。"
+     },
+     {
+      "value": "Whether it is a good thing to send a child to study abroad varies from person to person.",
+      "trans": "送孩子出国留学是否是件好事要因人而异。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1bd4ad16-7854-44f6-809b-0a1ddae0ddb3",
+  "word": "senior",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "ˈsiːnjə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "年长的；地位（或等级）较高的"
+   },
+   {
+    "type": "n",
+    "des": "年长者；上司，资深者，前辈；（大学或中学）四年级学生"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "65c8da92-aeec-46c6-b329-949af7f673c0",
+  "word": "sense",
+  "sense": 1,
+  "page": 289,
+  "phonetic": "sens",
+  "trans": [
+   {
+    "type": "n",
+    "des": "感觉；意义"
+   },
+   {
+    "type": "vt",
+    "des": "感觉到；意识到"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a sense of humor / responsibility (duty) / direction / justice / security / belonging",
+    "trans": "幽默感/责任感/方向感/正义感/安全感/归属感"
+   },
+   {
+    "type": "phrase",
+    "value": "make sense",
+    "trans": "有意义，讲得通",
+    "example": [
+     {
+      "value": "It doesn’t make sense to buy that expensive coat when these cheaper ones are just as good.",
+      "trans": "这些便宜的外套也很好，何必非买那件贵的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "make sense of",
+    "trans": "理解……"
+   },
+   {
+    "type": "phrase",
+    "value": "There is no sense in doing ...",
+    "trans": "做……无意义",
+    "example": [
+     {
+      "value": "There is no sense in complaining as they take no notice at all.",
+      "trans": "埋怨也没用，人家根本不理睬。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in a sense",
+    "trans": "在某种意义上"
+   },
+   {
+    "type": "word",
+    "id": "ec755544-20ef-456f-825b-5307f1d26c33",
+    "word": "sensible",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "明智的；合情合理的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d4669a01-ef38-456b-b4d8-3e1d87f67dc2",
+    "word": "sensory",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "感觉的；感官的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "021e8f66-8ae4-49eb-8315-1999f452e35b",
+    "word": "sensation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "感觉；轰动"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "7488ee89-5ecb-467c-aac7-2663e289cc3f",
+    "word": "senseless",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "失去知觉的；无意义的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "617c3cde-57d9-43dc-a26c-d1c9d7e2c003",
+    "word": "sensor",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "传感器"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5f919d77-b2ac-409f-9f58-bd69bef36440",
+  "word": "sensitive",
+  "sense": 1,
+  "page": 290,
+  "phonetic": "ˈsensətɪv",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "敏感的；神经过敏的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be sensitive to",
+    "trans": "对……敏感",
+    "example": [
+     {
+      "value": "Shy people are very sensitive to criticism because they feel it makes them inferior.",
+      "trans": "羞怯的人对批评很敏感，他们认为批评使得他们低人一等。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "2addfa50-8e39-4a00-b706-517f41067516",
+    "word": "sensitivity",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "敏感（性）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0ef6d253-0967-49a3-9639-69261f877b6e",
+  "word": "sentence",
+  "sense": 1,
+  "page": 290,
+  "phonetic": "ˈsentəns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "句子；判决，宣判"
+   },
+   {
+    "type": "vt",
+    "des": "宣判，判决"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "444b7828-843f-4eb1-bc4d-5044d413bcb4",
+  "word": "separate",
+  "sense": 1,
+  "page": 290,
+  "phonetic": "ˈsepərət, ˈsepəreɪt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "分开的；单独的；各自的"
+   },
+   {
+    "type": "vt",
+    "des": "使分开；划分；区分"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "separate A from B",
+    "trans": "把A和B分开（或区分开）",
+    "example": [
+     {
+      "value": "A large river separates the north of the city from the south.",
+      "trans": "一条大河把这座城市的北部和南部隔开了。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "6fdac912-f69c-4fd5-adc1-4ca5cf985b94",
+    "word": "separation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "分开；区分"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d5ffaac5-86ce-44d9-b0c0-214efd0b762b",
+    "word": "inseparable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不可分离的，分不开的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e54b5ae3-41a9-4a0a-b779-7e5e8d28cb67",
+  "word": "series",
+  "sense": 1,
+  "page": 290,
+  "phonetic": "ˈsɪəriːz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "系列；连续",
+    "form": "[pl.] ~"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a series of",
+    "trans": "一系列……；一连串……"
+   },
+   {
+    "type": "word",
+    "id": "67a3744f-7a7d-4d54-9910-69f13c261100",
+    "word": "serial",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "连续的，一系列的；（小说等）连载的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de30816f-1eba-40ab-b41e-33da603c02a5",
+  "word": "serious",
+  "sense": 1,
+  "page": 291,
+  "phonetic": "ˈsɪəriəs",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "严重的；严肃的；认真的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "take ... seriously",
+    "trans": "认真对待……",
+    "example": [
+     {
+      "value": "He takes things too seriously.",
+      "trans": "他看问题太较真。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e0af7ca3-a9a6-4bc4-9d67-f53c8c7703c2",
+  "word": "servant",
+  "sense": 1,
+  "page": 291,
+  "phonetic": "ˈsɜːvənt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "仆人，佣人"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "06aa3760-4603-427d-bc08-a9236e829876",
+  "word": "serve",
+  "sense": 1,
+  "page": 291,
+  "phonetic": "sɜːv",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（为……）服务；起作用；供应（饭菜）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "serve as",
+    "trans": "担任；充当",
+    "example": [
+     {
+      "value": "Considering the special needs of the athletes, breakfast is served till ten.",
+      "trans": "考虑到运动员们的特殊需求，早餐一直供应到十点。"
+     },
+     {
+      "value": "One room has to serve as both bedroom and living room.",
+      "trans": "一间房间只好既作卧室又作客厅。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "serve to do",
+    "trans": "起……作用"
+   },
+   {
+    "type": "word",
+    "id": "ad23edba-9674-4162-89d5-50a0a024131e",
+    "word": "serving",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（食物的）一份"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3a893a5c-e918-484b-9121-f666b3a6c1d5",
+  "word": "service",
+  "sense": 1,
+  "page": 291,
+  "phonetic": "ˈsɜːvɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "服务；（公用事业的）公共设施"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "b2ffba70-7f24-4f94-ac3d-388a90ad0789",
+    "word": "self-service",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "自助的；自动售货的"
+     },
+     {
+      "type": "n",
+      "des": "自助服务"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ae952c64-fae2-433d-aafa-3bf7ee164b66",
+  "word": "session",
+  "sense": 1,
+  "page": 291,
+  "phonetic": "ˈseʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（某项活动的）一场，一节，一段时间；（议会等的）会议，会期；上课时间，学年，（大学的）学期"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f15a4ac7-56bb-4531-93fd-178f6f2beef1",
+  "word": "set",
+  "sense": 1,
+  "page": 291,
+  "phonetic": "set",
+  "trans": [
+   {
+    "type": "v",
+    "des": "放置；设置；（日、月）落下",
+    "form": "-tt-"
+   },
+   {
+    "type": "n",
+    "des": "一套；布景"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "set about doing = set out to do",
+    "trans": "开始做，着手做",
+    "example": [
+     {
+      "value": "You can’t set about writing your paper before you have collected all the data and information.",
+      "trans": "只有收集了所有的数据和资料后你才可以着手写论文。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "set aside = put aside",
+    "trans": "留出、拨出（时间、金钱）；把……搁置一旁",
+    "example": [
+     {
+      "value": "Peter sets aside some money every month so that he can buy a new car in the near future.",
+      "trans": "彼得每月留出一点钱以便在不久的将来购买一辆新汽车。"
+     },
+     {
+      "value": "They agreed to put aside their differences and work together for peace.",
+      "trans": "他们同意抛开分歧，一起为和平而努力。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "set ... in",
+    "trans": "为……设置背景于……",
+    "example": [
+     {
+      "value": "The novel is set in London in the 1960s.",
+      "trans": "这部小说以20世纪60年代的伦敦为背景。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "set off/out",
+    "trans": "出发，动身，启程",
+    "example": [
+     {
+      "value": "He set out without breakfast so as to get to the airport on time.",
+      "trans": "为了准时到达机场，他没吃早饭就出发了。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "set up",
+    "trans": "竖立；建立，设立；提出",
+    "example": [
+     {
+      "value": "The bank where my uncle used to work was set up in the 1850s.",
+      "trans": "我叔叔工作过的那家银行创建于19世纪50年代。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "a set of (dishes/furniture)",
+    "trans": "一套（餐具/家具）"
+   },
+   {
+    "type": "word",
+    "id": "7d5459ea-4770-4184-860c-55ca69e40baa",
+    "word": "setup",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "组织方式，体制；机构；一套设备；安装"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "a43f2d04-b5c2-474e-a1ba-5aa3a5e7a7f8",
+    "word": "setback",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "挫折"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "57998b92-eeeb-40e6-a1c7-8b803c236369",
+    "word": "headset",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（尤指带麦克风的）耳机；（虚拟现实中使用）头戴式语音影像装置"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "110a303c-f674-497f-9774-c76f3ff76151",
+  "word": "setting",
+  "sense": 1,
+  "page": 292,
+  "phonetic": "ˈsetɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "环境；（小说等的）背景；（舞台等的）布景；设定"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "98e66137-4f1d-4bb2-9860-1eedb3d762e0",
+  "word": "settle",
+  "sense": 1,
+  "page": 292,
+  "phonetic": "ˈsetl",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）定居；（使）安顿；确定；解决；安排"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "settle down",
+    "trans": "定居；安顿下来",
+    "example": [
+     {
+      "value": "Many people have been dreaming of settling down on the moon some day in the future.",
+      "trans": "许多人一直梦想将来有一天能在月亮上安家。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d3636738-3a64-421a-ac1b-59039b81f7fd",
+    "word": "settlement",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "定居（点）；解决"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "8800363e-744f-4a3c-a91a-0f2ec3687a11",
+    "word": "settler",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "移居者"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "027322d8-1a21-4aee-ae41-1eef3d456eee",
+    "word": "unsettled",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "未解决的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e9d2019-dc14-4eba-8d0a-97fbf46f1946",
+  "word": "several",
+  "sense": 1,
+  "page": 292,
+  "phonetic": "ˈsevərəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（好）几个"
+   },
+   {
+    "type": "pron",
+    "des": "（好）几个"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a7ecc255-5dec-4a9e-bb59-0af1beb9ddb8",
+  "word": "severe",
+  "sense": 1,
+  "page": 292,
+  "phonetic": "sɪˈvɪə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "严重的；严厉的；严格的；（气候）严酷的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f547dc1a-7dc1-4dd7-8b08-59c1cd7d656a",
+  "word": "sew",
+  "sense": 1,
+  "page": 292,
+  "phonetic": "səʊ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "缝；做针线活"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c5386378-0320-41fe-920b-2cbe7591eb8d",
+  "word": "sex",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "seks",
+  "trans": [
+   {
+    "type": "n",
+    "des": "性；性别"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "1028ddee-35a3-41e1-b36e-2999ec6cdb4f",
+    "word": "sexual",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "性的；性别的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7e6692f5-cf66-49ac-8cde-9c9e28497ca5",
+  "word": "shade",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃeɪd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "荫；阴凉处"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in the shade",
+    "trans": "在树荫下；在阴凉处"
+   }
+  ]
+ },
+ {
+  "id": "c52946d2-f474-4c2d-b391-5aa0db5b0f42",
+  "word": "shadow",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ˈʃædəʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "影子；暗处；阴影"
+   },
+   {
+    "type": "vt",
+    "des": "以阴影笼罩；投影于；遮住"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "edac26f1-e08c-4d02-8280-49ca0423f8b1",
+    "word": "overshadow",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "给……蒙上阴影；使黯然失色；遮蔽"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "06eaadb6-6387-4805-bbea-ebe2ce4363e1",
+  "word": "shake",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃeɪk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "摇动；震动；颤抖；动摇"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c97124a8-6226-497d-a5d4-eb2b8e8d3356",
+  "word": "shall",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃæl",
+  "trans": [
+   {
+    "type": "v",
+    "des": "将要",
+    "form": "v. aux."
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0df8c2a9-bc36-4db4-a8c1-79d353a75bc1",
+  "word": "shallow",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ˈʃæləʊ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "浅的；肤浅的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "32a8c412-3081-4577-9822-94d2d9eaea13",
+  "word": "shame",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃeɪm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "羞耻，耻辱；憾事"
+   },
+   {
+    "type": "vt",
+    "des": "使羞愧"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "It is a shame that ... / What a shame (that) ...",
+    "trans": "真遗憾，真可惜"
+   },
+   {
+    "type": "word",
+    "id": "52b269e8-7334-463a-9977-895a80e65afc",
+    "word": "shameful",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可耻的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "31d0754b-daef-4b20-9333-e524fe81437c",
+  "word": "shape",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃeɪp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "形状；形态；状态"
+   },
+   {
+    "type": "v",
+    "des": "塑造；成形；形成"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in (good) / out of shape",
+    "trans": "身体状况良好/不佳"
+   },
+   {
+    "type": "phrase",
+    "value": "take shape",
+    "trans": "成形；形成"
+   },
+   {
+    "type": "word",
+    "id": "632638a1-f8aa-4bec-b1b6-dc4343d3a6f1",
+    "word": "reshape",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "重塑"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "27a7f407-271e-44cd-904f-71034d07cf16",
+  "word": "share",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃeə(r)",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "共有；分享；分担"
+   },
+   {
+    "type": "n",
+    "des": "一份；份额；股份"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "share sth. with sb.",
+    "trans": "与某人分享（或分担）某物",
+    "example": [
+     {
+      "value": "A friend is a person who can share joys and sorrows with you no matter what happens.",
+      "trans": "朋友是无论发生什么都能与你同甘共苦的人。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "3935db6a-edab-4118-a93d-a664497d3963",
+    "word": "shareholder",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "股东"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f3115059-394c-4faf-87cc-92d75efc372a",
+  "word": "shark",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃɑːk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "鲨鱼"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "377b60ed-7b67-419f-8600-a225d9c42dfa",
+  "word": "sharp",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃɑːp",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "锋利的；急剧的；鲜明的；敏锐的；尖锐的；急转向的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "d0e979d6-3fb7-45c1-961c-1ee02b61c7e4",
+    "word": "sharpen",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）变锋利（或鲜明、敏锐）；改善，提高"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e4295cbb-76d7-4835-b206-e38da4297aea",
+  "word": "shave",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃeɪv",
+  "trans": [
+   {
+    "type": "v",
+    "des": "剃须，刮脸；削减"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "cd775092-d719-4956-946d-aa6e62abb012",
+  "word": "she",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃiː",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "[主格] 她"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "15252a3d-0ea5-403e-88c7-d7844224ac41",
+  "word": "sheep",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃiːp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "羊；绵羊",
+    "form": "[pl.] ~"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "eb79e134-7888-4fa8-bb3a-40d2f1371ff4",
+  "word": "sheet",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃiːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "薄片；一张（纸）；被单"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ef9b40cc-7ea6-4e67-930c-fe7afeaad560",
+  "word": "shelf",
+  "sense": 1,
+  "page": 293,
+  "phonetic": "ʃelf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "架子",
+    "form": "[pl.] shelves"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "shelf life",
+    "trans": "（食品等的）货架期，保存期"
+   },
+   {
+    "type": "word",
+    "id": "09cc8682-3fee-4547-90c7-d3396ded475c",
+    "word": "bookshelf",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "书架"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2c8432cd-6e83-4a41-bcb9-5b087d4119da",
+  "word": "shelter",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ˈʃeltə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "遮蔽（物）；庇护（处）"
+   },
+   {
+    "type": "v",
+    "des": "庇护；躲避"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "00ff75cc-af29-4441-9f86-66c67cd151e3",
+  "word": "shift",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɪft",
+  "trans": [
+   {
+    "type": "v",
+    "des": "转移；转换；转变"
+   },
+   {
+    "type": "n",
+    "des": "转移；转换；转变；轮班"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "12730b6d-49dc-43ac-a4b9-a120d6be15df",
+  "word": "shine",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃaɪn",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "照耀；发光"
+   },
+   {
+    "type": "n",
+    "des": "光辉"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "38fa6c7e-15dc-4329-850a-c743955aa38d",
+    "word": "shiny",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "发亮的，闪光的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "8480853c-0cf7-4ce0-a34d-e1e7a06ccbeb",
+    "word": "sunshine",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "阳光"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7347a68d-d9cc-46c2-a11c-06c5fab049db",
+  "word": "ship",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɪp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "船；舰"
+   },
+   {
+    "type": "vt",
+    "des": "用船运；运送",
+    "form": "-pp-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "16c4518f-c4e5-42d7-9ba3-c2b69e1a19ea",
+    "word": "warship",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "军舰，舰艇"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "25ef98b7-413a-4983-a755-3f8cbd8a5fbb",
+  "word": "shirt",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɜːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（男式）衬衫"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d796c5ef-d85c-4ec8-8c84-6d0871b3771f",
+  "word": "shock",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɒk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "冲击；震惊；休克"
+   },
+   {
+    "type": "vt",
+    "des": "使震惊"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "culture shock",
+    "trans": "文化冲击"
+   },
+   {
+    "type": "phrase",
+    "value": "electric shock",
+    "trans": "触电"
+   },
+   {
+    "type": "phrase",
+    "value": "be shocked at sth. / to do / that",
+    "trans": "对……感到震惊",
+    "example": [
+     {
+      "value": "Wherever he went, he was shocked at the destruction caused by the tornado.",
+      "trans": "无论到哪里，他都被龙卷风造成的破坏景象惊呆了。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "a0302b9f-0c48-4d16-aaa5-3f2a6908e655",
+    "word": "shocked",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "感到震惊的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "b7d56bf0-4d51-435b-8b3f-5e19679371b9",
+    "word": "shocking",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "令人震惊的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "54e253c1-5a6e-4a93-9e92-8810b75be180",
+  "word": "shoe",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）鞋"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bd582f10-fd51-4b5d-a9d0-75e9001e661e",
+  "word": "shoot",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃuːt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "射中，射死；射击；拍摄"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "shoot up",
+    "trans": "（价格或数量）暴涨，猛增"
+   },
+   {
+    "type": "word",
+    "id": "7152d03a-1935-45d1-b758-36f43157d999",
+    "word": "shot",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "射击；照片；（电影中的）镜头"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e89f6023-57ff-45c8-ab7e-0de4d40972cc",
+  "word": "shop",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɒp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "商店"
+   },
+   {
+    "type": "vi",
+    "des": "购物",
+    "form": "-pp-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "09a2a234-643e-41d6-98e9-86af9a60dbdd",
+    "word": "shopper",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "购物者"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "e9aef9c4-0837-4be4-b53a-33e2394c09bd",
+    "word": "shopkeeper",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "店主；店经理"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a8c23171-16c8-44e7-8479-36a20091778c",
+  "word": "shore",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɔː(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "岸；滨"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "faf64fd5-5cd5-4752-8b9a-54ba364e5ced",
+  "word": "short",
+  "sense": 1,
+  "page": 294,
+  "phonetic": "ʃɔːt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "短的，矮的；缺少的，短缺的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be short of",
+    "trans": "缺少……",
+    "example": [
+     {
+      "value": "As the number of the injured was increasing, the hospital was severely short of blood.",
+      "trans": "由于受伤的人不断增加，医院严重缺血。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be short of hands",
+    "trans": "缺少人手"
+   },
+   {
+    "type": "phrase",
+    "value": "fall short of",
+    "trans": "缺乏；未达到"
+   },
+   {
+    "type": "phrase",
+    "value": "in short",
+    "trans": "简言之"
+   },
+   {
+    "type": "word",
+    "id": "2f13b1aa-fbb0-4d75-8ea2-db812deec9e7",
+    "word": "shorten",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）变短，缩短"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "5025ea7a-856f-428c-b09b-079644547770",
+    "word": "shortly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "不久；立刻"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "shortly/soon after",
+    "trans": "在……后不久",
+    "example": [
+     {
+      "value": "He finished a difficult task on his own shortly after he entered the company.",
+      "trans": "他进公司后不久就独立完成了一项艰巨的任务。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d20a8a03-d668-4156-9bc0-635dfb7bf704",
+    "word": "shortcoming",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（常用复数）缺点，短处"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "22ecf552-e948-4780-8fac-091cfeddefd8",
+  "word": "shortage",
+  "sense": 1,
+  "page": 295,
+  "phonetic": "ˈʃɔːtɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "不足，缺少"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "(a) shortage of",
+    "trans": "……的短缺",
+    "example": [
+     {
+      "value": "In many African countries, shortage of water remains a severe problem.",
+      "trans": "在很多非洲国家，缺水依然是一个严重问题。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7a9bd1d4-3809-4d06-8d11-14de73d347ff",
+  "word": "shorts",
+  "sense": 1,
+  "page": 295,
+  "phonetic": "ʃɔːts",
+  "trans": [
+   {
+    "type": "n",
+    "des": "宽松运动短裤",
+    "form": "[pl.]"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "22a262fc-c766-4a90-9464-d9a49cf03b37",
+  "word": "should",
+  "sense": 1,
+  "page": 295,
+  "phonetic": "ʃʊd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "应该",
+    "form": "v. aux."
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9224e994-4999-4352-acf4-7ca7aab1c4a7",
+  "word": "shoulder",
+  "sense": 1,
+  "page": 295,
+  "phonetic": "ˈʃəʊldə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "肩膀"
+   },
+   {
+    "type": "vt",
+    "des": "肩扛，肩挑；肩负，承担"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "shoulder to shoulder",
+    "trans": "并肩地；同心协力地"
+   }
+  ]
+ },
+ {
+  "id": "adceebbf-e45b-43d7-832a-b6bba6304620",
+  "word": "shout",
+  "sense": 1,
+  "page": 295,
+  "phonetic": "ʃaʊt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "呼喊，叫喊"
+   },
+   {
+    "type": "n",
+    "des": "呼喊，叫喊"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a651c144-4a48-45da-89e0-b3ac086653a2",
+  "word": "show",
+  "sense": 1,
+  "page": 295,
+  "phonetic": "ʃəʊ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "给……看，出示；（通过示范）教；展出；显示；表明；演出，放映"
+   },
+   {
+    "type": "n",
+    "des": "展览（会）；演出，节目"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "show sb. around sp.",
+    "trans": "带领某人参观某处",
+    "example": [
+     {
+      "value": "If convenient, please show me around your campus at the weekend.",
+      "trans": "如果方便的话，请在周末带我参观一下你们的校园。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "show off",
+    "trans": "展览，陈列；炫耀；表现自己",
+    "example": [
+     {
+      "value": "She’s showing off her knowledge of geography again.",
+      "trans": "她又在卖弄有关地理方面的知识了。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "show up",
+    "trans": "出现，露面；揭露，暴露；（使）显眼"
+   },
+   {
+    "type": "phrase",
+    "value": "on show/display/exhibition",
+    "trans": "展览中"
+   },
+   {
+    "type": "phrase",
+    "value": "fashion/talk/reality/talent show",
+    "trans": "时装秀/脱口秀/真人秀/才艺表演"
+   }
+  ]
+ },
+ {
+  "id": "87214df3-821d-4173-9c0d-167f2c5cd161",
+  "word": "shower",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "ˈʃaʊə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "淋浴；阵雨"
+   },
+   {
+    "type": "v",
+    "des": "淋浴；（使）洒落"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "24b83424-6fac-4ceb-b78e-a18a40cc7f46",
+  "word": "shrug",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "ʃrʌɡ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "耸肩（表示不感兴趣、不知道或不在乎）",
+    "form": "-gg-"
+   },
+   {
+    "type": "n",
+    "des": "耸肩（表示不感兴趣、不知道或不在乎）",
+    "form": "-gg-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "shrug off",
+    "trans": "对……不屑一顾"
+   }
+  ]
+ },
+ {
+  "id": "23b62a5e-89b4-4892-9c40-870c410d58f0",
+  "word": "shut",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "ʃʌt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "关闭",
+    "form": "-tt-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c5495e6f-2c54-4680-9371-e8b41db82198",
+  "word": "shy",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "ʃaɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "害羞的；胆怯的",
+    "form": "shyer, shyest"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "bcf0b008-f68b-4681-a7a2-c3b6071fd183",
+    "word": "shyness",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "害羞；胆怯"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2f6a020c-877b-429f-ab62-1158204bf6f9",
+  "word": "sick",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "sɪk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "有病的；恶心的；厌烦的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be sick of",
+    "trans": "对……厌烦"
+   },
+   {
+    "type": "word",
+    "id": "27496779-bca4-42f3-a320-ce00cbb8b9c3",
+    "word": "sickness",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "患病；疾病；恶心，呕吐"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "3105c5e6-7bc2-4807-b4af-80405f94e00e",
+    "word": "seasick",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "晕船的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d9ddba7a-30b9-431b-b8fb-fbeeb4bea42b",
+  "word": "side",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "saɪd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "旁边；侧面；（比赛、争论等的）一方"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on one’s side",
+    "trans": "站在某人一边，支持某人"
+   },
+   {
+    "type": "phrase",
+    "value": "side by side",
+    "trans": "肩并肩地；一起；相互支持地，合作地"
+   },
+   {
+    "type": "word",
+    "id": "f6b4c180-f16f-4954-aae8-9ce93ab37265",
+    "word": "downside",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "负面"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "946ac227-7e17-4864-bd7f-7130f3c0bc9f",
+    "word": "upside",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "好的一面；上边"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "upside down",
+    "trans": "颠倒"
+   },
+   {
+    "type": "word",
+    "id": "9631e785-0c6d-46e7-9fa1-ae9abf856c59",
+    "word": "one-sided",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "单边的；片面的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "28c26dc5-31d2-4290-9327-3c174be095df",
+  "word": "sidewalk",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "ˈsaɪdwɔːk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "人行道"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "fb665339-d44a-4b4c-8830-bd0b713e08ce",
+  "word": "sigh",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "saɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "叹气，叹息"
+   },
+   {
+    "type": "vi",
+    "des": "叹气，叹息"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c18923d6-7f23-41e2-bd38-89cb1b0b1762",
+  "word": "sight",
+  "sense": 1,
+  "page": 296,
+  "phonetic": "saɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "视力；看见；视野；景象"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "at first sight",
+    "trans": "乍一看",
+    "example": [
+     {
+      "value": "At first sight, there is nothing special about the watch, but in fact it is a mobile phone.",
+      "trans": "乍一看，这块手表没有什么特别之处，但实际上它是一部手机。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "at the sight of",
+    "trans": "一看见……",
+    "example": [
+     {
+      "value": "I’m afraid of blood tests as I always faint at the sight of blood.",
+      "trans": "我害怕验血，我一看见血就会晕倒。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in sight",
+    "trans": "看得见；在望，临近"
+   },
+   {
+    "type": "phrase",
+    "value": "out of sight",
+    "trans": "看不见"
+   },
+   {
+    "type": "phrase",
+    "value": "catch sight of",
+    "trans": "看见……"
+   },
+   {
+    "type": "phrase",
+    "value": "lose sight of",
+    "trans": "看不见；忽略，忘记"
+   },
+   {
+    "type": "phrase",
+    "value": "have good/poor sight",
+    "trans": "视力好/差"
+   },
+   {
+    "type": "word",
+    "id": "0213f269-6683-4527-9ec1-1dd31b4f0cd3",
+    "word": "shortsighted",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "近视的；无远见的，目光短浅的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "796465f0-d898-4130-9cbf-2d3a440f20b3",
+    "word": "longsighted",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "远视的；有远见的，目光长远的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "f940568e-92d6-4887-ba7c-a0be2dc7509d",
+    "word": "sightseeing",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "观光，游览"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "go sightseeing",
+    "trans": "去观光，去游览"
+   }
+  ]
+ },
+ {
+  "id": "2143134a-7f11-48ac-9f7c-47aee0f1ce61",
+  "word": "sign",
+  "sense": 1,
+  "page": 297,
+  "phonetic": "saɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "符号；标牌；标志；手势；迹象"
+   },
+   {
+    "type": "v",
+    "des": "签（名）；签订；签约"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "sign up for",
+    "trans": "报名参加",
+    "example": [
+     {
+      "value": "How many of you are going to sign up for the school sports meeting next week?",
+      "trans": "你们将有多少人报名参加下周的校运会？"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "show signs of",
+    "trans": "显示……迹象",
+    "example": [
+     {
+      "value": "The economy in this region began to show signs of recovery.",
+      "trans": "该地区的经济开始显露出复苏的迹象。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "sign language",
+    "trans": "手语"
+   },
+   {
+    "type": "word",
+    "id": "976dad73-5a80-4eea-9d8c-78edeefd0cec",
+    "word": "signature",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "签名"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1394b142-5755-4d15-a811-7072ec902e4b",
+    "word": "signify",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "表示，表明"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "03909197-4bb1-4406-9c7e-738b613ccc45",
+  "word": "signal",
+  "sense": 1,
+  "page": 297,
+  "phonetic": "ˈsɪɡnəl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "信号"
+   },
+   {
+    "type": "v",
+    "des": "发信号；表示，表明",
+    "form": "-ll-, -l-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "busy signal",
+    "trans": "（电话占线的）忙音"
+   }
+  ]
+ },
+ {
+  "id": "2735d1e4-1207-466d-9b7c-9d1bfb059ffa",
+  "word": "significant",
+  "sense": 1,
+  "page": 297,
+  "phonetic": "sɪɡˈnɪfɪkənt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "重要的；有重大意义的；显著的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "d0a593b3-51c3-4217-a39f-49242f4d0270",
+    "word": "significance",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "重要性；意义"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "a matter of great/little/no significance",
+    "trans": "非常/几乎不/毫不重要的问题"
+   },
+   {
+    "type": "word",
+    "id": "334d9702-138b-4e2a-b649-3dd2246e2882",
+    "word": "insignificant",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "微不足道的，无足轻重的；无意义的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "55bc59d2-cd78-40f7-b155-d89d2066d5a9",
+  "word": "silence",
+  "sense": 1,
+  "page": 297,
+  "phonetic": "ˈsaɪləns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "无声；沉默；寂静"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d2f54377-ed2d-43e7-aaf4-d3b9d1172c15",
+  "word": "silent",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "ˈsaɪlənt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "无声的；沉默的；寂静的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "938e7d6d-1cec-4395-b533-0e8aedb72dfc",
+  "word": "silk",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "sɪlk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "丝；丝绸"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5ae5d4bf-8d5b-46e0-a47a-48dc1a445f0d",
+  "word": "silly",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "ˈsɪli",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "愚蠢的；无聊的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "defcf9fc-3a62-4818-be47-5b6c16e07d95",
+  "word": "silver",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "ˈsɪlvə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "银；银色"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "98fee3aa-4aa2-48e0-8d08-c47a9b0257e9",
+  "word": "similar",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "ˈsɪmələ(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "相似的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be similar to ... (in ...)",
+    "trans": "（在……方面）与……相似",
+    "example": [
+     {
+      "value": "Your digital camera is similar to mine in function, but mine is relatively cheaper.",
+      "trans": "你的数码相机与我的功能相似，但我的相对便宜。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "9d764ee7-9e1f-4893-bad8-6266e391409e",
+    "word": "similarly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "同样地"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "0be53e28-fcfd-4459-ab2b-4b8460291218",
+    "word": "similarity",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "相似（点）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "917f9d43-16c2-4a57-bb14-26ff7ae90973",
+  "word": "simple",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "ˈsɪmpl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "简单的；简朴的",
+    "form": "simpler, simplest"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "dfbb35cf-c098-411f-872e-04d7ef880f90",
+    "word": "simply",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "仅仅；简单地；简直"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "simply because",
+    "trans": "（连）仅仅因为"
+   },
+   {
+    "type": "phrase",
+    "value": "to put it simply",
+    "trans": "简言之"
+   },
+   {
+    "type": "word",
+    "id": "79aec218-8471-4b3e-a609-c96a94a04889",
+    "word": "simplify",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "简化"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "8452d6d1-c183-45d1-b9a1-ebd45e903640",
+    "word": "simplicity",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "简单；简朴"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6c3e9dde-e0ef-40dd-adb3-643486dfe989",
+  "word": "since",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "sɪns",
+  "trans": [
+   {
+    "type": "conj",
+    "des": "从……至今，自……以来；既然，因为"
+   },
+   {
+    "type": "prep",
+    "des": "从……至今，自……以来"
+   },
+   {
+    "type": "adv",
+    "des": "从那时起至今"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "ever since",
+    "trans": "（副）从那时起至今；（连）从……至今"
+   },
+   {
+    "type": "phrase",
+    "value": "It is / has been some time since ...",
+    "trans": "自从……至今有多久",
+    "example": [
+     {
+      "value": "It has been decades since he last saw such a splendid sunrise.",
+      "trans": "他已经有几十年没见过如此壮丽的日出了。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "104d3f0d-dec0-4204-8e77-4bc4dcf02805",
+  "word": "sincerely",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "sɪnˈsɪəli",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "真诚地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "774d054a-961e-424b-94bf-52ab8c0ecdd6",
+    "word": "sincerity",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "真诚"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "325c3c45-b4f0-45e1-ac1e-d71b4a1ca0f6",
+  "word": "sing",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "sɪŋ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "唱歌"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "e392988f-d5a3-45e9-8645-f198fd6c08bc",
+    "word": "singer",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "歌手"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f561eb3b-e230-4eca-b5b0-3cf7b4bb4ede",
+  "word": "single",
+  "sense": 1,
+  "page": 298,
+  "phonetic": "ˈsɪŋɡl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "单个的；单身的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "not a single ...",
+    "trans": "连一个……也没有",
+    "example": [
+     {
+      "value": "It is unbelievable that there is not a single spelling mistake in his composition.",
+      "trans": "令人难以置信的是，他的作文中一个拼写错误也没有。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "single/double room",
+    "trans": "单人房/双人房"
+   }
+  ]
+ },
+ {
+  "id": "b4b8e61d-ae9a-48b0-9fba-58da9a7816d4",
+  "word": "sink",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "sɪŋk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）下沉；下降"
+   },
+   {
+    "type": "n",
+    "des": "（厨房的）洗涤槽；污水池"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "sink in",
+    "trans": "完全被理解"
+   }
+  ]
+ },
+ {
+  "id": "cd6edd99-68ac-46d6-8bb0-142d666a6c73",
+  "word": "sir",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "sɜː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "先生"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9b19873a-8eb5-4f0f-b040-24fac8274840",
+  "word": "sister",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "ˈsɪstə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "姐妹"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6878d8d6-4869-4dd3-8a71-c61ba2ef0060",
+  "word": "sit",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "sɪt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "坐",
+    "form": "-tt-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "437c3240-5cc5-4153-91e3-1a66245fefbf",
+  "word": "site",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "saɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "场所，地点；选址；旧址；遗址"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "historical site",
+    "trans": "历史遗迹，古迹"
+   },
+   {
+    "type": "phrase",
+    "value": "construction/building site",
+    "trans": "建筑工地"
+   }
+  ]
+ },
+ {
+  "id": "28efd326-20dc-407c-a6e3-6a018bad12d7",
+  "word": "situation",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "ˌsɪtjuˈeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "情况；处境；场面；形势；（建筑物等的）位置"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "958d1baa-8896-469b-80ac-edaf9aba6dcd",
+    "word": "situate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使位于，使坐落于（常用被动）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7cb0d30b-f4af-4b55-9568-f43f23a1a0c3",
+  "word": "size",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "saɪz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "尺寸，大小"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "351c7095-c07b-4085-b0a8-490a5a6955ad",
+    "word": "life-size(d)",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "与真人（或实物）一样大小的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a9be1235-6ff0-4951-9a0a-156204960e0f",
+  "word": "skate",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skeɪt",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "滑冰，溜冰"
+   },
+   {
+    "type": "n",
+    "des": "（常用复数）冰鞋"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "ff8dc6ee-76de-4142-a9d9-04033a0cafa9",
+    "word": "skater",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "滑冰者；滑冰运动员"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d2854fe7-01d8-408c-8673-2207135b602b",
+  "word": "skateboard",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "ˈskeɪtbɔːd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "滑板"
+   },
+   {
+    "type": "vi",
+    "des": "用滑板滑行"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f1db01a6-26e3-4cfd-b5b1-a44394d234eb",
+  "word": "ski",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skiː",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "滑雪"
+   },
+   {
+    "type": "n",
+    "des": "（常用复数）滑雪板"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "acfb3de3-1085-4fd7-aa51-95f51db3dbce",
+    "word": "skier",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "滑雪者；滑雪运动员"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3022fe1d-4ea5-4e35-81a7-f48a0b1b1c82",
+  "word": "skill",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "技术，技能"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "65d90711-ab23-4974-b7a7-6041b82edab8",
+    "word": "skilled",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "熟练的，有技术的；需要技术的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c3278f1b-b532-4236-a475-bc39a9fae8e9",
+    "word": "skil(l)ful",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "熟练的，有技术的；灵巧的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4f6ea275-e923-42fd-9725-cfd9b54a6eed",
+  "word": "skin",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "皮（肤）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "632c545a-c2de-4f21-8ed8-3fe37e96f9df",
+  "word": "skip",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skɪp",
+  "trans": [
+   {
+    "type": "v",
+    "des": "蹦跳，跳绳；跳过，略过",
+    "form": "-pp-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "skip breakfast",
+    "trans": "不吃早饭"
+   }
+  ]
+ },
+ {
+  "id": "b50c90e9-96d5-4758-a905-4c48cc0dd119",
+  "word": "skirt",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skɜːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "裙子"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8c3ec9d9-9bca-4601-8c36-97768c554600",
+  "word": "sky",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "skaɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "天空"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7b09552b-c621-4014-b1b8-423505959218",
+  "word": "sleep",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "sliːp",
+  "trans": [
+   {
+    "type": "v",
+    "des": "睡"
+   },
+   {
+    "type": "n",
+    "des": "睡眠"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "c1bebfa4-da6b-4a9a-8375-b733b00dec4f",
+    "word": "sleepless",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "失眠的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e48f47e-cd60-4ba9-a5bb-08fc4832e330",
+  "word": "sleepy",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "ˈsliːpi",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "困倦的，昏昏欲睡的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d47c9d25-9955-40d5-a78c-0c26d1e15200",
+  "word": "slice",
+  "sense": 1,
+  "page": 299,
+  "phonetic": "slaɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（面包等的）薄片；部分"
+   },
+   {
+    "type": "vt",
+    "des": "把（面包等）切成薄片；切下"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "966aeb63-1618-4390-9614-cd341bc8f1ca",
+  "word": "slide",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "slaɪd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）滑行，（使）滑动"
+   },
+   {
+    "type": "n",
+    "des": "（使）滑行，（使）滑动；幻灯片"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "996ff083-0b67-486b-bcc9-bde971706e9d",
+  "word": "slight",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "slaɪt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "轻微的；少量的，不足道的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "244127c3-d97c-4cc3-9af5-ef14f3ec7477",
+  "word": "slightly",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "ˈslaɪtli",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "稍微，有点"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a87d97b0-ffd1-4303-b261-6749cc5b2096",
+  "word": "slim",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "slɪm",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "苗条的；（机会或可能性）微小的",
+    "form": "-mm-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "99e9ce28-ba2f-4687-893a-6717c4b67d2f",
+  "word": "slip",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "slɪp",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "滑，滑倒；悄悄移动",
+    "form": "-pp-"
+   },
+   {
+    "type": "n",
+    "des": "滑；滑倒"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "let the chance slip through one’s fingers",
+    "trans": "让机会从指缝间溜走，错失机会"
+   },
+   {
+    "type": "word",
+    "id": "1cbfe5e8-f01d-4e99-ad83-a23fdde6f03b",
+    "word": "slippery",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "滑的；易滑脱的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "449a633a-cde7-4db1-81a6-5f85fb8aec3f",
+  "word": "slope",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "sləʊp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "斜坡"
+   },
+   {
+    "type": "v",
+    "des": "（使）倾斜；（使）有坡度"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4a401456-911b-45c2-bb2e-e015c755c68f",
+  "word": "slow",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "sləʊ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "慢的"
+   },
+   {
+    "type": "v",
+    "des": "（使）慢下来"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "slow down",
+    "trans": "（使）放慢；（使）减速"
+   }
+  ]
+ },
+ {
+  "id": "103f27e7-2701-48d6-a9c1-72df8c830845",
+  "word": "small",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smɔːl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "小的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8ca60974-1391-4704-a478-5f6145d96692",
+  "word": "smart",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smɑːt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "漂亮的，时髦的；聪明的，伶俐的；智能（化）的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "abead19f-b15b-4740-80ae-ccafa8631031",
+    "word": "smartphone",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "智能手机"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "be02b771-9de0-4ca8-86d2-07b4e0c827e7",
+  "word": "smash",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smæʃ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "打碎，粉碎；猛击"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bd4dc5e5-186c-439f-a073-61fb2d3ea3c3",
+  "word": "smell",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smel",
+  "trans": [
+   {
+    "type": "n",
+    "des": "嗅（觉）；气味"
+   },
+   {
+    "type": "v",
+    "des": "嗅，闻；闻起来；发出臭味"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "0ffbea95-6b18-49ac-a67e-d4c48e789fac",
+    "word": "smelly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有臭味的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "18900ba0-3ec6-4079-a0a3-3d783a044825",
+  "word": "smile",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smaɪl",
+  "trans": [
+   {
+    "type": "v",
+    "des": "微笑"
+   },
+   {
+    "type": "n",
+    "des": "微笑"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "wear/with a smile",
+    "trans": "面带微笑"
+   }
+  ]
+ },
+ {
+  "id": "480b0115-feef-44bc-a962-593416a977fc",
+  "word": "smog",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smɒɡ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "烟雾"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "26638e50-2d0f-431d-964c-abb9caa18661",
+    "word": "smoggy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "烟雾弥漫的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "43b56fc0-0c42-4135-82e6-4837456931cd",
+  "word": "smoke",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "sməʊk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "吸烟；冒烟"
+   },
+   {
+    "type": "n",
+    "des": "烟"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "heavy smoker/drinker",
+    "trans": "烟瘾/酒瘾大的人"
+   },
+   {
+    "type": "word",
+    "id": "4d3a424d-9380-4836-92e9-5d453b1c2695",
+    "word": "smoky",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "冒烟的；烟雾弥漫的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "764ed922-5c41-42f8-b56d-69c26dbae433",
+    "word": "nonsmoker",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "不吸烟者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1fb31114-6d51-4e2b-8365-2f8747b5ab8e",
+  "word": "smooth",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "smuːð",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "平滑的，平坦的；平稳的；平静的；顺利的"
+   },
+   {
+    "type": "vt",
+    "des": "弄平，铺平；使顺利"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "smooth the way/path",
+    "trans": "铺平道路，消除障碍"
+   }
+  ]
+ },
+ {
+  "id": "53234bca-214f-415a-b6bb-2371fb0fc837",
+  "word": "snack",
+  "sense": 1,
+  "page": 300,
+  "phonetic": "snæk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "小吃，点心，零食；快餐"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "snack bar",
+    "trans": "小吃店"
+   }
+  ]
+ },
+ {
+  "id": "a4492fd8-5bd4-453f-8937-334ea68d1431",
+  "word": "snake",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "sneɪk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "蛇"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ee90b449-9e10-4890-b98c-673f43a138e3",
+  "word": "sneeze",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "sniːz",
+  "trans": [
+   {
+    "type": "v",
+    "des": "打喷嚏"
+   },
+   {
+    "type": "n",
+    "des": "喷嚏"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ebcdf258-0393-40cc-a3e4-737caf37041b",
+  "word": "snow",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "snəʊ",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "下雪"
+   },
+   {
+    "type": "n",
+    "des": "雪"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "69be4d45-c047-4a8c-8de2-22606f7505ff",
+  "word": "snowy",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "ˈsnəʊɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "下雪的；多雪的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bf4de888-7664-4018-8d6d-2025c4a0947c",
+  "word": "so",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "səʊ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "这么，那么，如此；这样，那样"
+   },
+   {
+    "type": "conj",
+    "des": "因此，所以"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "so that",
+    "trans": "（连）为了……；因此",
+    "example": [
+     {
+      "value": "Every holiday, we go camping in the suburbs so that we can enjoy relaxing and pleasant moments.",
+      "trans": "每逢节假日，我们都会前往郊外露营，为的就是体验一把悠闲惬意的生活。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "so as to do",
+    "trans": "为了做……（不置于句首）"
+   },
+   {
+    "type": "phrase",
+    "value": "so ... that",
+    "trans": "（连）如此……以至于……",
+    "example": [
+     {
+      "value": "The child is so naughty that he often upsets his parents.",
+      "trans": "这小孩太调皮了，常常使父母心烦意乱。"
+     },
+     {
+      "value": "So naughty is the child that he often upsets his parents.",
+      "trans": "这小孩太调皮了，常常使父母心烦意乱。（倒装句）"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "so ... as to do",
+    "trans": "如此……以至于……",
+    "example": [
+     {
+      "value": "We enjoyed the beautiful scenery and delicious food in Suzhou so much as to forget to go home.",
+      "trans": "苏州的美景与美食让我们流连忘返。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "db867379-2d4a-43bf-8957-51270d797a35",
+  "word": "soap",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "səʊp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "肥皂"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7951843a-972c-448c-8966-43797740271a",
+  "word": "soccer",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "ˈsɒkə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "英式足球"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "14a37aa4-6054-49ac-9b05-fb110a82307f",
+  "word": "social",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "ˈsəʊʃəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "社会的；社交的；好交际的，合群的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "5d88b759-fde4-4f1c-8c86-d15bf90572d9",
+    "word": "sociable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "好交际的；合群的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "7b292d9f-5cff-483b-bdeb-9c73711cf7ff",
+    "word": "socialize",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "使社会化；交际"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "3490a080-69f4-4427-8189-2b948a6207ae",
+    "word": "antisocial",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "反社会的；不爱交际的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "47f9b101-99ce-4131-824a-be32ef6c7b7f",
+  "word": "socialist",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "ˈsəʊʃəlɪst",
+  "trans": [
+   {
+    "type": "n",
+    "des": "社会主义者"
+   },
+   {
+    "type": "adj",
+    "des": "社会主义的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "deac55f4-7008-4af8-9e46-0f1756585fc8",
+  "word": "society",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "səˈsaɪətɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "社会；社团，协会"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "8722bb9b-b7c3-4a00-8232-f25c330559bf",
+    "word": "sociology",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "社会学"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1f3550f8-6ed3-4b8d-8541-4292da23581e",
+  "word": "sock",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "sɒk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）短袜"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e46073a3-39b5-4662-a5d1-31fed881b6a7",
+  "word": "sofa",
+  "sense": 1,
+  "page": 301,
+  "phonetic": "ˈsəʊfə",
+  "trans": [
+   {
+    "type": "n",
+    "des": "沙发"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "74050afc-70e3-4b2c-b73c-6c871e14de5b",
+  "word": "soft",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "sɒft",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "柔软的；柔和的；轻柔的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "9e935b3b-09dc-4cf1-b87c-5f37741c8b32",
+    "word": "soften",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）变软；（使）变柔和；减弱"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c45ce604-a5b3-44bc-8931-6296fa99ccfd",
+  "word": "software",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsɒftweə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（总称）（电脑）软件"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9e19808d-1303-484b-94be-4a66a182f38f",
+  "word": "soil",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "sɔɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "泥土；土壤"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dedaae8f-6923-494f-8cfd-d80bc9ef2865",
+  "word": "solar",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsəʊlə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "太阳的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "solar energy",
+    "trans": "太阳能"
+   }
+  ]
+ },
+ {
+  "id": "01c75ff1-a56e-414b-bfab-d1deccafb8e4",
+  "word": "soldier",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsəʊldʒə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "士兵，军人"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3bd7d725-0e03-48bd-916e-a1d0c05b9b89",
+  "word": "solid",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsɒlɪd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "固体"
+   },
+   {
+    "type": "adj",
+    "des": "固体的；坚固的；坚实的；可靠的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f24d8c6b-f33c-457f-abf3-787905a7a3f1",
+  "word": "solution",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "səˈljuːʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "解决（方法）；解答"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the solution to sth.",
+    "trans": "某事物的解决方法",
+    "example": [
+     {
+      "value": "You should try to find the solution to the problem instead of sitting here complaining.",
+      "trans": "你应该设法找到解决问题的方法，而不是坐在这里抱怨。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "38c43122-ee81-4f38-8abd-af4e3834426b",
+  "word": "solve",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "sɒlv",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "解决；解答"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b31f0a45-d080-4e6b-a67c-b901ea5fbd32",
+  "word": "some",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "sʌm",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "一些；某个；大约"
+   },
+   {
+    "type": "pron",
+    "des": "一些"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "7097bd49-d0d3-440c-ad07-487a35e538b2",
+    "word": "sometime",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "某个时候"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "15575757-f48c-41b6-8a37-193c5f1e0f01",
+  "word": "somebody",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmbɒdɪ",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "某人，有人"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a485cabb-3f91-491e-bfb8-bad1eb6a45d4",
+  "word": "somehow",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmhaʊ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "以某种方式；不知怎的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9e51a04d-3887-4cc7-a1ff-7fafb71f8bd1",
+  "word": "someone",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmwʌn",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "某人，有人"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "da0c759d-65d1-4b47-9557-e83b1cc5d05f",
+  "word": "something",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmθɪŋ",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "某物；某事"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "44bfb31b-928a-4c61-a4e6-cc3ac2457d2c",
+  "word": "sometimes",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmtaɪmz",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "有时"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dd2e6128-6a19-450a-892e-cc002cd75184",
+  "word": "somewhat",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmwɒt",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "稍微，有点儿"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "08de54ea-8385-44ae-b77f-44efc73190d5",
+  "word": "somewhere",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "ˈsʌmweə(r)",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "在（向）某处"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d0ca8ae0-77c6-4418-bcfb-35748b6b823a",
+  "word": "son",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "sʌn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "儿子"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f149b549-ddf8-4bce-a147-ec8859853cf8",
+  "word": "song",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "sɒŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "歌曲"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a0254211-27c4-49b8-bf9e-988984382f76",
+  "word": "soon",
+  "sense": 1,
+  "page": 302,
+  "phonetic": "suːn",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "不久，很快"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "as soon as",
+    "trans": "（连）一……就",
+    "example": [
+     {
+      "value": "As soon as you receive the letter, you'll know the whole story of the incident.",
+      "trans": "你一收到这封信，就知道事情的来龙去脉了。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "as soon as possible",
+    "trans": "尽快，尽早"
+   },
+   {
+    "type": "phrase",
+    "value": "sooner or later",
+    "trans": "迟早"
+   }
+  ]
+ },
+ {
+  "id": "2fb7ee13-37ff-4a3f-a01f-f7fa1c04cda7",
+  "word": "sorrow",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "ˈsɒrəʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "悲哀，悲痛"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "32d562c3-7031-4294-8d1d-1a359f6d5d4e",
+  "word": "sorry",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "ˈsɒrɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "抱歉的；难过的；遗憾的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be sorry for / to do / that",
+    "trans": "因……感到抱歉、难过、遗憾"
+   }
+  ]
+ },
+ {
+  "id": "0ba792a0-c96e-473d-898f-31686eb08ff0",
+  "word": "sort",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "sɔːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "种类"
+   },
+   {
+    "type": "vt",
+    "des": "把……分类"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "sort out",
+    "trans": "把……分类，整理；拣出，拣选"
+   }
+  ]
+ },
+ {
+  "id": "2a51cdce-a0ae-4176-8eef-8cf8731d1cbb",
+  "word": "soul",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "səʊl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "灵魂；心灵，精神"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "heart and soul",
+    "trans": "全心全意地"
+   }
+  ]
+ },
+ {
+  "id": "6c14f00e-ba5f-4f6b-a41c-353c2cdbeba0",
+  "word": "sound",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "saʊnd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "声音"
+   },
+   {
+    "type": "v",
+    "des": "（使）发声；听起来"
+   },
+   {
+    "type": "adj",
+    "des": "完好的，健康的；合理的；可靠的；酣睡的"
+   },
+   {
+    "type": "adv",
+    "des": "酣睡地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "have a sound sleep",
+    "trans": "酣睡"
+   }
+  ]
+ },
+ {
+  "id": "aec909c9-688e-41fe-8c26-9510d22d57bf",
+  "word": "soup",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "suːp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "汤"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6e4f215b-7ce5-46ae-943e-0318ed185315",
+  "word": "sour",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "ˈsaʊə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "酸的；酸臭的；易怒的；郁闷的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c224c7a4-c09b-4476-8447-14688827a15e",
+  "word": "source",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "sɔːs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "来源；出处"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bffdb4e6-2d09-4950-9e13-488d80629905",
+  "word": "south",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "saʊθ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "南方"
+   },
+   {
+    "type": "adj",
+    "des": "南方的"
+   },
+   {
+    "type": "adv",
+    "des": "向南"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "0b7b0a75-3b2c-4903-8cf4-efe581375398",
+    "word": "southeast",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "东南"
+     },
+     {
+      "type": "adj",
+      "des": "东南的"
+     },
+     {
+      "type": "adv",
+      "des": "向东南"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "65772e91-5f87-4d8a-972e-d87722c00783",
+    "word": "southwest",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "西南"
+     },
+     {
+      "type": "adj",
+      "des": "西南的"
+     },
+     {
+      "type": "adv",
+      "des": "向西南"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "92ecec80-0af2-43af-a688-e60bf7c0e87f",
+  "word": "southern",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "ˈsʌðən",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "南方的；南部的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "439fe737-c8c1-47f2-894c-3e6e7f28a6e0",
+  "word": "souvenir",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "ˌsuːvəˈnɪə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "纪念品"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "069db656-dddf-42d3-ba86-43585c064406",
+  "word": "sow",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "səʊ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "播种"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "616701ca-160e-4ec7-89fc-6bee64682912",
+  "word": "space",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "speɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "空间；太空；间隔"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "e6fd73e2-4acc-4c7e-8c01-b7b75e2e51e0",
+    "word": "spacious",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "宽敞的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "be76f1d8-4202-483a-bac6-3579a50ab442",
+  "word": "spare",
+  "sense": 1,
+  "page": 303,
+  "phonetic": "speə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "空闲的；多余的；备用的"
+   },
+   {
+    "type": "vt",
+    "des": "腾出；省去；吝惜；饶恕"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in one's spare/leisure time",
+    "trans": "在某人空闲、业余时间"
+   },
+   {
+    "type": "phrase",
+    "value": "spare ... for / to do",
+    "trans": "腾出……给／做……",
+    "example": [
+     {
+      "value": "Are you really too busy to spare any time for your children?",
+      "trans": "你真的忙到抽不出一点时间陪伴孩子吗？"
+     },
+     {
+      "value": "Are you really too busy to spare any time to accompany your children?",
+      "trans": "你真的忙到抽不出一点时间陪伴孩子吗？"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "spare sb. the trouble of doing sth.",
+    "trans": "免除某人做某事的麻烦",
+    "example": [
+     {
+      "value": "Doctors' door-to-door visits spare many old people the trouble of going to hospital.",
+      "trans": "医生挨家挨户上门巡访，省去了许多老年人去医院的麻烦。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0800a89e-1055-415e-a955-5090abe342b2",
+  "word": "speak",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "spiːk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "说话；演讲；发言"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "frankly/strictly/properly speaking",
+    "trans": "坦白地说／严格地说／恰当地说"
+   },
+   {
+    "type": "phrase",
+    "value": "speak/think highly of",
+    "trans": "对……评价很高"
+   },
+   {
+    "type": "phrase",
+    "value": "speak/think ill of",
+    "trans": "说……的坏话／把……想得很坏"
+   },
+   {
+    "type": "word",
+    "id": "adce2190-6ff7-4c9d-9f44-db1c01176866",
+    "word": "spoken",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "口头的；口语的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "572ce86f-a449-4544-afd4-bf21d092ad32",
+  "word": "speaker",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "ˈspiːkə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "说话者；演讲者；扬声器"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bf17559d-0d51-4291-aba3-ad7c318bde1f",
+  "word": "special",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "ˈspeʃəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "特殊的；专门的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "50ee82fe-6591-423f-9730-0b32108aea12",
+    "word": "special(i)ty",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "特色；特产"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "476f4b6d-d1b1-46db-becc-084ec74f1309",
+    "word": "specialized",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "专业化的；专门的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "specialize in",
+    "trans": "专门研究，专攻；专门从事；专营",
+    "example": [
+     {
+      "value": "The shop specializes in hand-made chocolates.",
+      "trans": "这家商店专营手工制作的巧克力。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ee8efcaa-0709-479e-9cd4-a1165cb5cf70",
+  "word": "specialist",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "ˈspeʃəlɪst",
+  "trans": [
+   {
+    "type": "n",
+    "des": "专家"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e40bdcf7-60e2-409b-8737-199a972cb0f2",
+  "word": "species",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "ˈspiːʃiːz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "【生】物种",
+    "form": "[pl.] ~"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a1cead12-b688-4d1e-ba47-f1b8aaf56818",
+  "word": "specific",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "spɪˈsɪfɪk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "明确的，具体的；特定的；（与介词连用）特有的"
+   },
+   {
+    "type": "n",
+    "des": "（常用复数）详情，细节"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "f5a6774c-961a-4280-a271-24321149ddd0",
+    "word": "specifically",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "明确地，具体地；专门地"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "17386aa3-8787-4d1d-808c-cfb998415402",
+    "word": "specify",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "详细说明；明确规定；指定"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f2fa39f4-29b0-483e-b2ac-790c4915350b",
+  "word": "speech",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "spiːtʃ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "说话；演讲；发言"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "make/give/deliver a speech",
+    "trans": "发表演讲"
+   },
+   {
+    "type": "word",
+    "id": "cbe169a7-c231-4136-b1ff-e3f510f1fb06",
+    "word": "speechless",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "说不出话来的，哑口无言的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5432f41e-2919-4522-92ee-d752ffe32719",
+  "word": "speed",
+  "sense": 1,
+  "page": 304,
+  "phonetic": "spiːd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "速度"
+   },
+   {
+    "type": "vi",
+    "des": "疾驶；超速"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "at low/high speed",
+    "trans": "以慢／快速"
+   },
+   {
+    "type": "phrase",
+    "value": "speed up",
+    "trans": "（使）加速"
+   },
+   {
+    "type": "word",
+    "id": "94ce69c3-06eb-4f43-9b10-b0820410e9f1",
+    "word": "speedy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "快速的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1426fd30-9cb2-4a75-b998-d2e3c6973c31",
+  "word": "spell",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spel",
+  "trans": [
+   {
+    "type": "v",
+    "des": "拼写；招致"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7b848883-c241-47b3-858a-06c472404f8b",
+  "word": "spend",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spend",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "花费；度过"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "spend ... (in) doing / on sth.",
+    "trans": "花费……做／在某物上",
+    "example": [
+     {
+      "value": "Students should spend most time on study instead of in watching TV.",
+      "trans": "学生应该将大部分时间花在学习上而不是看电视上。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c7cb7fee-1d61-4554-9bf5-4c7ea7d914f6",
+  "word": "spill",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spɪl",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）溢出，（使）泼出；（使）洒落"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a9cf8468-34ba-4fcb-90ae-952007de7848",
+  "word": "spirit",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "ˈspɪrɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "精神；（常用复数）情绪"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "develop team spirit",
+    "trans": "培养团队精神"
+   },
+   {
+    "type": "phrase",
+    "value": "in high/low spirits",
+    "trans": "兴高采烈／情绪低落"
+   },
+   {
+    "type": "phrase",
+    "value": "lift/raise one's spirits",
+    "trans": "提高情绪，振作精神"
+   },
+   {
+    "type": "word",
+    "id": "f2b3f967-f83a-40ce-ab88-98fc51bc2ee6",
+    "word": "spiritual",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "精神上的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2826ea15-5d08-40c0-9e45-b4f02e24f393",
+  "word": "spit",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spɪt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "吐痰，吐唾沫；吐出",
+    "form": "-tt-"
+   },
+   {
+    "type": "n",
+    "des": "唾液，唾沫"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e7af56c1-d7d3-4b42-90ec-1559e6628b3e",
+  "word": "splendid",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "ˈsplendɪd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "壮丽的；辉煌的；极好的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2af76789-7ede-4b94-b45d-1cce03f43f7c",
+  "word": "sponsor",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "ˈspɒnsə(r)",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "赞助；主办"
+   },
+   {
+    "type": "n",
+    "des": "赞助者；主办者；发起者"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "fcb623ad-bfaf-427f-9085-6eba7d362a90",
+    "word": "sponsorship",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "赞助（款）；主办"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0bf7eb35-f0af-41ce-bd1f-3c4ccb0e8413",
+  "word": "spoon",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spuːn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "匙，调羹"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "929bacf2-d1ab-4082-b1d0-139c803c1265",
+  "word": "sport",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spɔːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）运动"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "5145eeb0-6df9-478b-8f28-ee26282e1532",
+    "word": "sporting",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "体育运动的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1e18b983-abd5-41c0-8afa-362d13934556",
+    "word": "sportsman",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "运动员",
+      "form": "[pl.] -men"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1d5a201e-fc89-4bd0-acc1-9a37c5db78df",
+    "word": "sportsmanship",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "运动员精神；运动员品格"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6173f49b-6a2f-41c0-8d6a-ab2e080c3bfa",
+  "word": "spot",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spɒt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "斑点；污点；地点"
+   },
+   {
+    "type": "vt",
+    "des": "发现；玷污",
+    "form": "-tt-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on the spot",
+    "trans": "在现场；当场"
+   },
+   {
+    "type": "word",
+    "id": "488f3368-eadc-4582-b8d4-a034b01fa808",
+    "word": "spotlight",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "聚光灯；媒体和公众的注意"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be in the spotlight",
+    "trans": "成为公众关注的焦点"
+   }
+  ]
+ },
+ {
+  "id": "0893b434-8786-4397-9b57-8fa59c833fa5",
+  "word": "spread",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "spred",
+  "trans": [
+   {
+    "type": "v",
+    "des": "伸展；传播；蔓延"
+   },
+   {
+    "type": "n",
+    "des": "伸展；传播；蔓延"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "41761cbc-93c7-4c44-9b12-6372dc4d695c",
+  "word": "spring",
+  "sense": 1,
+  "page": 305,
+  "phonetic": "sprɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "春天；弹簧；泉"
+   },
+   {
+    "type": "vi",
+    "des": "跳跃；反弹"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "hot spring",
+    "trans": "温泉"
+   },
+   {
+    "type": "phrase",
+    "value": "spring up",
+    "trans": "涌现"
+   }
+  ]
+ },
+ {
+  "id": "1ede6a9e-ee94-4ce6-ac23-d8406a039f12",
+  "word": "spy",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "spaɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "间谍"
+   },
+   {
+    "type": "vi",
+    "des": "暗中监视"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5146f9e8-a5d2-4618-8cc5-31e0623cfaeb",
+  "word": "square",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "skweə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "正方形；方形物；广场；平方"
+   },
+   {
+    "type": "adj",
+    "des": "方的；平方的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "77824ec6-4c55-4a27-816a-33aa57b897c1",
+  "word": "stability",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "stəˈbɪlətɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "稳定（性）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "5ef6c09f-b8fb-4e70-a4ca-feb752123860",
+    "word": "instability",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "不稳定"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "bb7d9ec6-74c5-48f3-9c3e-933692b29234",
+    "word": "stable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "稳定的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "09e42276-5f8f-4e4f-9999-3b6f39c2f934",
+    "word": "unstable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不稳定的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "25f5508c-681d-4611-990e-17b068a9944a",
+    "word": "stabilize",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）稳定"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "95ece9b1-2670-42ba-87c3-acc40395fc38",
+  "word": "stadium",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "ˈsteɪdɪəm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "露天体育场",
+    "form": "[pl.] ~s 或 stadia /ˈsteɪdɪə/"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0bcc7585-6415-47ae-bb26-4d17b7e265ee",
+  "word": "staff",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "stɑːf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "全体职员"
+   },
+   {
+    "type": "vt",
+    "des": "为……配备职员；担任……的职员"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0830f0d9-da72-49e5-a4aa-440886ba5a85",
+  "word": "stage",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "steɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "舞台；阶段"
+   },
+   {
+    "type": "vt",
+    "des": "上演；举行；使发生"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6b456a27-ce13-4795-8afa-a4f80fb16dc4",
+  "word": "stair",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "steə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "梯级；（常用复数）楼梯"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d68ec475-bbbd-44f8-95e7-a1e880704e59",
+  "word": "stamp",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "stæmp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "邮票；印（章）；标志"
+   },
+   {
+    "type": "v",
+    "des": "贴邮票于；在……上盖印；跺脚，踩踏"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9f4294e2-755b-482e-8eca-e11fdef66cde",
+  "word": "stand",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "stænd",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "站立；（建筑物等）矗立"
+   },
+   {
+    "type": "vt",
+    "des": "忍受（常用于否定或疑问句）；经受住"
+   },
+   {
+    "type": "n",
+    "des": "立场；摊位；（常用复数）看台"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stand by",
+    "trans": "袖手旁观；支持（某人）"
+   },
+   {
+    "type": "phrase",
+    "value": "stand for",
+    "trans": "代表"
+   },
+   {
+    "type": "phrase",
+    "value": "stand out",
+    "trans": "突出，引人注目，脱颖而出"
+   },
+   {
+    "type": "phrase",
+    "value": "from where I stand",
+    "trans": "从我的立场来看"
+   },
+   {
+    "type": "word",
+    "id": "f24a7989-8433-4751-879b-56e344ec05e9",
+    "word": "long-standing",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "长期存在的；由来已久的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "5342e7f2-cd02-455a-ab91-1d4ec0a10b4e",
+    "word": "withstand",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "经受住"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6a10ea23-09e7-4f99-9b4c-8014275bf272",
+  "word": "standard",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "ˈstændəd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "标准，水平；规范，准则"
+   },
+   {
+    "type": "adj",
+    "des": "标准的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the living standard",
+    "trans": "生活水平"
+   },
+   {
+    "type": "word",
+    "id": "d49b8e93-8805-4886-bb39-768d7a8afaef",
+    "word": "standardize",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使标准化"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "55ed0c90-3eac-42cd-8467-03b3b1d0d678",
+  "word": "star",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "stɑː(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "星星，恒星；明星；主角"
+   },
+   {
+    "type": "v",
+    "des": "（由……）担任主角；标星号",
+    "form": "-rr-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "04861a0e-617a-4216-a145-4a45ab3302d1",
+    "word": "superstar",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "超级明星"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4069d284-0915-4ce0-b9cc-75dea912fe17",
+  "word": "stare",
+  "sense": 1,
+  "page": 306,
+  "phonetic": "steə(r)",
+  "trans": [
+   {
+    "type": "v",
+    "des": "凝视，注视"
+   },
+   {
+    "type": "n",
+    "des": "凝视，注视"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stare at",
+    "trans": "盯着……看"
+   }
+  ]
+ },
+ {
+  "id": "60bd4923-f456-4431-b95a-7e05b21c75bd",
+  "word": "start",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "stɑːt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "开始；出发；（机器等）发动"
+   },
+   {
+    "type": "n",
+    "des": "开始；出发"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "4b8e7b2b-695f-4cd7-b2cc-cf2766d541c0",
+    "word": "start-up",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "新企业，新兴公司"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1c56b775-a30b-4df1-aebf-30c92b887349",
+  "word": "starve",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "stɑːv",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）挨饿；（使）饿死"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "204cdf85-2476-4302-bd3c-f8217da16d81",
+    "word": "starvation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "饥饿；饿死"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9cf5c607-a2a7-4bad-bbf3-801116d4a427",
+  "word": "state",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "steɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "状态；国家；（美国等的）州"
+   },
+   {
+    "type": "vt",
+    "des": "陈述；声明"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "state of mind",
+    "trans": "心态"
+   },
+   {
+    "type": "word",
+    "id": "212c0731-538d-489d-b405-d5c79efbccde",
+    "word": "statement",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "陈述；声明"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "005e1652-2eea-43db-bbc2-0946e4552c07",
+    "word": "overstate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "夸大，言过其实"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "5b17f83f-d909-4a94-a178-18be74603eb3",
+    "word": "understate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "轻描淡写"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e7c2bb8-81e2-4380-8406-aac592c18c25",
+  "word": "station",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "ˈsteɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "车站；站，所，局；电台，电视台"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dada3d3a-7615-4bbe-9050-56e9bb79b37a",
+  "word": "stationery",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "ˈsteɪʃənərɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "文具"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "25cdf5fe-45e5-4732-b87d-41e3e719d9da",
+  "word": "statistic",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "stəˈtɪstɪk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）统计数据（或资料）；统计学"
+   },
+   {
+    "type": "adj",
+    "des": "统计（学）的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "according to statistics",
+    "trans": "据统计"
+   }
+  ]
+ },
+ {
+  "id": "fd69e22d-00d4-4bcc-a390-bf4aefb674ee",
+  "word": "statue",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "ˈstætjuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "雕像，塑像"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e273522d-5e73-460a-9d1f-42c63def4dfa",
+  "word": "status",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "ˈsteɪtəs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "地位，身份；情形，状况"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "social status",
+    "trans": "社会地位"
+   }
+  ]
+ },
+ {
+  "id": "cdf63642-b39f-4c17-831b-16b53d4fa653",
+  "word": "stay",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "steɪ",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "停留，逗留；暂住；（后接形容词）保持"
+   },
+   {
+    "type": "n",
+    "des": "停留，逗留"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stay up",
+    "trans": "熬夜"
+   }
+  ]
+ },
+ {
+  "id": "7b1811b3-4993-433c-9295-7dcfd440dc67",
+  "word": "steadily",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "ˈstedɪlɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "稳定地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "f14223fa-e6a6-45e4-b681-98d9dacf045d",
+    "word": "steady",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "稳定的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c4918caa-9d95-4ef0-89b3-51e682f20e75",
+  "word": "steak",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "steɪk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "牛排"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4aa7c05d-799b-46af-97e0-2ebc13f3ac65",
+  "word": "steal",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "stiːl",
+  "trans": [
+   {
+    "type": "v",
+    "des": "偷窃；剽窃；偷偷地行动"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "94746cee-5a90-4179-af22-57f1a12925f6",
+  "word": "steam",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "stiːm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "水蒸气"
+   },
+   {
+    "type": "v",
+    "des": "蒸发；冒蒸汽；靠蒸汽动力行驶；蒸（食物）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "cc6e6e73-aba5-48e5-8078-f0346a8db86f",
+    "word": "steamship",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "汽船"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6d1f7022-ec18-49ed-b725-5aa71932caf4",
+  "word": "steel",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "stiːl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "钢，钢铁"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1f28eba6-7b2b-4448-b84e-0ca1c8830485",
+  "word": "step",
+  "sense": 1,
+  "page": 307,
+  "phonetic": "step",
+  "trans": [
+   {
+    "type": "n",
+    "des": "脚步；台阶；步骤；措施"
+   },
+   {
+    "type": "vi",
+    "des": "跨步，步行；踩，踏",
+    "form": "-pp-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "step by step",
+    "trans": "一步步地"
+   },
+   {
+    "type": "word",
+    "id": "d5b75b4f-ccc5-40ea-ad66-55349a20f558",
+    "word": "misstep",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "失足；错误，失策"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "016aa292-5dc3-4f7e-b7e6-4032bfc2a423",
+    "word": "stepfather",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "继父"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "28cf35c5-bc3a-4fca-a1e7-14ac18c747ac",
+  "word": "stick",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "stɪk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "棍棒；手杖"
+   },
+   {
+    "type": "v",
+    "des": "刺；粘贴；陷入，卡住"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stick to",
+    "trans": "坚持……",
+    "example": [
+     {
+      "value": "If you stick to reviewing what you have learned in class, you'll certainly succeed.",
+      "trans": "如果你坚持复习课堂所学知识，你一定能成功。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be/get stuck (in ...)",
+    "trans": "被困住；陷入……",
+    "example": [
+     {
+      "value": "I got stuck when I misspelled a word in a crossword puzzle.",
+      "trans": "我在玩纵横字谜时拼错一个词，卡住了。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c469344a-88c6-4b67-a5b3-c5500352fb9c",
+    "word": "sticky",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "黏（性）的；棘手的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "98310c04-0755-42b9-93c6-af4835afc389",
+  "word": "still",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "stɪl",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "仍然，还"
+   },
+   {
+    "type": "adj",
+    "des": "静止的，不动的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b9e36fdb-3374-4fed-b012-2dfb034f7e65",
+  "word": "stimulate",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "ˈstɪmjʊleɪt",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "刺激；激励；激发"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stimulate sb. to do sth.",
+    "trans": "激励某人做某事",
+    "example": [
+     {
+      "value": "An inspiring conductor can stimulate the singers to excel.",
+      "trans": "一个具有感染力的指挥可以激励歌手演唱得出色。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c48809bd-a4d0-4855-b2cc-15d54bd0a91e",
+    "word": "stimulating",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "刺激性的；激励人的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "e9dda7d2-d855-408d-93bf-40d3e646c6b1",
+    "word": "stimulation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "刺激；激励"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "6933d244-c159-4880-a3b0-754760d16293",
+    "word": "stimulant",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "兴奋剂；刺激物；激励物"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "32982636-9aaf-4202-88d2-efa5cd254fe7",
+    "word": "stimulus",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "刺激（物）；激励物",
+      "form": "[pl.] stimuli"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "299eecc5-0a1e-4900-b15c-b24be0d0f132",
+  "word": "stock",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "stɒk",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "储备"
+   },
+   {
+    "type": "n",
+    "des": "库存（物）；股票，证券；（总称）家畜"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in / out of stock",
+    "trans": "有货／缺货",
+    "example": [
+     {
+      "value": "This style of sports shoes sells well and is already out of stock.",
+      "trans": "这款运动鞋卖得非常好，已经脱销了。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2bfa6e6b-68c6-4af9-8ea0-eea447c273f7",
+  "word": "stomach",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "ˈstʌmək",
+  "trans": [
+   {
+    "type": "n",
+    "des": "胃；肚子，腹部；胃口"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "92b673e0-3c07-4f40-9c67-08706b1b4855",
+  "word": "stomachache",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "ˈstʌməkeɪk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "胃痛；肚子痛"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b67fda3d-b27b-44ca-b89c-dff4e41a7e3d",
+  "word": "stone",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "stəʊn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "石；石头"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a stepping stone (to ...)",
+    "trans": "踏脚石；敲门砖"
+   },
+   {
+    "type": "phrase",
+    "value": "be set in stone",
+    "trans": "已定的，不可改变的"
+   }
+  ]
+ },
+ {
+  "id": "c259beba-aac1-4718-8926-7a3f0dbd2272",
+  "word": "stop",
+  "sense": 1,
+  "page": 308,
+  "phonetic": "stɒp",
+  "trans": [
+   {
+    "type": "v",
+    "des": "停止；阻塞；阻止",
+    "form": "-pp-"
+   },
+   {
+    "type": "n",
+    "des": "停止；停车站"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stop doing",
+    "trans": "停止做",
+    "example": [
+     {
+      "value": "Stop making trouble out of nothing, or I will call the police.",
+      "trans": "不要无事生非了，否则我就报警。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "stop to do",
+    "trans": "停下来去做",
+    "example": [
+     {
+      "value": "He was busy writing a paper all morning, only stopping occasionally to have a cup of tea.",
+      "trans": "整个上午他都在忙于写论文，只是偶尔停下来喝杯茶。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "come to a stop",
+    "trans": "停止"
+   },
+   {
+    "type": "phrase",
+    "value": "bring ... to a stop = put a stop to ...",
+    "trans": "使……停止"
+   },
+   {
+    "type": "word",
+    "id": "9310e776-0c52-4ab9-818b-9e582ac08623",
+    "word": "nonstop",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不停的；（列车、飞机等）直达的"
+     },
+     {
+      "type": "adv",
+      "des": "不停地；（列车、飞机等）直达地"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "9205b498-6b5c-4542-9d4c-28e895a2643b",
+    "word": "one-stop",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（购物等）一站式的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5039b164-8ddb-4b12-9887-36fb3769209d",
+  "word": "store",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "stɔː(r)",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "储存"
+   },
+   {
+    "type": "n",
+    "des": "储存；商店"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "d1f9240c-b4e7-463f-ad0b-da2643405225",
+    "word": "storage",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "储存"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b0ce79e5-6e87-45c9-a8ed-5dd678f48aca",
+  "word": "storm",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "stɔːm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "风暴；暴（风）雨；暴（风）雪"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "a49c7d9c-beb5-4ca3-b64c-e9d64a398610",
+    "word": "stormy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有风暴的；有暴风雨（或暴风雪）的；激烈的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "346d4dce-aa32-453f-801b-81d815f29df4",
+  "word": "story",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "ˈstɔːrɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "故事；（短篇）小说；叙述；新闻报道；情节；楼层"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "The story goes that ... = As the story goes, ...",
+    "trans": "据说；传闻；谣传"
+   },
+   {
+    "type": "word",
+    "id": "a670d9f9-35a2-4aa9-a6ff-532d41930ccb",
+    "word": "storyteller",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "讲故事者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6e141b95-3341-4006-b615-404413b2826c",
+  "word": "straight",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "streɪt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "笔直的；直接的；直率的"
+   },
+   {
+    "type": "adv",
+    "des": "笔直地；直接地；直率地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "straight away",
+    "trans": "立刻"
+   },
+   {
+    "type": "phrase",
+    "value": "get straight A's",
+    "trans": "（成绩）全优"
+   }
+  ]
+ },
+ {
+  "id": "fc865842-f6e8-4a84-88ae-056b54ab8707",
+  "word": "straightforward",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "ˌstreɪtˈfɔːwəd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "简单的；坦率的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "69f83ccf-bc54-4770-8a58-1f70cfa971cb",
+  "word": "strait",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "streɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "海峡"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d76bea98-f8a8-4f21-957b-6cee05befda7",
+  "word": "strand",
+  "sense": 1,
+  "page": 309,
+  "phonetic": "strænd",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "使搁浅；使处于困境"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f46a939e-87e6-4527-adeb-8ab3e975ae17",
+  "word": "strange",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "streɪndʒ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "奇怪的；陌生的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "070a0822-3f69-4d25-8eb8-18121c9adb49",
+  "word": "stranger",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "ˈstreɪndʒə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "陌生人"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "fb6bb938-30d4-4700-b897-09c5ab34e051",
+  "word": "strategy",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "ˈstrætɪdʒɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "战略；策略"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "f94dc6c9-381e-456b-bea2-fbc43f898480",
+    "word": "strategic(al)",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "战略（性）的；策略（上）的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "98b8c6ed-ceea-45d6-a219-1223cbc56394",
+  "word": "strawberry",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "ˈstrɔːbərɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "草莓"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "cbb1ef12-8417-48d2-9285-1d5b79c9e249",
+    "word": "straw",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "稻草；吸管"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "the last straw",
+    "trans": "压垮骆驼的最后一根稻草"
+   }
+  ]
+ },
+ {
+  "id": "2ee7c3e1-6ee6-49e0-9bcb-578d92a6235f",
+  "word": "stream",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "striːm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "河，溪；流；一连串；川流不息"
+   },
+   {
+    "type": "v",
+    "des": "流（动），流（出）；【计】流播；把……按年龄或能力分组"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "stream/streaming media",
+    "trans": "流媒体"
+   },
+   {
+    "type": "phrase",
+    "value": "live streaming (lesson/platform/marketing)",
+    "trans": "直播（课／平台／带货）"
+   },
+   {
+    "type": "word",
+    "id": "b5639f94-4551-4065-9e4e-a7b322e4462b",
+    "word": "mainstream",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "主流"
+     },
+     {
+      "type": "adj",
+      "des": "主流的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0e36fc36-3e45-4a84-afb0-4b68e5c79a08",
+  "word": "street",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "striːt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "街，街道"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "one-way street",
+    "trans": "单行道"
+   }
+  ]
+ },
+ {
+  "id": "02e448d0-d3c1-4ff1-947f-c3d3117b0221",
+  "word": "strength",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "streŋθ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "力量；力气；强度；长处"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "strengths and weaknesses",
+    "trans": "长处和弱点"
+   }
+  ]
+ },
+ {
+  "id": "25785ad0-8897-43ca-9d54-734a6f3ea22e",
+  "word": "strengthen",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "ˈstreŋθən",
+  "trans": [
+   {
+    "type": "v",
+    "des": "加强"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bb7ae4a6-f532-4cd9-bcd2-7924ffe7e2f2",
+  "word": "stress",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "stres",
+  "trans": [
+   {
+    "type": "n",
+    "des": "压力；紧张；强调；重音"
+   },
+   {
+    "type": "vt",
+    "des": "使受压力；使紧张；强调；重读"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "lay/place stress on",
+    "trans": "强调……，重视……"
+   },
+   {
+    "type": "phrase",
+    "value": "be/feel stressed (out)",
+    "trans": "紧张，焦虑不安；饱受压力，疲惫不堪"
+   },
+   {
+    "type": "word",
+    "id": "6249cabc-3414-41cd-b44a-54a45e64d46a",
+    "word": "stressful",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "压力重的；紧张的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "ffb9e8af-e5f8-4393-ade4-b605f0442ac1",
+    "word": "stressor",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "压力源，压力因素"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2afd93ee-6f9e-49a3-83a4-d0ea4dbc9372",
+  "word": "stretch",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "stretʃ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "延伸；伸展；拉伸"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "98fc8480-f4eb-449a-b0de-1a842b10fcdb",
+  "word": "strict",
+  "sense": 1,
+  "page": 310,
+  "phonetic": "strɪkt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "严格的；严厉的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be strict with sb. / about sth.",
+    "trans": "对……要求严格",
+    "example": [
+     {
+      "value": "During her thirty years' teaching career, she was always strict with herself.",
+      "trans": "三十年的教学生涯中，她一直严于律己。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4cca4aca-d1ae-4743-8beb-f0fd655efc8b",
+  "word": "strike",
+  "sense": 1,
+  "page": 311,
+  "phonetic": "straɪk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "打，击；（灾害、疾病等）袭击；敲报（点钟）；突然想到；打动；罢工"
+   },
+   {
+    "type": "n",
+    "des": "打，击；罢工"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "It struck sb. that/wh- ...",
+    "trans": "某人突然想到……",
+    "example": [
+     {
+      "value": "It struck him that honor was not important, and what he really cared about was the happiness of his family.",
+      "trans": "他突然领悟到荣誉是无足轻重的，而他真正在意的是家庭幸福。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "sth. struck sb.",
+    "trans": "某人突然想到……",
+    "example": [
+     {
+      "value": "The idea struck him in a dream.",
+      "trans": "这个主意是他在梦中想到的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "strike a balance between A and B",
+    "trans": "在A与B之间找到平衡"
+   },
+   {
+    "type": "phrase",
+    "value": "on strike",
+    "trans": "罢工"
+   },
+   {
+    "type": "word",
+    "id": "84782c9f-c8d6-48a1-8561-d5c56839d89d",
+    "word": "striking",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "显著的；惊人的，引人注目的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "12725a28-a585-4c5d-9ea4-8f34fa3709d8",
+    "word": "stricken",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "受侵袭的（常构成复合词）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1f587b93-33b2-4554-a588-09000075ce6c",
+  "word": "string",
+  "sense": 1,
+  "page": 311,
+  "phonetic": "strɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "细绳，线，带；（乐器的）弦；（一）串；一连串"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c53da056-b78d-4f23-8f99-61dc49bcd56e",
+  "word": "strong",
+  "sense": 1,
+  "page": 311,
+  "phonetic": "strɒŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "强壮的；强大的；强烈的；坚强的；坚定的；坚固的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1231c957-952e-44ba-a938-cfa87ada710b",
+  "word": "structure",
+  "sense": 1,
+  "page": 311,
+  "phonetic": "ˈstrʌktʃə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "结构，构造；建筑物"
+   },
+   {
+    "type": "vt",
+    "des": "建造；构成；建立；组织"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "b49f3569-7098-4dae-814f-eb7e02f63161",
+    "word": "structural",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "结构上的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "67454336-5b6f-46f2-b82d-a99638019218",
+    "word": "restructure",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "调整结构；改组；重建"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f6fc035e-38ee-4716-9602-e733798a8b7f",
+  "word": "struggle",
+  "sense": 1,
+  "page": 311,
+  "phonetic": "ˈstrʌɡl",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "斗争；奋斗；挣扎；艰难地行进"
+   },
+   {
+    "type": "n",
+    "des": "斗争；奋斗；挣扎；艰难地行进"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "struggle (v. /n.) against",
+    "trans": "与……作斗争",
+    "example": [
+     {
+      "value": "Self-perfection is an abstract ideal, incapable of motivating some students to actually struggle against laziness.",
+      "trans": "完善自我是一个抽象的理想，无法激励一些学生真正对抗惰性。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "struggle to do",
+    "trans": "努力……；挣扎着……",
+    "example": [
+     {
+      "value": "He has been struggling to succeed in his business.",
+      "trans": "他一直在为生意的成功而努力奋斗。"
+     },
+     {
+      "value": "He has been struggling for success in his business.",
+      "trans": "他一直在为生意的成功而努力奋斗。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9487df3b-662e-44cc-b799-dec6ce7165de",
+  "word": "student",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "ˈstjuːdnt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "学生"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "83a3754f-f84b-4af0-8a5c-f4c9958db243",
+  "word": "studio",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "ˈstjuːdɪəʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（画家等的）工作室；电影制片厂；摄影棚；播音室，演播室",
+    "form": "[pl.] ~s"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3623a0d6-d8d3-4476-be49-3d64947a3e38",
+  "word": "study",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "ˈstʌdɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "学习；研究；书房"
+   },
+   {
+    "type": "v",
+    "des": "学习；研究"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2fd34394-5fb3-4723-87db-34f78a5c2cf0",
+  "word": "stuff",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "stʌf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "材料；素材；东西；事情"
+   },
+   {
+    "type": "vt",
+    "des": "填塞"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e36f4f79-699c-4b0a-83af-bdeca5bc7fa6",
+  "word": "stupid",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "ˈstjuːpɪd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "愚蠢的，笨的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "38f7c6ab-ae29-4ecc-a6e5-5477ad1c9f48",
+  "word": "style",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "staɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "风格；式样，款式；方式"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in/out of style",
+    "trans": "流行／过时"
+   },
+   {
+    "type": "word",
+    "id": "f552aca8-df18-4399-a26e-15b3f5db4d2d",
+    "word": "stylish",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "流行的，时髦的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "e857ac21-4d41-4636-8a40-e4a0e90cbcff",
+    "word": "hairstyle",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "发型"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "f5f6dd4b-84a0-4ba5-8aa2-48c26717f4b4",
+    "word": "lifestyle",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "生活方式"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "20a2a4fe-5411-4e20-afd8-2f37eb24838d",
+  "word": "subject",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "ˈsʌbdʒɪkt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "学科；主题；研究对象；（绘画、摄影等的）题材；【语】主语"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be subject to",
+    "trans": "易遭受；受……支配，服从于；取决于",
+    "example": [
+     {
+      "value": "That area of the city is subject to floods because it's below sea level.",
+      "trans": "城市的那片地区因为低于海平面而易受洪水袭击。"
+     },
+     {
+      "value": "The starting time of the marathon race is subject to weather conditions.",
+      "trans": "马拉松比赛的开始时间要视天气情况而定。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "subject ... to",
+    "trans": "使……遭受；使……服从于",
+    "example": [
+     {
+      "value": "The Roman Empire subjected most of Europe to its rule.",
+      "trans": "罗马帝国把欧洲多数地区置于自己的统治之下。"
+     },
+     {
+      "value": "Most of Europe was subjected to the Roman Empire's rule.",
+      "trans": "罗马帝国把欧洲多数地区置于自己的统治之下。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b3abd0c0-ef04-4c7b-8740-569094d26fbe",
+  "word": "subjective",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "səbˈdʒektɪv",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "主观的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "77cb0d1e-db9d-43a9-91ef-f87abf84436b",
+  "word": "submit",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "səbˈmɪt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "提交；屈服，服从",
+    "form": "-tt-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "submit (oneself) to",
+    "trans": "屈服……；服从……"
+   },
+   {
+    "type": "word",
+    "id": "51bfb83e-8d77-476a-8d74-8c70e8f82531",
+    "word": "submission",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "提交（物）；屈服，服从"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "72b83def-a361-4cf4-a6bf-0d0ff6a4040f",
+  "word": "subscribe",
+  "sense": 1,
+  "page": 312,
+  "phonetic": "səbˈskraɪb",
+  "trans": [
+   {
+    "type": "v",
+    "des": "订阅；捐助"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "subscribe to",
+    "trans": "订阅……",
+    "example": [
+     {
+      "value": "Subscribe to the magazine for twelve months and receive a free limited-edition T-shirt.",
+      "trans": "订阅 12 个月的杂志可免费获得一件限量发行的 T 恤衫。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "d5efef78-8755-40b3-8f78-640ae6afac24",
+    "word": "subscription",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "订阅（费）；捐助（款）"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1469da1f-d666-4d54-81e5-0931d4faf982",
+    "word": "subscriber",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "订阅者；捐助者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2cd5e53e-361e-43b4-a2d4-2a5c1665cf98",
+  "word": "subsequent",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "ˈsʌbsɪkwənt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "随后的；后来的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "subsequent to",
+    "trans": "在……之后；继……之后"
+   }
+  ]
+ },
+ {
+  "id": "d0e1d21b-faf4-4bf6-b337-7041d1938c31",
+  "word": "substance",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "ˈsʌbstəns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "物质；重要性；要旨；实质"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8d40abf4-096a-4c96-bad8-5b1294569208",
+  "word": "substantial",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "səbˈstænʃəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "大量的，很大程度的；重大的；基本的，实质性的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e75a11c5-3a97-494b-8521-ba57111e488b",
+  "word": "suburb",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "ˈsʌbɜːb",
+  "trans": [
+   {
+    "type": "n",
+    "des": "郊区，市郊（泛指）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in the suburbs",
+    "trans": "在郊区"
+   },
+   {
+    "type": "word",
+    "id": "1407f0f0-0001-4e5c-acc7-539d9be4b9b0",
+    "word": "suburban",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "郊区的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "689a9eef-b953-49d7-9e47-8ea211a95d83",
+  "word": "subway",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "ˈsʌbweɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "地铁；地道"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "by subway/underground",
+    "trans": "乘地铁"
+   }
+  ]
+ },
+ {
+  "id": "dce7175c-7515-412f-90d5-505ee73743ad",
+  "word": "succeed",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "səkˈsiːd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "成功；继承；继任"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "succeed in",
+    "trans": "在……上成功",
+    "example": [
+     {
+      "value": "So long as you concentrate on your studies, you'll succeed in passing the exam.",
+      "trans": "只要专心学习，你一定能顺利通过考试。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c21b94e2-b552-498b-833c-5ee7e5bc75bb",
+    "word": "succession",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "继承（权）；继任（权）"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "e6bd5a7e-d51b-448b-8ab2-10e130bfd795",
+    "word": "successor",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "继承人；继任者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "df32fd54-e901-46a4-bd91-211e9121ebbc",
+  "word": "success",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "səkˈses",
+  "trans": [
+   {
+    "type": "n",
+    "des": "成功；成功的人（或事物）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "success in",
+    "trans": "在……上的成功"
+   },
+   {
+    "type": "phrase",
+    "value": "achieve success",
+    "trans": "取得成功"
+   }
+  ]
+ },
+ {
+  "id": "f0d14666-37c4-4bcb-ad6f-709689bcb33a",
+  "word": "successful",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "səkˈsesfʊl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "成功的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be successful in",
+    "trans": "在……上成功"
+   },
+   {
+    "type": "word",
+    "id": "c94630af-8486-4c9b-aaff-f07fce340fc6",
+    "word": "unsuccessful",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不成功的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c0ed2e96-321f-4a6a-a386-b1fec60fe0cd",
+  "word": "such",
+  "sense": 1,
+  "page": 313,
+  "phonetic": "sʌtʃ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "这样的，那样的；如此的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "such as",
+    "trans": "例如；诸如……之类"
+   },
+   {
+    "type": "phrase",
+    "value": "such ... as",
+    "trans": "诸如……之类的"
+   },
+   {
+    "type": "phrase",
+    "value": "such ... that",
+    "trans": "（连）如此……以至于……",
+    "example": [
+     {
+      "value": "She is such a warm-hearted person that she devotes much of her spare time to the volunteer work.",
+      "trans": "她是一个热心肠的人，把大量的业余时间花在了志愿者工作上。"
+     },
+     {
+      "value": "Such a warm-hearted person is she that she devotes much of her spare time to the volunteer work.",
+      "trans": "她是一个热心肠的人，把大量的业余时间花在了志愿者工作上。（倒装句）"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "such ... as to do",
+    "trans": "如此……以至于……"
+   }
+  ]
+ },
+ {
+  "id": "550c95f5-d1c4-4597-8f68-31ae028559e7",
+  "word": "sudden",
+  "sense": 1,
+  "page": 314,
+  "phonetic": "ˈsʌdən",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "突然的，意外的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "all of a sudden",
+    "trans": "突然地"
+   }
+  ]
+ },
+ {
+  "id": "86532ef9-5ed7-47c4-a231-8c9d59582fe3",
+  "word": "suffer",
+  "sense": 1,
+  "page": 314,
+  "phonetic": "ˈsʌfə(r)",
+  "trans": [
+   {
+    "type": "v",
+    "des": "受痛苦；受损失；遭受"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "suffer from",
+    "trans": "为……所苦，遭受；患……病",
+    "example": [
+     {
+      "value": "Many farmers who suffered from the flood had no choice but to dismiss some workers.",
+      "trans": "许多遭到洪水侵害的农民别无选择，只得解雇一些工人。"
+     },
+     {
+      "value": "Those who are fond of exercise are less likely to suffer from sleeping disorder.",
+      "trans": "爱运动的人不大可能有睡眠障碍。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "3ad66d1c-8d13-4839-82e2-da6e081f3cae",
+    "word": "suffering",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "痛苦，苦难"
+     },
+     {
+      "type": "adj",
+      "des": "受苦的，受难的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "34068ce6-ad1d-4512-9269-14f37c7d6071",
+    "word": "sufferer",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "受苦者；患者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "756f1c21-e446-4ca1-a9c1-a3a803f2ca4f",
+  "word": "sufficient",
+  "sense": 1,
+  "page": 314,
+  "phonetic": "səˈfɪʃənt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "充足的，足够的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "0eff2280-4ca2-4fd7-a8c0-d0d21edcabde",
+    "word": "insufficient",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不充分的，不足的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3ed8ff16-4072-4841-8b5e-0d71c3241116",
+  "word": "sugar",
+  "sense": 1,
+  "page": 314,
+  "phonetic": "ˈʃʊɡə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "糖"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "5dd62744-c982-4f2b-9210-592c6bf34004",
+    "word": "sugary",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "含糖的；甜的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a1e65629-1910-48d3-8c57-e9f792ef0205",
+  "word": "suggest",
+  "sense": 1,
+  "page": 314,
+  "phonetic": "səˈdʒest",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "建议；表明；暗示"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "suggest (sb. /sb.'s) doing",
+    "trans": "建议（某人）做",
+    "example": [
+     {
+      "value": "I suggested him not always living in the shadow of the last failure.",
+      "trans": "我劝他不要老是活在上次失败的阴影中。"
+     },
+     {
+      "value": "I suggested to him that he (should) not always live in the shadow of the last failure.",
+      "trans": "我劝他不要老是活在上次失败的阴影中。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1a282cd1-d10b-4a0d-bee9-ad610534e77b",
+  "word": "suggestion",
+  "sense": 1,
+  "page": 314,
+  "phonetic": "səˈdʒestʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "建议；暗示"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "put forward a suggestion",
+    "trans": "提出建议"
+   }
+  ]
+ },
+ {
+  "id": "64b0f2e6-d0c0-4bdb-88fc-f8fdd2f2ecdb",
+  "word": "suit",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "sjuːt",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "适合"
+   },
+   {
+    "type": "n",
+    "des": "一套西装；一套衣服"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "bathing/space suit",
+    "trans": "泳装/宇航服",
+    "example": [
+     {
+      "value": "What sort of hairstyle suits her face shape most?",
+      "trans": "什么样的发型最适合她的脸型？"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "follow suit",
+    "trans": "仿效别人"
+   },
+   {
+    "type": "word",
+    "id": "06c574a6-7fdd-4cb6-81a2-6517251b32cb",
+    "word": "suited",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "适合的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "183d37f0-91cb-41e4-8670-47c9c09f110c",
+    "word": "suitcase",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（旅行用）手提箱"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "71feb25c-c1f7-4818-8aff-fb03b4050c76",
+  "word": "suitable",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "ˈsjuːtəbl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "适合的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be suitable for / to do",
+    "trans": "适合……",
+    "example": [
+     {
+      "value": "These toys are not suitable for so little a baby, so you’d better put them away.",
+      "trans": "这些玩具不适合这么小的婴儿玩，你最好将它们收起来。"
+     },
+     {
+      "value": "Would now be a suitable moment to discuss my report?",
+      "trans": "现在讨论我的报告合适不合适？"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "a817e006-1bf7-4b8c-9109-ba13d5077644",
+    "word": "unsuitable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不适合的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "34f20b0f-32a9-4afb-9d0c-fb0f3e65eb70",
+  "word": "sum",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "sʌm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "总和；总数；金额"
+   },
+   {
+    "type": "vt",
+    "des": "（与表示“向上”的副词连用）计算……的总数；总结，概括",
+    "form": "-mm-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a large sum of money",
+    "trans": "一大笔钱"
+   }
+  ]
+ },
+ {
+  "id": "eb090295-1c25-4b45-b6c5-27834273b445",
+  "word": "summary",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "ˈsʌmərɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "总结；概要；摘要"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "527f803c-f2bb-4ec8-a57c-957eb6434fd0",
+    "word": "summarize, summarise",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "总结，概括"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9853e20b-06a2-41ed-b1a4-23dbe54f1a55",
+  "word": "summer",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "ˈsʌmə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "夏，夏季"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dd856c56-1967-4412-b604-37dee9dbae4d",
+  "word": "sun",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "sʌn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "太阳；（常与定冠词连用）阳光"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in the sun/sunlight",
+    "trans": "在阳光下"
+   },
+   {
+    "type": "word",
+    "id": "7bb8372e-7fd0-4c9d-8949-2633382ea8a9",
+    "word": "sunlight",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "阳光"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "9dc3de5c-eae7-400e-afc0-180163fd98e3",
+    "word": "sunrise",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "日出"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "at sunrise",
+    "trans": "在日出时"
+   },
+   {
+    "type": "word",
+    "id": "db222e07-244c-4291-a5d2-f5253ef41cbb",
+    "word": "sunset",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "日落"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "at sunset",
+    "trans": "在日落时"
+   }
+  ]
+ },
+ {
+  "id": "2714273d-a9a0-4e26-a97a-0dcf3c71e115",
+  "word": "sunny",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "ˈsʌnɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "晴朗的，阳光明媚的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f97a7b31-cce2-422a-9e09-830e6088bfde",
+  "word": "super",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "ˈsjuːpə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "超级的；极好的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "93c9e79e-1bf3-4848-9a2a-aac820970623",
+  "word": "superb",
+  "sense": 1,
+  "page": 315,
+  "phonetic": "sjuːˈpɜːb",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "极好的；超凡的；壮丽的，辉煌的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c6dbcfa0-a969-44d3-a49f-eb4074400f79",
+  "word": "superior",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "sjuːˈpɪəriə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "较好的；地位较高的，上级的"
+   },
+   {
+    "type": "n",
+    "des": "上级；长者；占优势者"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be superior to ... (in ...)",
+    "trans": "（在……方面）优于……；地位比……高",
+    "example": [
+     {
+      "value": "This model is technically superior to its competitors.",
+      "trans": "这一款式在技术上超过了与之竞争的产品。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "ae619153-70ea-4955-af32-fd8b36cb68f2",
+    "word": "superiority",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "优越（性）；优势"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "63866bf9-e40c-4858-a394-ff4d9fb6ebe8",
+  "word": "supermarket",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "ˈsjuːpəˌmɑːkɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "超市"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "fa956010-9af5-437c-9405-be6a7df61760",
+  "word": "supervisor",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "ˈsjuːpəvaɪzə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "监督者；管理者；导师"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "7aebbdd9-319b-4d92-8107-31e8b525a51a",
+    "word": "supervise",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "监督；管理；指导"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1298de32-4c06-4146-b9b4-17de8c683c06",
+    "word": "supervision",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "监督；管理；指导"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a34c618c-1474-4e10-bb39-996a204a4bce",
+  "word": "supply",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "səˈplaɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "供应"
+   },
+   {
+    "type": "n",
+    "des": "供应；（常用复数）供应品"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "supply sb. with sth. = supply sth. to sb.",
+    "trans": "把某物供应给某人",
+    "example": [
+     {
+      "value": "The government supplies free textbooks to the students in the disaster area.",
+      "trans": "政府向灾区学生免费供应教科书。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be in short supply",
+    "trans": "短缺，供不应求"
+   },
+   {
+    "type": "phrase",
+    "value": "supply and demand",
+    "trans": "供求（关系）"
+   },
+   {
+    "type": "word",
+    "id": "e5338aa6-16c4-4d8e-b772-1fe1c1894a87",
+    "word": "supplier",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "供应者；供应商"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ee406d8d-ee50-444f-bdd4-163c06a72d45",
+  "word": "support",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "səˈpɔːt",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "支持；供养；支撑"
+   },
+   {
+    "type": "n",
+    "des": "支持；支撑"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in support of",
+    "trans": "支持……"
+   },
+   {
+    "type": "word",
+    "id": "eb7fd3e6-c58d-4d3e-b494-6a847f7cb1bc",
+    "word": "supportive",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "支持的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "961ee3a3-55c7-4118-9cfc-86fee93706dc",
+    "word": "supporter",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "支持者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b7d65113-21f1-4cf7-b4fa-98fb00273872",
+  "word": "suppose",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "səˈpəʊz",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "假定；猜想；认为"
+   },
+   {
+    "type": "conj",
+    "des": "假如"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be supposed to do",
+    "trans": "理应做",
+    "example": [
+     {
+      "value": "The concept of green environmental protection is supposed to be the most beautiful background color of this Winter Olympics.",
+      "trans": "绿色环保理念理应是本届冬奥会最靓丽的底色。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cd8dae3f-636e-451b-8155-63a967a0c6ce",
+  "word": "sure",
+  "sense": 1,
+  "page": 316,
+  "phonetic": "ʃʊə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "确信的，有把握的；可靠的"
+   },
+   {
+    "type": "adv",
+    "des": "确实；当然"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be sure of/that",
+    "trans": "确信，对……有把握",
+    "example": [
+     {
+      "value": "We are sure of his innocence.",
+      "trans": "我们确信他无辜。"
+     },
+     {
+      "value": "We are sure that he is innocent.",
+      "trans": "我们确信他无辜。"
+     },
+     {
+      "value": "Most ordinary people are not sure whether the house price will go up or not.",
+      "trans": "大多数老百姓不清楚房价是否会上涨。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "sb. /sth. be sure to do = sb. /sth. will surely do",
+    "trans": "一定会……",
+    "example": [
+     {
+      "value": "With enough nutrition, exercise and sleep, people are sure to work energetically.",
+      "trans": "有了充分的营养、锻炼和睡眠，人们就一定能精力充沛地工作。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "Be sure to do",
+    "trans": "一定要做，务必做",
+    "example": [
+     {
+      "value": "Be sure to pay attention to protecting the environment and think of others when traveling.",
+      "trans": "外出旅游时务必注意保护环境，为他人着想。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "make sure that ...",
+    "trans": "确保……（从句用一般现在时表将来）",
+    "example": [
+     {
+      "value": "Please make sure that you have your library card with you next time you come to borrow books.",
+      "trans": "下一次来借书时，请务必随身携带借书卡。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "e4300a18-7842-4a86-8d5a-aed4c93237d0",
+    "word": "unsure",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不确信的；无把握的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "4a227bf9-b4b2-4695-ac6c-15afb41c1050",
+    "word": "assure",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "向（某人）保证，使（某人）确信；确保"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "assure sb. that / of sth.",
+    "trans": "向某人保证……；使某人确信……",
+    "example": [
+     {
+      "value": "I assure you of the success of the project.",
+      "trans": "我向你保证这项计划会成功。"
+     },
+     {
+      "value": "I assure you that the project will succeed.",
+      "trans": "我向你保证这项计划会成功。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "5d9d2f4f-1eed-4a99-a869-b7fc9ccfa879",
+    "word": "assurance",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "保证；确信"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "6f313928-bc73-4f71-832d-6dd1d4cdda45",
+    "word": "reassure",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使安心"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "025025a0-3206-4704-a15d-cea25efb55f7",
+  "word": "surf",
+  "sense": 1,
+  "page": 317,
+  "phonetic": "sɜːf",
+  "trans": [
+   {
+    "type": "v",
+    "des": "冲浪；网上冲浪"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "go surfing",
+    "trans": "去冲浪"
+   },
+   {
+    "type": "phrase",
+    "value": "surf (on) the Internet",
+    "trans": "上网冲浪，上网浏览"
+   },
+   {
+    "type": "word",
+    "id": "c05e6c7b-7ef8-4255-ac78-99b16b4e35bf",
+    "word": "surfer",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "进行冲浪运动的人；网上冲浪者，网迷"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b62e197f-5130-4115-a1f8-4431c1c6e780",
+  "word": "surface",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "ˈsɜːfɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "表面"
+   },
+   {
+    "type": "vi",
+    "des": "浮出水面；露面，出现"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b8ecab60-2fd0-4119-ae94-e6fa38d7c0e7",
+  "word": "surgeon",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "ˈsɜːdʒən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "外科医生"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "59fe16ad-b551-4300-a7bf-ee4711ad481b",
+  "word": "surgery",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "ˈsɜːdʒərɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "外科（手术）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7f8c8c3e-fd4d-4836-b8b3-78643074afe4",
+  "word": "surprise",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "səˈpraɪz",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "使惊讶，使惊奇"
+   },
+   {
+    "type": "n",
+    "des": "惊讶，惊奇；意想不到的事物（如消息、礼物等）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be surprised at sth. / to do / that",
+    "trans": "对……感到惊讶、惊奇",
+    "example": [
+     {
+      "value": "All of us present were surprised at the variety of the delicious food in this small restaurant!",
+      "trans": "这小餐馆里的美食种类多得令我们在场的人都很惊讶！"
+     },
+     {
+      "value": "The visitors were surprised to find that the eighteenth-century oil paintings had been preserved so well.",
+      "trans": "参观者惊奇地发现这些十八世纪的油画保存得这样好。"
+     },
+     {
+      "value": "We were surprised that he had left without saying goodbye.",
+      "trans": "我们对他的不辞而别感到惊讶。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "to one’s (great) surprise = (much) to one’s surprise",
+    "trans": "令某人（大为）惊讶的是",
+    "example": [
+     {
+      "value": "To my surprise, nearly all the students in this school can speak fluent English.",
+      "trans": "令我惊讶的是，这所学校几乎所有的学生都能讲一口流利的英语。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "9b738908-0b05-435e-8abf-8737550937ac",
+    "word": "surprised",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "感到惊讶的，感到惊奇的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "5f30ed60-e2e8-4344-ab4e-741fefc00184",
+    "word": "surprising",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "令人惊讶的，令人惊奇的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "13b01f6e-e22e-4d08-b07a-0dc6d759cefd",
+  "word": "surround",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "səˈraʊnd",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "包围；环绕"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d3087fab-f9e2-42d0-b0a7-468306eded92",
+  "word": "surrounding",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "səˈraʊndɪŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "周围的，环绕的"
+   },
+   {
+    "type": "n",
+    "des": "（常用复数）（周围的）环境"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "96a71b36-10db-4b19-a4f5-71a5efeceea0",
+  "word": "survey",
+  "sense": 1,
+  "page": 318,
+  "phonetic": "səˈveɪ, ˈsɜːveɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "调查；勘测"
+   },
+   {
+    "type": "n",
+    "des": "调查；勘测"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "make / conduct / carry out a survey on",
+    "trans": "做关于……的调查",
+    "example": [
+     {
+      "value": "Lately, a survey has been conducted among senior high students on the topic \"To whom do you go when in trouble\".",
+      "trans": "最近在高中生中做了一次“有烦恼向谁说”的调查活动。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "294adfab-dd63-42a2-8350-a03610d2b24d",
+  "word": "survive",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "səˈvaɪv",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "幸存"
+   },
+   {
+    "type": "vt",
+    "des": "经历……后幸存"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "53b95ca4-0bdd-4eeb-a78e-223030f9449b",
+    "word": "survival",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "幸存（物）"
+     }
+    ],
+    "example": [
+     {
+      "value": "These children who have survived the disaster are determined to be medical workers.",
+      "trans": "这些在灾难中幸存下来的孩子们立志要成为医务工作者。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "65a2b330-7196-40e8-8a09-281a52919fd6",
+    "word": "survivor",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "幸存者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5d35180e-e01f-4674-a66d-ec2e03330b9e",
+  "word": "suspect",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "səˈspekt",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "怀疑"
+   },
+   {
+    "type": "n",
+    "des": "嫌疑犯"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "c0b95c53-63b5-49f2-be08-ff5c84f106ea",
+    "word": "suspicion",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "怀疑"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "ca2273e3-ebd2-40a8-917b-a67c093ab801",
+    "word": "suspicious",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "怀疑的；可疑的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1c4c3fc2-ac35-438b-af5e-c471d7c00e19",
+  "word": "suspend",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "səˈspend",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "悬挂，吊；使悬浮；暂停，中止"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "suspend schooling",
+    "trans": "休学"
+   },
+   {
+    "type": "word",
+    "id": "ff3407f4-bc1f-41ec-9a86-c040d86a1783",
+    "word": "suspension",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "悬挂，悬吊；悬浮；暂停，中止"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "suspension bridge",
+    "trans": "悬索桥，吊桥"
+   }
+  ]
+ },
+ {
+  "id": "aa3e9c0b-9fd0-48c1-9bca-84e73821cc36",
+  "word": "sustain",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "səˈsteɪn",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "维持；使持续；支撑；承受"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "0e1a02ec-6d97-484d-adae-b7dfb6057389",
+    "word": "sustainable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可持续的；能保持的；支撑得住的；能承受的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "sustainable development",
+    "trans": "可持续发展"
+   },
+   {
+    "type": "word",
+    "id": "9676ffb4-0b6a-435c-8d44-bc1448bff67e",
+    "word": "unsustainable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不可持续的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c8365215-c1b5-4d90-bb33-a26455d43411",
+    "word": "sustainability",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "可持续性"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5569db73-1450-4317-b6cd-36228d2defda",
+  "word": "swallow",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "ˈswɒləʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "燕子"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4ced4bf6-2b71-4eee-8717-94c462d1b220",
+  "word": "swallow",
+  "sense": 2,
+  "page": 319,
+  "phonetic": "ˈswɒləʊ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "吞下，咽下；吞并"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3ead975c-fe28-4740-b601-f9f9c6bb3c9a",
+  "word": "sweat",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "swet",
+  "trans": [
+   {
+    "type": "n",
+    "des": "汗；出汗"
+   },
+   {
+    "type": "vi",
+    "des": "出汗"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "02aa63d3-0163-4f84-bf7a-c1618c3dcc11",
+  "word": "sweater",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "ˈswetə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "毛线衫；厚运动衫"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2464191f-06b3-4e1d-9bd6-95f1786a227a",
+  "word": "sweep",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "swiːp",
+  "trans": [
+   {
+    "type": "v",
+    "des": "打扫；席卷"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ee1245f0-aea2-421d-b4a1-d684584c4310",
+  "word": "sweet",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "swiːt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "甜的；香的"
+   },
+   {
+    "type": "n",
+    "des": "（常用复数）糖果"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5e7fff5c-6530-4d00-b700-e74608b0358b",
+  "word": "swim",
+  "sense": 1,
+  "page": 319,
+  "phonetic": "swɪm",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "游泳",
+    "form": "-mm-"
+   },
+   {
+    "type": "n",
+    "des": "游泳",
+    "form": "-mm-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "51392973-87c6-4077-bd90-9171980964cd",
+    "word": "swimmer",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "游泳者；游泳运动员"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9dd9a5d6-def1-4a46-b3aa-55022c434d84",
+  "word": "swimming",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "ˈswɪmɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "游泳（运动）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "256235c0-bf76-440f-9f59-95b8024a5883",
+  "word": "swing",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "swɪŋ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）摇摆；挥动；（荡）秋千"
+   },
+   {
+    "type": "n",
+    "des": "（使）摇摆；挥动；（荡）秋千"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "89db33a8-6a68-4fe6-8c92-3d3839a111eb",
+  "word": "switch",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "swɪtʃ",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "开关；转换"
+   },
+   {
+    "type": "n",
+    "des": "开关；转换"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "switch on/off",
+    "trans": "（用开关）打开/关掉"
+   }
+  ]
+ },
+ {
+  "id": "16d10906-fd3c-4254-8061-9b3ce85e8fbc",
+  "word": "symbol",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "ˈsɪmbl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "象征；标志；符号"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "437d1dfe-ad3b-4c0d-86fe-9ae16c1a5c93",
+    "word": "symbolic",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "象征（性）的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "bb73c229-146a-4aa8-883d-6ed39ed34dd6",
+    "word": "symbolize, symbolise",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "象征"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f919c617-8e35-4bb5-be63-52fc39858191",
+  "word": "sympathy",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "ˈsɪmpəθɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "同情（心）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "feel sympathy/pity for",
+    "trans": "同情……"
+   },
+   {
+    "type": "word",
+    "id": "906c42b5-a754-4631-920d-f9b702945a5f",
+    "word": "sympathetic",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "同情的，有同情心的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "70656557-9ff9-4111-89d3-5b51b814a3c0",
+    "word": "sympathize",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vi",
+      "des": "同情（与介词连用）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "59d0ac2b-20fd-4c29-b41a-1f580b439894",
+  "word": "symphony",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "ˈsɪmfənɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "交响乐（曲）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "54760c70-7c2d-4727-910a-7ef8a6e76f25",
+  "word": "system",
+  "sense": 1,
+  "page": 320,
+  "phonetic": "ˈsɪstəm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "系统；体系；制度"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "8308fb3e-eb9c-465f-9151-1fd7aa30231a",
+    "word": "systematic",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "系统化的；成体系的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "82a3ff1d-e339-452e-8150-4110094f64bc",
+    "word": "ecosystem",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "生态系（统）"
+     }
+    ]
+   }
+  ]
+ }
+]

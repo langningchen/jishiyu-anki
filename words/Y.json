@@ -1,0 +1,337 @@
+[
+ {
+  "id": "96c77fbc-0344-436a-9663-64681c82029a",
+  "word": "yard",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jɑːd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "码（长度单位）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ec63514f-de7c-4730-b573-602083c9098c",
+  "word": "yard",
+  "sense": 2,
+  "page": 365,
+  "phonetic": "jɑːd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "院子；庭院"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "3119290a-ab33-4220-8f76-676c0d2579ad",
+    "word": "backyard",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "后院"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "c2c4b7c4-bdd7-43ea-8da1-d34185e8e595",
+    "word": "schoolyard",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "校园"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3a6a5962-8347-4d8e-ac82-6cf07f0a98e9",
+  "word": "year",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jɪə(r), jɜː(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "年"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "all (the) year round = throughout the year",
+    "trans": "全年，一年到头"
+   },
+   {
+    "type": "phrase",
+    "value": "in the past/last few/several years = in recent years",
+    "trans": "在过去几年里，在最近几年（与现在完成时连用）"
+   },
+   {
+    "type": "phrase",
+    "value": "year after year",
+    "trans": "年复一年"
+   },
+   {
+    "type": "phrase",
+    "value": "year by year",
+    "trans": "一年年地，逐年地"
+   },
+   {
+    "type": "word",
+    "id": "bbcbd83e-3b8a-46d1-8e94-60d7ee2fa0f1",
+    "word": "yearly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "每年（的）"
+     },
+     {
+      "type": "adv",
+      "des": "每年（的）"
+     },
+     {
+      "type": "n",
+      "des": "年刊"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "e6c2929e-c461-4863-8884-84a15abd4cf4",
+    "word": "year-round",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "全年的（地）"
+     },
+     {
+      "type": "adv",
+      "des": "全年的（地）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8e93cccc-1972-499f-a946-f698f1bfe2f7",
+  "word": "yellow",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "ˈjeləʊ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "黄色的"
+   },
+   {
+    "type": "n",
+    "des": "黄色"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b06c61b8-b8c5-4126-b5f9-186d44742222",
+  "word": "yes",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jes",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "是，是的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5175decf-71f2-4c57-bc87-c13eb2f7e771",
+  "word": "yesterday",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "ˈjestədi",
+  "trans": [
+   {
+    "type": "n",
+    "des": "昨天"
+   },
+   {
+    "type": "adv",
+    "des": "昨天"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ae27c94b-6de6-4954-aa43-0fd3e7e2868e",
+  "word": "yet",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jet",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "还，尚；已经；仍然；迄今；然而"
+   },
+   {
+    "type": "conj",
+    "des": "然而"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "have/be yet to do",
+    "trans": "尚待……"
+   }
+  ]
+ },
+ {
+  "id": "085279dc-8242-4019-a9f1-86b8de2ac61e",
+  "word": "yoghurt, yoghourt, yogurt",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "ˈjɒɡət",
+  "trans": [
+   {
+    "type": "n",
+    "des": "酸乳，酸奶"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4df906e7-07b1-4faf-8443-3713f39d888e",
+  "word": "you",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "juː",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "你（们）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ff5492e0-f0f3-4605-8260-a72388f1c280",
+  "word": "young",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jʌŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "年轻的；幼小的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "6c13d30d-abab-4e4d-8fd4-11d9ee9b0c73",
+    "word": "youngster",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "小孩；年轻人"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "045881f4-2aa9-43a5-8285-521e76e69d29",
+  "word": "your",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jɔː(r)",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "你（们）的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a63be8d2-41d5-49d6-8bc1-fc76a1f46395",
+  "word": "yours",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jɔːz",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "你（们）的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "47544061-637b-4d28-b027-2ff9363642a4",
+  "word": "yourself",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "jɔːˈself",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "你自己"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "08115109-d59f-46f8-b5d8-3483375fd8c8",
+    "word": "yourselves",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "pron",
+      "des": "你们自己"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "584d8524-28be-4656-b37c-2c8c517e902f",
+  "word": "youth",
+  "sense": 1,
+  "page": 365,
+  "phonetic": "juːθ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "青（少）年时期；青春；青年，年轻人"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "67077832-0c8c-42e3-a77c-6de3a7ca842f",
+    "word": "youthful",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "年轻（人）的；青春的"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,3392 @@
+[
+  {
+    "id": "f8408a6a-94e3-4db5-b401-640ce93f7184",
+    "word": "wage",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "weɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）工资"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7723f757-4681-449b-95a1-f8e23e2cb6de",
+    "word": "waist",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "weɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "腰（部）；腰围"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "203ecc92-d566-43c7-8f03-f9111821e766",
+    "word": "wait",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "weɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "等候"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "wait for",
+        "trans": "等待……",
+        "example": [
+          {
+            "value": "The audience were waiting anxiously for announcing who was the best actress.",
+            "trans": "观众们焦急地等待宣布谁是最佳女演员。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "wait (for sb.) to do",
+        "trans": "等待（某人）做",
+        "example": [
+          {
+            "value": "She couldn't wait to go home to tell her family the good news.",
+            "trans": "她迫不及待地要回家告诉家人这个好消息。"
+          },
+          {
+            "value": "However late it was, the mother was always waiting for her son to have dinner together.",
+            "trans": "无论多晚，母亲总是等着儿子一起共进晚餐。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "waiting room",
+        "trans": "候诊室；候车室"
+      },
+      {
+        "type": "phrase",
+        "value": "wait and see",
+        "trans": "拭目以待"
+      },
+      {
+        "type": "word",
+        "id": "d1d16fe0-3670-4388-8035-147fa4d73a55",
+        "word": "waiter",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（男）侍者，（男）服务员"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "a676e22e-9f4a-416f-89fc-ef2bcb49b5c1",
+        "word": "waitress",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "女侍者，女服务员"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "428d616a-8c31-4be3-9fdb-67c2020f36d8",
+        "word": "await",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "等待"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ecdbfb3d-a966-4a58-b6ce-3023ef5d4a48",
+    "word": "wake",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "weɪk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "醒来；唤醒"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "wake up",
+        "trans": "醒来；唤醒"
+      },
+      {
+        "type": "word",
+        "id": "9b424c25-616e-4c2a-b33b-e3f993fcb774",
+        "word": "waken",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "醒来；唤醒"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "24f2d11f-1f32-485e-a987-fdaf5facb3f9",
+    "word": "walk",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "wɔːk",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "走，步行；散步"
+      },
+      {
+        "type": "n",
+        "des": "走，步行；散步"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "people from all walks of life",
+        "trans": "各行各业的人"
+      },
+      {
+        "type": "phrase",
+        "value": "walk the dog",
+        "trans": "遛狗"
+      }
+    ]
+  },
+  {
+    "id": "63426240-1427-46ab-ae7f-0e9b60fc8a3b",
+    "word": "wall",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "wɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "墙；壁"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a1a97a4a-ac27-4971-8871-569cd04209d2",
+    "word": "wallet",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "ˈwɒlɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "皮夹子，钱包"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b9db40d3-8d63-4dcd-8800-bd48d1f706e3",
+    "word": "wander",
+    "sense": 1,
+    "page": 349,
+    "phonetic": "ˈwɒndə(r)",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "漫游，闲逛，徘徊；流浪，漂泊；走神"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "16badaf9-1d34-4f14-afbe-86a6eadeba4a",
+    "word": "want",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɒnt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "想要；需要"
+      },
+      {
+        "type": "n",
+        "des": "（常用复数）需要的东西"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e14d5568-f7a2-458d-bed5-c187160ef4e3",
+        "word": "unwanted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不想要的；不需要的；无人要的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "67edb17e-b229-455c-969b-7d8302bf0781",
+    "word": "war",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɔː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "战争"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a076262e-3e91-4fb3-9bab-dde69b78b66f",
+    "word": "ward",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɔːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "病房；牢房"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "04d70843-20df-4498-b0f8-c4a360ac1d7a",
+    "word": "warm",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɔːm",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "温暖的；热情的；热心的"
+      },
+      {
+        "type": "v",
+        "des": "（使）变暖"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "warm up",
+        "trans": "（使）变暖；做热身运动"
+      },
+      {
+        "type": "word",
+        "id": "606b2609-4af6-4e27-899b-b172ba9fc7cf",
+        "word": "warmth",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "温暖；热情"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f74a48b0-a61c-46b0-ad53-6b56e22a43fe",
+    "word": "warn",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɔːn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "警告；告诫"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "warn sb. of / to do / that",
+        "trans": "警告某人……",
+        "example": [
+          {
+            "value": "I warned him of the danger many times, but he turned a deaf ear to it.",
+            "trans": "我多次警告他有危险，可是他置若罔闻。"
+          },
+          {
+            "value": "The police warn the citizens not to make friends on the Internet in case they are cheated.",
+            "trans": "警方警告市民不要网上交友，以免上当受骗。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0314e575-b6a0-4850-9130-dcaf4e24853d",
+    "word": "warning",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "ˈwɔːnɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "警告"
+      },
+      {
+        "type": "adj",
+        "des": "警告的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e19b54c9-b00a-413b-9dc7-f62f9595ef9d",
+    "word": "wash",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɒʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "洗；冲走"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "wash up",
+        "trans": "洗手洗脸；洗餐具；洗去；（浪头）把……冲上岸"
+      },
+      {
+        "type": "word",
+        "id": "36c69fa6-c3fc-4996-9c8b-77513ca94358",
+        "word": "washing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "洗（涤）；已洗（或待洗）的衣物"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9f075959-109c-4f69-a89b-da1faa19571f",
+    "word": "washroom",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "ˈwɒʃruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "洗手间；盥洗室；厕所"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ee3f34e-9745-4c31-acad-305f612aa696",
+    "word": "waste",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "weɪst",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "浪费"
+      },
+      {
+        "type": "n",
+        "des": "浪费；废弃物"
+      },
+      {
+        "type": "adj",
+        "des": "废弃的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "waste ... (in) doing / on sth.",
+        "trans": "浪费……做/在某物上",
+        "example": [
+          {
+            "value": "Don't waste time playing/on video games.",
+            "trans": "不要把时间浪费在打电子游戏上。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "99e1cde9-2774-4e58-a30e-a4b84e78190e",
+        "word": "wasteful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "浪费的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "838155d6-4e72-412d-a51b-1d2615aa5777",
+    "word": "watch",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "wɒtʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "观看，注视，观察；留心，注意；照看，看守，监视"
+      },
+      {
+        "type": "n",
+        "des": "注视，观察；注意；看守，监视；手表"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "8e47d310-f2e4-449a-aedd-96d8923793d0",
+        "word": "watchman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "看守人",
+            "form": "[pl.] -men"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4aadc5bc-d9a9-4f7a-a3a8-659374926869",
+    "word": "water",
+    "sense": 1,
+    "page": 350,
+    "phonetic": "ˈwɔːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "水"
+      },
+      {
+        "type": "vt",
+        "des": "浇水"
+      },
+      {
+        "type": "vi",
+        "des": "流泪；流口水"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fresh/mineral/pure/tap water",
+        "trans": "淡水/矿泉水/纯净水/自来水"
+      },
+      {
+        "type": "phrase",
+        "value": "by water/land",
+        "trans": "由水路/由陆路"
+      }
+    ]
+  },
+  {
+    "id": "da17992c-d7b0-472d-8191-b77c5c5ab257",
+    "word": "watermelon",
+    "sense": 1,
+    "page": 351,
+    "phonetic": "ˈwɔːtəˌmelən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "西瓜"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "d3197899-e2a2-4798-8472-e821d831ba4d",
+        "word": "melon",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "瓜"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bf1f961b-3dc8-42db-b2bf-dcb067afd6c5",
+    "word": "wave",
+    "sense": 1,
+    "page": 351,
+    "phonetic": "weɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "波；波浪；挥动"
+      },
+      {
+        "type": "v",
+        "des": "挥手示意；挥动；波动，起伏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e28fdfdb-cb95-4257-987e-c90c746535b9",
+        "word": "microwave",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "微波；微波炉"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0e336125-50dd-48a7-b690-f64229318964",
+    "word": "way",
+    "sense": 1,
+    "page": 351,
+    "phonetic": "weɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "路；方法；方式；方面"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the way to do / of doing",
+        "trans": "做……的方法",
+        "example": [
+          {
+            "value": "One of the best ways to encourage students is to award scholarships.",
+            "trans": "鼓励学生的好方法之一是颁发奖学金。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "way of learning/thinking/traveling",
+        "trans": "学习方法/思维方式/旅行方式"
+      },
+      {
+        "type": "phrase",
+        "value": "the way (that / in which) ...",
+        "trans": "……的方式",
+        "example": [
+          {
+            "value": "The way a person treats others can reflect what kind of person he is.",
+            "trans": "一个人待人处世的方式能反映出他是怎样的人。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "all the way",
+        "trans": "一路上；大老远"
+      },
+      {
+        "type": "phrase",
+        "value": "the other way around/round",
+        "trans": "相反地"
+      },
+      {
+        "type": "phrase",
+        "value": "in a way",
+        "trans": "在某种程度上"
+      },
+      {
+        "type": "phrase",
+        "value": "in every way",
+        "trans": "在各方面"
+      },
+      {
+        "type": "phrase",
+        "value": "in no way",
+        "trans": "绝不"
+      },
+      {
+        "type": "phrase",
+        "value": "in / out of the way",
+        "trans": "挡道/不挡道；妨碍/不妨碍"
+      },
+      {
+        "type": "phrase",
+        "value": "on the/one's way to",
+        "trans": "在去……的途中",
+        "example": [
+          {
+            "value": "George is boasting everywhere that he is on the way to becoming a lawyer.",
+            "trans": "乔治到处吹嘘他快要成为一名律师了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "under way",
+        "trans": "在进行中"
+      },
+      {
+        "type": "phrase",
+        "value": "give way to",
+        "trans": "给……让路；让位于，被……取代；对……让步",
+        "example": [
+          {
+            "value": "The storm gave way to bright sunshine.",
+            "trans": "暴风雨过后阳光灿烂。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make way for",
+        "trans": "给……让路"
+      },
+      {
+        "type": "phrase",
+        "value": "make one's way",
+        "trans": "前进"
+      },
+      {
+        "type": "phrase",
+        "value": "to put it another way",
+        "trans": "换句话说"
+      },
+      {
+        "type": "word",
+        "id": "3c4684cd-42a2-4d2c-a206-9ad8f295efd5",
+        "word": "halfway",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "在中途；半路上"
+          },
+          {
+            "type": "adj",
+            "des": "中途的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "44a544ae-1093-4b96-964a-1b2b009028ee",
+        "word": "motorway",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "高速公路"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8408961c-4951-4688-b2a8-9aac8dd43cb7",
+    "word": "we",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "wiː",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "[主格]我们"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "90e2b9ab-d6c9-4c9d-b173-dcc5fd1e83f0",
+    "word": "weak",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "wiːk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "弱的；虚弱的；薄弱的；软弱的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "bddbde35-2b51-427a-8dcc-b5df73eb1547",
+        "word": "weakness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "弱点，缺点；虚弱，软弱"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "a61b4372-3e13-4639-b3c1-789ade45ccc0",
+        "word": "weaken",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）变弱；减弱，削弱"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "26dde68e-8f5d-46e3-b6a1-0abc25906549",
+    "word": "wealth",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "welθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "财富，财产；富有"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a wealth of",
+        "trans": "丰富的，大量的"
+      },
+      {
+        "type": "word",
+        "id": "825f289d-f0ce-416c-94ab-c5fa59605ee4",
+        "word": "wealthy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "富的",
+            "form": "wealthier, wealthiest"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3681d320-6ef2-4b6c-8c47-6b8d59f49d0a",
+    "word": "weapon",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "ˈwepən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "武器，兵器"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9d8b0a9f-6eba-452b-bd0f-ce3ad2ac440f",
+    "word": "wear",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "weə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "穿着，戴着；穿旧，磨坏；耐用，耐穿"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "wear off",
+        "trans": "逐渐消失"
+      },
+      {
+        "type": "phrase",
+        "value": "wear out",
+        "trans": "（使）耗尽、穿旧、磨坏；使筋疲力尽",
+        "example": [
+          {
+            "value": "I never expected this pair of shoes to be worn out so soon.",
+            "trans": "我没想到这双鞋这么快就穿坏了。"
+          },
+          {
+            "value": "This trip lasted for over two weeks, which made us worn out.",
+            "trans": "这次旅行持续了两个多星期，这让我们感到疲惫不堪。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d99fe3ab-600e-4d9b-b5f7-a41e19408b91",
+        "word": "worn",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "用（或穿）旧的，用（或穿）坏的；疲惫的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "71203739-e58b-45ab-996c-07b49286eeef",
+        "word": "wearable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可穿戴的；适于穿戴的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "wearable technology",
+        "trans": "可穿戴技术"
+      },
+      {
+        "type": "word",
+        "id": "75a59e8d-a787-4e93-b9ac-7d79a64dcd8a",
+        "word": "footwear",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "鞋类"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3a28b2b0-e4e4-411f-86e1-a45ec0bcdb0a",
+    "word": "weather",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "ˈweðə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "天气，气象；（用定冠词）天气预报"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in all weathers",
+        "trans": "风雨无阻"
+      },
+      {
+        "type": "word",
+        "id": "b0f18730-611a-4bfd-9be6-85bcc864a1dc",
+        "word": "weatherman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "天气预报员",
+            "form": "[pl.] -men"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6fc00668-5081-45a1-86bc-ec3aa4549ca4",
+    "word": "website",
+    "sense": 1,
+    "page": 352,
+    "phonetic": "ˈwebsaɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "【计】网站"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on the website",
+        "trans": "在网站上"
+      },
+      {
+        "type": "word",
+        "id": "eb816220-6474-4660-8c59-7153ea3a401c",
+        "word": "web",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "网络；蜘蛛网"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "on the Web",
+        "trans": "在网上"
+      },
+      {
+        "type": "phrase",
+        "value": "web page",
+        "trans": "【计】网页"
+      }
+    ]
+  },
+  {
+    "id": "fdff384b-4f6e-4cfc-a24b-6b599789a4f2",
+    "word": "wedding",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "ˈwedɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "婚礼"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the wedding (ceremony)",
+        "trans": "在婚礼上"
+      }
+    ]
+  },
+  {
+    "id": "1ecafea4-dd56-4974-bcd5-9ebbc8b2b3ff",
+    "word": "weed",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "wiːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "杂草，野草；水草"
+      },
+      {
+        "type": "v",
+        "des": "除草"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "922e46fe-d344-42c3-bf57-26e56a7bb5e1",
+    "word": "week",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "wiːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "周，星期"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5fdf8cc3-27dd-4b5c-ae31-cbe954637c81",
+    "word": "weekday",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "ˈwiːkdeɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工作日，平日"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on weekdays",
+        "trans": "在工作日，在平日"
+      }
+    ]
+  },
+  {
+    "id": "5ab9008c-2a5c-460a-955c-3f5bf7e11574",
+    "word": "weekend",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "ˌwiːkˈend",
+    "trans": [
+      {
+        "type": "n",
+        "des": "周末"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at/on weekends",
+        "trans": "在周末"
+      }
+    ]
+  },
+  {
+    "id": "99b05029-455e-4af5-921a-3df1a5837b9a",
+    "word": "weekly",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "ˈwiːkli",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "每周（的）"
+      },
+      {
+        "type": "adv",
+        "des": "每周（的）"
+      },
+      {
+        "type": "n",
+        "des": "周报；周刊"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "17b832e9-e14e-4b3f-9298-7d1822c868f8",
+    "word": "weep",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "wiːp",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "哭泣；流泪"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e47000b2-ced6-4620-a599-6186dd9dec2a",
+    "word": "weigh",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "weɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "称……的重量；重……；重要；权衡"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "weigh/balance advantages against disadvantages",
+        "trans": "权衡利弊"
+      },
+      {
+        "type": "word",
+        "id": "c5cb3457-86d4-4941-a3aa-cfa9ab0b3821",
+        "word": "outweigh",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "比……重要；比……重"
+          }
+        ],
+        "example": [
+          {
+            "value": "The advantages far outweigh the disadvantages.",
+            "trans": "利远大于弊。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b53a8d47-ef15-4e99-997c-3da5a4c3b942",
+    "word": "weight",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "weɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "重量；体重；重要性"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "gain (put on) / lose weight",
+        "trans": "增重/减肥"
+      },
+      {
+        "type": "word",
+        "id": "e11720fe-3e74-4c9c-8cb3-8708a9b57e0e",
+        "word": "overweight",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "超重"
+          },
+          {
+            "type": "adj",
+            "des": "超重的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ff8d77bb-8df4-4f69-bc33-59ca46ddf16b",
+    "word": "welcome",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "ˈwelkəm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "欢迎"
+      },
+      {
+        "type": "n",
+        "des": "欢迎"
+      },
+      {
+        "type": "adj",
+        "des": "受欢迎的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "44fb2039-1faf-4bc9-9d12-245ba07f7c92",
+        "word": "unwelcome",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不受欢迎的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "85dec1b7-a683-46d3-b09c-6967a9db3663",
+    "word": "welfare",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "ˈwelfeə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "福利"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2c8f582d-dd1b-44fd-99a8-63670c49a415",
+    "word": "well",
+    "sense": 1,
+    "page": 353,
+    "phonetic": "wel",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "好地",
+        "form": "better, best"
+      },
+      {
+        "type": "adj",
+        "des": "健康的",
+        "form": "better, best"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "A as well as B",
+        "trans": "除……之外（还），和……一样，以及；不但……而且……（侧重在前者）",
+        "example": [
+          {
+            "value": "Tickets for the fashion show are available on the Internet as well as at the gym.",
+            "trans": "这场时装表演的门票可以在体育馆买，也可以在网上购得。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "a2f07e19-6c31-4fc0-9cb2-86b139693909",
+        "word": "well-off",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "富裕的；处境好的",
+            "form": "better-off, best-off"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ec5b7a55-d7e0-4e2b-809d-8203f8ac0d3e",
+    "word": "well",
+    "sense": 2,
+    "page": 353,
+    "phonetic": "wel",
+    "trans": [
+      {
+        "type": "n",
+        "des": "井"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6c593560-8657-4ef3-9bb6-004e1856f5be",
+    "word": "west",
+    "sense": 1,
+    "page": 354,
+    "phonetic": "west",
+    "trans": [
+      {
+        "type": "n",
+        "des": "西方；（常用大写首字母）西方（国家）"
+      },
+      {
+        "type": "adj",
+        "des": "西方的；（常用大写首字母）西方国家（的）"
+      },
+      {
+        "type": "adv",
+        "des": "向西"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "49f6e9a5-3f2f-4622-a596-28bd46174b30",
+    "word": "western",
+    "sense": 1,
+    "page": 354,
+    "phonetic": "ˈwestən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "西方的；西部的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "5d4274e3-5641-4d08-b43c-2e4fb2f39d93",
+        "word": "westerner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "西方人"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "587d2a9b-180f-41f6-a587-6cb9b3a6929a",
+    "word": "wet",
+    "sense": 1,
+    "page": 354,
+    "phonetic": "wet",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "湿的；（油漆等）未干的；下雨的",
+        "form": "wetter, wettest"
+      },
+      {
+        "type": "v",
+        "des": "弄湿；变湿",
+        "form": "-tt-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a9f17b7b-478a-4a9f-bd9d-db450e8cb329",
+    "word": "whale",
+    "sense": 1,
+    "page": 354,
+    "phonetic": "weɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "鲸",
+        "form": "[pl.] ~(s)"
+      },
+      {
+        "type": "vi",
+        "des": "捕鲸"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c70052fa-d038-4884-bb80-6d55ad1c5f38",
+    "word": "what",
+    "sense": 1,
+    "page": 354,
+    "phonetic": "wɒt",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "什么；什么样的事物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "What worries/surprises/impresses sb. is that ...",
+        "trans": "令某人担忧/惊讶/印象深刻的是……",
+        "example": [
+          {
+            "value": "What an interesting and rewarding experience travelling along the Silk Road is!",
+            "trans": "沿着丝绸之路旅行是一次多么有趣又有益的经历啊！（感叹句）"
+          },
+          {
+            "value": "What impresses me most is that he is always so modest and polite.",
+            "trans": "给我印象最深的是他总是那么谦虚和彬彬有礼。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do what one can to do",
+        "trans": "尽己所能去做……",
+        "example": [
+          {
+            "value": "The doctors did what they could to save the child, but failed.",
+            "trans": "医生们尽己所能去救这个孩子，但还是失败了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "What if ...?",
+        "trans": "如果……怎么样、怎么办；即使……又有什么关系",
+        "example": [
+          {
+            "value": "He reluctantly agreed, but what if he breaks his promise at the time?",
+            "trans": "他是勉强答应了，可他如果到时候食言了，又该如何？"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f925ce5c-61d0-436b-9f28-a96716e452e8",
+    "word": "whatever",
+    "sense": 1,
+    "page": 354,
+    "phonetic": "wɒtˈevə(r)",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "无论什么；任何……的事物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "aa05d3ea-5c0a-487d-9d95-abb4758f4afb",
+    "word": "wheat",
+    "sense": 1,
+    "page": 355,
+    "phonetic": "wiːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小麦"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cc59652a-9752-4c2b-873f-e3a36b3e7ec1",
+    "word": "wheel",
+    "sense": 1,
+    "page": 355,
+    "phonetic": "wiːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "轮子；车轮；方向盘"
+      },
+      {
+        "type": "vt",
+        "des": "推（有轮之物）；（用有轮之物）推"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "74348204-7e36-4e21-a08d-7dd621d73a91",
+        "word": "wheelchair",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "轮椅"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ab17c56c-b877-4018-868c-be20ad19c9e3",
+    "word": "when",
+    "sense": 1,
+    "page": 355,
+    "phonetic": "wen",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "什么时候，何时"
+      },
+      {
+        "type": "conj",
+        "des": "在……时，当……时"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be about to do ... when ...",
+        "trans": "正要做某事，这时……",
+        "example": [
+          {
+            "value": "April, when it gets warmer and flowers start blooming, is the best time to appreciate the beautiful scenery of this southern town.",
+            "trans": "春暖花开的四月是领略这个南方小镇美景的最好时机。"
+          },
+          {
+            "value": "I was about to turn off the TV when a news program aroused my interest.",
+            "trans": "我刚要关掉电视，这时一档新闻节目引起了我的兴趣。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be doing ... when ...",
+        "trans": "正在做某事，这时……",
+        "example": [
+          {
+            "value": "I was wondering how I should do it when I suddenly got a good idea.",
+            "trans": "我正不知该如何做，这时我突然想到个好主意。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "Gone are the days when ...",
+        "trans": "……的日子一去不复返了（从句用一般过去时）",
+        "example": [
+          {
+            "value": "Gone are the days when one examination could determine students' fate.",
+            "trans": "一考定终身的日子已经一去不复返了。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3c93e44e-33be-4814-b8d2-e849522ca107",
+    "word": "whenever",
+    "sense": 1,
+    "page": 355,
+    "phonetic": "wenˈevə(r)",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "无论何时；每当"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "193e759b-ba11-406a-85a5-5597a524dd56",
+    "word": "where",
+    "sense": 1,
+    "page": 355,
+    "phonetic": "weə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "在（到）哪里"
+      },
+      {
+        "type": "conj",
+        "des": "在（到）……的地方"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "9e32affb-2b41-4e63-89aa-b1b1b8bed7d8",
+        "word": "wherever",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "conj",
+            "des": "无论在（到）哪里；无论什么情况下"
+          }
+        ]
+      }
+    ],
+    "example": [
+      {
+        "value": "I have thought of a place where I can live in peace and enjoy my work.",
+        "trans": "我想到了一个可以安居乐业的地方。"
+      },
+      {
+        "value": "Please keep the medicine where children can't reach it.",
+        "trans": "请把药放在孩子们够不着的地方。"
+      }
+    ]
+  },
+  {
+    "id": "a799584e-59e7-4467-ab0b-0d9ff649b112",
+    "word": "whether",
+    "sense": 1,
+    "page": 356,
+    "phonetic": "ˈweðə(r)",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "是否；是……（还是……）；不管……（还是……）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "whether ... or ...",
+        "trans": "无论是……还是……（作状语）",
+        "example": [
+          {
+            "value": "Whether at home or abroad, we always feel proud of being Chinese.",
+            "trans": "无论在国内还是国外，我们都以自己是中国人而感到骄傲。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "037404c4-80fa-4ce9-b713-6c76c02d62ec",
+    "word": "which",
+    "sense": 1,
+    "page": 356,
+    "phonetic": "wɪtʃ",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "哪个；哪些"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e6dc4720-801a-4d1e-8218-a3b410b24975",
+        "word": "whichever",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "pron",
+            "des": "无论哪个；无论哪些"
+          }
+        ]
+      }
+    ],
+    "example": [
+      {
+        "value": "He is always trying his best to face challenges, which deeply impresses everyone.",
+        "trans": "他总是全力以赴面对挑战，这使大家印象深刻。"
+      }
+    ]
+  },
+  {
+    "id": "29f51003-d3c2-4a97-8294-fcba0143c4e0",
+    "word": "while",
+    "sense": 1,
+    "page": 356,
+    "phonetic": "waɪl",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "当……的同时；虽然，尽管（置于句首）；而（表示对比）"
+      },
+      {
+        "type": "n",
+        "des": "一会儿；一段时间"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Some people firmly believe that ..., while others argue that ...",
+        "trans": "有些人坚信……，而另一些人则认为……",
+        "example": [
+          {
+            "value": "While she had never been interviewed on TV before, she performed well.",
+            "trans": "虽然她以前从未接受过电视采访，但她表现得游刃有余。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "after a while",
+        "trans": "过了一会儿"
+      },
+      {
+        "type": "phrase",
+        "value": "for a while",
+        "trans": "一会儿"
+      }
+    ]
+  },
+  {
+    "id": "7b8c7263-ef0f-43e8-89fb-8554f2d3974e",
+    "word": "whisper",
+    "sense": 1,
+    "page": 356,
+    "phonetic": "ˈwɪspə(r)",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "低语，耳语，窃窃私语"
+      },
+      {
+        "type": "n",
+        "des": "低语，耳语，窃窃私语"
+      },
+      {
+        "type": "vt",
+        "des": "低声说出"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "613bde5a-7ea5-4940-b1ad-df1aa252ff46",
+    "word": "white",
+    "sense": 1,
+    "page": 356,
+    "phonetic": "waɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "白色的"
+      },
+      {
+        "type": "n",
+        "des": "白色"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6295e88e-e8ab-4674-bbde-b08e38a1f7af",
+    "word": "who",
+    "sense": 1,
+    "page": 356,
+    "phonetic": "huː",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "谁"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e30b8d5c-9c0f-47d6-83ee-b76641cc4722",
+        "word": "whoever",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "pron",
+            "des": "无论谁；任何……的人"
+          }
+        ],
+        "example": [
+          {
+            "value": "Whoever has a sense of responsibility is qualified to apply for the position.",
+            "trans": "任何有责任心的人都有资格申请该职位。"
+          },
+          {
+            "value": "Whoever you are (= No matter who you are), you have to obey the orders and there is no exception.",
+            "trans": "无论你是谁都必须服从命令，没有特例。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a998fbf5-7fc7-46b9-9555-0a67d191c756",
+    "word": "whole",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "həʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "全部的；整个的"
+      },
+      {
+        "type": "n",
+        "des": "全部；整体"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "as a whole",
+        "trans": "作为整体；就整体来看"
+      },
+      {
+        "type": "phrase",
+        "value": "on the whole",
+        "trans": "就总体而言"
+      },
+      {
+        "type": "word",
+        "id": "ee32a5ea-e0ae-411e-9606-6bba3f242fab",
+        "word": "wholly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "完全地"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1b7d4caf-cd60-4b16-af3d-99c9f37a55bc",
+    "word": "whom",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "huːm",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "谁",
+        "form": "[who 的宾格]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "595a26a8-add9-4258-87b9-8eb86ef09e22",
+    "word": "whose",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "huːz",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "谁的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "17c266dd-aa38-47b9-9ea6-5e607a8f6a39",
+    "word": "why",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "waɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "为什么"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Why (not) do ...?",
+        "trans": "为什么（不）做……？",
+        "example": [
+          {
+            "value": "Why not book tickets online?",
+            "trans": "你为什么不在网上订票？"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "98841051-0b25-4e3a-b6e4-3db72c020cfe",
+    "word": "wide",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "waɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "宽（阔）的；广阔的；广泛的"
+      },
+      {
+        "type": "adv",
+        "des": "广阔地；充分地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "far and wide",
+        "trans": "到处；各处；广泛地"
+      },
+      {
+        "type": "phrase",
+        "value": "be wide open/awake",
+        "trans": "大开着/大醒着"
+      },
+      {
+        "type": "word",
+        "id": "da83d036-0b16-46b3-9673-6bdbaf620a60",
+        "word": "widely",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "广泛地；普遍地"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "47797cc8-5b60-4e5b-988d-da8ca5dbf292",
+        "word": "widen",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "拓宽"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "41edabee-f2a0-4a4d-afea-f61e2ac2801c",
+        "word": "width",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "宽度；广度；宽阔"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "40e31e78-3aee-4005-9300-a8d50bd5780e",
+    "word": "widespread",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "ˈwaɪdˈspred",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "分布（或散布）广的；广泛的，普遍的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4ab23e3e-afab-45d6-a909-7be44e7c2de4",
+    "word": "wife",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "waɪf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "妻子",
+        "form": "[pl.] wives"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "96d08cea-5df1-4fa9-b370-5f265e20ade4",
+        "word": "housewife",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "家庭主妇",
+            "form": "[pl.] housewives"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fbf7356a-86e8-4aed-a4e9-8a0cdedd3199",
+    "word": "Wi-Fi",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "ˈwaɪˈfaɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "无线传输系统，无线上网系统"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "03471fce-73e1-4606-93f3-658dbbdf5563",
+    "word": "wild",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "waɪld",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "野生的；荒芜的；疯狂的；狂热的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the wild",
+        "trans": "在野外；野生的"
+      },
+      {
+        "type": "word",
+        "id": "0e20386a-fe08-4da4-b38c-0d6cfe01b6df",
+        "word": "wildlife",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（总称）野生动物"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1570b52e-2034-4183-93ae-f34a9c0b5d18",
+    "word": "wilderness",
+    "sense": 1,
+    "page": 357,
+    "phonetic": "ˈwɪldənəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "荒无人烟的地区"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6bfeb4f1-3759-4da4-a14f-8d32ef4342b4",
+    "word": "will",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "wɪl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "将会；愿意",
+        "form": "v. aux."
+      },
+      {
+        "type": "n",
+        "des": "意志；意愿；遗嘱"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "will power",
+        "trans": "意志力，毅力"
+      },
+      {
+        "type": "phrase",
+        "value": "against one's will",
+        "trans": "违背自己的意愿，违心"
+      },
+      {
+        "type": "phrase",
+        "value": "at will",
+        "trans": "随意地，随心所欲地"
+      },
+      {
+        "type": "word",
+        "id": "9bd79330-2870-47bd-8f02-5fe81cad12f9",
+        "word": "strong-willed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "意志坚强的；坚持己见的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cdde0192-fcc0-45b5-a1fa-5fb12a50e68e",
+    "word": "willingly",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwɪlɪŋli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "甘心地，乐意地；欣然"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be willing to do",
+        "trans": "愿意做，乐意做",
+        "example": [
+          {
+            "value": "The famous actor seemed most willing to play a minor part in the play.",
+            "trans": "那位名演员似乎心甘情愿在剧中扮演配角。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "1fb73da5-16b3-4ade-bbf8-732f6aa6aa50",
+        "word": "willingness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "乐意；心甘情愿"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "one's/a willingness to do",
+        "trans": "做……的意愿"
+      },
+      {
+        "type": "word",
+        "id": "56dad662-d1c7-4a8a-88a1-cd49a2ba7f0c",
+        "word": "unwilling",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不愿意的；不情愿的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1c7baa9-d9dd-46c6-9cfb-772fec1dd97c",
+    "word": "win",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "wɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "获胜，赢；赢得",
+        "form": "-nn-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "71c4d19e-05e4-423c-9ee7-c851b3a575ac",
+        "word": "winning",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "获胜的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "95269c32-5304-4544-a8ec-200d6216acd8",
+    "word": "wind",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "wɪnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "风"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e43f8646-656f-4ea9-86fb-5177c58863e1",
+    "word": "wind",
+    "sense": 2,
+    "page": 358,
+    "phonetic": "waɪnd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "弯曲前进，迂回；（缠）绕；上发条"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9ec42799-06db-4136-8800-4aea4bf8a462",
+    "word": "window",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwɪndəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "窗；（商店的）陈列窗，橱窗"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "6d4e921e-d357-41e6-b39a-3936c0ca2231",
+        "word": "window-shop",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "（不买东西仅）浏览橱窗，逛街",
+            "form": "-pp-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d7819d25-0b4e-4703-8e12-3ff9991ae64e",
+    "word": "windy",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwɪndi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "风大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "162b47f4-6b25-47e2-9c8d-8455790013f5",
+    "word": "wine",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "waɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "酒；葡萄酒"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "25e43b03-3245-47b1-8095-51abd9996752",
+    "word": "wing",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "wɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "翅膀，翼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f006879c-b9e1-416e-96a0-24127a5e2fc8",
+    "word": "winner",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwɪnə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "获胜者；获奖者；获奖作品"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c6ae1406-d08e-4534-93c9-38fd48629bb2",
+    "word": "winter",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwɪntə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "冬，冬季"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1f9b48f0-37bb-4b98-a921-220503968ead",
+    "word": "wire",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwaɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电线；金属线"
+      },
+      {
+        "type": "vt",
+        "des": "给……安装电线；将……与电子设备相连"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "6acca4d5-3302-456d-bbc7-6d155af65eaf",
+        "word": "wireless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无线的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f19209a3-7de7-4a4e-81f2-c95e0ed52793",
+    "word": "wisdom",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "ˈwɪzdəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "智慧；明智"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a1c3f5a3-df57-4f15-8966-e2cec1765b72",
+    "word": "wise",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "waɪz",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "明智的；有智慧的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "4edbda93-0a18-4c6c-9907-061bb3d30032",
+        "word": "unwise",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不明智的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "40196244-ddc8-4188-95d1-beb104404aab",
+    "word": "wish",
+    "sense": 1,
+    "page": 358,
+    "phonetic": "wɪʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "希望；祝愿"
+      },
+      {
+        "type": "n",
+        "des": "愿望；祝福",
+        "form": "-es"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "wish for sth.",
+        "trans": "希望得到某物"
+      },
+      {
+        "type": "phrase",
+        "value": "wish (sb.) to do",
+        "trans": "希望（某人）做"
+      },
+      {
+        "type": "phrase",
+        "value": "wish sb. sth.",
+        "trans": "祝愿某人……",
+        "example": [
+          {
+            "value": "Wish you success in the interview.",
+            "trans": "祝你面试成功。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make a wish",
+        "trans": "许愿"
+      }
+    ]
+  },
+  {
+    "id": "f91cf366-16d1-4170-b0ac-04721e00f5b6",
+    "word": "with",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "wɪð",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "和……一起；用；随着"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fa0e5d51-2416-472e-b513-a6596137cb98",
+    "word": "withdraw",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "wɪðˈdrɔː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "收回；提取（存款）；撤退"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "57b0f26d-1d30-4899-95a2-96ec03c72119",
+        "word": "withdrawal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "收回；提款；撤退；（毒品等的）戒除"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c1f587ca-37f9-4770-9699-9c52c6625a4d",
+    "word": "within",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "wɪˈðɪn",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……内"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c6697452-d90a-46f5-8913-7f01bafcfba3",
+    "word": "without",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "wɪˈðaʊt",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "无，没有；缺少"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "84d22344-c1f3-4d67-a6fa-bb2bdf25e477",
+    "word": "witness",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "ˈwɪtnɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "目击者，见证人；证人；证据，证言"
+      },
+      {
+        "type": "v",
+        "des": "目击，见证；作证，证明"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9d19f181-0b04-4fc9-87ed-3e5312f2db31",
+    "word": "woman",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "ˈwʊmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "女人，妇女",
+        "form": "[pl.] women /ˈwɪmɪn/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e4670239-eb29-418b-93f5-a90e033c5434",
+    "word": "wonder",
+    "sense": 1,
+    "page": 359,
+    "phonetic": "ˈwʌndə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "感到惊讶（或疑惑）；想知道，不知道"
+      },
+      {
+        "type": "n",
+        "des": "奇迹；奇事；奇妙；惊奇"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "No wonder (that) ... = It is no wonder (that) ...",
+        "trans": "难怪，不足为奇",
+        "example": [
+          {
+            "value": "No wonder advertising is often considered one of the means of driving the global economy.",
+            "trans": "难怪广告经常被看作是推动全球经济发展的手段之一。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "work/do wonders",
+        "trans": "创造奇迹；产生奇效"
+      },
+      {
+        "type": "phrase",
+        "value": "wonder about/wh-",
+        "trans": "对……感到疑惑",
+        "example": [
+          {
+            "value": "Once you have formed the habit of speaking English, you will wonder what on earth you were afraid of.",
+            "trans": "一旦你养成说英语的习惯，你就会感到纳闷，以前究竟怕什么。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "wonder at/that",
+        "trans": "对……感到惊讶"
+      },
+      {
+        "type": "word",
+        "id": "6a191867-ec52-463e-9335-f3be97fafb13",
+        "word": "wonderland",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "仙境，奇境"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c4f4f505-8066-4913-9e6f-da29c17d471a",
+    "word": "wonderful",
+    "sense": 1,
+    "page": 360,
+    "phonetic": "ˈwʌndəfʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "极好的；精彩的；令人惊叹的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2246ab4c-fbd0-4f33-b610-3973badcc48e",
+    "word": "wood",
+    "sense": 1,
+    "page": 360,
+    "phonetic": "wʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "木头；木材；（常用复数）树林"
+      },
+      {
+        "type": "adj",
+        "des": "木制的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "4db83a85-8ce6-47a7-aca8-d02f0e9a2c78",
+        "word": "wooden",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "木制的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "63533a91-3396-46a0-a59e-8cfc76ff93b3",
+    "word": "wool",
+    "sense": 1,
+    "page": 360,
+    "phonetic": "wʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "羊毛"
+      },
+      {
+        "type": "adj",
+        "des": "羊毛制的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "1dc03ce5-c74e-4083-a949-dd5eb1e4c3ea",
+        "word": "wool(l)en",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "羊毛制的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "069a03b1-b871-4dcc-9254-42bb2e936171",
+    "word": "word",
+    "sense": 1,
+    "page": 360,
+    "phonetic": "wɜːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "词，单词；话，言辞；消息"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Word came that ...",
+        "trans": "消息传来……",
+        "example": [
+          {
+            "value": "Word came that he was accused of academic misconduct.",
+            "trans": "消息传来，他被指控学术行为不端。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have a word with sb.",
+        "trans": "与某人说句话"
+      },
+      {
+        "type": "phrase",
+        "value": "keep/break one's word",
+        "trans": "守信/失信"
+      },
+      {
+        "type": "phrase",
+        "value": "put ... into words",
+        "trans": "用言语表达……"
+      },
+      {
+        "type": "phrase",
+        "value": "by word of mouth",
+        "trans": "口头上，经口述"
+      },
+      {
+        "type": "phrase",
+        "value": "in a word = all in all = to sum up",
+        "trans": "总之"
+      },
+      {
+        "type": "phrase",
+        "value": "in other words",
+        "trans": "换句话说"
+      },
+      {
+        "type": "word",
+        "id": "18707551-6d4b-47b6-b2b6-a2421336b61b",
+        "word": "wording",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "措辞，用词"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9e8e4b6d-46e5-4325-a8bf-8c92b41378d0",
+    "word": "work",
+    "sense": 1,
+    "page": 360,
+    "phonetic": "wɜːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工作；作品；（常用复数，单复数同形）工厂"
+      },
+      {
+        "type": "v",
+        "des": "（使）工作；（使）运转；起作用，有效"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "out of work",
+        "trans": "失业"
+      },
+      {
+        "type": "phrase",
+        "value": "work as",
+        "trans": "从事……工作"
+      },
+      {
+        "type": "phrase",
+        "value": "work at",
+        "trans": "从事；致力于"
+      },
+      {
+        "type": "phrase",
+        "value": "work on",
+        "trans": "继续工作；从事，致力于；对……有影响",
+        "example": [
+          {
+            "value": "The engineer has been working on a design for a more efficient wing.",
+            "trans": "这位工程师一直致力于设计效率更高的机翼。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "work out",
+        "trans": "解决；解出（题目）；算出；制订出；弄懂；锻炼",
+        "example": [
+          {
+            "value": "We'll leave our monitor to work out the details of the plan.",
+            "trans": "我们将留给班长去拟定这个计划的详细内容。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d6e17bfb-bd74-433e-9411-882401a4ca8c",
+        "word": "workable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可行的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "e6e48dcf-edc1-49ca-995d-2e78a9e0a010",
+        "word": "workmate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "同事，工友"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "31b04535-5891-463c-a662-0c1c91a51ada",
+        "word": "workout",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "锻炼"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "cde5eac4-ef2b-435a-9cfb-60618dfcfad4",
+        "word": "workshop",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "车间，工场；研讨会"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8c405abf-059f-43a6-9ece-1ad09d00039f",
+    "word": "worker",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "ˈwɜːkə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工人；工作者"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "5fcf25c2-df0b-4a88-8967-daa3eb46132c",
+        "word": "co-worker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "同事"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "93a03627-8260-445d-afc6-a5dc53a52fd4",
+    "word": "world",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "wɜːld",
+    "trans": [
+      {
+        "type": "n",
+        "des": "世界"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "around / throughout / all over the world",
+        "trans": "遍及全世界"
+      },
+      {
+        "type": "word",
+        "id": "90513461-ce9a-4e77-b34f-02c65c1b6496",
+        "word": "worldwide",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "全世界的"
+          },
+          {
+            "type": "adv",
+            "des": "在全世界"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d7a932ea-c368-4d22-a2ea-6b851fd7042c",
+    "word": "worry",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "ˈwʌri",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）担心"
+      },
+      {
+        "type": "n",
+        "des": "担心"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "worry about/that = be worried about/that",
+        "trans": "担心……"
+      },
+      {
+        "type": "word",
+        "id": "ec7114a0-af4e-46a8-8c6f-36ee91171b5f",
+        "word": "worried",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "担心的，忧虑的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "c66f7364-0095-40ca-87aa-407448f009c6",
+        "word": "worrying",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人担心的，令人忧虑的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "98b6b2c8-c958-4571-b3fc-aef4ed0016d1",
+    "word": "worse",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "wɜːs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "更坏的（地）"
+      },
+      {
+        "type": "adv",
+        "des": "更坏的（地）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "even worse = worse still = to make matters worse",
+        "trans": "更糟糕的是"
+      },
+      {
+        "type": "word",
+        "id": "ba861af0-f2c0-4847-ab95-07f2115ce8ab",
+        "word": "worsen",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）恶化"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "13afe2e3-2f6e-4eeb-8cf8-4fba352b9435",
+    "word": "worst",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "wɜːst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "最坏的（地）"
+      },
+      {
+        "type": "adv",
+        "des": "最坏的（地）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "worst of all",
+        "trans": "最糟糕的是"
+      },
+      {
+        "type": "phrase",
+        "value": "at (the) worst",
+        "trans": "在最坏的情况下"
+      }
+    ]
+  },
+  {
+    "id": "b508f685-812b-462f-b894-da7840fa6335",
+    "word": "worth",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "wɜːθ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "值……钱的；值得……的"
+      },
+      {
+        "type": "n",
+        "des": "价值"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be worth sth.",
+        "trans": "值某物；值得某物",
+        "example": [
+          {
+            "value": "It never occurred to him that the painting would be worth so much money.",
+            "trans": "他从没想到过这幅画会值这么多钱。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be (well) worth doing",
+        "trans": "（很）值得被做",
+        "example": [
+          {
+            "value": "The film is worth seeing a hundred times as it reminds people of their childhood.",
+            "trans": "这部电影百看不厌，它让人们想起了童年时光。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It is worth doing sth.",
+        "trans": "做某事是值得的",
+        "example": [
+          {
+            "value": "It's worth making an effort to master a second language.",
+            "trans": "值得花一番工夫去掌握第二语言。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "af4d9b40-cd55-46ef-92b3-93b7187e9ac6",
+        "word": "worthless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无价值的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6905dd8f-9f26-4379-b96c-fd352185ba20",
+    "word": "worthwhile",
+    "sense": 1,
+    "page": 361,
+    "phonetic": "ˌwɜːθˈwaɪl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "值得做的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is worthwhile (for sb.) to do sth.",
+        "trans": "（某人）做某事是值得的",
+        "example": [
+          {
+            "value": "It isn't worthwhile for students to devote so much time and energy to memorizing these rules.",
+            "trans": "学生们不值得花这么多的时间和精力来记住这些条条框框。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "32bcb860-2f00-41b9-8b69-4fcefa355137",
+    "word": "worthy",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "ˈwɜːði",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "值得……的；（置于名词前）有价值的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be worthy of sth.",
+        "trans": "值得某物",
+        "example": [
+          {
+            "value": "I think the new project will be worthy of your efforts.",
+            "trans": "我觉得这个新项目会值得你努力的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be worthy of being done / to be done",
+        "trans": "值得被做",
+        "example": [
+          {
+            "value": "Her behavior is worthy of being highly praised.",
+            "trans": "她的行为值得高度表扬。"
+          },
+          {
+            "value": "Her behavior is worthy to be highly praised.",
+            "trans": "她的行为值得高度表扬。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3c98df84-69f5-4153-9d41-acf92619db2c",
+    "word": "would",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "wʊd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "将会；愿意；过去常常",
+        "form": "v. aux.；will 的过去式"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "1d5ffabf-7b99-4f17-a3b3-f2570decd147",
+        "word": "would-be",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "想要（或将要）成为……的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bb70cc62-c83f-4d54-9fc4-b808517fac18",
+    "word": "wound",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "wuːnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "伤，伤口；创伤"
+      },
+      {
+        "type": "vt",
+        "des": "使受伤，伤害"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "60dd53fe-1456-438d-82de-4f8c591d352f",
+    "word": "wrap",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "ræp",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "包，裹；包扎，缠绕",
+        "form": "-pp-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "f51a528b-3fbf-452b-84c5-6e2c8c618acb",
+        "word": "wrapping",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "包装材料"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "2628f506-c9c4-46fa-806c-05fe4118742f",
+        "word": "wrapper",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "包装材料"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "bc53aa68-4499-47b6-9539-30c59ef99a27",
+        "word": "unwrap",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "打开（包好的东西）",
+            "form": "-pp-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "27e85ba0-cbf4-4202-9121-2f9140738288",
+    "word": "wrestle",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "ˈresl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "摔跤；奋力对付，努力处理"
+      },
+      {
+        "type": "n",
+        "des": "摔跤；搏斗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f19e3474-6c56-4408-846e-5ef7f379f176",
+    "word": "wrinkle",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "ˈrɪŋkl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "皱纹"
+      },
+      {
+        "type": "v",
+        "des": "（使）起皱纹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "76373597-3972-43b8-bea3-a01276f93bba",
+    "word": "wrist",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "rɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "腕（部）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4461041c-4817-4d49-abe8-b1ab63fcd57c",
+    "word": "write",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "raɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "写；写作"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "00444ee6-e79c-46da-a1cd-689f3c3025b8",
+        "word": "writing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "写作；（常用复数）著作"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "a8cd0337-4379-4767-bc8c-2b179fdd2a9b",
+        "word": "written",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "书面的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "48086459-7f12-47ba-9ff7-9f9ce633bbea",
+        "word": "unwritten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不成文的；未写（完）的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "5d1356e9-2f3d-450e-8aa0-480d3afe3650",
+        "word": "handwritten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "手写的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "99c791f7-7c79-42c3-8390-f1a3efe3cb8b",
+        "word": "rewrite",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "重写；改写"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3121caa0-d8a4-4020-9eac-dd240daea6fb",
+    "word": "writer",
+    "sense": 1,
+    "page": 362,
+    "phonetic": "ˈraɪtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "作家；作者"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "527b5724-2b72-414c-a6c7-954f441da8d4",
+    "word": "wrong",
+    "sense": 1,
+    "page": 363,
+    "phonetic": "rɒŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "错误的；不正当的"
+      },
+      {
+        "type": "n",
+        "des": "错误；坏事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Something is wrong with ... / There is something wrong with ... / ... go wrong",
+        "trans": "坏了，出故障"
+      },
+      {
+        "type": "phrase",
+        "value": "do sb. wrong = do wrong to sb.",
+        "trans": "冤枉某人"
+      }
+    ]
+  }
+]

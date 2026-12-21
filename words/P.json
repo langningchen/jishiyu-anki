@@ -1,0 +1,7340 @@
+[
+  {
+    "id": "7072a093-e8ec-4e09-b233-2722183f64f8",
+    "word": "pace",
+    "sense": 1,
+    "page": 231,
+    "phonetic": "peɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "步伐；速度，节奏"
+      },
+      {
+        "type": "v",
+        "des": "踱步；确定速度；调整节奏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the fast pace of life",
+        "trans": "快节奏的生活"
+      },
+      {
+        "type": "phrase",
+        "value": "keep pace with",
+        "trans": "跟上……的步伐；与……并驾齐驱",
+        "example": [
+          {
+            "value": "Only by keeping improving ourselves can we keep pace with modern life.",
+            "trans": "我们只有不断改善自我，才能跟上现代生活的节奏。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at a slow/fast pace",
+        "trans": "以慢（快）的步伐、速度、节奏"
+      }
+    ]
+  },
+  {
+    "id": "7fffd44b-ebad-4d3f-acef-c2c661bd4313",
+    "word": "Pacific",
+    "sense": 1,
+    "page": 231,
+    "phonetic": "pəˈsɪfɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "太平洋的"
+      },
+      {
+        "type": "n",
+        "des": "太平洋"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the Pacific (Ocean)",
+        "trans": "太平洋"
+      }
+    ]
+  },
+  {
+    "id": "6305e84e-2f7d-4bc2-9780-3f8ca3e8baa1",
+    "word": "pack",
+    "sense": 1,
+    "page": 231,
+    "phonetic": "pæk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "包裹；小包（或盒、箱、袋）"
+      },
+      {
+        "type": "v",
+        "des": "打包（或装箱）；塞满，挤满"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "packet",
+        "id": "f52116a1-0a2b-4632-bc1a-da40461b8816",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "包裹；小包（或盒、袋）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unpack",
+        "id": "af1dc37f-cf2e-40e0-8d5d-17153166c194",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "打开（箱、包等）；（从箱、包等中）取出"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "backpack",
+        "id": "766c2474-75c8-406a-b996-ef21b416dac1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "背包"
+          },
+          {
+            "type": "vi",
+            "des": "背包旅行"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "18c85960-086f-431e-a1df-b199b0610892",
+    "word": "package",
+    "sense": 1,
+    "page": 231,
+    "phonetic": "ˈpækɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "包裹；一揽子交易（或计划等）"
+      },
+      {
+        "type": "vt",
+        "des": "包装"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "package tour / self-organized tour",
+        "trans": "包价旅游（跟团游）／自助游"
+      },
+      {
+        "type": "word",
+        "word": "packaging",
+        "id": "78f70bc0-6fa7-47af-8aee-395b7641b3ae",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "包装（材料）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2e182059-4231-40f7-a2ef-fc4e7b776867",
+    "word": "page",
+    "sense": 1,
+    "page": 231,
+    "phonetic": "peɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "页"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2c27a7bf-60a5-452d-a604-1271d9500d46",
+    "word": "pain",
+    "sense": 1,
+    "page": 231,
+    "phonetic": "peɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "疼痛；痛苦；（用复数）辛苦"
+      },
+      {
+        "type": "vt",
+        "des": "使疼痛；使痛苦"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take great pains to do sth.",
+        "trans": "煞费苦心做某事",
+        "example": [
+          {
+            "value": "She took great pains to keep her house tidy, but it was always messed up by the pet dog.",
+            "trans": "她煞费苦心保持房子整洁，却总是被那只宠物狗搞得一团糟。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "painful",
+        "id": "6737db2e-fa0d-4f82-a791-a8a0bac34d52",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "疼痛的；痛苦的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "painless",
+        "id": "b2aac868-df6a-4304-8709-d79be21a601a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无痛（苦）的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "painkiller",
+        "id": "c0732a6b-83ff-4a1f-b095-4dfcf5b73c02",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "止痛药，镇痛剂"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "painstaking",
+        "id": "422133d4-e2d3-4a72-a409-001ff8b2902e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "辛苦的；不辞辛劳的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aea941bc-391a-4281-ad4c-6268e7f03f6d",
+    "word": "paint",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "peɪnt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "油漆，涂料；颜料"
+      },
+      {
+        "type": "v",
+        "des": "油漆；（用颜料）画"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "painting",
+        "id": "349eedfd-1572-4225-9a60-b980d1b6f589",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "绘画（作品）"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "oil / Chinese painting",
+        "trans": "油画／国画"
+      },
+      {
+        "type": "word",
+        "word": "painter",
+        "id": "8697d3fd-bd0b-4131-8fba-718e09841b77",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "画家；油漆匠"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "64c613ed-0197-48ea-a40b-92d0b1775f04",
+    "word": "pair",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "peə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一双，一对"
+      },
+      {
+        "type": "v",
+        "des": "（使）成对；配合，合作"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in pairs",
+        "trans": "成双，成对"
+      }
+    ]
+  },
+  {
+    "id": "a5d50da6-bc4f-49b1-a8cd-8f22fa4fe54e",
+    "word": "pajamas, pyjamas",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "pəˈdʒɑːməz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "睡衣",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "84f19e65-07a9-4a3b-8a1d-5aa3eefc65e1",
+    "word": "palace",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpælɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "宫，宫殿"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the Palace Museum",
+        "trans": "故宫（博物院）"
+      }
+    ]
+  },
+  {
+    "id": "093b85fb-b8a7-40b3-a472-9c23db197cfe",
+    "word": "pale",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "peɪl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "苍白的；灰白的"
+      },
+      {
+        "type": "v",
+        "des": "（使）变苍白（或暗淡）；显得逊色"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "turn pale",
+        "trans": "脸色发白，面如土色"
+      }
+    ]
+  },
+  {
+    "id": "0ed37594-fbd5-4789-9152-65888052b34e",
+    "word": "pan",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "pæn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "平底锅（或盆、盘等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b8c50cd6-9d8b-47e8-bf63-f9b6f5145ad9",
+    "word": "pancake",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpænkeɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "薄烤饼，薄煎饼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a86c6f71-ddee-4bb5-8317-3e5c1f9d7a98",
+    "word": "panda",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpændə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "熊猫"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "647e6d6a-b9c4-4b84-9722-854442dfa05c",
+    "word": "panel",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpænl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "镶板；面板；仪表板；专门小组"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "solar panel",
+        "trans": "太阳能电池板"
+      }
+    ]
+  },
+  {
+    "id": "74b12661-d0e9-4800-aa75-96f286797d74",
+    "word": "panic",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpænɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "恐慌"
+      },
+      {
+        "type": "adj",
+        "des": "恐慌的"
+      },
+      {
+        "type": "v",
+        "des": "（使）恐慌",
+        "form": "panicked, panicking"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "abeffd2a-03d9-4b62-834b-c9f719dbbd94",
+    "word": "pants",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "pænts",
+    "trans": [
+      {
+        "type": "n",
+        "des": "裤子；短裤，内裤",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "db07022d-d852-4603-8d69-601bbadc8239",
+    "word": "paper",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpeɪpə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "纸；报纸；试卷；文件；论文"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "paperwork",
+        "id": "19322429-8724-42cc-8a1d-6824ee04dd91",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "文书（工作）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2a2c6169-8484-47c9-8cd8-cbbd3ad5fca1",
+    "word": "parade",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "pəˈreɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "游行；队列；阅兵"
+      },
+      {
+        "type": "vi",
+        "des": "游行；列队行进（或接受检阅）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f86a6b92-0fc8-4644-888a-c74bd832ef7a",
+    "word": "paragraph",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpærəgrɑːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（文章的）段落"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "61d23e17-fd49-424a-9c1c-5c311d29fde8",
+    "word": "parcel",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpɑːsl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "包裹；小包"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "52bea499-6652-4065-a22d-906d7e0c9593",
+    "word": "pardon",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpɑːdən",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "原谅，宽恕"
+      },
+      {
+        "type": "n",
+        "des": "原谅，宽恕"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "04272a60-aa27-46fa-ac5d-478170ca5678",
+    "word": "parent",
+    "sense": 1,
+    "page": 232,
+    "phonetic": "ˈpeərənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "父（母）亲；家长"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "parental",
+        "id": "7cc49121-5547-4ce8-9441-9f5f3b6901a8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "父母的；家长的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "parenting",
+        "id": "c1ed0ae1-058b-4b0c-aa5f-bb1c3a8db004",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "养育子女"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1721c47b-f4b5-4a60-bec9-29c23c92314c",
+    "word": "park",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "pɑːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公园；停车场"
+      },
+      {
+        "type": "v",
+        "des": "停放（车辆等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6bf24635-44c1-47ae-a38b-deb92bdcd16f",
+    "word": "parking",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "ˈpɑːkɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "停车；车位；停车场地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "parking lot / car park",
+        "trans": "停车场"
+      }
+    ]
+  },
+  {
+    "id": "461c3231-ee65-4711-95e7-01c2d13a62ca",
+    "word": "part",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "pɑːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "部分；零件；地区；角色"
+      },
+      {
+        "type": "v",
+        "des": "分开；分手，分别"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take part (in ...)",
+        "trans": "参加（……）",
+        "example": [
+          {
+            "value": "He not only studies hard but also takes an active part in various activities.",
+            "trans": "他不仅学习努力，而且积极参加各项活动。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "partial",
+        "id": "199a9724-bfd6-4e0a-b0bb-36173e1d9dce",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "部分的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "partly",
+        "id": "5d9aeb3b-73a7-4cfb-a3fe-68ed95593c9e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "部分地"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c3707abb-4632-4c92-9913-88adf633cdd9",
+    "word": "participate",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "pɑːˈtɪsɪpeɪt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "参与"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "participate in",
+        "trans": "参与……",
+        "example": [
+          {
+            "value": "Those who participate in track and field events alone add up to 50.",
+            "trans": "单单参加田径项目的就达到了 50 人。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "participation",
+        "id": "ffa6a39a-6834-4775-b903-67df81f8ea04",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "参与"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "participant",
+        "id": "0c81d384-6c44-4613-a737-a7a936f86c7e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "参加者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "50806841-f4ed-406d-9b46-f1b23fda53f4",
+    "word": "particular",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "pəˈtɪkjʊlə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "特别的，特殊的；讲究的，挑剔的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in particular",
+        "trans": "特别；尤其"
+      },
+      {
+        "type": "phrase",
+        "value": "be particular about",
+        "trans": "对……挑剔",
+        "example": [
+          {
+            "value": "The manager was so particular about his work that he had to quit his job.",
+            "trans": "经理对他的工作如此挑剔，他只得辞职。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "particularly",
+        "id": "ea2f3e6a-ffc4-44fc-a5d1-f65f9aff8d60",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "特别；尤其"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "50944b3e-4903-42a7-bd3d-d6a1315ae51f",
+    "word": "partner",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "ˈpɑːtnə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "同伴，搭档；合伙人；伴侣"
+      },
+      {
+        "type": "v",
+        "des": "搭档；合伙；合作"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "partnership",
+        "id": "304fdfe9-ad32-4f29-a7a7-0b335e92bfbd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "合伙（合作、伙伴）关系"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "50af8d66-143f-44c5-a549-deaefc08aeba",
+    "word": "party",
+    "sense": 1,
+    "page": 233,
+    "phonetic": "ˈpɑːtɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "社交聚会；政党；一方；队，组，群"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the party",
+        "trans": "在聚会上"
+      },
+      {
+        "type": "phrase",
+        "value": "hold/attend a party",
+        "trans": "举办／参加聚会"
+      },
+      {
+        "type": "phrase",
+        "value": "welcome/farewell party",
+        "trans": "欢迎会／欢送会"
+      }
+    ]
+  },
+  {
+    "id": "ae47c5ff-837f-4253-a458-e36e48031b1d",
+    "word": "pass",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "pɑːs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "传递；经过；通过"
+      },
+      {
+        "type": "n",
+        "des": "通行证；通过"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pass away",
+        "trans": "逝世"
+      },
+      {
+        "type": "phrase",
+        "value": "pass/go by",
+        "trans": "经过；（时间）过去，流逝"
+      },
+      {
+        "type": "phrase",
+        "value": "pass down",
+        "trans": "传承，使……流传（常用被动）",
+        "example": [
+          {
+            "value": "The proverb has been passed down from generation to generation.",
+            "trans": "这句谚语已代代相传。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "pass on",
+        "trans": "传递；传授"
+      },
+      {
+        "type": "word",
+        "word": "passer-by",
+        "id": "0070a3f5-d049-460f-b478-373b95d66652",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（过）路人",
+            "form": "[pl.] passers-by"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "password",
+        "id": "d60c12e7-bef1-4460-9f19-4ca855823480",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "口令；密码"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b5b9f78-7cbe-4136-a339-2aeb2155d7b3",
+    "word": "passage",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpæsɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "通过；经过；通道；（节选的）文章"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "81232735-f2fc-4c10-9988-c9be50fa25e1",
+    "word": "passenger",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpæsɪndʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "乘客，旅客"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "027f64b4-a21d-4a18-b5da-e9abe19eb4e4",
+    "word": "passion",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpæʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "热情，激情；酷爱"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a passion for",
+        "trans": "酷爱……",
+        "example": [
+          {
+            "value": "The pretty girl has a passion for following fashion.",
+            "trans": "那个漂亮女孩酷爱赶时髦。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "passionate",
+        "id": "d608295d-b41d-4a4a-bb5b-e78c693c697a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "充满激情的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "81506672-b710-4554-a42a-429d72939902",
+    "word": "passive",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpæsɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "被动的；消极的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5915d7de-a7b4-44fe-9d5b-5b139e6273bb",
+    "word": "passport",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpɑːspɔːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "护照；途径，手段"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "556c3c30-2c6e-4f30-ac07-522063594846",
+    "word": "past",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "pɑːst",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "（时间、年龄等）超过；经过"
+      },
+      {
+        "type": "n",
+        "des": "（与定冠词连用）过去"
+      },
+      {
+        "type": "adj",
+        "des": "过去的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1fbc6198-8d94-4db4-8d3d-bde6fd9e23bf",
+    "word": "pat",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "pæt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "轻拍",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "轻拍",
+        "form": "-tt-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5f83cd4c-7257-49c3-b637-bbe3baab5f18",
+    "word": "patent",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpeɪtənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "专利（权）"
+      },
+      {
+        "type": "adj",
+        "des": "专利（权）的"
+      },
+      {
+        "type": "vt",
+        "des": "获得（或授予）……专利"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ae63b14-1626-4cbe-b3ff-7532cb290f73",
+    "word": "path",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "pɑːθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小路，小径；路径；途径"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f9c6c665-1920-4ae4-bd0b-63f00a5b5d5c",
+    "word": "patience",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpeɪʃəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "耐心；忍耐"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/lose patience with",
+        "trans": "对……有（失去）耐心",
+        "example": [
+          {
+            "value": "People have lost patience with the slow pace of reform.",
+            "trans": "人们对改革的缓慢速度已失去耐性。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have the patience to do sth.",
+        "trans": "有耐心做某事"
+      },
+      {
+        "type": "phrase",
+        "value": "with patience",
+        "trans": "耐心地"
+      },
+      {
+        "type": "word",
+        "word": "impatience",
+        "id": "7cb8bc54-8849-4786-b943-601fe3dcfaf8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不耐烦"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "db6ed5d0-6f20-4e4d-ab92-7d0a7e626507",
+    "word": "patient",
+    "sense": 1,
+    "page": 234,
+    "phonetic": "ˈpeɪʃənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "病人"
+      },
+      {
+        "type": "adj",
+        "des": "有耐心的；能忍耐的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be patient with",
+        "trans": "对……有耐心",
+        "example": [
+          {
+            "value": "The young teacher is not patient with less intelligent students.",
+            "trans": "那位年轻教师对不太聪明的学生没有耐心。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "impatient",
+        "id": "5c93a423-0829-45c2-af60-dea9c857b1b2",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不耐烦的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be impatient with",
+        "trans": "对……不耐烦",
+        "example": [
+          {
+            "value": "Modern people are so committed to work that they are even impatient with others' greetings.",
+            "trans": "现代人如此尽力于工作，以致对于他人的问候也会不耐烦。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d0722b07-6508-48f1-9c11-255bcc6da1a9",
+    "word": "patriotic",
+    "sense": 1,
+    "page": 235,
+    "phonetic": "ˌpætrɪˈɒtɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "爱国的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "patriot",
+        "id": "2a586cbe-3285-43b5-bd41-6a401dd4b3db",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "爱国者"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "patriotism",
+        "id": "3a6aa740-a8eb-4870-be47-0a414bdef1ce",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "爱国主义"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dc4db993-1190-45e0-ab9c-447e06ba0d65",
+    "word": "pattern",
+    "sense": 1,
+    "page": 235,
+    "phonetic": "ˈpætən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "模式；模型；模范；式样；图案"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d9c80a9f-ea48-4aa5-b0b4-01fbeedddd81",
+    "word": "pause",
+    "sense": 1,
+    "page": 235,
+    "phonetic": "pɔːz",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "暂停；停顿"
+      },
+      {
+        "type": "n",
+        "des": "暂停；停顿"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9d157ba0-3a80-4d80-af0d-3082a8396501",
+    "word": "pave",
+    "sense": 1,
+    "page": 235,
+    "phonetic": "peɪv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "铺（路）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pave the way for",
+        "trans": "为……铺平道路，为……作准备",
+        "example": [
+          {
+            "value": "His theory paved the way for the practical use of nuclear energy.",
+            "trans": "他的理论为核能的实际应用铺平了道路。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "pavement",
+        "id": "30c66f45-80e5-46ab-9db1-c72b8b54063b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "人行道"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7f14004d-7631-4b13-82c2-d4f3a7919187",
+    "word": "pay",
+    "sense": 1,
+    "page": 235,
+    "phonetic": "peɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "付费，付酬；付代价；有利，划算"
+      },
+      {
+        "type": "n",
+        "des": "工资，薪水",
+        "form": "[U]"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pay (sb.) (some money) for",
+        "trans": "为……付钱（给某人）"
+      },
+      {
+        "type": "phrase",
+        "value": "pay (a high/heavy price) for",
+        "trans": "为……付出（高昂的／沉重的）代价",
+        "example": [
+          {
+            "value": "If you keep on doing like this, you will pay for what you have done.",
+            "trans": "如果你继续这样做，你将为自己所做的事付出代价。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "pay off",
+        "trans": "获得回报（或成功）；还清（债务）",
+        "example": [
+          {
+            "value": "However hard the process is, our efforts will eventually pay off.",
+            "trans": "无论过程多么艰难，我们的努力终将得到回报。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "payment",
+        "id": "1611e0e2-0e2b-45d7-bcc6-df20f7296221",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "付款；报偿"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "repay",
+        "id": "6cc1c5a6-8865-4af7-9930-31574af632c9",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "偿还；回报"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "paycheck",
+        "id": "2b17d852-6043-4f3c-8fa2-52af2c076917",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "付薪水的支票，薪水"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3942dd0a-3e51-4286-8632-95a241f80ad7",
+    "word": "PE, P.E.",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "ˌpiː ˈiː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "体育（课）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "34cb7f88-d53c-4310-8e06-67f9db93f726",
+    "word": "peace",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "piːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "和平；和睦；平静，安宁"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in peace",
+        "trans": "和平；安宁"
+      },
+      {
+        "type": "phrase",
+        "value": "make peace with",
+        "trans": "与……和解"
+      },
+      {
+        "type": "phrase",
+        "value": "peace of mind",
+        "trans": "安心；心境的安宁"
+      },
+      {
+        "type": "word",
+        "word": "peaceful",
+        "id": "7db22a14-fed5-4a75-a473-b152c72d1e55",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "安宁的；和平的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "937e607e-83f3-4a17-986b-bc3bf8575b7f",
+    "word": "peak",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "piːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "山峰；顶峰"
+      },
+      {
+        "type": "vi",
+        "des": "达到顶峰"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "off-peak",
+        "id": "19d4e785-1e43-44d8-bc04-2d15f7703bc8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "非高峰期的；淡季的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d9f7705f-961f-40ac-9746-26d19e798653",
+    "word": "pear",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "peə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "梨（树）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "59ff4df9-9145-42e0-af1d-e428f48f487b",
+    "word": "pen",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "pen",
+    "trans": [
+      {
+        "type": "n",
+        "des": "笔，钢笔"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d7074f16-601d-47b9-86b3-5cb8be81cf0a",
+    "word": "pencil",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "ˈpensəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "铅笔"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d1db8af6-f028-4de4-9d29-6d06c5e6f7f1",
+    "word": "people",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "ˈpiːpl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "人们；（与定冠词连用）人民；（用复数）民族",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3c0551a2-e758-4212-990b-5d66c8ae175e",
+    "word": "pepper",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "ˈpepə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胡椒（粉）；辣椒（粉）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bf2fe16e-789f-4575-8ef0-d0e729095439",
+    "word": "per",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "pɜː(r), pə(r)",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "每，每一"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "916f2711-e4f0-4f8f-ab3d-6993818d6153",
+    "word": "perceive",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "pəˈsiːv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "感知，感觉；察觉；意识到；认为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "perception",
+        "id": "5fef5583-4840-43ec-ac00-66fe8e2bc066",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "感知；洞察力；看法"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc2b61ee-a506-4522-b70e-c36c2ee8717f",
+    "word": "percent",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "pəˈsent",
+    "trans": [
+      {
+        "type": "n",
+        "des": "百分之一（用复数时与介词连用）；百分比"
+      },
+      {
+        "type": "adj",
+        "des": "百分之……"
+      },
+      {
+        "type": "adv",
+        "des": "百分之……"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2c4b432b-7951-4283-a614-6e90cb102a0f",
+    "word": "percentage",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "pəˈsentɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "百分比，百分率"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e3138c5f-90fd-4548-af04-9e32e176aa25",
+    "word": "perfect",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "ˈpɜːfɪkt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "完美的；完全的，十足的"
+      },
+      {
+        "type": "vt",
+        "des": "使完美；改善，提高",
+        "form": "动词读音 /pəˈfekt/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "perfectly",
+        "id": "8d0cb4cd-eb5b-4ea2-b53f-a5e084e5e10f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "完美地；完全地；非常"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "perfection",
+        "id": "deb37fb3-b469-4e53-a201-b10b9bbf2a09",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "完美；完善"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "perfectionism",
+        "id": "74525e93-68c5-469a-890a-04730e89a53f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "完美主义"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "imperfect",
+        "id": "4bd3294e-3a2a-4722-bd2e-0f42f2ab5dfd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不完美的；不完全的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ba3419a8-9e76-448f-aecd-0a52df7410a9",
+    "word": "performance",
+    "sense": 1,
+    "page": 236,
+    "phonetic": "pəˈfɔːməns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "演出，表演；表现；性能"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "perform",
+        "id": "2a4562ad-d78e-48b2-b601-2eb7b55e0239",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "演出，表演；表现；运行；做（手术、实验等）；履行"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "performer",
+        "id": "2adc1719-288d-492c-a13c-b24ad8f187e5",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "表演者；执行者"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "outperform",
+        "id": "acbcd055-0edf-4c11-8153-bb582cacb39c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "表现得比……好；性能优于"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "03e200d3-b9c1-45d8-a2dc-50e3ff2e83e0",
+    "word": "perhaps",
+    "sense": 1,
+    "page": 237,
+    "phonetic": "pəˈhæps",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "也许，可能"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "22bde4bc-e031-4ee4-8e57-d22c8c0901ac",
+    "word": "period",
+    "sense": 1,
+    "page": 237,
+    "phonetic": "ˈpɪərɪəd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "时期"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "periodic",
+        "id": "5e42b938-efe1-4660-b3d4-645dcc0bb451",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "周期的；定期的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "34def332-7aed-4ab0-9c89-a5f2b6c4ed35",
+    "word": "permanent",
+    "sense": 1,
+    "page": 237,
+    "phonetic": "ˈpɜːmənənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "长久的；永久的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "65b6b5c3-b528-4100-97b1-2bea0581f99b",
+    "word": "permit",
+    "sense": 1,
+    "page": 237,
+    "phonetic": "pəˈmɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "允许",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "许可证",
+        "form": "名词读音 /ˈpɜːmɪt/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "permit doing",
+        "trans": "允许做",
+        "example": [
+          {
+            "value": "Talking loudly is not permitted in the library.",
+            "trans": "图书馆里禁止大声喧哗。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "permit sb. to do",
+        "trans": "允许某人做",
+        "example": [
+          {
+            "value": "This building has a special entrance, permitting disabled people to come in and out freely.",
+            "trans": "这座大楼有特殊通道，让残疾人可以自由出入。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "weather/time permitting",
+        "trans": "天气（时间）允许的话"
+      },
+      {
+        "type": "word",
+        "word": "permission",
+        "id": "ebb8fb3d-06a9-4765-a5dd-bafef83ffd08",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "允许，准许"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "ask for permission",
+        "trans": "请求许可"
+      },
+      {
+        "type": "phrase",
+        "value": "without (one's) permission",
+        "trans": "未经许可，擅自"
+      }
+    ]
+  },
+  {
+    "id": "efcc2a88-a601-4a7c-befd-55e8da2c590d",
+    "word": "perseverance",
+    "sense": 1,
+    "page": 237,
+    "phonetic": "ˌpɜːsɪˈvɪərəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "坚持不懈，毅力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "persevere",
+        "id": "ee72ff38-8999-45bf-a7a5-14f002da83bb",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "坚持不懈"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "persevere in",
+        "trans": "坚持不懈……",
+        "example": [
+          {
+            "value": "Despite his worsening health, he still perseveres in giving free lessons to poor students.",
+            "trans": "虽然他的健康日益恶化，但他仍然坚持给贫困学生免费授课。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "persevere to the end",
+        "trans": "坚持到底"
+      }
+    ]
+  },
+  {
+    "id": "244528da-56c0-4794-9d72-bd5fe21bb75a",
+    "word": "persist",
+    "sense": 1,
+    "page": 237,
+    "phonetic": "pəˈsɪst",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "坚持；执意；持续"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "persist in",
+        "trans": "坚持……；执意……",
+        "example": [
+          {
+            "value": "No matter how her family tried to persuade her, she persisted in marrying the foreigner.",
+            "trans": "无论家人怎样劝说，她仍然执意要和那个外国人结婚。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "persistent",
+        "id": "19ecf7f5-4555-4c73-9c39-e113e33c7aa0",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "坚持不懈的；执意的；持续的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "persistence",
+        "id": "802bbea9-df07-4177-9b20-50fcd9f72531",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "坚持不懈；执意；持续"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0dde1432-2e6a-4ff8-b80b-b71fbe4ba394",
+    "word": "person",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "ˈpɜːsn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "人"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in person",
+        "trans": "亲自；本人"
+      },
+      {
+        "type": "word",
+        "word": "personnel",
+        "id": "b302834a-38c4-4758-9ce4-196a0492671e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "全体人员，职员；人事部门"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e58f260f-08eb-4960-99d9-ca9dc09580c9",
+    "word": "personal",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "ˈpɜːsənəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "个人的；私人的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "personally",
+        "id": "7333df79-eda1-4a3f-a903-a427b03c8294",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "就个人而言"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "personalize",
+        "id": "92a9fe6e-cbbf-4278-b445-68a6bab9ad32",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使个性化"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "impersonal",
+        "id": "852e454e-0c00-4ef1-8cb1-39d663d4d28b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "非个人的；没有人情味的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "interpersonal",
+        "id": "29c65ba3-4893-4542-9275-bddf4883c778",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "人际（关系）的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "interpersonal relationships",
+        "trans": "人际关系"
+      }
+    ]
+  },
+  {
+    "id": "38b5024f-d1cc-4c77-abd4-0cd333978d03",
+    "word": "personality",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "ˌpɜːsəˈnælətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "个性；人格"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3e4b988e-2b8d-43df-9e6e-cd057627434f",
+    "word": "perspective",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "pəˈspektɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "视角；观点，看法；透视画（法）；远景，景观"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "from one's perspective",
+        "trans": "从某人的角度（来看）"
+      },
+      {
+        "type": "phrase",
+        "value": "from a historical/cultural perspective",
+        "trans": "从历史（文化）的角度（来看）"
+      }
+    ]
+  },
+  {
+    "id": "21884a79-ebc6-4411-8f9b-b4484f3a42cd",
+    "word": "persuade",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "pəˈsweɪd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "说服"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "persuade sb. to do",
+        "trans": "说服某人做",
+        "example": [
+          {
+            "value": "I tried hard to persuade him not to stay up late, but he didn't listen at all.",
+            "trans": "我竭力劝说他不要熬夜，但他根本听不进去。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "persuasion",
+        "id": "a0107624-fe37-4215-bf7b-476d30eddb79",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "说服"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "persuasive",
+        "id": "7fbc65cc-c90e-4b88-a79e-30978f64e979",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有说服力的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9f87fa55-a2df-424f-977c-e28f519885d9",
+    "word": "pessimistic",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "ˌpesɪˈmɪstɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "悲观（主义）的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "pessimist",
+        "id": "ce21dde1-e811-4d87-aa24-a40aa052a1e6",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "悲观主义者，悲观论者"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "pessimism",
+        "id": "58c27938-f45b-4d36-93ec-01e91164662b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "悲观（主义）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7708004d-c5ec-4d1a-a970-c2c4e2e782aa",
+    "word": "pet",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "pet",
+    "trans": [
+      {
+        "type": "n",
+        "des": "宠物"
+      },
+      {
+        "type": "vt",
+        "des": "抚摸；宠爱",
+        "form": "-tt-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6b28c032-a39b-4cbc-bdf5-40da0859f46a",
+    "word": "petrol",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "ˈpetrəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "汽油"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e45a2bba-ef6d-4227-a17d-ac516cbe9aa8",
+    "word": "phase",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "feɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "阶段；时期"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f3ab8e5d-8d16-4890-8721-4baf200c997c",
+    "word": "phenomenon",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "fɪˈnɒmɪnən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "现象；（用复数时）奇观，奇迹，杰出人才",
+        "form": "[pl.] phenomena"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "46cc56a9-72c1-4b78-a83d-40641f58fb8d",
+    "word": "philosophy",
+    "sense": 1,
+    "page": 238,
+    "phonetic": "fɪˈlɒsəfɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "哲学；哲理；人生哲学，宗旨，理念；（学科等的）基本原理"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "philosophical",
+        "id": "e82cabe1-0687-40a7-a67c-c9c7a10e7d29",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "哲学的；达观的，泰然自若的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "philosopher",
+        "id": "abc38183-e877-44a0-9971-d155b4723bbc",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "哲学家"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b7153be2-3cb6-4a75-9fec-f319832f256d",
+    "word": "phone",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "fəʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电话"
+      },
+      {
+        "type": "v",
+        "des": "（给……）打电话"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "answer the phone",
+        "trans": "接电话"
+      },
+      {
+        "type": "word",
+        "word": "microphone",
+        "id": "8230e1ea-8e3a-4522-8138-2c316bc2fcdb",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "麦克风，话筒"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "headphones",
+        "id": "a4ad3776-071e-4c17-a829-36fb3235c97c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "耳机",
+            "form": "[pl.]"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "94cb7128-67d0-4231-8cf1-9d82fe90416a",
+    "word": "photo",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "ˈfəʊtəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "照片",
+        "form": "[pl.] ~s"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take a photo (of ...)",
+        "trans": "（给……）拍照"
+      }
+    ]
+  },
+  {
+    "id": "815c4a99-7aee-44c8-b37f-e5318d2490f9",
+    "word": "photographer",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "fəˈtɒgrəfə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "摄影者"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "photograph",
+        "id": "524b4054-98aa-4b33-8c61-e30f59625ae8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "照片"
+          },
+          {
+            "type": "v",
+            "des": "（给……）拍照，摄影"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "photography",
+        "id": "0c72ace7-2b65-41ee-800a-4de777861404",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "摄影（术）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "photographic",
+        "id": "5d4f0253-9356-4319-90c4-65562d005e94",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "摄影的；摄影般的；逼真的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "610544f3-ba48-456d-b438-be7cd1f17165",
+    "word": "phrase",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "freɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "短语，词组；习语"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ef8c7b7f-924f-421f-9c8e-fdb544782cdb",
+    "word": "physician",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "fɪˈzɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（内科）医生"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cc9a57e1-99c9-4895-81e6-39bceaefd5be",
+    "word": "physics",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "ˈfɪzɪks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "物理"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "physical",
+        "id": "4eaf97eb-0884-48bf-9f57-67dc4ed97e10",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "物理的；自然的；身体的；物质的；有形的，实物的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "physical store/book",
+        "trans": "实体店／实体书"
+      },
+      {
+        "type": "word",
+        "word": "physicist",
+        "id": "3b444908-3804-4282-837f-e545e4bca6bf",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "物理学家"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "physiology",
+        "id": "6fb068aa-3222-4ee3-a09c-adc785ab56df",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生理（学）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "physiological",
+        "id": "3dd4b3ea-6d8d-4611-b690-88429b6fb8b2",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "生理（学）的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "physiologist",
+        "id": "44852389-f46f-444c-aba8-aa5b4cd7f623",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生理学家"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "687a4d0d-7405-4e16-8255-0728d16df750",
+    "word": "piano",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "pɪˈænəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "钢琴",
+        "form": "[pl.] ~s"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "pianist",
+        "id": "8f246f60-4f3c-49c4-aeb3-f4b7b1310b3a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "钢琴家"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ddab83c2-1121-4951-81ed-4506245a5257",
+    "word": "pick",
+    "sense": 1,
+    "page": 239,
+    "phonetic": "pɪk",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "采摘；挑选"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pick out",
+        "trans": "挑出；分辨出",
+        "example": [
+          {
+            "value": "Can you pick out your brother who you haven't seen for years in the crowd?",
+            "trans": "你能在这人群中找出你多年未见的兄弟吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "pick up",
+        "trans": "捡起；（用车、船）接某人，给某人搭便车；学会；收到（信号等）；偶然买到；重新开始"
+      }
+    ]
+  },
+  {
+    "id": "484ca38a-46e5-4afd-a317-100f36a74175",
+    "word": "picnic",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "ˈpɪknɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "野餐"
+      },
+      {
+        "type": "vi",
+        "des": "去野餐",
+        "form": "picnicked, picnicking"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8ed41808-e78b-45b1-8609-a4b6e3e296c3",
+    "word": "picture",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "ˈpɪktʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "图片；描绘；形象；影片"
+      },
+      {
+        "type": "vt",
+        "des": "绘画，拍摄；描绘；想象"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d9470deb-5851-4b67-b3b6-12f86af08068",
+    "word": "pie",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "paɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "馅饼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b09fb415-28aa-4a60-b6a2-03bb6e66c1c6",
+    "word": "piece",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "piːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "块，片，段，件"
+      },
+      {
+        "type": "vt",
+        "des": "修补；拼合；缝合"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a piece of (advice, furniture, luggage, music, news ...)",
+        "trans": "一块（片、段、件等）……"
+      },
+      {
+        "type": "phrase",
+        "value": "into pieces",
+        "trans": "粉碎地"
+      }
+    ]
+  },
+  {
+    "id": "4137eabb-357a-4650-a7ab-90dfd8c69523",
+    "word": "pig",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "pɪg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "猪"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "700195a0-d08b-4b9f-853c-e7798da3d2ae",
+    "word": "pile",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "paɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "堆；叠"
+      },
+      {
+        "type": "v",
+        "des": "堆积（常与表示向上的副词连用）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a pile of",
+        "trans": "一堆……"
+      }
+    ]
+  },
+  {
+    "id": "3791b2cd-c43e-4e9d-8c52-ea97d88cb236",
+    "word": "pill",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "pɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "药丸，药片"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "607efa6d-c010-4b01-a879-fe0ca0a004d3",
+    "word": "pilot",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "ˈpaɪlət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "飞行员；领航员"
+      },
+      {
+        "type": "vt",
+        "des": "驾驶（飞机等）；（为船舶）领航；引导；试行"
+      },
+      {
+        "type": "adj",
+        "des": "试验性的；试点的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9f4675bb-c064-4a06-b432-ba5d1db3dddb",
+    "word": "pin",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "pɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "别针；发夹"
+      },
+      {
+        "type": "vt",
+        "des": "（用大头针等）别住，钉住",
+        "form": "-nn-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "58c235b4-08fe-407f-9886-1d465870c97b",
+    "word": "pink",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "pɪŋk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "粉红色"
+      },
+      {
+        "type": "adj",
+        "des": "粉红色的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5cb615e2-3262-4956-95c0-6f88fd35a48c",
+    "word": "pioneer",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "ˌpaɪəˈnɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "先锋；开拓者；创始人"
+      },
+      {
+        "type": "v",
+        "des": "开拓；开创；当先锋"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "pioneering",
+        "id": "ea81fe64-dc2c-40db-ae11-0343a9533e8c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "先驱性的，开创性的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b2f8ff51-dd77-42ae-b6ad-42e9886d95ae",
+    "word": "pipe",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "paɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "管子；烟斗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "53c4187e-6658-4371-ab85-f3e202d1423b",
+    "word": "pity",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "ˈpɪtɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "同情，怜悯；遗憾"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "out of pity",
+        "trans": "出于同情"
+      },
+      {
+        "type": "phrase",
+        "value": "It is a pity that ... / What a pity (that) ...",
+        "trans": "真遗憾，真可惜"
+      },
+      {
+        "type": "word",
+        "word": "pitiful",
+        "id": "72e9e283-3019-4896-8ce4-d6bedb6c9378",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可怜的，令人同情的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "95a002ad-d554-4575-be2e-9e4f807baace",
+    "word": "pizza",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "ˈpiːtsə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "比萨饼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d44904d8-8082-4706-af4f-d6ec370735fe",
+    "word": "place",
+    "sense": 1,
+    "page": 240,
+    "phonetic": "pleɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地方；地位；名次"
+      },
+      {
+        "type": "vt",
+        "des": "放置；安置"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take place",
+        "trans": "发生；举行",
+        "example": [
+          {
+            "value": "Great changes have taken place in Shanghai in the past decade.",
+            "trans": "上海最近十年发生了翻天覆地的变化。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take the place of / take ...'s place",
+        "trans": "代替",
+        "example": [
+          {
+            "value": "Although AI has many advantages, it can't take the place of human beings.",
+            "trans": "尽管人工智能有很多优势，但它不能代替人类。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in place of / in ...'s place",
+        "trans": "代替"
+      },
+      {
+        "type": "phrase",
+        "value": "in / out of place",
+        "trans": "在适当（不适当）的位置"
+      },
+      {
+        "type": "phrase",
+        "value": "put oneself in sb.'s place/shoes",
+        "trans": "设身处地"
+      },
+      {
+        "type": "phrase",
+        "value": "win the first place",
+        "trans": "获得第一名"
+      },
+      {
+        "type": "word",
+        "word": "misplace",
+        "id": "a92b0bae-7ffc-43f7-8702-851b410256c8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "把……放错地方"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "18cf98cd-7937-4266-b48e-48eb2ec2cba8",
+    "word": "plain",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "pleɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "平原"
+      },
+      {
+        "type": "adj",
+        "des": "明白的；简易的；简朴的；普通的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6a509417-4c6c-4f79-8945-c3f1b1a80fcb",
+    "word": "plan",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "plæn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "计划；打算",
+        "form": "-nn-"
+      },
+      {
+        "type": "n",
+        "des": "计划；打算",
+        "form": "-nn-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "plan to do",
+        "trans": "计划做；打算做",
+        "example": [
+          {
+            "value": "My family doesn't agree to my plan to live by myself.",
+            "trans": "家人不同意我独立生活的打算。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "as planned/arranged/required",
+        "trans": "按照计划（安排、要求）"
+      },
+      {
+        "type": "phrase",
+        "value": "carry out / make a plan",
+        "trans": "实施（制定）计划"
+      },
+      {
+        "type": "word",
+        "word": "well-planned",
+        "id": "586bb3c2-e184-41ee-bbb6-324b702f191d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "计划周详的；精心策划的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "planner",
+        "id": "e35d6e97-9599-4b51-9dd4-2103f8c5f250",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "计划者；规划师"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8de02190-de10-4397-9f9e-af6fce8638d2",
+    "word": "plane",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "pleɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "飞机"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ddd94f5-088b-4db8-97eb-a3901be349d4",
+    "word": "planet",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "ˈplænɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "行星"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "planetary",
+        "id": "f0eab7ee-7aab-4af6-b6e6-2aac6fccd88b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "行星的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "58ff0395-c5b3-411c-8653-f12fbdaccd70",
+    "word": "plant",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "plɑːnt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "植物；工厂"
+      },
+      {
+        "type": "v",
+        "des": "种植"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "plantation",
+        "id": "22577443-9df2-4f2e-a0f8-558ed0fceece",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "种植园"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "implant",
+        "id": "531a324a-6875-4ddd-94c0-4c60dc3031e1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "植入"
+          },
+          {
+            "type": "n",
+            "des": "植入物"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "transplant",
+        "id": "b5e87898-1564-4d49-aa75-b6f852d15274",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "移植"
+          },
+          {
+            "type": "n",
+            "des": "移植"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2335e505-478b-4982-9536-2ee7f2146c01",
+    "word": "plastic",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "ˈplæstɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "塑料（制）的；可塑的"
+      },
+      {
+        "type": "n",
+        "des": "（常用复数）塑料（制品）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "45ba1877-0c79-4640-9936-ad1b6f7f37a3",
+    "word": "plate",
+    "sense": 1,
+    "page": 241,
+    "phonetic": "pleɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "盘子；（车辆的）牌照"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "license plate / number plate",
+        "trans": "车牌"
+      }
+    ]
+  },
+  {
+    "id": "71c10c82-4e93-4597-823a-73dfb6bf0c8b",
+    "word": "platform",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈplætfɔːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "平台；站台；讲台"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9dcbecf0-72bf-46a1-8848-a75928bd9861",
+    "word": "play",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "pleɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "玩耍，游戏；剧本，戏剧"
+      },
+      {
+        "type": "v",
+        "des": "玩；打（球）；扮演，演出；演奏；播放（唱片等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c794fad2-a7cc-4869-83c0-5de6adaa929a",
+    "word": "player",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpleɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "游戏（玩耍、打牌、下棋）的人；（球类）运动员；演奏者；播放机"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7ff5038c-7f02-453f-ad64-3b647afaff13",
+    "word": "playground",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpleɪgraʊnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "操场"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cd9c18e2-0374-4cdc-94f4-f523be20f177",
+    "word": "pleasant",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈplezənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "令人愉快的；和蔼可亲的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "unpleasant",
+        "id": "ffdd4eae-db41-4e7e-b96a-f4179e39f641",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人不快的；不和蔼的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7b670fa1-c88f-45c4-ae99-e6b4817dde36",
+    "word": "please",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "pliːz",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "请"
+      },
+      {
+        "type": "vt",
+        "des": "使高兴；使满意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be pleased with",
+        "trans": "对……感到满意"
+      },
+      {
+        "type": "word",
+        "word": "pleased",
+        "id": "fd0882c1-40a0-4139-9740-28ca3c69c207",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "高兴的；满意的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "pleasing",
+        "id": "53a5d518-2c0e-4635-8deb-5c43aa052ab7",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人高兴的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a0d8c969-0ba5-45a6-aab0-8e92f48dbe28",
+    "word": "pleasure",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpleʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "愉快；乐趣"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "for pleasure",
+        "trans": "为享乐，为消遣"
+      }
+    ]
+  },
+  {
+    "id": "e6da9d97-5e7e-4e5f-b960-498ae96d3f98",
+    "word": "plenty",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈplentɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "充足，大量"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "plenty of",
+        "trans": "充足的，大量的"
+      },
+      {
+        "type": "word",
+        "word": "plentiful",
+        "id": "2c6cc08e-1e81-4276-873c-cfece5c7a7df",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "充足的，很多的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "56ae8892-e771-45f4-989b-a1943f0d5a7d",
+    "word": "plot",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "plɒt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（小说、戏剧等的）情节；（专用的）小块土地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ebdc97ff-7c7d-43f5-a005-e5fcf2746d17",
+    "word": "plug",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "plʌg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "插头；插座"
+      },
+      {
+        "type": "v",
+        "des": "插插头；堵塞，塞住",
+        "form": "-gg-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "unplug",
+        "id": "564b8fec-dde2-4865-b5b5-a6f135d17fc4",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "拔插头",
+            "form": "-gg-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "662d179a-c140-42e0-b5e3-607be81a36b5",
+    "word": "plus",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "plʌs",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "加上"
+      },
+      {
+        "type": "adj",
+        "des": "有利的"
+      },
+      {
+        "type": "n",
+        "des": "优势，好处"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fb82ae1b-41cc-4a8c-af13-43850694486b",
+    "word": "p.m.",
+    "sense": 1,
+    "page": 242,
+    "trans": [
+      {
+        "type": "n",
+        "des": "下午"
+      }
+    ],
+    "ext": [],
+    "phonetic": "ˌpiː ˈem"
+  },
+  {
+    "id": "a12f5f04-69b1-4cf6-b78d-dfb12f3a8233",
+    "word": "pocket",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpɒkɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "衣袋"
+      },
+      {
+        "type": "adj",
+        "des": "袖珍型的，小型的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pocket money",
+        "trans": "零用钱"
+      }
+    ]
+  },
+  {
+    "id": "cf16c382-fe54-45eb-af1f-ce6d4fd7a989",
+    "word": "poem",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpəʊɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "诗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e05281d0-04b2-4a2e-afdc-3357c47746dd",
+    "word": "poet",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpəʊɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "诗人"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "poetic",
+        "id": "f6b35fb3-2484-4870-9117-98758ca80d03",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "诗（一般）的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da119b78-fa60-4335-ab68-7911f2fb53c5",
+    "word": "poetry",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "ˈpəʊɪtrɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（总称）诗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c7e878a7-6c26-450d-bdf9-5494d462703a",
+    "word": "point",
+    "sense": 1,
+    "page": 242,
+    "phonetic": "pɔɪnt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "指；把……指向；指出"
+      },
+      {
+        "type": "n",
+        "des": "尖端；点；小数点；时刻；分数；要点；意义"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "point out",
+        "trans": "指出……"
+      },
+      {
+        "type": "phrase",
+        "value": "There is no point in doing ...",
+        "trans": "做……无意义",
+        "example": [
+          {
+            "value": "As long as you have tried your best, there is no point in being upset about success or failure.",
+            "trans": "只要你尽力了，就没道理为成功或失败而苦恼。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "strong/weak points",
+        "trans": "长处（弱点）"
+      },
+      {
+        "type": "phrase",
+        "value": "to/off the point",
+        "trans": "切题（离题）"
+      },
+      {
+        "type": "word",
+        "word": "pointless",
+        "id": "708ebf4b-7bfe-429b-9462-b5bd1e026567",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无意义的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7c42cbd6-4f68-497a-8f74-41305ab31756",
+    "word": "poison",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "ˈpɔɪzən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "毒物；毒药"
+      },
+      {
+        "type": "v",
+        "des": "下毒；毒死；毒害"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "poisonous",
+        "id": "a014607c-f11b-4bea-ab58-d01fdb09dc7d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有毒的；恶毒的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "41b6c67b-1619-4d57-9760-1cdccead3bbe",
+    "word": "polar",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "ˈpəʊlə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "极（地）的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ada6cda1-b4e7-4c8d-aa6b-689bb836a7d1",
+    "word": "pole",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "极（地）；杆，电线杆"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the North/South Pole",
+        "trans": "北极（南极）"
+      }
+    ]
+  },
+  {
+    "id": "ca9cd57b-0d64-4a1c-9724-b97a5934bca3",
+    "word": "police",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəˈliːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（与定冠词连用）警察；警方",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f8ffea66-fa27-4f45-95f1-7f918ea6d06b",
+    "word": "policeman",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəˈliːsmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "警察",
+        "form": "[pl.] -men"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f2a2ff7b-d44e-4902-8abc-c879ecf61f10",
+    "word": "policy",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "ˈpɒləsɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "政策，方针；（处事）原则，策略"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "policymaker",
+        "id": "50c4b36b-7c6e-4ce4-80f7-1caea934755c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "政策制定者，决策者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "663f404c-f2ff-4903-9124-5b2613efebbe",
+    "word": "polish",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "ˈpɒlɪʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "擦亮；使（文章等）完美，使改进"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "08197e05-a0fe-4878-a237-e96569ad6030",
+    "word": "polite",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəˈlaɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有礼貌的，有教养的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "impolite",
+        "id": "6c25db95-efdc-4418-8df1-163f36a954c2",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不礼貌的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "81cded60-f3c4-4411-a595-6fcfa825d221",
+    "word": "political",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəˈlɪtɪkəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "政治的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2bdeb16a-d5d4-441c-8675-fe05e8b8646e",
+    "word": "politician",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "ˌpɒlɪˈtɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "政治家；（贬）政客"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e766add0-4948-45a5-be39-7e50676aa406",
+    "word": "politics",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "ˈpɒlɪtɪks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "政治；政治活动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "46d4a39d-87d7-48b2-94f7-d75633376e00",
+    "word": "pollute",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəˈluːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "污染"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "pollutant",
+        "id": "8809a4cb-a300-4115-a840-cae3d55dd85f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "污染物"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7ed8faec-151e-4a88-baf0-748bf74b411b",
+    "word": "pollution",
+    "sense": 1,
+    "page": 243,
+    "phonetic": "pəˈluːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "污染"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "antipollution",
+        "id": "cd0f5977-79b2-4317-ad45-2aebc884d637",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "防止（环境）污染（的）"
+          },
+          {
+            "type": "n",
+            "des": "防止（环境）污染（的）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7341792d-7759-4c0c-903e-5158e4a5af65",
+    "word": "pond",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "pɒnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "池塘"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ed9f802-c7f0-4f0b-a483-4bd78fae99ac",
+    "word": "pool",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "puːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "水池；水塘"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2b48caba-63d5-4566-b1b8-79f0239c615d",
+    "word": "poor",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "pʊə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "贫穷的；可怜的；糟糕的，差劲的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "poverty",
+        "id": "111cbe5a-2897-46cf-88d3-37a02cad812f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "贫穷；贫乏"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9bd89211-35fd-4cd0-b832-cd595ab56740",
+    "word": "popular",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "ˈpɒpjʊlə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "受欢迎的；流行的；大众化的，通俗的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be popular with/among",
+        "trans": "受……欢迎",
+        "example": [
+          {
+            "value": "Electrical appliances made in China are cheap but good, so they are very popular with the local customers.",
+            "trans": "中国制造的家电价廉物美，深受当地顾客的欢迎。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "popular science",
+        "trans": "大众科学，科普"
+      },
+      {
+        "type": "word",
+        "word": "pop",
+        "id": "02f17d5e-96b8-4815-8c42-9ef15780a31d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "流行的；通俗的"
+          },
+          {
+            "type": "n",
+            "des": "流行音乐（或歌曲）；通俗艺术"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "popularity",
+        "id": "68884adf-544a-432a-b9ac-d52de2b0c206",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "受欢迎；流行，普及"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "gain popularity",
+        "trans": "受到欢迎；开始流行，得到普及",
+        "example": [
+          {
+            "value": "This souvenir is gaining much popularity due to the wide use of Chinese elements in its design.",
+            "trans": "这个纪念品广受追捧得益于设计中的众多中国元素。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "popularize",
+        "id": "f8a90347-d00b-475e-aba4-292b78926baf",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "宣传，推广；普及"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unpopular",
+        "id": "6e855b8c-ee06-494b-9e8f-3d055bb57386",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不受欢迎的；不流行的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f6aadfa3-88e3-4c02-a763-85e6a571333f",
+    "word": "population",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "ˌpɒpjʊˈleɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "人口；（生物）种群"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a large/small population",
+        "trans": "人口多（少）"
+      },
+      {
+        "type": "word",
+        "word": "populate",
+        "id": "5a139650-d945-4898-ba3a-2238b55e266f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "居住于（常用被动）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "populous",
+        "id": "f35c257c-bfb0-48b5-9ac9-081b8a886eed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "人口稠密的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4f10a787-659a-4140-9420-f928a72632d3",
+    "word": "pork",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "pɔːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "猪肉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0b52a558-ce46-4d51-83d0-49d6d8585ca7",
+    "word": "port",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "pɔːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "港口"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "seaport",
+        "id": "5d310705-d7af-4edc-ad60-715efddf89e9",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "海港"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "portable",
+        "id": "cf7f9076-fbe8-442b-bfb4-b74e48d38144",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "便携的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "porter",
+        "id": "447540a7-c25d-48e8-ad0b-a1dea9e36dff",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "门卫；搬运工"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "83fb4a2f-126a-42c1-bd6a-dbf2617e114d",
+    "word": "portion",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "ˈpɔːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一部分；（食物的）一份"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "be3f5727-5d71-4c26-a816-f994941b40fc",
+    "word": "pose",
+    "sense": 1,
+    "page": 244,
+    "phonetic": "pəʊz",
+    "trans": [
+      {
+        "type": "v",
+        "des": "造成（威胁、危险、问题等）；提出（问题）；（为拍照、画像）摆姿势"
+      },
+      {
+        "type": "n",
+        "des": "姿势"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c9f0341d-e4f7-48e3-a64a-4017322c16e1",
+    "word": "position",
+    "sense": 1,
+    "page": 245,
+    "phonetic": "pəˈzɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "位置；地位；职位"
+      },
+      {
+        "type": "vt",
+        "des": "安置；定位"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hold a position/post as",
+        "trans": "担任……职位",
+        "example": [
+          {
+            "value": "He is too young to hold the position as headmaster.",
+            "trans": "他太年轻，不适合担任校长职位。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in position",
+        "trans": "在适当的位置；就位"
+      },
+      {
+        "type": "phrase",
+        "value": "be in a/no position to do sth.",
+        "trans": "能（不能）做某事"
+      }
+    ]
+  },
+  {
+    "id": "1526b708-39b1-4a40-bf0c-302a52fd4307",
+    "word": "positive",
+    "sense": 1,
+    "page": 245,
+    "phonetic": "ˈpɒzətɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "积极的；明确的；肯定的；（医）阳性的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "39f516f8-2983-46f1-a11e-5811a93b370d",
+    "word": "possession",
+    "sense": 1,
+    "page": 245,
+    "phonetic": "pəˈzeʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "占有，拥有；（常用复数）所有物，财产"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "possess",
+        "id": "b4ea656c-2d61-4859-b0b7-3142d6ed03b2",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "占有；拥有"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bc221e9e-095f-4e15-92da-b210af6d19c8",
+    "word": "possible",
+    "sense": 1,
+    "page": 245,
+    "phonetic": "ˈpɒsəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "可能的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is possible that / (for sb.) to do",
+        "trans": "可能……",
+        "example": [
+          {
+            "value": "Is it possible for you to attend my birthday party this evening?",
+            "trans": "你今晚能来参加我的生日聚会吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "if (it is) possible",
+        "trans": "如有可能"
+      },
+      {
+        "type": "word",
+        "word": "possibly",
+        "id": "a99a0036-ec85-45a7-8213-fd9ad32d8328",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "可能地"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "possibility",
+        "id": "2eaf339b-b4b7-4f73-800e-8b96e4d1e3d8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "可能（性）"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "There is a/no possibility that/of ...",
+        "trans": "有（没有）……的可能性",
+        "example": [
+          {
+            "value": "There is no possibility that a person without an ambition will achieve success.",
+            "trans": "没有远大目标的人是不可能取得成功的。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "12f44350-629c-4efe-bb6a-126754bef0bc",
+    "word": "post",
+    "sense": 1,
+    "page": 245,
+    "phonetic": "pəʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "柱，杆；帖子"
+      },
+      {
+        "type": "vt",
+        "des": "张贴（布告等）；（在网上）发布"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8562e0fb-af5e-44a3-9ac0-075e2d13f08e",
+    "word": "post",
+    "sense": 2,
+    "page": 245,
+    "phonetic": "pəʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "邮政；邮件"
+      },
+      {
+        "type": "vt",
+        "des": "邮寄"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "postal",
+        "id": "41e50482-2b27-4780-956a-81351e281452",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "邮政的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "postage",
+        "id": "dd33e392-e8d6-4c8b-99cf-2ef8be0b3924",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "邮费，邮资"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cccffc89-2e36-4f4f-88ad-e6e3665fd0df",
+    "word": "post",
+    "sense": 3,
+    "page": 245,
+    "phonetic": "pəʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "职位；岗位"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f28db97a-0459-42bb-91e8-33be1c48f821",
+    "word": "postcard",
+    "sense": 1,
+    "page": 245,
+    "phonetic": "ˈpəʊstkɑːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "明信片"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a0097fe8-ca22-4a48-bc10-631ae5ef1891",
+    "word": "poster",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "ˈpəʊstə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "招贴，海报；布告"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "28cd704d-f777-4c64-b64a-0a423b7de53e",
+    "word": "postman",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "ˈpəʊstmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "邮递员",
+        "form": "[pl.] -men"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c3c5cf90-2884-46cf-8dcd-29968510e343",
+    "word": "postpone",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "ˌpəʊstˈpəʊn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "推迟，使延期"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "postpone doing",
+        "trans": "推迟做",
+        "example": [
+          {
+            "value": "It was an unpopular decision to postpone building the new hospital.",
+            "trans": "延迟兴建新医院的决定是不得人心的。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7532677f-7cc1-4473-8ca9-c1863a4247b2",
+    "word": "pot",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "pɒt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "罐；壶；锅；花盆"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3563156d-4c52-449f-a621-3542bf3d44fe",
+    "word": "potato",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "pəˈteɪtəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "马铃薯，土豆",
+        "form": "[pl.] ~es"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f20c86cb-98c2-4b01-8e8c-d65945edb374",
+    "word": "potential",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "pəˈtenʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "潜在的；可能的"
+      },
+      {
+        "type": "n",
+        "des": "潜力；可能性"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "realize/achieve one's full potential",
+        "trans": "充分发挥某人的潜力",
+        "example": [
+          {
+            "value": "The school strives to treat students as individuals and to help each one to achieve their full potential.",
+            "trans": "学校力图因材施教，并帮助每位学生发挥他们的全部潜能。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have the potential to do sth.",
+        "trans": "有做某事的潜力",
+        "example": [
+          {
+            "value": "Every student has unlimited potential to overcome difficulties in study and keep making progress.",
+            "trans": "每个学生都具有无限的潜能去克服学习中的困难，不断进取。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2dede105-22b0-46bf-b2e0-f5be2b27d63d",
+    "word": "pound",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "paʊnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "英镑（符号为 £）；磅"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c5dd7f3f-dc5d-4fc0-abcc-eea8d39a8f61",
+    "word": "pour",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "pɔː(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "倾倒；下倾盆大雨"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dc719e88-469a-48cc-83ea-d750b4ad10c3",
+    "word": "power",
+    "sense": 1,
+    "page": 246,
+    "phonetic": "ˈpaʊə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "力量；能力；权力；动力，电力"
+      },
+      {
+        "type": "vt",
+        "des": "给……提供动力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "within/beyond one's power",
+        "trans": "某人能力所及（力所不及）"
+      },
+      {
+        "type": "phrase",
+        "value": "come to/into power",
+        "trans": "上台，掌权"
+      },
+      {
+        "type": "phrase",
+        "value": "power failure/cut",
+        "trans": "停电"
+      },
+      {
+        "type": "phrase",
+        "value": "power station/plant",
+        "trans": "发电站，发电厂"
+      },
+      {
+        "type": "word",
+        "word": "powerful",
+        "id": "281f4d5b-70ee-40f1-91d1-503c1f5d3fe6",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "强有力的，强大的；大功率的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "powerless",
+        "id": "95f9603c-065f-40e9-a37f-3314b8a15a47",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无力量的；无能为力的；无权力的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "empower",
+        "id": "dfe07680-742d-4c1e-bab7-ec25004e03a1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "给予……力量，使有能力；授权"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "empower sb. to do sth.",
+        "trans": "使某人能够做某事；授权某人做某事"
+      }
+    ]
+  },
+  {
+    "id": "bbb1b624-f30e-42bd-a414-b54fcae84d14",
+    "word": "practical",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "ˈpræktɪkəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "实践的；实际的；实用的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "impractical",
+        "id": "9efcb5be-233a-4442-acd9-5e0be1377540",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不实际的；不实用的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f0d0e898-91f8-4884-b16d-472ef06220a2",
+    "word": "practice",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "ˈpræktɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "练习；实践；做法；惯例"
+      },
+      {
+        "type": "v",
+        "des": "练习；实践；实习"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "put sth. into practice",
+        "trans": "将……付诸实施",
+        "example": [
+          {
+            "value": "It remains a question whether the suggestion can be put into practice.",
+            "trans": "这一建议是否能付诸实施仍然是个问题。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "practice doing",
+        "trans": "练习做"
+      },
+      {
+        "type": "phrase",
+        "value": "practice law/medicine",
+        "trans": "从事律师业（行医）"
+      },
+      {
+        "type": "word",
+        "word": "practicable",
+        "id": "2877aebc-30f8-4d64-adb5-42ae882dd621",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可行的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "39b7a75b-8670-4133-aac9-ae9b60596c44",
+    "word": "praise",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "preɪz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "赞扬，表扬"
+      },
+      {
+        "type": "n",
+        "des": "赞扬，表扬"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "praise sb. for",
+        "trans": "因……赞扬某人",
+        "example": [
+          {
+            "value": "The girl is highly praised for her brave behavior in the natural disaster.",
+            "trans": "那个女孩因在这次自然灾害中的勇敢表现而受到高度赞扬。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "330bf38d-863b-4cdf-928e-b54478c9808b",
+    "word": "pray",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "preɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "祈祷；祈求"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "prayer",
+        "id": "2d88e40f-f515-4e9b-8662-d909ec50fc2b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "祈祷；祈祷者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7aaef184-836d-4def-8082-d752f74080f9",
+    "word": "precious",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "ˈpreʃəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "珍贵的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2b2ed71e-473e-420b-8177-d5b5419f5dbe",
+    "word": "precisely",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "prɪˈsaɪslɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "准确地，精确地；恰好"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "precision",
+        "id": "6bf4e0cd-2ee2-4f54-b4fe-30ab4df5b699",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "准确（性），精确（性）；精密（度）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "baf987a3-3a14-4d9f-b23d-0d41c14d31f7",
+    "word": "predict",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "prɪˈdɪkt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "预言；预测；预报"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "prediction",
+        "id": "4c96587d-6b70-4357-9db9-0f37b6865941",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "预言；预测；预报"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unpredictable",
+        "id": "b4246547-8bda-4d1a-ad7c-6f181c834048",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可预测的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "predictor",
+        "id": "81154d62-95b6-4795-94cf-a198e7b8a359",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "预示物；预测器；预言者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "196f4ae5-cca0-4585-8b6b-9690d16a8a67",
+    "word": "prefer",
+    "sense": 1,
+    "page": 247,
+    "phonetic": "prɪˈfɜː(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "更喜欢；宁愿",
+        "form": "-rr-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "prefer sth. to sth. / prefer doing to doing",
+        "trans": "比起……来更喜欢……",
+        "example": [
+          {
+            "value": "My students prefer fiction to history because the former is more attractive.",
+            "trans": "比起历史，我的学生更喜欢小说，因为小说更吸引人。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "prefer to do ... rather than do",
+        "trans": "宁愿做……而不愿做……",
+        "example": [
+          {
+            "value": "He preferred to fight against the typhoon at the cost of his life rather than go home.",
+            "trans": "他宁愿不惜生命与台风搏斗而不愿回家。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "preferable",
+        "id": "6733e719-cc11-4aeb-bf57-f10b5655fe5f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "更好的，更可取的，更合意的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e7cb1710-81d5-4437-aa8e-48a8525c7a37",
+    "word": "preference",
+    "sense": 1,
+    "page": 248,
+    "phonetic": "ˈprefrəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "偏爱"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cff8eaed-220f-4eee-ac6e-67f77456554a",
+    "word": "prejudice",
+    "sense": 1,
+    "page": 248,
+    "phonetic": "ˈpredʒʊdɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "偏见，成见"
+      },
+      {
+        "type": "vt",
+        "des": "使有偏见，使有成见；使产生歧视"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a prejudice against / be prejudiced against",
+        "trans": "对……有偏见、有成见",
+        "example": [
+          {
+            "value": "They have a prejudice against older applicants.",
+            "trans": "他们对年长一些的申请人抱有成见。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "without prejudice",
+        "trans": "毫无偏见"
+      },
+      {
+        "type": "word",
+        "word": "prejudiced",
+        "id": "56400fef-6e4a-44f4-8802-0b5fb0112e40",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有偏见的，有成见的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unprejudiced",
+        "id": "12cc8829-dac0-4a89-bcca-bea50f2b30d8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无偏见的，无成见的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "51978bc1-1f2a-40b6-9d04-9c045ea74065",
+    "word": "premier",
+    "sense": 1,
+    "page": 248,
+    "phonetic": "ˈpremɪə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "首要的；首位的"
+      },
+      {
+        "type": "n",
+        "des": "首相；总理"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f7f9524b-39d8-4019-8baf-e7240e594f9c",
+    "word": "prepare",
+    "sense": 1,
+    "page": 248,
+    "phonetic": "prɪˈpeə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "准备"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "prepare (sb.) for sth. / to do",
+        "trans": "（使某人）为……作准备",
+        "example": [
+          {
+            "value": "The real purpose of education is to prepare our children for the future life.",
+            "trans": "教育的真正目的是使我们的孩子为将来的生活做好准备。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "prepared",
+        "id": "780fcdc2-0ec8-4e5b-976c-01b3e96904c8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "准备好的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be (well/fully) prepared for sth. / to do",
+        "trans": "为……作好（充分）准备",
+        "example": [
+          {
+            "value": "She is well prepared for the job interview, so she isn't nervous at all.",
+            "trans": "她为这次求职面试作好了充分准备，一点也不紧张。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unprepared",
+        "id": "cbfb3be4-4e7e-4dd4-b9b3-c95d66187cb2",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无准备的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "preparation",
+        "id": "9ebcac24-131f-41fc-8fd8-b9a48750dd35",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "准备"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make (full) preparations for sth. / to do",
+        "trans": "为……作（充分）准备",
+        "example": [
+          {
+            "value": "The problem facing us now is how to make full preparations for the interview tomorrow.",
+            "trans": "我们目前面临的问题是如何为明天的面试作好充分的准备。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3133be75-b69e-40f1-970f-1ef779906ed8",
+    "word": "present",
+    "sense": 1,
+    "page": 249,
+    "phonetic": "ˈprezənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "礼物",
+        "form": "名词读音 /ˈprezənt/"
+      },
+      {
+        "type": "vt",
+        "des": "赠送；授予；提供；呈现；描述；造成（威胁、危险、问题等）",
+        "form": "动词读音 /prɪˈzent/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "present sth. to sb. / present sb. with sth.",
+        "trans": "把某物赠送（或授予、颁发）给某人"
+      }
+    ]
+  },
+  {
+    "id": "0ca21fcd-3805-4b27-8db1-8a6027d96879",
+    "word": "present",
+    "sense": 2,
+    "page": 249,
+    "phonetic": "ˈprezənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（与定冠词连用）现在，目前"
+      },
+      {
+        "type": "adj",
+        "des": "（置于名词前）现在的，目前的；（不置于名词前）在场的，出席的；存在的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at present",
+        "trans": "现在，目前"
+      },
+      {
+        "type": "word",
+        "word": "presence",
+        "id": "8709e7dc-b633-42d5-9b3d-2fcb79cfac34",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "在场，出席；存在"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in the presence of / in ...'s presence",
+        "trans": "有……在场；有……的存在"
+      },
+      {
+        "type": "word",
+        "word": "presently",
+        "id": "31157cd6-522c-4181-b841-0b68a23595ef",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "不久；目前"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bd1c1b62-4c11-41b4-bef3-56cee0c91f39",
+    "word": "presentation",
+    "sense": 1,
+    "page": 249,
+    "phonetic": "ˌprezənˈteɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "呈现；演示；授课"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fdddcce2-20d4-491c-b409-b61e708980b5",
+    "word": "preserve",
+    "sense": 1,
+    "page": 249,
+    "phonetic": "prɪˈzɜːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "保护；保存；保持；保留"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "preservation",
+        "id": "5c753116-ba2b-493e-b9a9-9a3c3b56906f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "保护；保存；保持；保留"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "preservative",
+        "id": "29030889-8438-4538-900a-88d81051a885",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "防腐剂"
+          },
+          {
+            "type": "adj",
+            "des": "保护的，保存的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d6dfe4a0-c213-4691-ad0e-c53807a39adc",
+    "word": "president",
+    "sense": 1,
+    "page": 249,
+    "phonetic": "ˈprezɪdənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "总统；总裁，董事长；大学校长"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a34f532c-a56c-4c72-807b-259ac3313e80",
+    "word": "press",
+    "sense": 1,
+    "page": 250,
+    "phonetic": "pres",
+    "trans": [
+      {
+        "type": "v",
+        "des": "压；催促，强迫"
+      },
+      {
+        "type": "n",
+        "des": "压；按压；印刷机；出版社"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cc353c59-1094-4d56-8d46-2fa9cb909209",
+    "word": "press",
+    "sense": 2,
+    "page": 250,
+    "phonetic": "pres",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（与定冠词连用）（总称）报刊；新闻界；新闻评论"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "press conference",
+        "trans": "记者招待会，新闻发布会"
+      }
+    ]
+  },
+  {
+    "id": "0e906325-967a-4837-8d34-d47813623f03",
+    "word": "pressure",
+    "sense": 1,
+    "page": 250,
+    "phonetic": "ˈpreʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "压（力）"
+      },
+      {
+        "type": "vt",
+        "des": "对……施加压力，强迫"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take one's blood pressure",
+        "trans": "量血压"
+      },
+      {
+        "type": "phrase",
+        "value": "under (great) pressure/stress",
+        "trans": "在（巨大的）压力下"
+      },
+      {
+        "type": "phrase",
+        "value": "under the pressure/stress of",
+        "trans": "在……的压力下",
+        "example": [
+          {
+            "value": "He plays a frustrated ordinary American who suddenly loses control under the pressure of daily life.",
+            "trans": "他扮演一个失意的普通美国人，在日常生活压力下突然失控。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "put pressure on",
+        "trans": "对……施加压力",
+        "example": [
+          {
+            "value": "The growing demand for meat has put great pressure on natural resources.",
+            "trans": "日益增长的肉类需求给自然资源造成了巨大的压力。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0d928428-c687-4396-ad9d-687794b77784",
+    "word": "pretend",
+    "sense": 1,
+    "page": 250,
+    "phonetic": "prɪˈtend",
+    "trans": [
+      {
+        "type": "v",
+        "des": "假装"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pretend to do / that",
+        "trans": "假装……",
+        "example": [
+          {
+            "value": "What's puzzling is that he always pretends to know what he doesn't know.",
+            "trans": "令人费解的是，他总喜欢不懂装懂。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be37f7a5-4be2-4376-adf1-873519886929",
+    "word": "pretty",
+    "sense": 1,
+    "page": 250,
+    "phonetic": "ˈprɪtɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "漂亮的"
+      },
+      {
+        "type": "adv",
+        "des": "相当；颇"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "306fa737-4d9a-45c1-b9b0-e2f44f9b996a",
+    "word": "prevent",
+    "sense": 1,
+    "page": 250,
+    "phonetic": "prɪˈvent",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "阻止，妨碍；预防"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "prevent/stop ... (from) doing",
+        "trans": "阻止……做",
+        "example": [
+          {
+            "value": "Severe action must be taken to prevent the canal being further polluted.",
+            "trans": "必须采取严厉措施以阻止对这条运河的进一步污染。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "prevention",
+        "id": "448a2ce5-37a4-4246-9d7c-4064bdfe9c25",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "阻止；预防"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "preventive",
+        "id": "92e55142-a002-4be5-ac3c-f662b0454d0c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "预防的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b24b4245-c3b0-49a9-bdfa-ff92a5f94b87",
+    "word": "previous",
+    "sense": 1,
+    "page": 250,
+    "phonetic": "ˈpriːvɪəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "先前的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "than previously thought",
+        "trans": "比先前认为的更……"
+      }
+    ]
+  },
+  {
+    "id": "4488272e-73d8-4f2b-be01-1befa82bba92",
+    "word": "price",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "praɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "价格；代价"
+      },
+      {
+        "type": "v",
+        "des": "定价"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at a low/high price",
+        "trans": "以便宜（昂贵）的价格"
+      },
+      {
+        "type": "word",
+        "word": "priceless",
+        "id": "d695aaf0-ab5a-45c2-83e5-8fdae8c49ca7",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无价的，非常贵重的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "overprice",
+        "id": "78c920a0-d7fd-4b62-889f-6c3f7b6867e1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "对……定价过高"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f5a00055-cdfb-4d7d-af22-f6488da29fd9",
+    "word": "pride",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "praɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "骄傲；自豪；自尊（心）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ae9e12e-a3eb-4d8b-bb92-5e94af61dacd",
+    "word": "primary",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "ˈpraɪmərɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "初等的；主要的，首要的；基本的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3f9d49c6-7186-4250-b2d6-39df1fab9ec9",
+    "word": "primitive",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "ˈprɪmətɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "原始的；远古的；早期的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4bacb2d0-40ad-4ad9-82bd-d2ac1bbcaa64",
+    "word": "principle",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "ˈprɪnsəpl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "原理；原则"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in principle",
+        "trans": "原则上；按道理"
+      }
+    ]
+  },
+  {
+    "id": "67a30a02-0ff9-48ee-8c8a-dbdd8247ac99",
+    "word": "print",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "prɪnt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "印刷；打印"
+      },
+      {
+        "type": "n",
+        "des": "印刷；打印"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in / out of print",
+        "trans": "在印行（已绝版）"
+      },
+      {
+        "type": "word",
+        "word": "printer",
+        "id": "f7ca18a4-0f18-4e87-a275-2ff7f81722cc",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "印刷机；印刷工"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "fingerprint",
+        "id": "a2106908-dcf3-448f-8028-202287a4bfdf",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "指纹"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "footprint",
+        "id": "df0239db-0dc5-465c-a3d7-59169ec30b74",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "脚印"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8657c1ca-3afe-48a1-9d88-433dc7b7ba67",
+    "word": "prior",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "ˈpraɪə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "在前的；优先的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "prior to",
+        "trans": "在……以前；优先于……"
+      }
+    ]
+  },
+  {
+    "id": "dc3658df-8356-4add-96a5-6dc469595ff8",
+    "word": "priority",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "praɪˈɒrətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "优先（权）；优先事项"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/take priority over",
+        "trans": "优先于……，比……重要",
+        "example": [
+          {
+            "value": "The search for a new vaccine will take priority over all other medical research.",
+            "trans": "研制新的疫苗将排在其他一切医学研究之前。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "give priority to",
+        "trans": "优先考虑",
+        "example": [
+          {
+            "value": "Women are more likely to give top priority to child care and education policies.",
+            "trans": "女性更可能把孩子的照料和教育方案放在首位。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a/the top priority",
+        "trans": "应最优先考虑的事"
+      },
+      {
+        "type": "word",
+        "word": "prioritize",
+        "id": "087b789a-5742-4ebb-9f5e-dc23c2680f24",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "优先考虑；确定……的优先次序"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9ce4e174-4890-48d1-acae-b9c2ec84638e",
+    "word": "prison",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "ˈprɪzən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "监狱"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "prisoner",
+        "id": "ef96a958-a3aa-48fd-86a2-6412fbd17512",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "囚犯；俘虏"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4550561-e6ab-4da5-8a1b-15a08454f9ea",
+    "word": "private",
+    "sense": 1,
+    "page": 251,
+    "phonetic": "ˈpraɪvɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "私人（用）的；私有的；私立的；私下的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in private",
+        "trans": "私下里"
+      },
+      {
+        "type": "word",
+        "word": "privacy",
+        "id": "c7dccdc6-4b3a-48ec-b329-ccd942f42183",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "隐私"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b823eb29-088e-46d0-8d1b-1a885276a4fb",
+    "word": "prize",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "praɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "奖品；奖赏"
+      },
+      {
+        "type": "vt",
+        "des": "重视，珍视（常用被动）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "de543338-ef00-4d1e-a5e7-8bbaa77470e2",
+    "word": "probably",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "ˈprɒbəblɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "很可能"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "probable",
+        "id": "b387519e-8050-4edd-a43b-b0a0552e4d56",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "很可能的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "probability",
+        "id": "8595fdbd-9fcb-452d-9787-6ae2faf085bd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "可能性"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "198872e8-2fea-416b-8544-2be3aa259dcd",
+    "word": "problem",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "ˈprɒbləm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "问题；习题"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "create/meet problems",
+        "trans": "产生（遇到）问题"
+      },
+      {
+        "type": "word",
+        "word": "problematic",
+        "id": "53a26f38-5860-41f9-b570-370d3f73a8d7",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "成问题的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c4e32282-e2e7-49c2-a374-7ab0f1df57ea",
+    "word": "procedure",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "prəˈsiːdʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "程序；手续；步骤"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c27f31aa-d659-4ab0-92ca-078254fc07bc",
+    "word": "proceed",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "prəˈsiːd",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "继续进行；开展，进行"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d13b1ab7-a91d-4f97-8e51-3fcebea8f723",
+    "word": "process",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "ˈprəʊses",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "处理；加工"
+      },
+      {
+        "type": "n",
+        "des": "过程"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the process of",
+        "trans": "在……的过程中",
+        "example": [
+          {
+            "value": "Students should develop good habits in the process of acquiring knowledge.",
+            "trans": "学生应该在获取知识的过程中养成良好的习惯。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bc61e321-24d1-49b1-ae95-9c5930c951d1",
+    "word": "produce",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "prəˈdjuːs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "制造，生产；制作；产生",
+        "form": "动词读音 /prəˈdjuːs/"
+      },
+      {
+        "type": "n",
+        "des": "（总称）农产品",
+        "form": "名词读音 /ˈprɒdjuːs/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "production",
+        "id": "94942424-4d37-4742-87a4-caf31dbc7a49",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生产；产量；制作"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "productive",
+        "id": "fa4fc69f-eb03-450a-b23e-936e7c601a29",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "多产的；富有成效的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "productivity",
+        "id": "e7dd83e2-3b56-42df-888d-7e0f0ec531f3",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生产力"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "producer",
+        "id": "f86d24cd-4caf-4aaa-9432-af57be3970fd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生产者；制作人"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "reproduce",
+        "id": "4995e457-e480-42bc-80f5-733439f01b0f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "复制；繁殖"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5ab0de01-01aa-485f-9b88-2851c2cd1ffd",
+    "word": "product",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "ˈprɒdʌkt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "产品；产物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e48b43e9-8371-4555-a336-308b65823e41",
+    "word": "profession",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "prəˈfeʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "职业"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "235ef5f0-395b-4947-9c5a-f4f6c8fff9ab",
+    "word": "professional",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "prəˈfeʃənəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "职业的；专业的"
+      },
+      {
+        "type": "n",
+        "des": "职业选手；专业人员，专家"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "da4a60a3-6a5f-4010-b505-7c098213c46e",
+    "word": "professor",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "prəˈfesə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（大学）教授（冠于姓名前）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ae1ae24-935c-46b2-9581-2d5d02c6e770",
+    "word": "profile",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "ˈprəʊfaɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "侧影，侧面（像）；外形，轮廓；简介，概况；形象，姿态"
+      },
+      {
+        "type": "vt",
+        "des": "概述，扼要介绍"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a high/low profile",
+        "trans": "惹人（不惹人）注目；高（低）姿态，高调（低调）"
+      }
+    ]
+  },
+  {
+    "id": "a7124d38-922a-4599-be5c-daba6cb41ca7",
+    "word": "profit",
+    "sense": 1,
+    "page": 252,
+    "phonetic": "ˈprɒfɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "利润；利益，益处"
+      },
+      {
+        "type": "v",
+        "des": "获利；得益；有益于"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "profit from",
+        "trans": "从……中获利、受益",
+        "example": [
+          {
+            "value": "Students will profit greatly from taking part in different international exchange programmes.",
+            "trans": "参加各种国际交流项目会使学生们获益匪浅。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "profitable",
+        "id": "a734ca9e-6408-40ba-a73a-8d0183e8b47a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有利可图的；有益的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "nonprofit",
+        "id": "78cc5ead-a84b-473e-a965-4625bf42afa6",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "非营利性的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c3082695-fc99-44a5-b795-b6d9611f08ae",
+    "word": "program(me)",
+    "sense": 1,
+    "page": 253,
+    "phonetic": "ˈprəʊgræm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "节目（单）；计划；程序；课程"
+      },
+      {
+        "type": "vt",
+        "des": "计划；编程；预调，预设"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be programmed to do sth.",
+        "trans": "（人或动物）天生按某种方式行动",
+        "example": [
+          {
+            "value": "Human beings are genetically programmed to learn certain kinds of language.",
+            "trans": "人类生来就被设定为会习得某几种语言。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "program(m)er",
+        "id": "3f35597a-74cf-4f6e-844d-fc566dcc06a8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "程序员"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5a01ebd5-84dd-4980-9cd4-1fff6ef96b6f",
+    "word": "progress",
+    "sense": 1,
+    "page": 253,
+    "phonetic": "ˈprəʊgres",
+    "trans": [
+      {
+        "type": "n",
+        "des": "进步，进展；前进，行进"
+      },
+      {
+        "type": "vi",
+        "des": "进步，进展；前进，行进"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make progress (in ...)",
+        "trans": "（在……方面）取得进步",
+        "example": [
+          {
+            "value": "Who do you think has made great progress in physics this term?",
+            "trans": "你认为这学期谁在物理方面进步很大？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in progress",
+        "trans": "在进行中"
+      },
+      {
+        "type": "word",
+        "word": "progression",
+        "id": "18a9f910-42ee-4254-8631-9c91cdc0759e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "进步，进展；前进，行进"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "progressive",
+        "id": "4b8d5c26-f632-44a6-b286-022681b56718",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "进步的；前进的；渐进的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e7bbff99-b484-49a8-ad6b-54401c145205",
+    "word": "prohibit",
+    "sense": 1,
+    "page": 253,
+    "phonetic": "prəˈhɪbɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "禁止；阻止"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "prohibit sb. from doing",
+        "trans": "禁止、阻止某人做",
+        "example": [
+          {
+            "value": "The high cost of equipment prohibits many people from taking up this sport.",
+            "trans": "昂贵的装备令许多人对这项运动望而却步。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "prohibition",
+        "id": "7e88c028-b49f-4e62-a451-8e6e8dd33c78",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "禁止；禁令"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8af45ee8-1ce8-4b96-b020-4a3a0a41b509",
+    "word": "project",
+    "sense": 1,
+    "page": 253,
+    "phonetic": "ˈprɒdʒekt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "计划；工程；项目；（学校的）课题",
+        "form": "名词读音 /ˈprɒdʒekt/"
+      },
+      {
+        "type": "vt",
+        "des": "计划；放映，投射；提出；预计",
+        "form": "动词读音 /prəˈdʒekt/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0233b159-aa4e-4f79-b0a0-9b7c56134abf",
+    "word": "promise",
+    "sense": 1,
+    "page": 253,
+    "phonetic": "ˈprɒmɪs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "允诺；预示，可望"
+      },
+      {
+        "type": "n",
+        "des": "承诺；希望，可能性"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep/break one's promise",
+        "trans": "信守（违背）诺言"
+      },
+      {
+        "type": "phrase",
+        "value": "make a promise (to do / that)",
+        "trans": "许诺（要……）"
+      },
+      {
+        "type": "phrase",
+        "value": "promise (sb.) to do / that",
+        "trans": "答应（某人）……",
+        "example": [
+          {
+            "value": "The insurance company has promised to make up for our loss.",
+            "trans": "保险公司已经承诺赔偿我们的损失。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "promise sb. sth. / promise sth. to sb.",
+        "trans": "答应给某人某物"
+      },
+      {
+        "type": "phrase",
+        "value": "promise to do",
+        "trans": "可望……",
+        "example": [
+          {
+            "value": "You needn't worry as it promises to be a fine day tomorrow.",
+            "trans": "用不着担心，明天可望是个好天气。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "promising",
+        "id": "f1e77782-a9b5-4961-8977-5a8880c7e01b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有希望的，有前途的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8cf82dc9-93f5-4859-aa08-908d3899df40",
+    "word": "promote",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "prəˈməʊt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "促进；促销；宣传；晋升"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "promote sb. to ...",
+        "trans": "晋升某人为……",
+        "example": [
+          {
+            "value": "He is careless in work, but was promoted to manager.",
+            "trans": "他在工作中粗心大意，却被提升为经理。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "promotion",
+        "id": "daa55eb7-0521-415e-8a66-d5b532ce8555",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "促进；促销；宣传；晋升"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "promotional",
+        "id": "79be720b-8dfa-4647-a509-eb2fff49cf34",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "促销的；宣传的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c312a059-053d-41ff-8042-38c5a089f545",
+    "word": "pronounce",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "prəˈnaʊns",
+    "trans": [
+      {
+        "type": "v",
+        "des": "发音；宣称"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "49633003-d70e-4d69-99bf-28033347abe7",
+    "word": "pronunciation",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "prəˌnʌnsɪˈeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "发音"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "911df85c-2f7a-4435-a390-ea2e3247223b",
+    "word": "proof",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "pruːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "证明；证据"
+      },
+      {
+        "type": "adj",
+        "des": "耐……的，防……的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "proof of/that",
+        "trans": "……的证据",
+        "example": [
+          {
+            "value": "These results are further proof of his outstanding ability.",
+            "trans": "这些成果进一步证明了他的杰出才干。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "waterproof",
+        "id": "eb031667-02c0-44ba-b6ea-5ea932c03cb7",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "防水的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "proofread",
+        "id": "381600e5-5661-4433-b54d-21bcbcc3cd41",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "校对"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cce662a2-6f8e-4911-b04b-add7fb21c39f",
+    "word": "proper",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "ˈprɒpə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "适当的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "improper",
+        "id": "3b75fbfd-7f1e-45a3-9704-c465ac3f793a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不适当的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f99e3e6f-fad6-41b5-b8d8-c4e9b772d5c4",
+    "word": "property",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "ˈprɒpətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "财产；房地产；特性"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fcd7f638-b63e-4b01-933b-aaed47a4878f",
+    "word": "proportion",
+    "sense": 1,
+    "page": 254,
+    "phonetic": "prəˈpɔːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "比例"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in / out of proportion to",
+        "trans": "与……成（不成）比例"
+      },
+      {
+        "type": "word",
+        "word": "disproportionate",
+        "id": "79b58367-8d98-4540-b21a-7fa9b33fab01",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不成比例的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9390cdb2-5363-4ccd-9489-dc09d1888e8a",
+    "word": "proposal",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "prəˈpəʊzəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "提议，建议"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "propose",
+        "id": "9594dba3-77eb-49ab-a742-b25452b6f71f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "提议，建议"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "43b03513-ad30-475b-a254-48e90b206059",
+    "word": "prospect",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "ˈprɒspekt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "勘探",
+        "form": "动词读音 /prəˈspekt/"
+      },
+      {
+        "type": "n",
+        "des": "可能性，预期；（用复数）前景；景色",
+        "form": "名词读音 /ˈprɒspekt/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "prospective",
+        "id": "c6b2cb92-04df-4a7d-ac82-f0c8e05e08b1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可能的；预期的；未来的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "198e5618-0108-4489-99bd-3d2c344ae527",
+    "word": "protect",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "prəˈtekt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "保护"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "protect ... from",
+        "trans": "保护……免受……",
+        "example": [
+          {
+            "value": "Wearing sunglasses can protect your eyes from strong sunlight.",
+            "trans": "戴太阳眼镜可以保护眼睛免受强烈阳光的灼伤。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "protection",
+        "id": "a1ca0105-b5aa-4b5e-a277-86fa10d5dea8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "保护"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "protective",
+        "id": "0c5b3ea4-e327-4943-840c-48d69f4dface",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "保护的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "26d7c2f9-5534-472d-a1a5-8f74ba1fc4e7",
+    "word": "protein",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "ˈprəʊtiːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蛋白质"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7191a294-8627-441c-836a-042a99b05e32",
+    "word": "protest",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "ˈprəʊtest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "抗议；异议，反对",
+        "form": "名词读音 /ˈprəʊtest/"
+      },
+      {
+        "type": "v",
+        "des": "抗议；提出异议",
+        "form": "动词读音 /prəˈtest/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4c2fc2c0-dd2c-48e2-9f21-9c4d289d408d",
+    "word": "proud",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "praʊd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "骄傲的，自豪的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be proud of / take pride in / pride oneself on",
+        "trans": "为……而感到骄傲、自豪",
+        "example": [
+          {
+            "value": "Her son became a pilot, which she was proud of.",
+            "trans": "她儿子成了一名飞行员，为此她感到自豪。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "14ae898b-f207-4230-9d33-162a22aab657",
+    "word": "prove",
+    "sense": 1,
+    "page": 255,
+    "phonetic": "pruːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "证明"
+      },
+      {
+        "type": "vi",
+        "des": "证明是，结果是"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is proved that ...",
+        "trans": "事实证明……",
+        "example": [
+          {
+            "value": "It is proved that risks exist in online shopping, so you have to think carefully before placing an order.",
+            "trans": "事实证明网购存在风险，因此下单之前一定要深思熟虑。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "prove (to be) ...",
+        "trans": "证明是……，结果是……（表客观结果，用主动）",
+        "example": [
+          {
+            "value": "The task proved to be much more difficult than expected.",
+            "trans": "结果证明这项任务比预想的要难得多。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1636c0c4-5dfe-4a93-bdfd-8a39375c0490",
+    "word": "provide",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "prəˈvaɪd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "提供"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "provide sb. with sth. / provide sth. for sb.",
+        "trans": "为某人提供某物",
+        "example": [
+          {
+            "value": "Many books and magazines can provide us with spiritual food.",
+            "trans": "许多书籍和杂志能给我们提供精神食粮。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "provide for",
+        "trans": "抚养，赡养，为……提供生活所需"
+      }
+    ]
+  },
+  {
+    "id": "ef388ee6-148e-47a9-90a6-527d73f57b20",
+    "word": "province",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈprɒvɪns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "省"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6fcf5595-e13f-472e-a5ad-fb7bbec5a33a",
+    "word": "psychology",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "saɪˈkɒlədʒɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "心理（学）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "psychological",
+        "id": "345cde2e-a030-430a-8555-7b9b66eacf52",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "心理（学）的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "psychologist",
+        "id": "39ddcf02-6cdf-47e4-93af-d5de8622c44e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "心理学家"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "06246414-7fd8-42af-bff7-c590e730b61a",
+    "word": "pub",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "pʌb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "酒吧"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "66c3503a-02d5-4315-a2dd-2d66708a60ba",
+    "word": "public",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpʌblɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "公众的；公共的；公开的"
+      },
+      {
+        "type": "n",
+        "des": "（与定冠词连用）公众"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in public",
+        "trans": "当众；公开地"
+      },
+      {
+        "type": "word",
+        "word": "publicity",
+        "id": "3cc2434f-7cf5-4bf3-ae71-29ff1ccd6688",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（公众的）注意；宣传"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "publicize",
+        "id": "2a645d57-e25e-4d3e-b3c8-99959952cd07",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "公布；宣传"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9e9e9d90-7bdb-40d5-8d2e-d1f60678faf3",
+    "word": "publication",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˌpʌblɪˈkeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "出版（物）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e4fea0d4-4044-423d-b69c-46a1b6f7d793",
+    "word": "publish",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpʌblɪʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "出版；发表"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "publisher",
+        "id": "15846c43-0a3f-4fda-bb1f-00175bd4ef7b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "出版商；出版社"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c251673a-abee-41d6-b422-505fa6e3bdf5",
+    "word": "pudding",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpʊdɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "布丁"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4737e952-d407-47ba-9085-6677a0538cb9",
+    "word": "pull",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "pʊl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "拉；拔"
+      },
+      {
+        "type": "n",
+        "des": "拉；拔"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pull down",
+        "trans": "拆毁（建筑物）"
+      },
+      {
+        "type": "word",
+        "word": "pullover",
+        "id": "5d52c387-3f7d-4ac9-b64a-7bd7212cf210",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（毛线）套衫"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5242db2b-6e37-46a6-b4e4-d4fb834724c1",
+    "word": "punish",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpʌnɪʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "惩罚，处罚"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "punish sb. for",
+        "trans": "因……惩罚某人",
+        "example": [
+          {
+            "value": "No doubt he will be severely punished for disobeying the school rules.",
+            "trans": "毫无疑问，他将因不遵守校规而受到严惩。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "punishment",
+        "id": "73a93366-becc-4837-9ce5-634d9d19497d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "惩罚"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9c407f20-cee4-48d8-8b44-7429a5e631b9",
+    "word": "pupil",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpjuːpəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小学生"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "05b58502-2ec5-4bc7-85fa-d70612213a0b",
+    "word": "puppy",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpʌpɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小狗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8494f6f7-1949-45c8-ae59-6ee4bd5d3623",
+    "word": "purchase",
+    "sense": 1,
+    "page": 256,
+    "phonetic": "ˈpɜːtʃəs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "购买"
+      },
+      {
+        "type": "n",
+        "des": "购买（的物品）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ffebb68d-56fb-4bf8-8b7a-fb49a0f485da",
+    "word": "pure",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "pjʊə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "纯净的；纯洁的；纯粹的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "purity",
+        "id": "f45ba486-971d-414f-a1a9-376d2256218a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "纯净；纯洁；纯粹"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "purify",
+        "id": "81cd6c67-ebaf-4935-987b-30e1da6b6a69",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "净化"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6d944191-f9cb-4b5f-9a4d-928ae45d5cc4",
+    "word": "purple",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "ˈpɜːpl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "紫色（的）"
+      },
+      {
+        "type": "n",
+        "des": "紫色（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "282f646a-c4ca-45af-978e-0dd01cd6559c",
+    "word": "purpose",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "ˈpɜːpəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "目的，意图"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on purpose",
+        "trans": "故意地",
+        "example": [
+          {
+            "value": "The driver who had caused the accident hid the facts on purpose to escape punishment.",
+            "trans": "肇事司机故意隐瞒事实以逃避惩罚。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "serve a/the purpose",
+        "trans": "达到目的；有用处"
+      },
+      {
+        "type": "word",
+        "word": "purposeful",
+        "id": "b3eae5c5-ba3d-4dcc-b505-caf868a99d13",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有目的的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "purposely",
+        "id": "00ee777a-dd58-470a-9ea9-8e15f68e4d53",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "故意地；特意地"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "58a86f46-e39c-4430-bb11-6fb21474254f",
+    "word": "purse",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "pɜːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（女式）钱包；女用小包"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bfd440d9-d5a9-47d0-9841-cb4aa9ca2c0d",
+    "word": "pursue",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "pəˈsjuː",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "追逐，追捕；追求；（继续）从事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "pursuit",
+        "id": "1004ccb5-0415-47c3-ade4-0443ef3986ac",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "追逐，追捕；追求；从事"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in pursuit of",
+        "trans": "追求；追赶"
+      }
+    ]
+  },
+  {
+    "id": "928082fa-9a89-40fe-9b71-3abd6ba6c8ac",
+    "word": "push",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "pʊʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "推；推动"
+      },
+      {
+        "type": "n",
+        "des": "推；推动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4fe59b23-2f7f-489e-aea2-74de4ab08030",
+    "word": "put",
+    "sense": 1,
+    "page": 257,
+    "phonetic": "pʊt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "放",
+        "form": "-tt-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "put away",
+        "trans": "把……收起；放好"
+      },
+      {
+        "type": "phrase",
+        "value": "put down",
+        "trans": "放下；记下；镇压"
+      },
+      {
+        "type": "phrase",
+        "value": "put forward",
+        "trans": "提出（建议等）；拨快（钟表）"
+      },
+      {
+        "type": "phrase",
+        "value": "put off",
+        "trans": "推迟（后接动词的动名词形式）；脱掉；关掉，熄灭；使分心；使反感",
+        "example": [
+          {
+            "value": "He never puts off what must be done today till tomorrow.",
+            "trans": "他从不把今天的事拖到明天。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "put on",
+        "trans": "穿上；上演；开（灯、收音机等）"
+      },
+      {
+        "type": "phrase",
+        "value": "put out",
+        "trans": "熄灭，扑灭；出版；公布；伸出（手等）"
+      },
+      {
+        "type": "phrase",
+        "value": "put up",
+        "trans": "举起；建造，搭建；张贴；提出（建议、问题等）；留宿，宿夜"
+      },
+      {
+        "type": "phrase",
+        "value": "put up with sb. /sth.",
+        "trans": "忍受……",
+        "example": [
+          {
+            "value": "You have to put up with many inconveniences when you are camping.",
+            "trans": "你在露营时必须忍受诸多不便。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1d354d2b-ccfb-46a2-8770-4523763ad6ba",
+    "word": "puzzle",
+    "sense": 1,
+    "page": 258,
+    "phonetic": "ˈpʌzl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使困惑"
+      },
+      {
+        "type": "n",
+        "des": "谜；难题；令人费解的事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "puzzled",
+        "id": "63e22089-4ce3-43a7-b8ca-cdb4ad59ecff",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "困惑的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "puzzling",
+        "id": "e7c5cf6e-a512-41c0-895a-dde25fd4b7c5",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人困惑的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "puzzlement",
+        "id": "1ae3b29f-00ad-4a25-a7e3-864869c213f1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "困惑"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,9596 @@
+[
+  {
+    "id": "8a0952a0-d5cc-4d06-999c-e6a99ab721a8",
+    "word": "cabbage",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "ˈkæbɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "卷心菜，甘蓝"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b1c50fc4-01f0-4f55-a366-92e941edc22a",
+    "word": "café",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "ˈkæfeɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "咖啡馆；小餐馆"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f955c2e8-a833-428e-83fb-7cd6dc416d74",
+    "word": "cafeteria",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "ˌkæfɪˈtɪəriə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "自助餐馆（或食堂）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2188d64a-0be5-4a07-8f47-fa27c6831650",
+    "word": "cage",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "keɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "笼子"
+      },
+      {
+        "type": "vt",
+        "des": "把……关入笼中"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ad00eed2-ad25-4827-b0e1-00dd8573cf2f",
+    "word": "cake",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "keɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蛋糕；饼，糕"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5879703a-32b9-43d9-aef4-7780bbe8165f",
+    "word": "calculate",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "ˈkælkjuleɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "计算；估计；推测"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "calculation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "计算；估计；推测"
+          }
+        ],
+        "id": "c4269070-ac5b-4228-9965-8e01403c79b0"
+      },
+      {
+        "type": "word",
+        "word": "calculator",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "计算器"
+          }
+        ],
+        "id": "3be974d4-1e5f-4624-8abf-bfc03864cf6d"
+      }
+    ]
+  },
+  {
+    "id": "c6b54f8e-09a4-444b-8011-4969f74d46c9",
+    "word": "calendar",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "ˈkælɪndə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "日历；日程表"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "098eee85-68ed-4f60-af94-a57de33910e4",
+    "word": "call",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "kɔːl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "叫；打电话给"
+      },
+      {
+        "type": "vi",
+        "des": "叫；打电话；拜访"
+      },
+      {
+        "type": "n",
+        "des": "呼叫；电话；拜访"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "call for",
+        "trans": "要求，需要",
+        "example": [
+          {
+            "value": "Working as a teacher in the kindergarten calls for a lot of patience.",
+            "trans": "做幼儿园老师需要极大的耐心。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "call in",
+        "trans": "约请"
+      },
+      {
+        "type": "phrase",
+        "value": "call off",
+        "trans": "取消"
+      },
+      {
+        "type": "phrase",
+        "value": "call on sb. /at sp.",
+        "trans": "拜访某人/某地"
+      },
+      {
+        "type": "phrase",
+        "value": "call on ... to do",
+        "trans": "号召……做",
+        "example": [
+          {
+            "value": "Our school calls on the students to learn about the latest development in science and technology.",
+            "trans": "我们学校号召学生们去了解科技发展的最新动态。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "so-called",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "所谓的"
+          }
+        ],
+        "id": "62dab910-4cc8-444f-8f15-8db7db3d80d9"
+      }
+    ]
+  },
+  {
+    "id": "42c3b7f0-a33f-498d-b1f0-396869dbffd5",
+    "word": "calligraphy",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "kəˈlɪgrəfi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "书法"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "740a9542-3801-4e8e-a561-1b7c2c34d623",
+    "word": "calm",
+    "sense": 1,
+    "page": 46,
+    "phonetic": "kɑːm",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "镇静（的）；平静（的）"
+      },
+      {
+        "type": "n",
+        "des": "镇静（的）；平静（的）"
+      },
+      {
+        "type": "v",
+        "des": "（使）沉着，（使）冷静；（使）平静"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "calm (sb.) down",
+        "trans": "（使某人）冷静下来",
+        "example": [
+          {
+            "value": "When you are nervous, taking a deep breath can help you calm down.",
+            "trans": "当你紧张的时候，深呼吸可以帮你冷静下来。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5e94d7fa-11f7-4147-8693-24426f331fad",
+    "word": "calorie",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkæləri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "卡（路里）（热量单位）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4bb9acee-488a-490c-ab27-6e2b5b1208cc",
+    "word": "camel",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkæməl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "骆驼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "50ef12e0-c0fd-4c4e-9779-dd349aa61fb8",
+    "word": "camera",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkæmərə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "照相机；摄像机"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cameraman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "摄影师",
+            "form": "[pl.] -men"
+          }
+        ],
+        "id": "418e56f6-0ca6-434b-bd01-8f709272b925"
+      }
+    ]
+  },
+  {
+    "id": "949940ac-77e5-49a3-bd6e-29467d138c2a",
+    "word": "camp",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "kæmp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "野营；营地"
+      },
+      {
+        "type": "vi",
+        "des": "野营；宿营"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "campsite",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "营地"
+          }
+        ],
+        "id": "aefd2408-0a27-4386-a77c-bef28f661682"
+      }
+    ]
+  },
+  {
+    "id": "3f96deaa-64e7-45ec-8f7e-cd147855cbe7",
+    "word": "campaign",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "kæmˈpeɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "战役；运动；活动；竞选"
+      },
+      {
+        "type": "vi",
+        "des": "参加（或发起）运动；参加（或从事）竞选"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "advertising campaign",
+        "trans": "广告战"
+      },
+      {
+        "type": "phrase",
+        "value": "sales campaign",
+        "trans": "推销活动"
+      }
+    ]
+  },
+  {
+    "id": "cc627e45-3b0a-4a47-a092-23f1f55bc4b7",
+    "word": "campus",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkæmpəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "校园"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on campus",
+        "trans": "在校园内"
+      }
+    ]
+  },
+  {
+    "id": "914a7f64-09c8-449c-91ad-704ead9df786",
+    "word": "can",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "kæn, kən",
+    "trans": [
+      {
+        "type": "v",
+        "des": "会，能够；可以；可能",
+        "form": "v. aux."
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "can not/never ... too ...",
+        "trans": "再……也不为过",
+        "example": [
+          {
+            "value": "In order to afford to go abroad, you cannot be too economical.",
+            "trans": "为了承担得起出国的费用，你无论怎样节俭都是不过分的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "cannot",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "否定形式",
+            "form": "v. aux."
+          }
+        ],
+        "id": "394af9ea-b328-4294-b4ad-cf397829c3f0"
+      }
+    ]
+  },
+  {
+    "id": "6372728f-e6c5-4f8e-b269-6fcb191d58a9",
+    "word": "can",
+    "sense": 2,
+    "page": 47,
+    "phonetic": "kæn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "罐；罐头"
+      },
+      {
+        "type": "vt",
+        "des": "把（食品等）装罐",
+        "form": "-nn-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "canned",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "罐装的"
+          }
+        ],
+        "id": "2c140337-7112-4d70-90d9-09c43cfd52e6"
+      }
+    ]
+  },
+  {
+    "id": "df52ff0e-ebf4-4703-b2a0-267b9c934710",
+    "word": "canal",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "kəˈnæl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "运河"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "258552b3-6d9f-4df7-b4c1-4ec53abfc76e",
+    "word": "cancel",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkænsəl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "取消；删去",
+        "form": "-ll-, -l-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "81ec82aa-991d-4200-9991-4900c604c7af",
+    "word": "cancer",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkænsə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "癌（症）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "38ff0a15-a992-47d0-b803-e8b9e3e20639",
+    "word": "candidate",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkændɪdeɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "候选人；求职者；应试者"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "895ef534-f1c0-410b-9d01-32a8f2f2ade4",
+    "word": "candle",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkændl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蜡烛"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3943829c-4f91-4366-83c3-4c9bca2765c6",
+    "word": "candy",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkændi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "糖果"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dc4db5a5-e6e7-4062-861b-832397bed777",
+    "word": "canteen",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "kænˈtiːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "食堂；小卖部"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "97ffd0d7-81b4-452e-9d49-75e3160a9134",
+    "word": "cap",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "kæp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "帽子；罩，盖"
+      },
+      {
+        "type": "vt",
+        "des": "给……戴帽（或加盖、加顶）；覆盖；限定（金额）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ca056925-deb2-4673-9603-4a9222e13035",
+    "word": "capable",
+    "sense": 1,
+    "page": 47,
+    "phonetic": "ˈkeɪpəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有能力的；能干的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be capable of doing sth.",
+        "trans": "有能力做某事",
+        "example": [
+          {
+            "value": "As a top student in the class, she is capable of working out these maths problems.",
+            "trans": "作为班上的尖子学生，她有能力解答这些数学题。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "capability",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "能力"
+          }
+        ],
+        "id": "57cab549-eefe-4d1a-95a2-4205681703ca"
+      },
+      {
+        "type": "word",
+        "word": "incapable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无能力的"
+          }
+        ],
+        "id": "49f5f4ae-7c2b-4d8a-ae1b-2084a8fd5a0c"
+      }
+    ]
+  },
+  {
+    "id": "ba7cd3c0-d617-4c2f-99c8-56701359c7be",
+    "word": "capacity",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "kəˈpæsəti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "能力；容量；产量，生产力"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d47df561-1070-4f4c-89b0-bd2eb160de88",
+    "word": "capital",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "ˈkæpɪtl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "首都；首府；资本；大写字母"
+      },
+      {
+        "type": "adj",
+        "des": "主要的；大写的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "capitalist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "资本主义的"
+          },
+          {
+            "type": "n",
+            "des": "资本主义者；资本家"
+          }
+        ],
+        "id": "f7387ba7-6bfe-4202-a9ca-b499ba332134"
+      }
+    ]
+  },
+  {
+    "id": "9f4f1013-6f6b-40de-8ab1-e3899a3a4d01",
+    "word": "capsule",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "ˈkæpsjuːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胶囊；太空舱"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "time capsule",
+        "trans": "时间胶囊，时代文物贮藏器（收藏具有时代特征的物品）"
+      }
+    ]
+  },
+  {
+    "id": "11b1703d-4714-4f07-96db-3e528e5f4060",
+    "word": "captain",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "ˈkæptɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "船长，机长；队长；上尉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "92dd8d60-cac9-481b-b3e2-7d52fd38e2e8",
+    "word": "capture",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "ˈkæptʃə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "捕获；俘虏；占领"
+      },
+      {
+        "type": "n",
+        "des": "捕获；俘虏；占领"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6fb3a7ca-bb02-41d7-ae5d-1bd8081425fa",
+    "word": "car",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "kɑː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（小）汽车；（火车）客厢"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "92b7fd82-fb51-484b-8f45-7317abb61df4",
+    "word": "carbon",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "ˈkɑːbən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "碳"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "low-carbon life",
+        "trans": "低碳生活"
+      }
+    ]
+  },
+  {
+    "id": "5727583f-4ca6-4182-afa1-611d8cd738c0",
+    "word": "card",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "kɑːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "卡（片）；纸牌，扑克牌"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a01144cc-3670-439e-8203-68df829045af",
+    "word": "care",
+    "sense": 1,
+    "page": 48,
+    "phonetic": "keə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "照顾；关心；小心；忧虑"
+      },
+      {
+        "type": "v",
+        "des": "照顾；关心；介意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take care of",
+        "trans": "照顾，照料；爱护",
+        "example": [
+          {
+            "value": "I am very grateful to you for taking good care of my daughter.",
+            "trans": "非常感谢你把我女儿照顾得很好。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "Take care (not to do ...)",
+        "trans": "小心，注意（不要……）"
+      },
+      {
+        "type": "phrase",
+        "value": "care about",
+        "trans": "关心；介意，在乎",
+        "example": [
+          {
+            "value": "She doesn’t care about the reward, and what matters to her is her experiment.",
+            "trans": "她不在乎报酬，对她来说重要的是她的实验。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "care for",
+        "trans": "关心；照顾；喜欢",
+        "example": [
+          {
+            "value": "Contrary to your view, I don’t care for the design of the furniture.",
+            "trans": "与你的观点相反，我不喜欢这件家具的设计。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "day-care center",
+        "trans": "日托中心，托儿所"
+      },
+      {
+        "type": "word",
+        "word": "caring",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "关心照顾人的"
+          }
+        ],
+        "id": "a5792f49-be78-49c5-8248-eebe655138b5"
+      }
+    ]
+  },
+  {
+    "id": "b12b74a0-17a5-49e4-a2f7-686429590206",
+    "word": "career",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "kəˈrɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "生涯；职业，事业"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5e7759bf-ba3b-4340-b7ac-11abec8af4cb",
+    "word": "careful",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "ˈkeəfʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "小心的；仔细的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Be careful not to do ...",
+        "trans": "注意不要……"
+      }
+    ]
+  },
+  {
+    "id": "0c50f116-7539-40b5-b426-de9c8c4d588d",
+    "word": "careless",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "ˈkeəlɪs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "粗心的；疏忽的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "02b64b81-1fc6-4f4e-aaae-8d53cafb4ca9",
+    "word": "carpet",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "ˈkɑːpɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地毯"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ffa19fdc-1d78-4504-a03f-422b33aeb6a0",
+    "word": "carrot",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "ˈkærət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胡萝卜"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "853ff0fb-067b-4346-9608-835eb0b43a4f",
+    "word": "carry",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "ˈkæri",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "携带；运送；担负；刊载，报道"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "carry out",
+        "trans": "实施（计划等）",
+        "example": [
+          {
+            "value": "Her plan sounds good, but we’ll have much difficulty carrying it out.",
+            "trans": "她的计划听上去很好，可是我们实施起来将困难重重。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "carry on",
+        "trans": "继续"
+      },
+      {
+        "type": "phrase",
+        "value": "be/get carried away",
+        "trans": "忘乎所以；浑然忘我"
+      }
+    ]
+  },
+  {
+    "id": "2bbd8496-d8ee-48bd-ade4-91f3c8e0d299",
+    "word": "cartoon",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "kɑːˈtuːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "动画片；漫画"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cartoonist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "漫画家"
+          }
+        ],
+        "id": "0f27a539-52e7-40bc-b14b-d97092648ea2"
+      }
+    ]
+  },
+  {
+    "id": "49904613-368d-41f9-9db8-32b18c0777c3",
+    "word": "carve",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "kɑːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "雕刻；切（肉）；（与表示“向上”的副词连用）瓜分"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "carving",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雕刻（术）；雕刻品"
+          }
+        ],
+        "id": "14401951-8f34-4a3f-8401-2b57434f4252"
+      }
+    ]
+  },
+  {
+    "id": "37473f72-cc80-4410-bd8b-9abf5b79311c",
+    "word": "case",
+    "sense": 1,
+    "page": 49,
+    "phonetic": "keɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "情况；（常与定冠词连用）实情；事例；案件；病例"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in case",
+        "trans": "（连）以免；万一；（副）以防万一",
+        "example": [
+          {
+            "value": "You’d better take more warm clothes with you in case you get a cold.",
+            "trans": "你最好多带一些保暖的衣服，以防感冒。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in case of sth.",
+        "trans": "以免；万一",
+        "example": [
+          {
+            "value": "In case of bad weather, the wedding will be held indoors.",
+            "trans": "万一天气不好，婚礼将在室内举行。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in any case",
+        "trans": "无论如何"
+      },
+      {
+        "type": "phrase",
+        "value": "in no case",
+        "trans": "绝不"
+      },
+      {
+        "type": "phrase",
+        "value": "as is often the case",
+        "trans": "这是常有的事"
+      },
+      {
+        "type": "phrase",
+        "value": "a case in point",
+        "trans": "佐证，恰当的例子"
+      }
+    ]
+  },
+  {
+    "id": "139781c8-ddd8-48b8-8e6a-5f9eede6a547",
+    "word": "cash",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "kæʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "现金"
+      },
+      {
+        "type": "vt",
+        "des": "兑现（支票等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pay in cash",
+        "trans": "付现金"
+      },
+      {
+        "type": "word",
+        "word": "cashier",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "出纳员；收银员"
+          }
+        ],
+        "id": "ffa8fb3f-0f31-44a0-bc62-8f2b847c3712"
+      },
+      {
+        "type": "word",
+        "word": "cashless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "非现金交易的"
+          }
+        ],
+        "id": "0264d078-c72c-4823-b685-8159a830f1b1"
+      }
+    ]
+  },
+  {
+    "id": "847c0ad5-07c3-4452-a3d4-9e4e27309095",
+    "word": "cast",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "kɑːst",
+    "trans": [
+      {
+        "type": "v",
+        "des": "扔，投，抛；分配角色"
+      },
+      {
+        "type": "n",
+        "des": "扔，投，抛；演员阵容"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "902dc419-3ea2-43b1-b9f5-97b2bf0b57c8",
+    "word": "castle",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "ˈkɑːsl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "城堡"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "67782216-9288-4c74-b528-8d9e052f30e8",
+    "word": "casual",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "ˈkæʒuəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "偶然的；随便的；不经意的，漫不经心的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "casual clothes",
+        "trans": "便装，休闲服"
+      }
+    ]
+  },
+  {
+    "id": "838b33df-76ea-442f-a7f3-f85c33ccf8d7",
+    "word": "cat",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "kæt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "猫"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dd4a9461-ad52-484a-a268-be63e828e693",
+    "word": "catalog(ue)",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "ˈkætəlɒg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "目录（簿或册）"
+      },
+      {
+        "type": "v",
+        "des": "编目录"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8199b337-bbc0-4777-bd4b-e48d2133d36e",
+    "word": "catch",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "kætʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "抓住；赶上（交通工具）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be caught in",
+        "trans": "遇到（雨、交通堵塞等）",
+        "example": [
+          {
+            "value": "I’m afraid that they have been caught in a traffic jam.",
+            "trans": "恐怕他们遇到交通堵塞了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "catch up with",
+        "trans": "赶上……",
+        "example": [
+          {
+            "value": "Because of my illness last week, I missed some lessons, but I will try to catch up with others.",
+            "trans": "上周因为生病我缺了一些课，但是我会努力赶上大家的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "catch on (with ...)",
+        "trans": "受（……的）欢迎"
+      }
+    ]
+  },
+  {
+    "id": "6a88a5ea-e8a6-4d5f-a663-9f97e678c902",
+    "word": "category",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "ˈkætɪgəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "种类，类别"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "categorize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "将……分类"
+          }
+        ],
+        "id": "65871a10-7db9-4a8b-b8a2-b778e4e98304"
+      }
+    ]
+  },
+  {
+    "id": "025818d8-566b-4600-a9bd-4c1fb5d166cd",
+    "word": "cattle",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "ˈkætl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "牛",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7dd7d7d5-7a6b-45fa-9643-444a860e5b68",
+    "word": "cause",
+    "sense": 1,
+    "page": 50,
+    "phonetic": "kɔːz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "导致"
+      },
+      {
+        "type": "n",
+        "des": "导因；（支持或为之奋斗的）事业"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cause sb. sth. = cause sth. to sb.",
+        "trans": "带给某人不好的事物",
+        "example": [
+          {
+            "value": "I’m not quite sure whether the used car will cause me any trouble.",
+            "trans": "我吃不准这辆二手车会不会给我惹麻烦。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "cause ... to do",
+        "trans": "导致……做",
+        "example": [
+          {
+            "value": "Staying in an air-conditioned room for too long can cause people to fall ill.",
+            "trans": "在空调房间待太久会使人生病。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "the cause of",
+        "trans": "……的导因",
+        "example": [
+          {
+            "value": "The police are trying their best to find out the cause of the fire.",
+            "trans": "警方正在竭尽全力查明火灾的原因。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "the cause of education/environmental protection",
+        "trans": "教育/环保事业"
+      }
+    ]
+  },
+  {
+    "id": "4c047ff3-7c32-467a-9d37-baf2718615e5",
+    "word": "cave",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "keɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "山洞；洞穴"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5ef0ddf6-0f52-4456-a5bd-0b9f04f18679",
+    "word": "cease",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "siːs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "停止"
+      },
+      {
+        "type": "n",
+        "des": "停止"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "900b4a82-a039-4663-b37b-03dcf427aa0d",
+    "word": "ceiling",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈsiːlɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "天花板；最大限度"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a5e8ae0d-1fad-4f39-b0d0-4655ef9dd66a",
+    "word": "celebrate",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈselɪbreɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "庆祝"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "celebration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "庆祝（活动）"
+          }
+        ],
+        "id": "925cd3f5-6d04-48d0-b005-1d25043ed686"
+      },
+      {
+        "type": "word",
+        "word": "celebrated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "著名的"
+          }
+        ],
+        "id": "4ffa53e3-76ac-4c71-b3c2-7757def0baac"
+      }
+    ]
+  },
+  {
+    "id": "f51683d2-bbc2-4092-ac94-6a8f94e2655f",
+    "word": "celebrity",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "sɪˈlebrəti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "名人，名流"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fa60a9ad-f2a9-4d88-b56c-5db69488ae8f",
+    "word": "cell",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "sel",
+    "trans": [
+      {
+        "type": "n",
+        "des": "细胞；电池"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cellphone",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "手机，移动电话"
+          }
+        ],
+        "id": "3ab3c3c3-f22a-41a5-ae02-511307308ed5"
+      }
+    ]
+  },
+  {
+    "id": "c25a42f2-3dc1-4100-b5fc-d92722767539",
+    "word": "cent",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "sent",
+    "trans": [
+      {
+        "type": "n",
+        "des": "分（辅币单位）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c953c538-64ac-4cb8-a3ac-42bafaef5649",
+    "word": "centimetre, centimeter",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈsentɪˌmiːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "厘米"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8c1dafa3-06ff-4cbf-acca-5a6695541d3a",
+    "word": "central",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈsentrəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "中心的，中央的；核心的，主要的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "09ee9beb-df4b-40dd-89fc-8a823203267b",
+    "word": "centre, center",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈsentə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "中心，中央"
+      },
+      {
+        "type": "v",
+        "des": "以……为中心（与介词连用）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "self-centered",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "自我中心的"
+          }
+        ],
+        "id": "dbf2b925-b05d-442d-9a7c-4cbf9dc4568f"
+      }
+    ]
+  },
+  {
+    "id": "5080e4ce-de13-43d6-b08b-1d7ddfc6716d",
+    "word": "century",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈsentʃuri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "世纪"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the 21st century",
+        "trans": "在 21 世纪"
+      }
+    ]
+  },
+  {
+    "id": "8a633595-b9ab-40df-9bb7-831590ff3200",
+    "word": "ceremony",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈserɪməʊni",
+    "trans": [
+      {
+        "type": "n",
+        "des": "仪式，典礼"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the opening/closing ceremony",
+        "trans": "开/闭幕式"
+      },
+      {
+        "type": "phrase",
+        "value": "at the graduation/award (awarding) ceremony",
+        "trans": "在毕业/颁奖典礼上"
+      }
+    ]
+  },
+  {
+    "id": "45ab4e12-5951-4099-9fe7-412c3e4cd901",
+    "word": "certain",
+    "sense": 1,
+    "page": 51,
+    "phonetic": "ˈsɜːtən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "确定的；确信的；某个（直接用），某些"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be certain of/that/wh-",
+        "trans": "确信，对……有把握"
+      },
+      {
+        "type": "phrase",
+        "value": "be certain to do",
+        "trans": "一定会……"
+      },
+      {
+        "type": "phrase",
+        "value": "It is certain that ...",
+        "trans": "……是确定的",
+        "example": [
+          {
+            "value": "It’s certain that cutting down trees in large numbers will upset the balance of nature.",
+            "trans": "大量砍伐树木肯定会扰乱生态平衡。"
+          },
+          {
+            "value": "Cutting down trees in large numbers is certain to upset the balance of nature.",
+            "trans": "大量砍伐树木肯定会扰乱生态平衡。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "certainty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "确定"
+          }
+        ],
+        "id": "3751b0ae-3994-463a-80b8-1efce5cd33e6"
+      },
+      {
+        "type": "word",
+        "word": "uncertain",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不确定的；不确信的"
+          }
+        ],
+        "id": "31d9d394-bb20-4c46-b6ab-b03955c2a8a5"
+      }
+    ]
+  },
+  {
+    "id": "6355bcf2-9f82-48ae-969f-1de84914a273",
+    "word": "certainly",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "ˈsɜːtənli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "当然，当然可以；必定地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9826534b-48ba-4caf-876f-012798fae37d",
+    "word": "certificate",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "səˈtɪfɪkət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "证书；证明"
+      },
+      {
+        "type": "vt",
+        "des": "发证书给……；用证书批准（或证明）（常用被动）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3c23b8bc-607f-40c6-a1bc-9494ff28b98c",
+    "word": "chain",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "tʃeɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "链条；一系列，一连串；连锁店"
+      },
+      {
+        "type": "vt",
+        "des": "用链条拴住；束缚"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "chain store",
+        "trans": "连锁店"
+      }
+    ]
+  },
+  {
+    "id": "e86552ff-c21a-4349-bac4-b63b89879cf7",
+    "word": "chair",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "tʃeə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "椅子"
+      },
+      {
+        "type": "vt",
+        "des": "担任（会议等）的主席；主持（会议等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "62dc808b-820b-4e0f-a96d-ef94073d7de8",
+    "word": "chairman",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "ˈtʃeəmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "主席；董事长；会长（女性用）",
+        "form": "[pl.] -men"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bd26371a-3718-44a5-891f-e1ef42dd67cb",
+    "word": "chalk",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "tʃɔːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "粉笔"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "768b1745-618f-4cd4-8c41-fbbb13b47667",
+    "word": "challenge",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "ˈtʃælɪndʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "挑战"
+      },
+      {
+        "type": "vt",
+        "des": "向……挑战；对……提出质疑"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "meet the challenge",
+        "trans": "迎接挑战"
+      },
+      {
+        "type": "word",
+        "word": "challenging",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有挑战性的"
+          }
+        ],
+        "id": "17a47fed-c47d-4e08-b75a-63a1ccef3650"
+      }
+    ]
+  },
+  {
+    "id": "a3a671e2-1cad-440d-8036-267e12ff9522",
+    "word": "champion",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "ˈtʃæmpiən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "冠军"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "championship",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "冠军称号"
+          }
+        ],
+        "id": "83f3b049-9129-4062-881d-30943a80f727"
+      },
+      {
+        "type": "phrase",
+        "value": "win the championship",
+        "trans": "赢得冠军头衔"
+      }
+    ]
+  },
+  {
+    "id": "13d49752-ca4e-4ad2-bddf-0cb124baf9a9",
+    "word": "chance",
+    "sense": 1,
+    "page": 52,
+    "phonetic": "tʃɑːns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "机会，机遇；可能性"
+      },
+      {
+        "type": "vi",
+        "des": "碰巧，偶然发生"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a chance to do/of doing",
+        "trans": "做……的机会",
+        "example": [
+          {
+            "value": "The singing competition provides me with a rare chance to challenge myself.",
+            "trans": "这次歌咏比赛给了我一次千载难逢的机会挑战自我。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "catch/seize/grasp a chance",
+        "trans": "抓住机会"
+      },
+      {
+        "type": "phrase",
+        "value": "miss a chance",
+        "trans": "错过机会"
+      },
+      {
+        "type": "phrase",
+        "value": "take a chance/chances",
+        "trans": "冒险；碰运气"
+      },
+      {
+        "type": "phrase",
+        "value": "(The) chances are (that) ...",
+        "trans": "很可能……",
+        "example": [
+          {
+            "value": "Chances are that he will recover in a week if he receives timely treatment.",
+            "trans": "如果他得到及时的治疗，很可能在一个星期内康复。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7b76c0a3-b131-444c-b54a-03b60c6b6c5b",
+    "word": "change",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "tʃeɪndʒ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "改变，变化；更换；换乘"
+      },
+      {
+        "type": "n",
+        "des": "改变，变化；更换；换乘"
+      },
+      {
+        "type": "n",
+        "des": "零钱；找零"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "change ... for",
+        "trans": "将某物更换为同种物品的一件",
+        "example": [
+          {
+            "value": "I don’t like the color, so may I change it for a different one?",
+            "trans": "我不喜欢这颜色，我可以换一件吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "change (...) into",
+        "trans": "（把……）变成；把……兑换成"
+      },
+      {
+        "type": "phrase",
+        "value": "change for the better/worse",
+        "trans": "好转/恶化"
+      },
+      {
+        "type": "phrase",
+        "value": "keep the change",
+        "trans": "留下零钱，不用找了"
+      },
+      {
+        "type": "word",
+        "word": "changeable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "易变的，变化莫测的；可变的"
+          }
+        ],
+        "id": "0c1e159d-e45c-44b3-8e8c-8b6b368f104e"
+      }
+    ]
+  },
+  {
+    "id": "11476fe5-9641-4e16-896b-be83ae88d51b",
+    "word": "channel",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "ˈtʃænəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "海峡；（电视）频道；渠道"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b1702e79-bcb9-42e9-968a-dd20284f0cd7",
+    "word": "chaos",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "ˈkeɪɒs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "混乱"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in chaos",
+        "trans": "混乱；狼藉"
+      },
+      {
+        "type": "word",
+        "word": "chaotic",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "混乱的"
+          }
+        ],
+        "id": "2ab6a0ec-9670-4cc4-b373-6ad876e9da23"
+      }
+    ]
+  },
+  {
+    "id": "93a56a4d-2406-46fb-95f7-00e50c37a7de",
+    "word": "chapter",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "ˈtʃæptə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（书等的）章，回，篇"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "78e82502-c5c7-4a6b-898b-83a8cd2348b3",
+    "word": "character",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "ˈkærəktə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "特征；性格；人物，角色；文字"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Chinese characters",
+        "trans": "汉字"
+      },
+      {
+        "type": "word",
+        "word": "characterize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "是……的特征；描述……的特征"
+          }
+        ],
+        "id": "ea8eff11-695e-4774-9f92-1eee979a3cc5"
+      },
+      {
+        "type": "phrase",
+        "value": "be characterized by",
+        "trans": "以……为特征"
+      }
+    ]
+  },
+  {
+    "id": "34647338-8149-49ee-8333-2c8765846f5b",
+    "word": "characteristic",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "ˌkærəktəˈrɪstɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "特征"
+      },
+      {
+        "type": "adj",
+        "des": "特有的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be characteristic of",
+        "trans": "是……特有的"
+      }
+    ]
+  },
+  {
+    "id": "309aea74-6777-4d61-899c-1f2853182335",
+    "word": "charge",
+    "sense": 1,
+    "page": 53,
+    "phonetic": "tʃɑːdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "掌管；费用；充电；谴责；控告"
+      },
+      {
+        "type": "vt",
+        "des": "要价，收费；充电；谴责；控告"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in charge of",
+        "trans": "负责，掌管"
+      },
+      {
+        "type": "phrase",
+        "value": "in the charge of = in one’s charge",
+        "trans": "由……负责、掌管",
+        "example": [
+          {
+            "value": "While the manager is away, Robert will be in charge of your department.",
+            "trans": "经理不在的时候，由 Robert 负责你们部门。"
+          },
+          {
+            "value": "While the manager is away, your department will be in the charge of Robert.",
+            "trans": "经理不在的时候，由 Robert 负责你们部门。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take charge of",
+        "trans": "负责，掌管"
+      },
+      {
+        "type": "phrase",
+        "value": "free of charge",
+        "trans": "免费"
+      },
+      {
+        "type": "phrase",
+        "value": "charge sb. with",
+        "trans": "谴责/控告某人……",
+        "example": [
+          {
+            "value": "He was charged with drunken driving.",
+            "trans": "他被控酒后驾车。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "overcharge",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "对……要价过高"
+          },
+          {
+            "type": "n",
+            "des": "过高的要价"
+          }
+        ],
+        "id": "6c197095-f2a9-40a7-bd67-04f15d1f0229"
+      },
+      {
+        "type": "word",
+        "word": "recharge",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "再充电"
+          }
+        ],
+        "id": "e77ae982-9f30-4462-a2d2-99286f116f81"
+      },
+      {
+        "type": "word",
+        "word": "rechargeable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可再充电的"
+          }
+        ],
+        "id": "6184ab32-a4b8-4c3f-acb8-18d72fa8339b"
+      }
+    ]
+  },
+  {
+    "id": "df4f5d2b-2d50-4a3c-95d7-f4e0c5875228",
+    "word": "charity",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "ˈtʃærəti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "慈善（事业）；慈善团体；救济（物）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "charity activity",
+        "trans": "公益活动"
+      },
+      {
+        "type": "phrase",
+        "value": "charity sale",
+        "trans": "义卖"
+      },
+      {
+        "type": "word",
+        "word": "charitable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "慈善的；仁慈的"
+          }
+        ],
+        "id": "572a746e-1bc3-45ae-8dfa-b3e3abe64cc2"
+      }
+    ]
+  },
+  {
+    "id": "884c4b8d-35e7-4228-a8b4-4f4753feba44",
+    "word": "charm",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃɑːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "魅力"
+      },
+      {
+        "type": "vt",
+        "des": "使陶醉；吸引，迷住"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "charming",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有魅力的，迷人的"
+          }
+        ],
+        "id": "295bbfb6-8890-44bf-940e-d3221f4b07ae"
+      }
+    ]
+  },
+  {
+    "id": "b5834346-d5be-47bc-900a-ccd8db7b804d",
+    "word": "chart",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃɑːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "图表；航海图，航空图"
+      },
+      {
+        "type": "vt",
+        "des": "绘制……的图表（或航海图、航空图）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1d04d72f-303c-4ec2-8541-ad5ba3e089af",
+    "word": "chase",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃeɪs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "追逐；追捕；追求；赶出"
+      },
+      {
+        "type": "n",
+        "des": "追逐；追捕；追求；赶出"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a5a24db0-b05a-4a54-962a-10581cd52ab5",
+    "word": "chat",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃæt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "闲谈，聊天",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "闲谈，聊天",
+        "form": "-tt-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "45a96cb6-194a-4b6f-92e2-d5505cebe47e",
+    "word": "cheap",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃiːp",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "便宜的，廉价的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7b1b5d8a-90c0-4397-bb14-1c26375323f8",
+    "word": "cheat",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃiːt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "欺骗"
+      },
+      {
+        "type": "n",
+        "des": "欺骗；骗子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "339ed199-f07c-474e-9186-c4974591b17c",
+    "word": "check",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃek",
+    "trans": [
+      {
+        "type": "v",
+        "des": "检查；核对；托运（行李）"
+      },
+      {
+        "type": "n",
+        "des": "检查；核对；支票"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "check in",
+        "trans": "办理入住手续；办理登机手续"
+      },
+      {
+        "type": "phrase",
+        "value": "check into the hotel",
+        "trans": "登记入住宾馆"
+      },
+      {
+        "type": "phrase",
+        "value": "check out",
+        "trans": "结账离开"
+      },
+      {
+        "type": "phrase",
+        "value": "pay by check/cheque",
+        "trans": "以支票付款"
+      },
+      {
+        "type": "word",
+        "word": "checklist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "清单；检查单"
+          }
+        ],
+        "id": "c23247cc-dce3-4861-936a-bcb9a00026b4"
+      },
+      {
+        "type": "word",
+        "word": "checkout",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（从宾馆等）结账离开；（超市等的）付款台"
+          }
+        ],
+        "id": "806fc97e-9576-4557-b9e9-e1860e7d8372"
+      },
+      {
+        "type": "word",
+        "word": "checkup",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "检查；体检"
+          }
+        ],
+        "id": "6344637a-442b-4b63-b933-1deab111c52d"
+      }
+    ]
+  },
+  {
+    "id": "dc3e7c80-5d32-44f0-9b41-cd7598ac7abd",
+    "word": "cheek",
+    "sense": 1,
+    "page": 54,
+    "phonetic": "tʃiːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "面颊"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e9d38182-81cd-4c5d-b172-9a4eaac11274",
+    "word": "cheer",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃɪə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）振奋，（使）高兴；（向……）欢呼，（为……）喝彩"
+      },
+      {
+        "type": "n",
+        "des": "振奋，高兴；欢呼，喝彩"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cheer up",
+        "trans": "（使）振作起来；（使）高兴起来"
+      },
+      {
+        "type": "word",
+        "word": "cheerful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "愉快的"
+          }
+        ],
+        "id": "880a4729-9246-4c50-b917-7eaa8303eed7"
+      }
+    ]
+  },
+  {
+    "id": "2a78a499-375d-4d81-baa9-237fcd6b9c47",
+    "word": "cheese",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃiːz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "奶酪"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8137bf87-cf53-4302-8053-30914dce66be",
+    "word": "chef",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ʃef",
+    "trans": [
+      {
+        "type": "n",
+        "des": "厨师；主厨"
+      },
+      {
+        "type": "vi",
+        "des": "当厨师",
+        "form": "-ff-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "881c7ad7-ec02-4bce-968b-046e7d057731",
+    "word": "chemical",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ˈkemɪkəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "化学的"
+      },
+      {
+        "type": "n",
+        "des": "化学（制）品"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ba0781ee-e78e-4476-be71-e2cf43a80fdf",
+    "word": "chemist",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ˈkemɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "化学家；药剂师；药商"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a/the chemist’s",
+        "trans": "药房，药店"
+      }
+    ]
+  },
+  {
+    "id": "968489c5-bdf6-49cb-bb33-88832cd6ecda",
+    "word": "chemistry",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ˈkemɪstri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "化学"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9256fd08-b972-4584-a7b6-4cc67297aac1",
+    "word": "chess",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃes",
+    "trans": [
+      {
+        "type": "n",
+        "des": "国际象棋"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e1aa36e1-9f4f-4e87-9266-3a6a415dccee",
+    "word": "chest",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胸（部）；箱子，柜子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "43e64ad6-4e76-4c93-be75-2c7d3158eb29",
+    "word": "chew",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃuː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "咀嚼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b425384f-359a-45be-b77e-402fdf6fd084",
+    "word": "chicken",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ˈtʃɪkɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小鸡；鸡肉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2b986e5d-429e-4aa2-b022-ba8ba053f98f",
+    "word": "chief",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃiːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "首领，领袖；上司"
+      },
+      {
+        "type": "adj",
+        "des": "主要的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the chief engineer/editor/cook",
+        "trans": "总工程师/总编/主厨"
+      }
+    ]
+  },
+  {
+    "id": "7ab79254-2ff1-48f0-8253-41153a52884c",
+    "word": "child",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃaɪld",
+    "trans": [
+      {
+        "type": "n",
+        "des": "孩子",
+        "form": "[pl.] children /ˈtʃɪldrən/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "childhood",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "童年，幼年"
+          }
+        ],
+        "id": "86f277ce-b688-4698-ab75-c1cda9c399b1"
+      },
+      {
+        "type": "phrase",
+        "value": "in one’s childhood",
+        "trans": "在童年"
+      },
+      {
+        "type": "word",
+        "word": "childish",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "孩子气的，幼稚的"
+          }
+        ],
+        "id": "d39fb763-649a-4567-bf5d-36b22039742b"
+      },
+      {
+        "type": "word",
+        "word": "childbirth",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "分娩，生产"
+          }
+        ],
+        "id": "943f8cef-3f36-45e7-8d4c-56bb7e62d32d"
+      },
+      {
+        "type": "word",
+        "word": "childlike",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "孩子般的，天真的"
+          }
+        ],
+        "id": "e1184d9a-b8d3-4e5f-a8cc-4b8e6116b403"
+      }
+    ]
+  },
+  {
+    "id": "06a77293-bba8-4082-9519-7a4cec0ceef6",
+    "word": "china",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ˈtʃaɪnə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "瓷器"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "43eee3d0-8971-4cbc-ac10-eb8f7afafdd7",
+    "word": "chip",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（食物等的）薄片；（常用复数）炸薯条，薯片；【电子】芯片"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "eb8f85dd-c855-430a-8c7a-40d6e71b222c",
+    "word": "chocolate",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "ˈtʃɒkələt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "巧克力"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "efd733fe-0dd0-4e2e-b538-0cfed806d5e6",
+    "word": "choice",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃɔɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "选择；抉择"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have no choice but to do",
+        "trans": "别无选择，只得……",
+        "example": [
+          {
+            "value": "At that time the taxi driver had no choice but to turn to the tourist for help.",
+            "trans": "当时，那位出租车司机别无选择，只能求助于游客。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make a choice",
+        "trans": "做选择"
+      }
+    ]
+  },
+  {
+    "id": "ebb21f2c-194f-41db-b389-60c5f9b2e531",
+    "word": "choke",
+    "sense": 1,
+    "page": 55,
+    "phonetic": "tʃəʊk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）窒息；（使）哽噎"
+      },
+      {
+        "type": "n",
+        "des": "（使）窒息；（使）哽噎"
+      },
+      {
+        "type": "v",
+        "des": "阻塞；塞满"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "863a487a-9530-4172-b93d-7135baa0f8b5",
+    "word": "choose",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "tʃuːz",
+    "trans": [
+      {
+        "type": "v",
+        "des": "选择；选举"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "choose from",
+        "trans": "从……中选择",
+        "example": [
+          {
+            "value": "There were so many electric toys to choose from in the shop that he didn’t know which to choose.",
+            "trans": "商店里有这么多的电动玩具可供挑选，他不知道选哪一个好。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "choose sb. (as/to be) ...",
+        "trans": "选某人为……（后接独一无二的职位时不加冠词）",
+        "example": [
+          {
+            "value": "As most people had expected, Jim was chosen as captain of the football team.",
+            "trans": "众望所归，吉姆当选了足球队队长。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "choose to do",
+        "trans": "选择做",
+        "example": [
+          {
+            "value": "He chose to face up to the failure instead of giving himself up.",
+            "trans": "他选择勇敢面对失败，而不是自暴自弃。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc9d9877-502c-422f-9083-6ed1c906ccca",
+    "word": "chopsticks",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈtʃɒpstɪks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "筷子",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2c993625-1775-44e5-ba4c-9c41b222fda7",
+    "word": "chorus",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈkɔːrəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "合唱团；合唱曲；齐声，异口同声"
+      },
+      {
+        "type": "v",
+        "des": "齐声说（或唱）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in chorus",
+        "trans": "齐声地，一齐地；合唱地"
+      }
+    ]
+  },
+  {
+    "id": "aba25632-e7d1-41c4-9b62-51bdbe1f50b4",
+    "word": "Christmas",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈkrɪsməs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "圣诞节"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "42f83397-bdb3-4a96-820a-493286feeb21",
+    "word": "church",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "tʃɜːtʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "教堂；礼拜；（常大写）（基督教）教会"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "703d7df3-e253-4ef0-b624-56e26e0e1fc5",
+    "word": "cigarette",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˌsɪgəˈret",
+    "trans": [
+      {
+        "type": "n",
+        "des": "香烟"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "84585f65-a812-4e4b-a93c-4cc34be929c8",
+    "word": "cinema",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈsɪnəmə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电影院；电影（业）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "509c9ecd-cab6-4143-bf5c-b82a3c96d247",
+    "word": "circle",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈsɜːkl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "环绕；圈出；盘旋"
+      },
+      {
+        "type": "n",
+        "des": "圆，环；（相同兴趣、职业等的人形成的）圈子，界；循环"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "circular",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "圆形的，环形的；环绕的；循环的"
+          }
+        ],
+        "id": "5a734083-acaf-4a81-a407-2343d1f34208"
+      }
+    ]
+  },
+  {
+    "id": "7fc65ac3-ac1f-441e-9794-dc763278de4b",
+    "word": "circuit",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈsɜːkɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电路；环线；巡回"
+      },
+      {
+        "type": "v",
+        "des": "（绕……）环行"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4c8d2685-d14c-4178-a803-08be4fe1971b",
+    "word": "circumstance",
+    "sense": 1,
+    "page": 56,
+    "phonetic": "ˈsɜːkəmstəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）情况"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "under/in no circumstances",
+        "trans": "绝不",
+        "example": [
+          {
+            "value": "Under no circumstances will I break my promise to be honest and faithful.",
+            "trans": "在任何情况下我都不会违背做一个诚实守信人的承诺。（倒装句）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08c21b64-2e0f-4862-bfcf-f644c3ebdbf0",
+    "word": "circus",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "ˈsɜːkəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "马戏团；（用定冠词）马戏表演；（古罗马）露天圆形竞技场"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "go to the circus",
+        "trans": "去看马戏"
+      }
+    ]
+  },
+  {
+    "id": "e09c5e46-6e7f-454d-a24f-21d6c46a896e",
+    "word": "cite",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "saɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "引用；引证"
+      },
+      {
+        "type": "n",
+        "des": "引用；引文"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cite ... as",
+        "trans": "提及（原因）；举出（示例）",
+        "example": [
+          {
+            "value": "Some people cite their stress at work as one of the reasons for sleeplessness.",
+            "trans": "一些人指出工作压力是让他们失眠的原因之一。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "citation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "引用；引文"
+          }
+        ],
+        "id": "c787cf06-3b47-4072-8977-0cb0584b0e36"
+      }
+    ]
+  },
+  {
+    "id": "0af5bca1-706d-43c4-81c6-de7b8522730d",
+    "word": "citizen",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "ˈsɪtɪzən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "市民；公民"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "citizenship",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "市民（或公民）身份"
+          }
+        ],
+        "id": "15e29559-a3f9-4e19-abcb-3d1e7345014f"
+      }
+    ]
+  },
+  {
+    "id": "cc21bd7c-6e70-43ce-9ae3-e3ee8f0b68c2",
+    "word": "city",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "ˈsɪtɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "城市"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1c297b86-e0c7-4384-b58e-79dc0f287890",
+    "word": "civil",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "ˈsɪvəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "国内的；公民的，平民的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a394988a-295d-41be-822b-a2e3d06e7c71",
+    "word": "civilian",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "səˈvɪljən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "平民（的）"
+      },
+      {
+        "type": "adj",
+        "des": "平民（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9219f077-63a1-4bee-a69d-ee6cd3c1b3aa",
+    "word": "civilisation, civilization",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "ˌsɪvɪlaɪˈzeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "文明；开化"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "civilize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使文明；使开化"
+          }
+        ],
+        "id": "b6077ff5-c489-4bab-b534-f6b95c01a0b1"
+      },
+      {
+        "type": "word",
+        "word": "civilized",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "文明的；开化的"
+          }
+        ],
+        "id": "90e37fed-9d3e-4952-af58-a77b8564cff5"
+      },
+      {
+        "type": "word",
+        "word": "uncivilized",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不文明的；未开化的"
+          }
+        ],
+        "id": "19cbb354-871a-490b-b75d-8eb3620ef6cc"
+      }
+    ]
+  },
+  {
+    "id": "150789a2-f27d-48d1-a6ae-062a8feb1ca7",
+    "word": "claim",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "kleɪm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "声称；认领；（根据权利）要求"
+      },
+      {
+        "type": "n",
+        "des": "声称；认领；（根据权利）要求"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "claim that/to do",
+        "trans": "声称……",
+        "example": [
+          {
+            "value": "The scientists claim that they have found a new cure for this disease.",
+            "trans": "科学家们声称找到了治疗这种疾病的新方法。"
+          },
+          {
+            "value": "The scientists claim to have found a new cure for this disease.",
+            "trans": "科学家们声称找到了治疗这种疾病的新方法。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It is claimed that ...",
+        "trans": "有人声称……",
+        "example": [
+          {
+            "value": "It is claimed that humor not only affects patients' moods, but helps them recover faster.",
+            "trans": "有人宣称，幽默不仅能影响病人的情绪，还能使他们早日康复。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "55a44a2a-4cea-4564-b9a2-d56a286b9232",
+    "word": "clap",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "klæp",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "拍（手）；鼓（掌）",
+        "form": "-pp-"
+      },
+      {
+        "type": "vi",
+        "des": "拍手；鼓掌",
+        "form": "-pp-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "716f0919-40e7-4a88-8e9a-40671f872fdc",
+    "word": "clarify",
+    "sense": 1,
+    "page": 57,
+    "phonetic": "ˈklærəfaɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "澄清，阐明"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "clarity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "清楚，清晰"
+          }
+        ],
+        "id": "97075045-302f-4030-a0d0-b9e2ba6dd895"
+      }
+    ]
+  },
+  {
+    "id": "26091ba1-4586-4e7b-a6eb-8eaa98b9b5f3",
+    "word": "class",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "klɑːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "班级；课；等级；种类；阶级，阶层"
+      },
+      {
+        "type": "vt",
+        "des": "把……归入某类（或某等级）（常用被动）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "first/business/economy class",
+        "trans": "头等舱/商务舱/经济舱"
+      },
+      {
+        "type": "phrase",
+        "value": "the upper/middle/lower class",
+        "trans": "上流阶层/中产阶层/下层阶级"
+      },
+      {
+        "type": "word",
+        "word": "first-class",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "一流的；（交通工具）头等的"
+          }
+        ],
+        "id": "b43e9f83-f356-4308-9ed2-978f7dc6a302"
+      },
+      {
+        "type": "word",
+        "word": "world-class",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "世界级的，世界一流的"
+          }
+        ],
+        "id": "60b51452-9701-48dd-9427-b0000046f335"
+      }
+    ]
+  },
+  {
+    "id": "a08226e0-4e47-4c0a-9e33-0f6aadf364df",
+    "word": "classic",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklæsɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "经典的"
+      },
+      {
+        "type": "n",
+        "des": "经典作品"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "classical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "古典的"
+          }
+        ],
+        "id": "ea5eb563-9cce-41d8-a8aa-81de386e1c77"
+      }
+    ]
+  },
+  {
+    "id": "50eefc51-63ad-4d34-bd2f-7e802c3c6407",
+    "word": "classify",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklæsɪfaɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "把……分类、归类；把……分级"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "classification",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "分类；分级"
+          }
+        ],
+        "id": "b77ddaca-33aa-4291-9258-307075a4f7db"
+      }
+    ]
+  },
+  {
+    "id": "ecdb5303-751d-413d-a989-454e63bf2af4",
+    "word": "classmate",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklɑːsmeɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "同班同学"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "94b141ce-5914-44c2-a989-1354f285809f",
+    "word": "classroom",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklɑːsruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "教室，课堂"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "49ce48a8-cfeb-4275-8217-70a2b1c33c75",
+    "word": "clay",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "kleɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "黏土"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7e8d8019-7c93-4c74-b28a-6bf8d2a7777a",
+    "word": "clean",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "kliːn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "把……弄干净；打扫"
+      },
+      {
+        "type": "vi",
+        "des": "做清洁工作"
+      },
+      {
+        "type": "adj",
+        "des": "清洁的，干净的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cleaner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "清洁工；清洁器，吸尘器"
+          }
+        ],
+        "id": "6bb9a872-184c-45bb-9c04-854c7889482d"
+      },
+      {
+        "type": "word",
+        "word": "dry-clean",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "干洗"
+          }
+        ],
+        "id": "342ba9c3-709e-4c0d-8183-368e927132ee"
+      }
+    ]
+  },
+  {
+    "id": "aa9c9a76-3f9c-4e87-a1fc-839692874b0b",
+    "word": "clear",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "klɪə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "清除；清理"
+      },
+      {
+        "type": "adj",
+        "des": "清澈的；晴朗的；清楚的，清晰的；清白的；清除的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "clear up",
+        "trans": "清理；澄清；解决；放晴"
+      },
+      {
+        "type": "word",
+        "word": "unclear",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不清楚的"
+          }
+        ],
+        "id": "490ae513-1d98-4937-bc1b-c17077baaf41"
+      }
+    ]
+  },
+  {
+    "id": "bb3ff28f-9987-48cd-a8a4-7bebc28dcf27",
+    "word": "clerk",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "klɑːk, klɜːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "职员"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dd945c0f-dcda-46d3-af0b-93c5427d5d80",
+    "word": "clever",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklevə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "聪明的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ee16b2cf-ba56-4130-ab65-ac4ba57de225",
+    "word": "click",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "klɪk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（用鼠标）点击"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8f462fac-b5d5-4e57-a6c2-2be400876737",
+    "word": "client",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklaɪənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "客户，顾客；委托人，当事人"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "730179e1-d66c-46b0-8b34-295ac4f19306",
+    "word": "climate",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklaɪmɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "气候；风气，环境气氛"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "52d42c16-bbd4-49a5-be89-6b93ca7b6638",
+    "word": "climb",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "klaɪm",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（攀）爬；攀登"
+      },
+      {
+        "type": "n",
+        "des": "（攀）爬；攀登"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "climber",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "爬山者；攀登者"
+          }
+        ],
+        "id": "8882f350-bddf-42c1-a522-3ba0cfb6cc3f"
+      }
+    ]
+  },
+  {
+    "id": "476ea124-f363-4603-a289-a2792b889dad",
+    "word": "clinic",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "ˈklɪnɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "诊所；门诊部"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "clinical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "临床的；诊所的"
+          }
+        ],
+        "id": "62353559-68fd-4f57-a5fc-47b692b09756"
+      }
+    ]
+  },
+  {
+    "id": "b93f0c58-e6c6-4943-9b65-287387ce637d",
+    "word": "clock",
+    "sense": 1,
+    "page": 58,
+    "phonetic": "klɒk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（时）钟"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "around/round the clock",
+        "trans": "昼夜不停地，夜以继日地"
+      },
+      {
+        "type": "phrase",
+        "value": "against the clock = against time",
+        "trans": "争分夺秒地"
+      }
+    ]
+  },
+  {
+    "id": "127bd9ac-de75-475c-86a8-236de8b505d3",
+    "word": "clone",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kləʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "克隆，无性繁殖"
+      },
+      {
+        "type": "vt",
+        "des": "克隆，使无性繁殖"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1a5333da-72c8-4a22-810e-a6b423bc988a",
+    "word": "close",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kləʊz",
+    "trans": [
+      {
+        "type": "v",
+        "des": "关闭"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "closure",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "关闭；终止，结束"
+          }
+        ],
+        "id": "0cc93769-60d1-4d68-8209-4154b20de348"
+      },
+      {
+        "type": "word",
+        "word": "disclose",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "揭露"
+          }
+        ],
+        "id": "1de74444-e385-4fc5-a2a6-ef6e24e50aea"
+      }
+    ]
+  },
+  {
+    "id": "5be1a231-7b87-44d1-8fb1-ac0842999413",
+    "word": "close",
+    "sense": 2,
+    "page": 59,
+    "phonetic": "kləʊs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "接近的；亲密的；密切的；仔细的"
+      },
+      {
+        "type": "adv",
+        "des": "接近地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "close to",
+        "trans": "接近于……",
+        "example": [
+          {
+            "value": "People come to favor hiking because they can get close to nature.",
+            "trans": "人们开始钟情于徒步旅行，因为可以接触大自然。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "close game",
+        "trans": "势均力敌的比赛"
+      },
+      {
+        "type": "phrase",
+        "value": "close friend",
+        "trans": "密友，知己"
+      },
+      {
+        "type": "phrase",
+        "value": "take a close look at",
+        "trans": "仔细看一看……"
+      },
+      {
+        "type": "word",
+        "word": "closely",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "密切地；仔细地"
+          }
+        ],
+        "id": "88f29945-bdc2-4dcc-9656-e3eae3caa0ff"
+      }
+    ]
+  },
+  {
+    "id": "d01cfe86-8d71-428c-b562-880790a5598a",
+    "word": "cloth",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "klɒθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "布"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "clothing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（总称）衣服"
+          }
+        ],
+        "id": "b5d7a43d-35f9-4210-a94a-32041fd068ba"
+      }
+    ]
+  },
+  {
+    "id": "2d3729f0-1d58-49c3-8349-a61708d766a7",
+    "word": "clothes",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kləʊðz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "衣服",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7b52c859-17d7-4983-b61c-bb63285d09d3",
+    "word": "cloud",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "klaʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "云；烟尘；阴影"
+      },
+      {
+        "type": "v",
+        "des": "（云、烟等）覆盖，遮蔽；使蒙上阴影；（使）模糊"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ffda6554-fecd-42bc-8f9d-148e4444ea16",
+    "word": "cloudy",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "ˈklaʊdi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "多云的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "781dd5c2-c541-4aaf-bc0f-864e512decfb",
+    "word": "club",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "klʌb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "俱乐部"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "17436f64-36bf-486e-99b0-dea04c379982",
+    "word": "clue",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kluː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "线索；提示，暗示"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "32895556-dfc9-4ab8-b638-988d8d3ff3e4",
+    "word": "coach",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kəʊtʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "教练；（火车）客车厢；长途公共汽车"
+      },
+      {
+        "type": "vt",
+        "des": "训练，指导"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fitness coach",
+        "trans": "健身教练"
+      }
+    ]
+  },
+  {
+    "id": "006060e0-b048-4d44-ae49-609c497b8d9b",
+    "word": "coal",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kəʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "煤"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "723268c6-4845-47e6-849c-9c8d9afb4453",
+    "word": "coast",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kəʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "海岸，海滨；沿海地区"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "off the coast",
+        "trans": "在海上"
+      },
+      {
+        "type": "word",
+        "word": "coastal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "海岸的；沿海的"
+          }
+        ],
+        "id": "94b85e2a-cd9d-4b77-a9f0-bc6fb64981ec"
+      }
+    ]
+  },
+  {
+    "id": "bb734638-edee-481b-a671-8ec787a85af4",
+    "word": "coat",
+    "sense": 1,
+    "page": 59,
+    "phonetic": "kəʊt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "上衣，外套；（动物的）皮毛；覆盖层，涂层"
+      },
+      {
+        "type": "vt",
+        "des": "覆盖；在……上涂"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "overcoat",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "外套；大衣"
+          }
+        ],
+        "id": "e0dde074-2a29-492f-9be4-12dd5fb32f2e"
+      },
+      {
+        "type": "word",
+        "word": "coating",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "覆盖层，涂层"
+          }
+        ],
+        "id": "912a0136-3822-450d-9681-5babf3e6d347"
+      }
+    ]
+  },
+  {
+    "id": "0295c849-075e-41e8-9253-46d22cb6844b",
+    "word": "code",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kəʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "密码，代码；准则，规范"
+      },
+      {
+        "type": "vt",
+        "des": "把……编成密码等；为……编码；【计】编程"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "dress code",
+        "trans": "着装规定"
+      },
+      {
+        "type": "word",
+        "word": "encode",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "把……编码；把……译成密码"
+          }
+        ],
+        "id": "49e53c01-2e87-473d-95bf-377f83d57573"
+      },
+      {
+        "type": "word",
+        "word": "decode",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "解（码）；破译（密码）"
+          }
+        ],
+        "id": "256ff8f7-92d2-4a2b-82f0-2c89beffc14e"
+      },
+      {
+        "type": "word",
+        "word": "postcode",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "邮政编码"
+          }
+        ],
+        "id": "75ec38b4-e07c-45c6-96fd-4ed2fce298df"
+      }
+    ]
+  },
+  {
+    "id": "02171513-e7e6-4260-80f4-5e19555f58e5",
+    "word": "coffee",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "ˈkɒfi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "咖啡"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "579873de-3dfc-4c3e-84bb-7e88e08ab3fa",
+    "word": "coin",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kɔɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "硬币"
+      },
+      {
+        "type": "vt",
+        "des": "创造（新词）"
+      }
+    ],
+    "ext": [],
+    "example": [
+      {
+        "value": "Every coin has two sides.",
+        "trans": "凡事都有两面性。"
+      }
+    ]
+  },
+  {
+    "id": "14435dce-5005-4839-8779-54f49b5c2d69",
+    "word": "cold",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kəʊld",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "冷的，寒冷的；冷淡的，冷漠的"
+      },
+      {
+        "type": "n",
+        "des": "冷，寒冷；伤风，感冒"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/catch/get a (bad) cold",
+        "trans": "得了（重）感冒"
+      }
+    ]
+  },
+  {
+    "id": "f0c8a112-c274-44b4-b9d4-707a6f837fe7",
+    "word": "collapse",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kəˈlæps",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）倒塌；（使）崩溃"
+      },
+      {
+        "type": "n",
+        "des": "（使）倒塌；（使）崩溃"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "acf19471-60ab-495a-9936-34473bf41861",
+    "word": "collar",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "ˈkɒlə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "衣领；（动物）颈圈"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bbbee9eb-34c4-4e11-a515-74c673a35424",
+    "word": "collect",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kəˈlekt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "收集，采集；收取（税、款等）；募集（捐款等）；取（某物），接（某人）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "collector",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "收集者；收藏家"
+          }
+        ],
+        "id": "436e4d90-e237-4890-b1b3-b8e9ebc738d5"
+      },
+      {
+        "type": "word",
+        "word": "collective",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "集体（的）"
+          },
+          {
+            "type": "n",
+            "des": "集体（的）"
+          }
+        ],
+        "id": "94c5e3ae-414e-4657-8176-95b8c27aa279"
+      }
+    ]
+  },
+  {
+    "id": "53afabe3-2718-4f46-bb96-9e4d268b48b0",
+    "word": "collection",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kəˈlekʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "收集（的东西）；收藏品的集合"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a large collection of",
+        "trans": "收藏了大量的……"
+      }
+    ]
+  },
+  {
+    "id": "e2485304-b147-46d9-96f2-346f3b96471b",
+    "word": "college",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "ˈkɒlɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大学；学院"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "afbe7260-2f48-4a86-9264-322a4803fa36",
+    "word": "colo(u)r",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "ˈkʌlə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "颜色；彩色"
+      },
+      {
+        "type": "vt",
+        "des": "给……着色"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "colo(u)red",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "着色的；彩色的"
+          }
+        ],
+        "id": "3235947d-56f4-4d16-bdb3-5b4d9fb5fc06"
+      },
+      {
+        "type": "word",
+        "word": "colo(u)rful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "色彩鲜艳的；丰富多彩的"
+          }
+        ],
+        "id": "527d505a-a43e-45d7-8f1e-918dc7369c7e"
+      }
+    ]
+  },
+  {
+    "id": "f4fe5b2e-2a13-4ef0-8e02-a300e1433555",
+    "word": "column",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "ˈkɒləm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "柱，支柱；（报纸或书页上的）栏；（报刊的）专栏"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4037931c-6d32-424a-8645-f977f05aabf1",
+    "word": "combine",
+    "sense": 1,
+    "page": 60,
+    "phonetic": "kəmˈbaɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）结合"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "combine A with B",
+        "trans": "把 A 与 B 相结合",
+        "example": [
+          {
+            "value": "Your research will be useless unless you combine theory with practice.",
+            "trans": "如果你不将理论与实践结合起来，你的研究将毫无用处。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "combination",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "结合（体）"
+          }
+        ],
+        "id": "97130bc1-de40-40c5-89ff-54db5ec8bfa5"
+      }
+    ]
+  },
+  {
+    "id": "889465b1-fea2-435e-8a2f-903b9fa014c3",
+    "word": "come",
+    "sense": 1,
+    "page": 61,
+    "phonetic": "kʌm",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "来"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "come across",
+        "trans": "偶然遇到",
+        "example": [
+          {
+            "value": "It was in the supermarket that I came across my former class teacher.",
+            "trans": "就是在那家超市我和过去的班主任不期而遇。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "come to (oneself)",
+        "trans": "恢复知觉，苏醒"
+      },
+      {
+        "type": "phrase",
+        "value": "come to do",
+        "trans": "逐渐……，开始……",
+        "example": [
+          {
+            "value": "The students have come to realize that friendship is more important than money.",
+            "trans": "学生们逐渐认识到友谊胜过金钱。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "come up with",
+        "trans": "想出，提出（主意、计划等）",
+        "example": [
+          {
+            "value": "Everyone was at a loss what to do with it, but Peter came up with an idea at last.",
+            "trans": "大家都对此束手无策，最后还是彼得想出了个主意。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "When it comes to ...",
+        "trans": "当谈到……",
+        "example": [
+          {
+            "value": "When it comes to education, most people believe that teachers should combine education with entertainment.",
+            "trans": "说到教育，大部分人认为老师应该寓教于乐。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "coming",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "即将到来的；下一个的"
+          },
+          {
+            "type": "n",
+            "des": "临近；到来"
+          }
+        ],
+        "id": "2afbde15-1b2e-40c3-9ed7-8632c608d942"
+      },
+      {
+        "type": "word",
+        "word": "newcomer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "新来的人"
+          }
+        ],
+        "id": "fe377585-a572-40ca-a831-3bad2bfd7af1"
+      }
+    ]
+  },
+  {
+    "id": "fc7d555e-e2da-4517-8e3e-2ca8697e994b",
+    "word": "comedy",
+    "sense": 1,
+    "page": 61,
+    "phonetic": "ˈkɒmɪdi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "喜剧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "comedian",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "喜剧演员；喜剧作家"
+          }
+        ],
+        "id": "cab4d627-8f5f-495f-874b-89662c0f6a8f"
+      }
+    ]
+  },
+  {
+    "id": "d34cc1f4-a5fb-41f4-abc4-16bdbf4cc767",
+    "word": "comfort",
+    "sense": 1,
+    "page": 61,
+    "phonetic": "ˈkʌmfət",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使舒适；安慰"
+      },
+      {
+        "type": "n",
+        "des": "舒适；安慰"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "discomfort",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不适；不安"
+          },
+          {
+            "type": "vt",
+            "des": "使不适；使不安"
+          }
+        ],
+        "id": "f3d47279-de9f-41fc-8ac5-df420a4bf3a6"
+      }
+    ]
+  },
+  {
+    "id": "23144b41-2883-4954-b5a8-6cdad1d5d4c8",
+    "word": "comfortable",
+    "sense": 1,
+    "page": 61,
+    "phonetic": "ˈkʌmfətəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "舒适的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "uncomfortable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不舒适的"
+          }
+        ],
+        "id": "934a038f-d997-476b-a6e7-9a41a3efcc62"
+      }
+    ]
+  },
+  {
+    "id": "736859c4-6762-431a-bc3d-af69a7ea8376",
+    "word": "comic",
+    "sense": 1,
+    "page": 61,
+    "phonetic": "ˈkɒmɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "喜剧的；连环漫画的"
+      },
+      {
+        "type": "n",
+        "des": "喜剧演员；（常用复数）连环漫画"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e7ef04ac-aa0d-4820-a20f-b1c82720f961",
+    "word": "command",
+    "sense": 1,
+    "page": 61,
+    "phonetic": "kəˈmɑːnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "命令；指挥；掌握"
+      },
+      {
+        "type": "v",
+        "des": "命令；指挥；博得"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a good command of",
+        "trans": "熟练掌握……，精通……",
+        "example": [
+          {
+            "value": "All the volunteers here are expected to have a good command of English.",
+            "trans": "希望这里的志愿者都要精通英语。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "commander",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "司令官，指挥官"
+          }
+        ],
+        "id": "5a00c233-a8d1-4a96-a835-f6f617baa0c8"
+      }
+    ]
+  },
+  {
+    "id": "25d9bd3c-202b-48b1-8649-e5ce1d3be7fc",
+    "word": "comment",
+    "sense": 1,
+    "page": 62,
+    "phonetic": "ˈkɒment",
+    "trans": [
+      {
+        "type": "v",
+        "des": "评论"
+      },
+      {
+        "type": "n",
+        "des": "评论"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "comment on = make comments on",
+        "trans": "评论……",
+        "example": [
+          {
+            "value": "Thinking of the victims, he refused to comment on it.",
+            "trans": "为受害者着想，他拒绝对此事发表评论。"
+          },
+          {
+            "value": "Thinking of the victims, he refused to make comments on it.",
+            "trans": "为受害者着想，他拒绝对此事发表评论。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6078ec65-c380-4932-8704-b23726ccbece",
+    "word": "commercial",
+    "sense": 1,
+    "page": 62,
+    "phonetic": "kəˈmɜːʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "商业的"
+      },
+      {
+        "type": "n",
+        "des": "商业广告"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make a commercial",
+        "trans": "拍广告"
+      },
+      {
+        "type": "word",
+        "word": "commerce",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "商业；贸易"
+          }
+        ],
+        "id": "8ae24242-35d9-488e-ab59-c802ae6ccab1"
+      },
+      {
+        "type": "word",
+        "word": "e-commerce",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "电子商务"
+          }
+        ],
+        "id": "3decc0f2-12f3-45ff-a562-1c69b2e080e4"
+      },
+      {
+        "type": "word",
+        "word": "commercialize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使商业化"
+          }
+        ],
+        "id": "a9207080-a780-48f6-9801-a78aa97367f0"
+      }
+    ]
+  },
+  {
+    "id": "91220951-d43c-4bdd-b722-a54ec0e3e309",
+    "word": "commit",
+    "sense": 1,
+    "page": 62,
+    "phonetic": "kəˈmɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "犯（罪、错）；委托；提交；使承担义务；使承诺",
+        "form": "-tt-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "commit oneself to = be committed to",
+        "trans": "献身于；致力于",
+        "example": [
+          {
+            "value": "It is everyone's duty to be committed to protecting the endangered rare species.",
+            "trans": "致力于保护濒临灭绝的珍稀物种，人人有责。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9631c31e-94cc-457f-a99d-c8b361561c5e",
+    "word": "commitment",
+    "sense": 1,
+    "page": 62,
+    "phonetic": "kəˈmɪtmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "承诺；义务；献身；投入；委托"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ea4fe40d-86eb-464e-aa9d-1505bfe7ae37",
+    "word": "committee",
+    "sense": 1,
+    "page": 62,
+    "phonetic": "kəˈmɪti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "委员会"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "14cfcd27-5310-454a-8758-158a0f172ec2",
+    "word": "common",
+    "sense": 1,
+    "page": 62,
+    "phonetic": "ˈkɒmən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "共同的；常见的；一般的，普通的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have something/a lot/nothing in common",
+        "trans": "有一些/有很多/没有共同之处",
+        "example": [
+          {
+            "value": "Despite the same name, this TV series has nothing in common with that novel.",
+            "trans": "尽管名字一样，这部电视连续剧与那本小说没有一点共同之处。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "common sense",
+        "trans": "常识"
+      },
+      {
+        "type": "phrase",
+        "value": "It is common knowledge that ...",
+        "trans": "众所周知"
+      },
+      {
+        "type": "word",
+        "word": "commonly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "一般地，通常；经常地"
+          }
+        ],
+        "id": "7057c2ea-9ce4-4a4e-9eaa-06bca382a38c"
+      },
+      {
+        "type": "word",
+        "word": "uncommon",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "罕见的"
+          }
+        ],
+        "id": "512d24ce-e0a4-467a-a757-8760eae74ab1"
+      }
+    ]
+  },
+  {
+    "id": "5819efb5-9f82-4d56-86ee-d7b27c6545eb",
+    "word": "communicate",
+    "sense": 1,
+    "page": 63,
+    "phonetic": "kəˈmjuːnɪkeɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "交流；传达；通信"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "communicate with",
+        "trans": "与……交流",
+        "example": [
+          {
+            "value": "The best way to learn a foreign language is to communicate with the native speakers.",
+            "trans": "学习外语的最好方法是和说那种语言的人交流。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "communicate sth. to sb.",
+        "trans": "把某事物传达给某人",
+        "example": [
+          {
+            "value": "Body language helps the speaker to communicate his ideas to the listeners clearly.",
+            "trans": "肢体语言有助于演讲者将想法清楚地传达给听众。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "394d9803-9477-4cf8-9530-af895639f243",
+    "word": "communication",
+    "sense": 1,
+    "page": 63,
+    "phonetic": "kəˌmjuːnɪˈkeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "交流；传达；通信；（常用复数）通讯设施"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "communicative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "交际的；通信的"
+          }
+        ],
+        "id": "e6583ce9-8551-4fab-bcf3-9aa97298d4c3"
+      },
+      {
+        "type": "word",
+        "word": "telecommunication(s)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "远程通信，电信"
+          }
+        ],
+        "id": "ef56f634-63d8-4fb5-834e-7a706c2a5272"
+      }
+    ]
+  },
+  {
+    "id": "b8560c00-9c2b-4078-894b-334104c483cd",
+    "word": "communist",
+    "sense": 1,
+    "page": 63,
+    "phonetic": "ˈkɒmjuːnɪst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "共产主义的"
+      },
+      {
+        "type": "n",
+        "des": "共产主义者"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dbece1c2-2d1d-4d16-8e44-2b58d7445f81",
+    "word": "community",
+    "sense": 1,
+    "page": 63,
+    "phonetic": "kəˈmjuːnəti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "社会；社区；团体"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "93c135a1-fe5e-44c1-a0d8-dcdcbc15c588",
+    "word": "company",
+    "sense": 1,
+    "page": 63,
+    "phonetic": "ˈkʌmpəni",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公司；陪伴；同伴（们）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep sb. company",
+        "trans": "陪伴某人",
+        "example": [
+          {
+            "value": "The old man felt lonely, so he raised a dog to keep him company.",
+            "trans": "老人感到很孤独，所以养了一只狗来陪伴他。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in the company of sb. = in sb.'s company",
+        "trans": "和某人在一起",
+        "example": [
+          {
+            "value": "The winding river, in the company of the villagers living here for generations, has witnessed the changes that the village has undergone day by day.",
+            "trans": "这条小河蜿蜒流淌，与世代居住于此的村民相伴，见证了这个村庄的日新月异。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "companion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "同伴；伴侣"
+          }
+        ],
+        "id": "8d2dbfec-eb70-42c0-852a-bbe5a0d300c8"
+      }
+    ]
+  },
+  {
+    "id": "d1179142-b878-4b7f-9dac-cbd40403944f",
+    "word": "compare",
+    "sense": 1,
+    "page": 63,
+    "phonetic": "kəmˈpeə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "比较；把……比作"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "compare A with B",
+        "trans": "把 A 和 B 相比较",
+        "example": [
+          {
+            "value": "Compared with other students, the girl has better listening and speaking abilities in English.",
+            "trans": "同其他学生相比，那个女孩有更强的英语听说能力。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "compare A to B",
+        "trans": "把 A 比作 B",
+        "example": [
+          {
+            "value": "We often compare children to flowers and teachers to gardeners.",
+            "trans": "我们经常把孩子比作花朵，把老师比作园丁。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "compare with",
+        "trans": "可与……相比（常用于否定句）",
+        "example": [
+          {
+            "value": "However much money you have, it can't compare with a healthy body.",
+            "trans": "不管你有多少钱，都无法和健康的身体相媲美。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "comparative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "相比较而言的，相对的"
+          }
+        ],
+        "id": "02f5e2e8-c418-4e48-88d0-fcd9f3454ca9"
+      },
+      {
+        "type": "phrase",
+        "value": "comparatively/relatively speaking",
+        "trans": "相比较而言，相对而言"
+      },
+      {
+        "type": "word",
+        "word": "comparable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可比较的，类似的；相匹敌的"
+          }
+        ],
+        "id": "00b9bdca-70c2-430c-8017-5dec5691134c"
+      },
+      {
+        "type": "word",
+        "word": "incomparable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无与伦比的；无法比较的"
+          }
+        ],
+        "id": "3a7160a5-a4c7-49d2-a024-bce336ba03a7"
+      }
+    ]
+  },
+  {
+    "id": "59d3343d-0033-4f08-b57a-55a57e8da420",
+    "word": "comparison",
+    "sense": 1,
+    "page": 64,
+    "phonetic": "kəmˈpærɪsən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "比较"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "by/in comparison",
+        "trans": "比较起来"
+      },
+      {
+        "type": "phrase",
+        "value": "in comparison with/to",
+        "trans": "与……比较起来"
+      }
+    ]
+  },
+  {
+    "id": "dbaf7930-8146-40c2-92d2-023f6cde3b48",
+    "word": "compete",
+    "sense": 1,
+    "page": 64,
+    "phonetic": "kəmˈpiːt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "竞争；比赛"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "competitor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "竞争者，竞争对手；参赛者"
+          }
+        ],
+        "id": "67640b79-9764-4f3f-9b62-cf137ef1f966"
+      }
+    ]
+  },
+  {
+    "id": "f10f2b5b-896b-47f3-84c6-c34b55622b10",
+    "word": "competence",
+    "sense": 1,
+    "page": 64,
+    "phonetic": "ˈkɒmpɪtəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "能力；胜任"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "competence for/in/to do",
+        "trans": "……的能力",
+        "example": [
+          {
+            "value": "Wide reading can help you gain a high level of competence in English.",
+            "trans": "广泛阅读有助于你的英语能力达到高水平。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "beyond/within one's competence",
+        "trans": "在某人的能力范围之外/之内"
+      },
+      {
+        "type": "word",
+        "word": "competent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有能力的，能干的；胜任的，称职的；合格的，尚可的"
+          }
+        ],
+        "id": "a7f26f9b-914b-4585-9b0a-66ef794c7383"
+      },
+      {
+        "type": "phrase",
+        "value": "be competent for/in/to do",
+        "trans": "有能力……；胜任……",
+        "example": [
+          {
+            "value": "Most adults don't feel competent to deal with a medical emergency involving a child.",
+            "trans": "多数成年人感到难以应对小孩医疗突发事件。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "incompetent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无能力的；不胜任的，不称职的"
+          }
+        ],
+        "id": "f52c52c7-df71-4908-a87e-793445a71ee6"
+      }
+    ]
+  },
+  {
+    "id": "452dd367-3815-4883-a5c6-a5308877008d",
+    "word": "competition",
+    "sense": 1,
+    "page": 64,
+    "phonetic": "ˌkɒmpɪˈtɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "竞争；竞赛，比赛"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fierce/intense competition",
+        "trans": "激烈的竞争"
+      },
+      {
+        "type": "phrase",
+        "value": "speaking (speech)/singing competition",
+        "trans": "演讲/歌咏比赛"
+      },
+      {
+        "type": "word",
+        "word": "competitive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "竞争的；有竞争力的"
+          }
+        ],
+        "id": "42396861-9de5-4c83-bf96-c2888c148d28"
+      }
+    ]
+  },
+  {
+    "id": "790c7b9b-f056-4c7d-898c-eac390f32731",
+    "word": "complain",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "kəmˈpleɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "抱怨，发牢骚；诉苦；投诉"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "complain (to sb.) about/that",
+        "trans": "（向某人）抱怨/投诉……",
+        "example": [
+          {
+            "value": "After two hours’ discussion, they decided to complain to the manager about it.",
+            "trans": "经过两个小时的讨论，他们决定向经理投诉这件事情。"
+          },
+          {
+            "value": "She complained to me that her husband worked overtime every night.",
+            "trans": "她向我抱怨她丈夫天天晚上加班。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "complaint",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "抱怨；投诉"
+          }
+        ],
+        "id": "9a583d1a-0784-45fa-ac55-8455cf198f1d"
+      },
+      {
+        "type": "phrase",
+        "value": "make a complaint about/that",
+        "trans": "抱怨/投诉……"
+      }
+    ]
+  },
+  {
+    "id": "41ad58aa-59e0-4b95-a28d-2e676b7adc53",
+    "word": "complete",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "kəmˈpliːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "完成；竣工；使完整"
+      },
+      {
+        "type": "adj",
+        "des": "完整的；完全的；完成的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "completion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "完成；竣工"
+          }
+        ],
+        "id": "78cdd220-c7ed-4c8b-907a-4b670108a0ec"
+      },
+      {
+        "type": "word",
+        "word": "incomplete",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不完全的；不完整的"
+          }
+        ],
+        "id": "2d92057d-b16b-495b-bcd2-7951756889a9"
+      }
+    ]
+  },
+  {
+    "id": "d15f4734-1976-43e1-a162-18e0a2c5bc30",
+    "word": "complex",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "ˈkɒmpleks",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "复杂的"
+      },
+      {
+        "type": "n",
+        "des": "综合设施；建筑群"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "complexity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "复杂性"
+          }
+        ],
+        "id": "d58bb7f4-c46b-44cd-8dd2-4e508ebb0ff0"
+      }
+    ]
+  },
+  {
+    "id": "72f1641a-bc9f-4f57-8b2e-3f133cee9e77",
+    "word": "complicated",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "ˈkɒmplɪkeɪtɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "复杂的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "complicate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使复杂化"
+          }
+        ],
+        "id": "cbbd3cf7-1f56-4140-a06c-ca1313fbc9c1"
+      }
+    ]
+  },
+  {
+    "id": "c8a92134-ce0f-4de5-9386-ccbb5cd00693",
+    "word": "component",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "kəmˈpəʊnənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "组成部分；成分；部件"
+      },
+      {
+        "type": "adj",
+        "des": "组成的，构成的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the key components of",
+        "trans": "……的重要组成部分"
+      }
+    ]
+  },
+  {
+    "id": "72f2cea6-ee95-422a-97ef-fff711e3cc4d",
+    "word": "compose",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "kəmˈpəʊz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "组成；创作（音乐、文学作品）；撰写（信函、讲稿等）"
+      },
+      {
+        "type": "vi",
+        "des": "创作；作曲"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be composed of",
+        "trans": "由……组成",
+        "example": [
+          {
+            "value": "Ba Jin’s complete works are mainly composed of novels and essays.",
+            "trans": "巴金全集主要由小说和散文组成。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "composer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "作曲家"
+          }
+        ],
+        "id": "206af282-9cd4-4b12-bef3-ad37d2fb2aca"
+      }
+    ]
+  },
+  {
+    "id": "b1c98f14-b378-4873-8617-7ff6010125b4",
+    "word": "composition",
+    "sense": 1,
+    "page": 65,
+    "phonetic": "ˌkɒmpəˈzɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "组成；作文；（音乐、文学或美术）作品"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "95040c5b-fa69-4e68-9b4d-1e928febb26c",
+    "word": "compound",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "ˈkɒmpaʊnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "复合物；化合物；复合词"
+      },
+      {
+        "type": "adj",
+        "des": "复合的；化合的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "03f3036b-4f85-49b5-96c5-b4f5e134ee32",
+    "word": "comprehension",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "ˌkɒmprɪˈhenʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "理解（力）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "comprehend",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "理解"
+          }
+        ],
+        "id": "0ae3b86c-cbbb-4a23-b727-e9e0653486a3"
+      }
+    ]
+  },
+  {
+    "id": "43a36026-fe1b-4a97-a58b-5e6f3c218258",
+    "word": "comprehensive",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "ˌkɒmprɪˈhensɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "广泛的，综合的，全面的；理解的，有理解力的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ddc5e8d5-3fc6-4646-9837-bad5e11019ae",
+    "word": "comprise",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "kəmˈpraɪz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "包括，包含；组成，构成"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be comprised of",
+        "trans": "由……组成，由……构成"
+      }
+    ]
+  },
+  {
+    "id": "e1a08441-9d26-4fd2-8634-61c90dadac15",
+    "word": "computer",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "kəmˈpjuːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "计算机，电脑"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "compute",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "计算"
+          }
+        ],
+        "id": "26a7e350-eb6d-4b30-aed4-5ba3df13afdc"
+      },
+      {
+        "type": "word",
+        "word": "computing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "计算机操作"
+          }
+        ],
+        "id": "92c85e21-6ee8-4ad6-a500-c5ff544ba16b"
+      },
+      {
+        "type": "word",
+        "word": "computerize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使电脑化"
+          }
+        ],
+        "id": "63c26260-fa17-426d-882c-25d4fb5e3f0f"
+      }
+    ]
+  },
+  {
+    "id": "19562414-9aa1-470e-88fb-006bfe35c460",
+    "word": "concentrate",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "ˈkɒnsəntreɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "集中；专心，全神贯注"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "concentrate on",
+        "trans": "专心于……",
+        "example": [
+          {
+            "value": "He can concentrate on his books even if it is very noisy around him.",
+            "trans": "即便周围响声很大，他也能集中精力看书。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "concentrate ... on",
+        "trans": "集中（注意力、精力等）于……"
+      },
+      {
+        "type": "word",
+        "word": "concentration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "集中；专心；浓缩，浓度"
+          }
+        ],
+        "id": "ff38d065-5d25-4fc3-8bf2-267936af7851"
+      }
+    ]
+  },
+  {
+    "id": "2e7d5e2a-6257-42f5-af15-decd9a6c3d99",
+    "word": "concept",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "ˈkɒnsept",
+    "trans": [
+      {
+        "type": "n",
+        "des": "概念；观念"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "81f47581-2396-4bf5-a06b-a0025e06552e",
+    "word": "concern",
+    "sense": 1,
+    "page": 66,
+    "phonetic": "kənˈsɜːn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "与……有关，涉及；使关心，使担心"
+      },
+      {
+        "type": "n",
+        "des": "关系；关心，担心"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be concerned about",
+        "trans": "关心；担心",
+        "example": [
+          {
+            "value": "With the improvement of living standards, people are increasingly concerned about life quality.",
+            "trans": "随着生活水平的提高，人们越来越关心生活质量。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be concerned with",
+        "trans": "与……有关"
+      },
+      {
+        "type": "phrase",
+        "value": "as/so far as ... be concerned",
+        "trans": "就……而言",
+        "example": [
+          {
+            "value": "As far as I am concerned, I won’t object to your marriage.",
+            "trans": "就我而言，我不会反对你们的婚事。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "arouse concern",
+        "trans": "引起关注"
+      },
+      {
+        "type": "phrase",
+        "value": "show concern for",
+        "trans": "关心；担心"
+      },
+      {
+        "type": "word",
+        "word": "concerned",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有关的，涉及的（置于名词后）；关心的，担心的"
+          }
+        ],
+        "id": "e6234072-4b15-4437-b0cd-51fa9b07b7e0"
+      },
+      {
+        "type": "word",
+        "word": "concerning",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "prep",
+            "des": "关于"
+          }
+        ],
+        "id": "93acc5f8-128e-46d6-978e-575f7c405d2c"
+      }
+    ]
+  },
+  {
+    "id": "6aac76b9-d892-4d61-a0da-295f783f0dee",
+    "word": "concert",
+    "sense": 1,
+    "page": 67,
+    "phonetic": "ˈkɒnsət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "音乐会"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the concert",
+        "trans": "在音乐会上"
+      },
+      {
+        "type": "phrase",
+        "value": "hold/attend a concert",
+        "trans": "举行/听音乐会"
+      }
+    ]
+  },
+  {
+    "id": "8cc5d55a-4a52-43a3-805d-5803a5ad3521",
+    "word": "conclude",
+    "sense": 1,
+    "page": 67,
+    "phonetic": "kənˈkluːd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "得出结论，下结论；结束"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "331df746-816c-4e1d-98ec-334099185c73",
+    "word": "conclusion",
+    "sense": 1,
+    "page": 67,
+    "phonetic": "kənˈkluːʒən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "结论；结束"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "draw/reach/come to/arrive at a conclusion",
+        "trans": "获得结论",
+        "example": [
+          {
+            "value": "They always argue for argument’s sake and never draw a practical conclusion.",
+            "trans": "他们总是为争论而争论，从未获得实际的结论。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in conclusion = to conclude",
+        "trans": "总之"
+      },
+      {
+        "type": "word",
+        "word": "conclusive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "结论性的，确定的"
+          }
+        ],
+        "id": "7cda2c9d-7d6a-4f2c-bf38-a546e8952267"
+      }
+    ]
+  },
+  {
+    "id": "f377df2d-966e-41be-8787-a006ba6d2be5",
+    "word": "concrete",
+    "sense": 1,
+    "page": 67,
+    "phonetic": "ˈkɒŋkriːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "混凝土"
+      },
+      {
+        "type": "adj",
+        "des": "混凝土的；具体的，实在的"
+      },
+      {
+        "type": "vt",
+        "des": "用混凝土浇筑"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bad50901-1a67-4308-a224-ca97742346bc",
+    "word": "condition",
+    "sense": 1,
+    "page": 67,
+    "phonetic": "kənˈdɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "条件；状况"
+      },
+      {
+        "type": "vt",
+        "des": "调节"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in good/poor condition",
+        "trans": "状况良好/糟糕",
+        "example": [
+          {
+            "value": "I don’t need to buy a new car as my old one is still in good condition.",
+            "trans": "我不需要买新车，我的那辆旧车还很好。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "health condition",
+        "trans": "健康状况"
+      },
+      {
+        "type": "phrase",
+        "value": "working/living/housing conditions",
+        "trans": "工作/生活/住房条件"
+      },
+      {
+        "type": "phrase",
+        "value": "on condition that",
+        "trans": "（连）在……条件下，假如"
+      },
+      {
+        "type": "phrase",
+        "value": "on no condition",
+        "trans": "绝不"
+      },
+      {
+        "type": "word",
+        "word": "conditional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有条件的"
+          }
+        ],
+        "id": "9f8aaa43-b543-48ce-a138-33ac0e51ca19"
+      },
+      {
+        "type": "word",
+        "word": "unconditional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无条件的"
+          }
+        ],
+        "id": "94055763-d0d3-4e6f-bfb8-9e67568fea5d"
+      },
+      {
+        "type": "word",
+        "word": "air-conditioned",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "装有空调设备的"
+          }
+        ],
+        "id": "7c0b966e-8522-4a67-9350-f516ec93f766"
+      },
+      {
+        "type": "word",
+        "word": "air-conditioner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "空调机"
+          }
+        ],
+        "id": "76ce4d90-f321-4da3-8847-b7a9dc4281fd"
+      }
+    ]
+  },
+  {
+    "id": "0603bd5e-ddb7-4fc5-ae0f-8044aab57d4f",
+    "word": "conduct",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "kənˈdʌkt, ˈkɒndʌkt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "进行（调查、实验等）；指挥（乐团等）"
+      },
+      {
+        "type": "n",
+        "des": "行为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "conduct oneself",
+        "trans": "表现，为人（常与副词连用）"
+      },
+      {
+        "type": "word",
+        "word": "conductor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（汽车上的）售票员，（火车上的）列车员；（乐队、合唱团等的）指挥；【物】导体"
+          }
+        ],
+        "id": "d695449e-014a-468d-8473-27a572e816f6"
+      },
+      {
+        "type": "word",
+        "word": "semiconductor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "【电】半导体"
+          }
+        ],
+        "id": "4035c6e4-21aa-421b-ad99-6da859636b95"
+      },
+      {
+        "type": "word",
+        "word": "misconduct",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不端行为"
+          }
+        ],
+        "id": "ae42dcc0-62e9-4de7-a781-e9329f2d3a3c"
+      }
+    ]
+  },
+  {
+    "id": "90d517b8-ed1c-46a5-b8e0-5f94b47f88b7",
+    "word": "conference",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "ˈkɒnfərəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（正式）会议"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ef16344a-7ef0-43ca-9578-5e94a8384c2d",
+    "word": "confidence",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "ˈkɒnfɪdəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "信心"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/lack/lose confidence in",
+        "trans": "对……有/缺乏/失去信心",
+        "example": [
+          {
+            "value": "After he had confidence in himself, he made great progress in study.",
+            "trans": "在他对自己有了信心之后，他在学习上取得了很大进步。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have confidence to do sth.",
+        "trans": "有信心做某事"
+      },
+      {
+        "type": "word",
+        "word": "confident",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有信心的，自信的"
+          }
+        ],
+        "id": "e340afa8-05b8-46fb-a3d4-4f4ec327351c"
+      },
+      {
+        "type": "phrase",
+        "value": "be confident of/that",
+        "trans": "对……有信心，确信",
+        "example": [
+          {
+            "value": "What has impressed me most is that the Chinese people are fully confident of their future.",
+            "trans": "给我印象最深的是中国人民对未来满怀信心。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "self-confident",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "自信的"
+          }
+        ],
+        "id": "126f8883-e918-4c0d-99f5-97ba54c0b515"
+      }
+    ]
+  },
+  {
+    "id": "b0139978-a9cf-48e0-a224-478a296ec65b",
+    "word": "confirm",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "kənˈfɜːm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "证实；确认"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "confirmation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "证实；确认"
+          }
+        ],
+        "id": "857114df-16e0-424f-8ac1-bb7bdc6dd42a"
+      }
+    ]
+  },
+  {
+    "id": "7465ff65-3b6b-4b41-9549-165344a6be42",
+    "word": "conflict",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "ˈkɒnflɪkt, kənˈflɪkt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "冲突"
+      },
+      {
+        "type": "vi",
+        "des": "冲突"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "conflicting",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "相冲突的，相矛盾的"
+          }
+        ],
+        "id": "09087f37-9513-4d4b-84f6-4815473c4997"
+      }
+    ]
+  },
+  {
+    "id": "2dc39ecc-ba22-4d7c-9e02-653984f58ea5",
+    "word": "Confucianism",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "kənˈfjuːʃənɪzəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "孔子学说，儒学；儒家"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "Confucian",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "孔子的；儒家的；儒学的"
+          },
+          {
+            "type": "n",
+            "des": "孔子门徒；儒士；儒家学者"
+          }
+        ],
+        "id": "a1e4b3a0-5058-4643-abcd-d6cbf1a532a7"
+      }
+    ]
+  },
+  {
+    "id": "2e156872-72d6-43ae-9355-889f672daf4d",
+    "word": "Confucius",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "kənˈfjuːʃəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "孔子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f1bf6492-8f09-4066-bc0b-5a5befe9cd04",
+    "word": "confused",
+    "sense": 1,
+    "page": 68,
+    "phonetic": "kənˈfjuːzd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "困惑的；混乱的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be confused about",
+        "trans": "对……感到困惑",
+        "example": [
+          {
+            "value": "A survey showed people were confused about what they should eat to stay healthy.",
+            "trans": "一项调查表明，人们对该吃什么才能保持健康这个问题感到困惑。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "confuse",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使困惑，使糊涂；混淆；使混乱"
+          }
+        ],
+        "id": "90ec3718-81db-46c2-8631-de6551b3206d"
+      },
+      {
+        "type": "phrase",
+        "value": "confuse A with B",
+        "trans": "把 A 与 B 混淆",
+        "example": [
+          {
+            "value": "It is clear that they have confused quantity with quality.",
+            "trans": "显然，他们将数量与质量混为一谈了。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "confusing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人困惑的"
+          }
+        ],
+        "id": "06c1b998-ff91-42f8-9978-944fb43564e4"
+      },
+      {
+        "type": "word",
+        "word": "confusion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "困惑；混淆；混乱"
+          }
+        ],
+        "id": "96c302ae-c767-40c3-9640-5ce974c2d7da"
+      }
+    ]
+  },
+  {
+    "id": "efd63f5d-c773-4f53-839f-8991e68b070c",
+    "word": "congratulation",
+    "sense": 1,
+    "page": 69,
+    "phonetic": "kənˌgrætjʊˈleɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）祝贺，道喜"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "Congratulations (on ...)!",
+        "trans": "祝贺你（……）！"
+      },
+      {
+        "type": "word",
+        "word": "congratulate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "祝贺，向……道喜"
+          }
+        ],
+        "id": "52f98121-ee64-4419-9837-dbd2e34aef33"
+      },
+      {
+        "type": "phrase",
+        "value": "congratulate sb. on",
+        "trans": "祝贺某人……",
+        "example": [
+          {
+            "value": "We are going to hold a party to congratulate Helen on winning the game.",
+            "trans": "我们打算开个派对来祝贺 Helen 获得这场比赛的胜利。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "57423d95-0366-4d67-9676-dc497ed78c01",
+    "word": "connect",
+    "sense": 1,
+    "page": 69,
+    "phonetic": "kəˈnekt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "连接；联系"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "connect A with B",
+        "trans": "把 A 与 B 连接/联系起来",
+        "example": [
+          {
+            "value": "The railway crosses the plain and connects the remote mountain city with the seaport.",
+            "trans": "这条铁路横贯平原，把那个偏远山城与海港连接了起来。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be connected with",
+        "trans": "与……有关"
+      },
+      {
+        "type": "word",
+        "word": "connection",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "连接；联系"
+          }
+        ],
+        "id": "a08a96a6-093d-4b11-8c79-da22d3756ad6"
+      },
+      {
+        "type": "word",
+        "word": "disconnect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "断开；切断；使分离"
+          }
+        ],
+        "id": "b89b49df-b33a-413c-bdd0-4dfcf3a97e90"
+      },
+      {
+        "type": "word",
+        "word": "interconnect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）相互关联（或连接）"
+          }
+        ],
+        "id": "a60f81e0-d06b-45c8-95b5-0c146be65556"
+      }
+    ]
+  },
+  {
+    "id": "c82b3dda-6bec-4954-8858-0ad5b854771f",
+    "word": "conquer",
+    "sense": 1,
+    "page": 69,
+    "phonetic": "ˈkɒŋkə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "征服，攻克；克服（困难），革除（坏习惯）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ffa8450f-46c8-48d4-8b2a-b003abfc5d77",
+    "word": "consequence",
+    "sense": 1,
+    "page": 69,
+    "phonetic": "ˈkɒnsɪkwəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "结果，后果；重要性"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "consequently",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "结果，因此"
+          }
+        ],
+        "id": "f10b3cdf-6ece-41c0-ab74-2157afe9097c"
+      }
+    ]
+  },
+  {
+    "id": "b582984a-7b26-49ed-a753-6f3c3001fe24",
+    "word": "conservation",
+    "sense": 1,
+    "page": 69,
+    "phonetic": "ˌkɒnsəˈveɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "保护，保存；节约"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "100038c7-2274-4f57-9666-6817bc816571",
+    "word": "conserve",
+    "sense": 1,
+    "page": 69,
+    "phonetic": "kənˈsɜːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "保护，保存；节约"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "conservative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "保守的"
+          }
+        ],
+        "id": "312f5641-9431-4ddb-aeb3-d6cf5e01e220"
+      }
+    ]
+  },
+  {
+    "id": "2446573b-84bc-449a-8e3b-fac663312fe3",
+    "word": "consider",
+    "sense": 1,
+    "page": 70,
+    "phonetic": "kənˈsɪdə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "认为；考虑"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "consider ... (as/to be) ...",
+        "trans": "把……看作……",
+        "example": [
+          {
+            "value": "It’s wrong to consider the young today (as) totally good or completely bad.",
+            "trans": "认为现在的年轻人完美无缺或者一无是处都是错误的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "consider doing",
+        "trans": "考虑做",
+        "example": [
+          {
+            "value": "Do you consider attending the lecture the day after tomorrow?",
+            "trans": "你考虑去听后天的讲座吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "considering sth. /that",
+        "trans": "考虑到……（作状语）",
+        "example": [
+          {
+            "value": "Considering that quite a few old people are not skilled at calling taxis on their mobile phones, this company has provided a series of services to meet their needs.",
+            "trans": "鉴于手机打车不熟练的老人不在少数，这家公司提供了一系列服务来满足他们的需求。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "all things considered",
+        "trans": "综观一切（作状语）"
+      },
+      {
+        "type": "word",
+        "word": "consideration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "考虑"
+          }
+        ],
+        "id": "3b0d53db-32e6-48c5-9b8a-ddc9e88fcd3c"
+      },
+      {
+        "type": "phrase",
+        "value": "take ... into consideration",
+        "trans": "把……考虑在内",
+        "example": [
+          {
+            "value": "Before a hotel is reserved, its location and facilities should be taken into consideration.",
+            "trans": "预订宾馆前要把地段和设施考虑在内。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "reconsider",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "重新考虑"
+          }
+        ],
+        "id": "63dee3b1-f254-45cd-bc1e-9776c4ac4b5e"
+      },
+      {
+        "type": "word",
+        "word": "considerable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（数量、程度等）相当大的，可观的"
+          }
+        ],
+        "id": "40c2b45d-859d-49c0-b56d-0aa2e940073d"
+      },
+      {
+        "type": "word",
+        "word": "considerably",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "相当大地，在很大程度上（可强调比较级）"
+          }
+        ],
+        "id": "92d62b72-277b-463d-9214-9f897615a0a2"
+      },
+      {
+        "type": "word",
+        "word": "considerate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "体谅的，体贴的；考虑周到的"
+          }
+        ],
+        "id": "3a92e6e8-8fec-486c-9bbc-a72867dff424"
+      },
+      {
+        "type": "phrase",
+        "value": "be considerate of",
+        "trans": "体谅，体贴；为……着想",
+        "example": [
+          {
+            "value": "Being considerate of the victims, he expected the society to give them more understanding and help.",
+            "trans": "为受害者着想，他期望社会给予他们更多的理解和帮助。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "inconsiderate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不体谅（别人）的；考虑不周的"
+          }
+        ],
+        "id": "57cfd0e1-9199-414d-8960-19e113020d8e"
+      }
+    ]
+  },
+  {
+    "id": "dd4b28c9-cc1c-402b-ab4f-11b5fc5b9e29",
+    "word": "consist",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "kənˈsɪst",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "由……组成；在于"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "consist of",
+        "trans": "由……组成",
+        "example": [
+          {
+            "value": "Success consists of three important factors; talent, diligence and luck.",
+            "trans": "成功由三个重要因素组成；天才、勤奋加上运气。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "consist in",
+        "trans": "在于……",
+        "example": [
+          {
+            "value": "The way to relieve stress consists in learning to relax.",
+            "trans": "缓解压力的方法在于学会放松。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2ee8dc3b-f60f-4078-bd45-dfe292444822",
+    "word": "consistent",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "kənˈsɪstənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "一致的，相符的（与介词连用）；始终如一的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "consistency",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "一致性；连贯性"
+          }
+        ],
+        "id": "f7cb4928-5077-4b40-a330-6e2dc40934be"
+      },
+      {
+        "type": "word",
+        "word": "inconsistent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不一致的；不稳定的；反复无常的"
+          }
+        ],
+        "id": "99417258-0db9-4562-9596-bcb3faa06179"
+      }
+    ]
+  },
+  {
+    "id": "52f2103b-0fd4-415f-ba91-48593eab998e",
+    "word": "constant",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "ˈkɒnstənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "不断的；经常的；始终如一的，持久不变的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5c775b3c-46b9-46d6-a5c1-68ba47fbd48d",
+    "word": "constitution",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "ˌkɒnstɪˈtjuːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "宪法；构成，组成；设立，制定"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "constitutional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "宪法的；宪法规定的，符合宪法的"
+          }
+        ],
+        "id": "b27d3253-7561-4860-a711-ebc0afb1f226"
+      },
+      {
+        "type": "word",
+        "word": "constitute",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "构成；组成；设立，制定"
+          }
+        ],
+        "id": "214a089e-47d5-4514-bfd1-c8281dbcac61"
+      }
+    ]
+  },
+  {
+    "id": "d64072ad-0e64-4ba1-b352-caf00f4b3381",
+    "word": "construction",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "kənˈstrʌkʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "建造；建设；构建；建筑物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "under construction",
+        "trans": "正在建造中"
+      },
+      {
+        "type": "word",
+        "word": "construct",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "建造；建设；构建"
+          }
+        ],
+        "id": "d061dd75-f2db-48c3-ab73-c9c444e70065"
+      },
+      {
+        "type": "word",
+        "word": "reconstruct",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "重建，修复；再现，复原"
+          }
+        ],
+        "id": "89aad46c-9e0f-461c-bd43-ffc8d117c9cd"
+      },
+      {
+        "type": "word",
+        "word": "constructive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "建设性的"
+          }
+        ],
+        "id": "3e1d2514-8aed-4621-b728-f18d3b8f8ae1"
+      }
+    ]
+  },
+  {
+    "id": "3adfd998-a593-49b3-9ed5-9270d6c8db78",
+    "word": "consultant",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "kənˈsʌltənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "顾问"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "719ba560-5a87-4e9e-8954-851e4ca65e62",
+    "word": "consultation",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "ˌkɒnsəlˈteɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "咨询，请教；商议；查阅"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "consult",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "咨询，请教；商议；查阅"
+          }
+        ],
+        "id": "53ffc245-eed2-4178-8de3-b0557eacb605"
+      }
+    ]
+  },
+  {
+    "id": "f5160b66-a843-4e2a-b1d7-3759299af00d",
+    "word": "consume",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "kənˈsjuːm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "消耗，消费；吃完，喝光"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "consumer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "消费者"
+          }
+        ],
+        "id": "52910bac-8a7b-438a-bada-eb3c87708c3f"
+      }
+    ]
+  },
+  {
+    "id": "e14c0d83-6245-4d26-8f9b-a856ccc12c27",
+    "word": "consumption",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "kənˈsʌmpʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "消耗；消费"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f950412d-03d1-400a-8153-1e3cc6bde27b",
+    "word": "contact",
+    "sense": 1,
+    "page": 71,
+    "phonetic": "ˈkɒntækt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "接触；联系；（常用复数）熟人，社会关系"
+      },
+      {
+        "type": "vt",
+        "des": "与……接触；与……联系"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep in contact with sb.",
+        "trans": "与某人保持联系",
+        "example": [
+          {
+            "value": "People use greeting cards to express feelings and keep in contact (with each other).",
+            "trans": "人们用贺卡表达情感并保持联系。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "get in contact with sb.",
+        "trans": "与某人取得联系",
+        "example": [
+          {
+            "value": "He got in contact with us as soon as he arrived in Shanghai.",
+            "trans": "他一到上海就和我们取得了联系。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be in contact with",
+        "trans": "与（某人）有联系；与……有接触"
+      },
+      {
+        "type": "phrase",
+        "value": "be out of contact with sb.",
+        "trans": "与某人失去联系（表状态）",
+        "example": [
+          {
+            "value": "I’ve been out of contact with him for years, so I wonder how he is getting along these days.",
+            "trans": "我和他多年没有联系了，不知他近况如何。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "lose contact with sb.",
+        "trans": "与某人失去联系（表动作）"
+      },
+      {
+        "type": "phrase",
+        "value": "make contact with sb. = contact sb.",
+        "trans": "联络某人",
+        "example": [
+          {
+            "value": "If there is any doubt, you can contact us by phone or by email at any time.",
+            "trans": "如有疑问，可随时通过电话或电子邮件和我们联系。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have contact with",
+        "trans": "与……有接触；与（某人）有联系",
+        "example": [
+          {
+            "value": "Most children have so little close contact with adults except their parents and teachers that they have little idea of adult life.",
+            "trans": "大多数孩子很少与父母和老师之外的成年人有密切接触，他们对大人的生活鲜有概念。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "eye contact",
+        "trans": "目光接触，眼神交流"
+      }
+    ]
+  },
+  {
+    "id": "dc50c7d2-0e59-42e4-aaad-032b091e9afb",
+    "word": "contain",
+    "sense": 1,
+    "page": 72,
+    "phonetic": "kənˈteɪn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "包含；能容纳；抑制，克制"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "container",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "容器；集装箱"
+          }
+        ],
+        "id": "6639d603-e2cf-4ebb-96a3-6d1675c22f57"
+      }
+    ]
+  },
+  {
+    "id": "d3358084-16e8-420c-b5dd-c9e9b0b8003e",
+    "word": "contemporary",
+    "sense": 1,
+    "page": 72,
+    "phonetic": "kənˈtempərərɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "当代的；同时代的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "76a5d413-126e-440d-91e9-602d5d9056a9",
+    "word": "content",
+    "sense": 1,
+    "page": 72,
+    "phonetic": "ˈkɒntent",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）内容，容纳物；（用复数）目录；含量"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ec85ecd-152c-4389-b4cf-242cdf833a4b",
+    "word": "content",
+    "sense": 2,
+    "page": 72,
+    "phonetic": "kənˈtent",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使满意；使满足"
+      },
+      {
+        "type": "adj",
+        "des": "满意（的）；满足（的）"
+      },
+      {
+        "type": "n",
+        "des": "满意（的）；满足（的）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be content(ed) with",
+        "trans": "对……感到满意；满足于……",
+        "example": [
+          {
+            "value": "The old man seems to be content with the free life after retirement despite his average living conditions.",
+            "trans": "这位老人尽管生活条件一般，却似乎很满足于退休后自由自在的生活。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "to one’s heart’s content",
+        "trans": "尽情地"
+      },
+      {
+        "type": "word",
+        "word": "contented",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "满意的；满足的"
+          }
+        ],
+        "id": "b333a0e1-f8e2-4bc3-9226-bd8efa694abe"
+      },
+      {
+        "type": "word",
+        "word": "discontent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不满（的）"
+          },
+          {
+            "type": "adj",
+            "des": "不满（的）"
+          },
+          {
+            "type": "vt",
+            "des": "使不满"
+          }
+        ],
+        "id": "569dbd39-e1d0-43c1-85a3-49a3faf016b5"
+      }
+    ]
+  },
+  {
+    "id": "00c3c8e8-29e3-4ae5-9744-eea223a24b6c",
+    "word": "contest",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "ˈkɒntest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "竞赛，比赛"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "contestant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "参赛选手"
+          }
+        ],
+        "id": "ce0d27b8-feb3-458d-8443-9361044f8475"
+      }
+    ]
+  },
+  {
+    "id": "24f2ef4e-1ddb-4113-a75a-bccf6ea684a5",
+    "word": "context",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "ˈkɒntekst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "上下文，语境；背景，环境"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4c498e35-baeb-4b2c-95d7-9236d4ace7ba",
+    "word": "continent",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "ˈkɒntɪnənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大陆，大洲"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the Continent",
+        "trans": "欧洲大陆"
+      },
+      {
+        "type": "word",
+        "word": "continental",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "大陆（性）的；（常用大写首字母）欧洲大陆的"
+          }
+        ],
+        "id": "2de7e134-502b-4efe-a78f-aa0720c2865f"
+      }
+    ]
+  },
+  {
+    "id": "1d71bbfd-896c-45e0-9098-dc528e96c386",
+    "word": "continue",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "kənˈtɪnjuː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "继续；持续"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "continue doing/to do",
+        "trans": "继续做；持续做"
+      },
+      {
+        "type": "word",
+        "word": "continual",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不断的"
+          }
+        ],
+        "id": "ad3c80c3-bc16-408d-9c2c-42d976db7ecf"
+      },
+      {
+        "type": "word",
+        "word": "continuous",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不断的"
+          }
+        ],
+        "id": "17bb1c83-f09a-45f2-b01c-4fec8d4abeaa"
+      }
+    ]
+  },
+  {
+    "id": "b14af593-b7e5-4dac-94db-bf5bbc408ccb",
+    "word": "contract",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "ˈkɒntrækt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "合同",
+        "form": "名词读音 /ˈkɒntrækt/"
+      },
+      {
+        "type": "v",
+        "des": "订合同；（使）收缩；感染（疾病）",
+        "form": "动词读音 /kənˈtrækt/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "sign a contract",
+        "trans": "签合同，签约"
+      }
+    ]
+  },
+  {
+    "id": "4196c5a4-515a-469e-a9ac-802072896038",
+    "word": "contradictory",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "ˌkɒntrəˈdɪktəri",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "相互矛盾的，对立的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "contradict",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "与……矛盾；反驳，否认"
+          }
+        ],
+        "id": "e8999c55-0bde-4827-be86-84a413718249"
+      },
+      {
+        "type": "phrase",
+        "value": "contradict oneself",
+        "trans": "自相矛盾"
+      },
+      {
+        "type": "word",
+        "word": "contradiction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "矛盾；反驳"
+          }
+        ],
+        "id": "f8382829-41d9-4764-b94b-4548832097ec"
+      },
+      {
+        "type": "phrase",
+        "value": "in contradiction to",
+        "trans": "与……矛盾，与……相违背"
+      }
+    ]
+  },
+  {
+    "id": "1a9fce88-dd91-4d81-9831-8e06dca3a7ff",
+    "word": "contrary",
+    "sense": 1,
+    "page": 73,
+    "phonetic": "ˈkɒntrəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "相反"
+      },
+      {
+        "type": "adj",
+        "des": "相反"
+      },
+      {
+        "type": "adv",
+        "des": "相反"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on the contrary",
+        "trans": "正相反",
+        "example": [
+          {
+            "value": "The picture doesn’t seem ugly to me; on the contrary, I think it is very beautiful.",
+            "trans": "在我看来，这幅画并不难看；相反，我觉得它很漂亮。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "contrary to",
+        "trans": "（介）与……相反",
+        "example": [
+          {
+            "value": "Contrary to what he expected, doing this job involves often going abroad.",
+            "trans": "与他原来的期待相反，做这个工作需要经常出国。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "26649dc0-e01c-429e-9d28-ab3464a3948b",
+    "word": "contrast",
+    "sense": 1,
+    "page": 74,
+    "phonetic": "ˈkɒntrɑːst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "对比，对照",
+        "form": "名词读音 /ˈkɒntrɑːst/"
+      },
+      {
+        "type": "v",
+        "des": "（使）成对比，（使）成对照",
+        "form": "动词读音 /kənˈtrɑːst/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "by/in contrast",
+        "trans": "相比之下"
+      },
+      {
+        "type": "phrase",
+        "value": "in contrast with/to",
+        "trans": "与……形成对比，与……对比起来"
+      },
+      {
+        "type": "phrase",
+        "value": "a sharp contrast",
+        "trans": "鲜明的对比"
+      }
+    ]
+  },
+  {
+    "id": "cb14b8eb-2340-494a-b0e2-726fb7f4f454",
+    "word": "contribution",
+    "sense": 1,
+    "page": 74,
+    "phonetic": "ˌkɒntrɪˈbjuːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "贡献；捐献；投稿，稿件"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make contributions to",
+        "trans": "对……做贡献",
+        "example": [
+          {
+            "value": "These disabled people long to make their own contributions to the community.",
+            "trans": "这些残疾人渴望为社区贡献自己的一份力量。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "contribute",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "贡献；捐献；投稿，撰稿"
+          }
+        ],
+        "id": "f36cc814-8dbe-4b62-913c-3cb7dfa41c6b"
+      },
+      {
+        "type": "phrase",
+        "value": "contribute ... to",
+        "trans": "把……贡献给……",
+        "example": [
+          {
+            "value": "He contributed all his collections of treasures to the museum without hesitation.",
+            "trans": "他毫不犹豫地将自己收藏的全部珍宝都贡献给了博物馆。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "contribute to",
+        "trans": "对……做贡献；有助于，促成；是……的部分原因",
+        "example": [
+          {
+            "value": "Taking part in physical exercise regularly contributes to one’s health.",
+            "trans": "定期参加体育锻炼有助于身体健康。"
+          },
+          {
+            "value": "His lack of cooperation awareness contributed to his failure in the election last month.",
+            "trans": "缺乏合作意识是他上个月竞选失败的原因之一。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "contributing factor",
+        "trans": "促成因素，起作用的因素"
+      },
+      {
+        "type": "word",
+        "word": "contributor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "贡献者；捐助者；投稿人；促成因素"
+          }
+        ],
+        "id": "9d27420b-0dd8-4211-ad02-8b423cdfb626"
+      }
+    ]
+  },
+  {
+    "id": "5c56268b-c4cb-4cc1-8834-c53a15b0466e",
+    "word": "control",
+    "sense": 1,
+    "page": 74,
+    "phonetic": "kənˈtrəʊl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "控制",
+        "form": "-ll-"
+      },
+      {
+        "type": "n",
+        "des": "控制（装置）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "under control",
+        "trans": "在控制下",
+        "example": [
+          {
+            "value": "The fire was finally brought under control, but had still caused great damage.",
+            "trans": "火势最终被控制住了，但还是造成了巨大的损害。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "under the control of",
+        "trans": "在……的控制下",
+        "example": [
+          {
+            "value": "Under the control of the health department, the disease stopped spreading.",
+            "trans": "在卫生部门的控制下，这一疾病停止了传播。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "out of control = beyond control",
+        "trans": "无法控制",
+        "example": [
+          {
+            "value": "A plane flying to New York was out of control and crashed near the airport.",
+            "trans": "一架飞往纽约的飞机失控了，坠落在机场附近。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "control group",
+        "trans": "（实验的）对照组"
+      },
+      {
+        "type": "phrase",
+        "value": "remote control",
+        "trans": "遥控（器）"
+      },
+      {
+        "type": "word",
+        "word": "uncontrollable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无法控制的"
+          }
+        ],
+        "id": "b49b0858-066f-4733-8ed8-dc22fc5e191c"
+      },
+      {
+        "type": "word",
+        "word": "self-control",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "自制"
+          }
+        ],
+        "id": "ffbac88b-508f-4200-bd6d-29049384a3ad"
+      }
+    ]
+  },
+  {
+    "id": "a8129187-f3d2-42c4-8828-1d9a015bacf8",
+    "word": "controversial",
+    "sense": 1,
+    "page": 75,
+    "phonetic": "ˌkɒntrəˈvɜːʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "引起争论的，有争议的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "uncontroversial",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无争议的"
+          }
+        ],
+        "id": "188bdf5a-edf4-4f17-a118-20e5f7a50e3e"
+      },
+      {
+        "type": "word",
+        "word": "controversy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "争论，争议"
+          }
+        ],
+        "id": "03852d4c-9c88-4d8c-9f90-c6659da35950"
+      },
+      {
+        "type": "phrase",
+        "value": "arouse/cause controversy",
+        "trans": "引起争论"
+      }
+    ]
+  },
+  {
+    "id": "815e7776-d529-4686-b262-7de67f6cbcaf",
+    "word": "convenient",
+    "sense": 1,
+    "page": 75,
+    "phonetic": "kənˈviːnjənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "方便的；近便的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "if it is convenient (to/for you)",
+        "trans": "如果（你）方便的话"
+      },
+      {
+        "type": "word",
+        "word": "convenience",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "方便；便利设施"
+          }
+        ],
+        "id": "1bdca201-bc9c-4b78-8717-5564290c7ba4"
+      },
+      {
+        "type": "phrase",
+        "value": "bring convenience/inconvenience to",
+        "trans": "给……带来便利/不便",
+        "example": [
+          {
+            "value": "While information technology brings convenience to people, it brings much trouble as well.",
+            "trans": "信息技术给人们带来便利的同时，也带来了不少的麻烦。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at your (earliest) convenience",
+        "trans": "在你方便的时候（尽早）"
+      },
+      {
+        "type": "phrase",
+        "value": "convenience food/store",
+        "trans": "便利食品/便利店"
+      },
+      {
+        "type": "word",
+        "word": "inconvenient",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不方便的"
+          }
+        ],
+        "id": "514ae119-50c8-4b84-8a81-3d91824afcdf"
+      }
+    ]
+  },
+  {
+    "id": "aa4cf287-1cdb-412d-aed6-b5487f468bd4",
+    "word": "conventional",
+    "sense": 1,
+    "page": 75,
+    "phonetic": "kənˈvenʃənəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "传统的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "unconventional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "非传统的"
+          }
+        ],
+        "id": "f7eddb7f-ff23-4c86-9fff-fda71f18ce36"
+      },
+      {
+        "type": "word",
+        "word": "convention",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "习俗，惯例；（文学、艺术上的）传统手法；公约；大会"
+          }
+        ],
+        "id": "79deff80-ad89-44ce-897d-ced59f3049b0"
+      }
+    ]
+  },
+  {
+    "id": "99a9657b-d76c-490e-b77d-5da4eede25d6",
+    "word": "conversation",
+    "sense": 1,
+    "page": 75,
+    "phonetic": "ˌkɒnvəˈseɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "会话，交谈"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "91460891-ce71-401e-a720-38314a24680e",
+    "word": "convey",
+    "sense": 1,
+    "page": 75,
+    "phonetic": "kənˈveɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "运送，传送；传递，传达（思想、感情、信息等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "da8b2097-5ae3-43a3-99cc-6abeb5e40439",
+    "word": "convince",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "kənˈvɪns",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使确信；说服"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "convince sb. of/that",
+        "trans": "使某人确信……",
+        "example": [
+          {
+            "value": "His words convinced me that he was innocent.",
+            "trans": "他的话使我相信他是清白的。"
+          },
+          {
+            "value": "His words convinced me of his innocence.",
+            "trans": "他的话使我相信他是清白的。"
+          },
+          {
+            "value": "I’m convinced that he is innocent.",
+            "trans": "我相信他是清白的。"
+          },
+          {
+            "value": "I’m convinced of his innocence.",
+            "trans": "我相信他是清白的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "convince sb. to do",
+        "trans": "说服某人做",
+        "example": [
+          {
+            "value": "The manager tried to convince him to stay, but he had made up his mind to leave.",
+            "trans": "虽然经理尽力想挽留他，但他去意已决。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "convinced",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "确信的"
+          }
+        ],
+        "id": "12c46272-6ba6-4a78-8ef9-2971dba38d27"
+      },
+      {
+        "type": "word",
+        "word": "convincing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有说服力的"
+          }
+        ],
+        "id": "bf27ead4-648d-4499-99a5-4f356014d627"
+      }
+    ]
+  },
+  {
+    "id": "224434a1-6cb0-41c7-9c61-d963a74ba84d",
+    "word": "cook",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "kʊk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "烹调"
+      },
+      {
+        "type": "n",
+        "des": "厨师"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cooker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "炊具"
+          }
+        ],
+        "id": "9f0bbc97-906e-4a93-89e1-f9ce907112ff"
+      }
+    ]
+  },
+  {
+    "id": "66decec7-9495-4458-83bb-6f71928db840",
+    "word": "cookie",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "ˈkʊki",
+    "trans": [
+      {
+        "type": "n",
+        "des": "曲奇饼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ffd65837-35e4-4449-9712-854ed6f160e5",
+    "word": "cool",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "kuːl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "凉的，凉快的；冷静的；冷淡的，冷漠的；酷的"
+      },
+      {
+        "type": "v",
+        "des": "（使）冷却，（使）变凉；（使）冷静"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cool down",
+        "trans": "（使）冷静下来"
+      }
+    ]
+  },
+  {
+    "id": "f1a19fde-a74f-4d16-8a02-0e65765f3bc2",
+    "word": "cooperate",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "kəʊˈɒpəreɪt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "合作"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cooperate (well) with",
+        "trans": "与……合作（得好）",
+        "example": [
+          {
+            "value": "I find it hard to cooperate with those who always stick to their own opinions.",
+            "trans": "我发现很难与那些一贯固执己见的人合作。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "cooperation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "合作"
+          }
+        ],
+        "id": "970402ae-277d-47e6-83d3-318087fd30e3"
+      },
+      {
+        "type": "word",
+        "word": "cooperative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "合作的"
+          }
+        ],
+        "id": "a2169d49-10dc-49e2-9ae0-1fee6aec7d33"
+      }
+    ]
+  },
+  {
+    "id": "59f70969-890b-4ed4-bb39-0a0a14603a0b",
+    "word": "copy",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "ˈkɒpi",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "抄写，复印，复制；模仿；抄袭"
+      },
+      {
+        "type": "n",
+        "des": "复制品；抄件，副本，拷贝；（相同书籍、杂志、报纸等的）本，份"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5d20c314-83f3-4e22-9c63-c826a2db5540",
+    "word": "core",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "kɔː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "果核；核心"
+      },
+      {
+        "type": "adj",
+        "des": "核心的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be at the core of",
+        "trans": "是……的核心"
+      }
+    ]
+  },
+  {
+    "id": "8b3d18c4-5d64-494e-b20b-312873b9353e",
+    "word": "corn",
+    "sense": 1,
+    "page": 76,
+    "phonetic": "kɔːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "玉米；谷物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a7319144-f90a-49bd-8977-77e3aa04ea35",
+    "word": "corner",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "ˈkɔːnə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "角；角落；困境"
+      },
+      {
+        "type": "vt",
+        "des": "将……逼入困境"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "around/round the corner",
+        "trans": "在转弯处；即将来临"
+      }
+    ]
+  },
+  {
+    "id": "fb92aad8-a08c-4c92-aad1-51e1cbf23fe5",
+    "word": "corporate",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "ˈkɔːpərət",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "公司的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "corporation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "公司"
+          }
+        ],
+        "id": "7ef7dc19-f833-44d7-8aaa-6713a69b7627"
+      }
+    ]
+  },
+  {
+    "id": "4858421b-5475-4b98-8b38-e4740ddfa803",
+    "word": "correct",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "kəˈrekt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "改正，纠正；批阅（试卷等）"
+      },
+      {
+        "type": "adj",
+        "des": "正确的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "correction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "改正，纠正；批阅"
+          }
+        ],
+        "id": "19dd5fd9-4300-481c-8cbe-f9042475cff4"
+      },
+      {
+        "type": "word",
+        "word": "incorrect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不正确的"
+          }
+        ],
+        "id": "853f5da7-77e6-4287-8198-4f4ec8cf1a1c"
+      }
+    ]
+  },
+  {
+    "id": "440293ce-6bff-4c13-9480-991c8c621cd5",
+    "word": "correspond",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "ˌkɒrəˈspɒnd",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "相一致，符合；相对应；通信（与介词连用）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "corresponding",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "相应的"
+          }
+        ],
+        "id": "a5e90390-51cb-4f86-b3b2-13c535222519"
+      },
+      {
+        "type": "word",
+        "word": "correspondent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "通讯员，记者；通信者，写信人"
+          },
+          {
+            "type": "adj",
+            "des": "一致的，相符的；对应的"
+          }
+        ],
+        "id": "834b52f6-95b5-4145-8bb8-671433d77fb8"
+      },
+      {
+        "type": "word",
+        "word": "correspondence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "通信，信件；相似，关联"
+          }
+        ],
+        "id": "bb9f47e7-d2fd-4298-abce-b89d3ba24795"
+      }
+    ]
+  },
+  {
+    "id": "0e153527-2642-4527-943e-15121368050f",
+    "word": "cost",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "kɒst",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "价钱为，花费；使付出（代价），牺牲"
+      },
+      {
+        "type": "n",
+        "des": "费用；成本；代价，牺牲"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cost sb. sth.",
+        "trans": "使某人付出（金钱、代价等）",
+        "example": [
+          {
+            "value": "He didn’t sign up for the interview, which cost him a well-paid job.",
+            "trans": "他没有报名参加面试，这使他失去了一份高薪工作。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at the cost of",
+        "trans": "以……为代价",
+        "example": [
+          {
+            "value": "We can’t strive for success in our career at the cost of our health.",
+            "trans": "我们不能以牺牲健康为代价去追求事业上的成功。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at all costs = at any cost",
+        "trans": "不惜一切代价，不惜任何代价"
+      },
+      {
+        "type": "word",
+        "word": "costly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "昂贵的；代价高的"
+          }
+        ],
+        "id": "c7732b64-f216-4c9a-8005-22afb19c381c"
+      }
+    ]
+  },
+  {
+    "id": "2e5d2299-de1f-403e-b8b2-880ad7e10b83",
+    "word": "costume",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "ˈkɒstjuːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（某地或某历史时期的）服装；戏装"
+      },
+      {
+        "type": "adj",
+        "des": "古装的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "12df9008-9840-4500-9483-1a29601934fb",
+    "word": "cottage",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "ˈkɒtɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小屋；村舍，小别墅"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bb525ca1-78f8-4760-9a66-39728abc7a60",
+    "word": "cotton",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "ˈkɒtən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "棉花"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8c16a7a4-1a98-43a1-878b-f78a51459f51",
+    "word": "cough",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "kɒf",
+    "trans": [
+      {
+        "type": "v",
+        "des": "咳嗽"
+      },
+      {
+        "type": "n",
+        "des": "咳嗽"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a bad cough = cough badly",
+        "trans": "咳得厉害"
+      }
+    ]
+  },
+  {
+    "id": "6e915c33-aa5c-4fa8-a2eb-86c07f2b9477",
+    "word": "could",
+    "sense": 1,
+    "page": 77,
+    "phonetic": "kʊd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "会，能够；可以；可能",
+        "form": "v. aux.；can 的过去式"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "adbd0adc-e7d6-4ef6-bf05-34921c8a5f07",
+    "word": "council",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkaʊnsəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "委员会；地方议会；会议"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c6c03a33-1942-4e84-9752-ba03408ae930",
+    "word": "count",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "kaʊnt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "数，清点；计算；重要"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "count on/upon",
+        "trans": "指望，依赖"
+      },
+      {
+        "type": "phrase",
+        "value": "It is ... that counts/matters.",
+        "trans": "重要的是……（强调句）",
+        "example": [
+          {
+            "value": "It is not the result of the examination but the learning process that counts.",
+            "trans": "重要的不是考试成绩而是学习过程。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "countless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "数不尽的，无数的"
+          }
+        ],
+        "id": "75b6d1d1-bede-4e81-afd4-ba667e551162"
+      }
+    ]
+  },
+  {
+    "id": "95fdc5db-0f03-4f51-b348-9e0cb1b62616",
+    "word": "counter",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkaʊntə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "柜台"
+      },
+      {
+        "type": "v",
+        "des": "反驳；抵制，抵消"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9fe3023a-c7f6-47bf-863e-2c015c37b188",
+    "word": "country",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkʌntri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "国家；（与定冠词连用）乡下，农村；地区"
+      },
+      {
+        "type": "adj",
+        "des": "乡村的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the country = in the countryside",
+        "trans": "在乡下，在农村"
+      },
+      {
+        "type": "phrase",
+        "value": "country music/life",
+        "trans": "乡村音乐/生活"
+      }
+    ]
+  },
+  {
+    "id": "e18505e8-2385-451b-b141-bb90fd83362e",
+    "word": "countryside",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkʌntrisaɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（与定冠词连用）乡下，农村（不作定语）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0da57023-1aa4-4837-a0b2-d721e4719a49",
+    "word": "county",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkaʊnti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "郡（英国最大的地方行政区）；县"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1fe0baae-4655-4180-916e-903d7506269e",
+    "word": "couple",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkʌpl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一对，一双；夫妻，情侣"
+      },
+      {
+        "type": "vt",
+        "des": "结合"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a couple of",
+        "trans": "两个，一对；几个"
+      },
+      {
+        "type": "phrase",
+        "value": "be coupled with",
+        "trans": "与……结合"
+      }
+    ]
+  },
+  {
+    "id": "b2a56f7b-7f29-470b-83dc-f7fbc135da4f",
+    "word": "courage",
+    "sense": 1,
+    "page": 78,
+    "phonetic": "ˈkʌrɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "勇气"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/lack/lose the courage to do sth.",
+        "trans": "有/缺乏/失去做某事的勇气",
+        "example": [
+          {
+            "value": "He lacked the courage to admit his mistake in public.",
+            "trans": "他缺乏当众承认错误的勇气。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "get up courage",
+        "trans": "鼓起勇气"
+      },
+      {
+        "type": "word",
+        "word": "courageous",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "勇敢的"
+          }
+        ],
+        "id": "9cc4f2cf-4962-46dd-ba77-97dbc16989ae"
+      },
+      {
+        "type": "word",
+        "word": "discourage",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使气馁，使灰心；阻止"
+          }
+        ],
+        "id": "e61a66d6-f6a2-4c0b-8cfd-275d75b9d758"
+      },
+      {
+        "type": "phrase",
+        "value": "discourage sb. from doing sth.",
+        "trans": "阻止某人做某事，打消某人做某事的念头",
+        "example": [
+          {
+            "value": "Whether listening to a book will discourage children from reading it on their own remains an open question.",
+            "trans": "听书是否会打消孩子自己去读这本书的积极性还没有定论。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "discouraged",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感到气馁的，感到灰心的"
+          }
+        ],
+        "id": "7ddfc711-f408-41e0-8af0-5dacafe44701"
+      },
+      {
+        "type": "word",
+        "word": "discouraging",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人气馁的，令人灰心的"
+          }
+        ],
+        "id": "4db3bc81-e5b5-4954-b72e-dd84b4a5c4f0"
+      }
+    ]
+  },
+  {
+    "id": "9e42d1c9-3296-4d2d-8725-35affcd9db12",
+    "word": "course",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "kɔːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "过程；课程；路线，航线；一道菜"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the course of",
+        "trans": "在……的过程中",
+        "example": [
+          {
+            "value": "In the course of a child’s growth, parents mustn’t neglect what kind of friends he is making.",
+            "trans": "在孩子成长的过程中，父母不能忽视他在交什么样的朋友。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take a course in",
+        "trans": "选读一门……课程"
+      },
+      {
+        "type": "phrase",
+        "value": "required/optional course",
+        "trans": "必修课/选修课"
+      }
+    ]
+  },
+  {
+    "id": "c8dd83ce-8ab9-4da0-ac11-a12f27a43a27",
+    "word": "court",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "kɔːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（网球、篮球等的）球场；法庭，法院；宫廷；庭院；短街；陈列区，馆"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in court",
+        "trans": "在法庭上"
+      },
+      {
+        "type": "phrase",
+        "value": "food court",
+        "trans": "美食街"
+      },
+      {
+        "type": "word",
+        "word": "courtyard",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "庭院"
+          }
+        ],
+        "id": "ad7d59ca-61fc-4fc8-82dc-2cd8e260ed97"
+      }
+    ]
+  },
+  {
+    "id": "29feb216-6c3c-4ccf-8458-37da64cae626",
+    "word": "cousin",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "ˈkʌzn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "堂（或表）兄弟；堂（或表）姐妹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ca030236-7b1a-48f9-8feb-1aa91d7f23d6",
+    "word": "cover",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "ˈkʌvə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "覆盖；掩盖；涵盖；行过（一段路程）；报道"
+      },
+      {
+        "type": "n",
+        "des": "盖子，遮盖物；封面"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be covered with",
+        "trans": "被……覆盖着",
+        "example": [
+          {
+            "value": "Seeing the mountains covered with snow, the children were wild with joy.",
+            "trans": "看到银装素裹的群山，孩子们欣喜若狂。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "from cover to cover",
+        "trans": "（整本书）从头到尾"
+      },
+      {
+        "type": "word",
+        "word": "uncover",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "揭开；揭露"
+          }
+        ],
+        "id": "7cfac280-5fc1-41d7-b6cc-274641e2c17b"
+      },
+      {
+        "type": "word",
+        "word": "snow-covered",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "被雪覆盖的"
+          }
+        ],
+        "id": "09bcba04-d2b4-4248-bdb7-f5613ec15ff1"
+      }
+    ]
+  },
+  {
+    "id": "0c90d06b-6f99-41eb-8d29-95125cd4ab52",
+    "word": "coverage",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "ˈkʌvərɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "新闻报道；涵盖范围"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2da9075c-05ca-44f0-aa21-b32da0a65421",
+    "word": "cow",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "kaʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "母牛；奶牛"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1ae602c4-576c-4ca0-ac9e-58e77b1a28cb",
+    "word": "craft",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "krɑːft",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工艺，手艺；船；（飞机等）航空器"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "craftsman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "工匠，手艺人",
+            "form": "[pl.] -men"
+          }
+        ],
+        "id": "39961119-91b5-4a08-bb89-27dfa2e602c3"
+      },
+      {
+        "type": "word",
+        "word": "aircraft",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "飞机；飞艇；航空器",
+            "form": "[pl.] ~"
+          }
+        ],
+        "id": "8e6905f8-d048-4b70-9ba4-68458b871e3e"
+      },
+      {
+        "type": "word",
+        "word": "spacecraft",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "宇宙飞船",
+            "form": "[pl.] ~(s)"
+          }
+        ],
+        "id": "f42d6df0-add4-4be3-9d0f-da38b71e818d"
+      }
+    ]
+  },
+  {
+    "id": "efdddfda-4ab8-4875-8811-ffab3e26fafb",
+    "word": "crash",
+    "sense": 1,
+    "page": 79,
+    "phonetic": "kræʃ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "（飞机等）坠毁；（车辆等）猛撞；崩溃"
+      },
+      {
+        "type": "n",
+        "des": "（飞机等）坠毁；（车辆等）猛撞；崩溃"
+      },
+      {
+        "type": "n",
+        "des": "轰响声"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "air/plane crash",
+        "trans": "空难"
+      }
+    ]
+  },
+  {
+    "id": "818d6013-935f-46bf-bc2e-81e2dba743ec",
+    "word": "crawl",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "krɔːl",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "爬行；匍匐行进"
+      },
+      {
+        "type": "n",
+        "des": "爬行；匍匐行进"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "acd9e673-8c40-494c-9f01-b7f74b8d52d8",
+    "word": "crayon",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "ˈkreɪən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "彩色蜡笔（或铅笔、粉笔）"
+      },
+      {
+        "type": "v",
+        "des": "用彩色蜡笔画"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7d52414d-0f3b-44d0-914e-81eca738fa66",
+    "word": "crazy",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "ˈkreɪzi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "疯狂的；狂热的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be crazy about",
+        "trans": "狂热于……",
+        "example": [
+          {
+            "value": "Can you tell me the reason why you are crazy about online games?",
+            "trans": "能告诉我你热衷于网络游戏的原因吗？"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "craze",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（一时的）狂热，风行"
+          }
+        ],
+        "id": "381b61c2-7292-4cc2-ac72-4fea1f73c462"
+      }
+    ]
+  },
+  {
+    "id": "b9c0c8cd-1190-4f6a-b662-1be6506b3356",
+    "word": "cream",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "kriːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "奶油（食品）；奶油色；护肤霜"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7f206664-7eb7-4bd4-96e0-97c3a74fc0c0",
+    "word": "create",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "kriːˈeɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "创造；产生"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "creation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "创造（物）；产物"
+          }
+        ],
+        "id": "3f83fb46-43d5-4632-b631-a179ba81c852"
+      },
+      {
+        "type": "word",
+        "word": "creator",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "创造者"
+          }
+        ],
+        "id": "5cfdf4da-820c-40e6-992d-368fd1f7d413"
+      },
+      {
+        "type": "word",
+        "word": "recreate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "再创造；再现"
+          }
+        ],
+        "id": "b2d3a275-79d4-4677-8a57-3d22c17137d8"
+      }
+    ]
+  },
+  {
+    "id": "0093cc35-48c3-4c68-a0d4-a13f5f68794e",
+    "word": "creative",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "kriˈeɪtɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "创造（性）的；有创造力的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "creativity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "创造力，独创性"
+          }
+        ],
+        "id": "0cde69f1-3c9b-43c6-9c3f-43ad882f596a"
+      }
+    ]
+  },
+  {
+    "id": "00bd7c40-d76f-4d0b-827c-2bf3992b012b",
+    "word": "creature",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "ˈkriːtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "生物（动物或人）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "living creatures",
+        "trans": "生物"
+      }
+    ]
+  },
+  {
+    "id": "818e8c23-24fc-4fd5-b9e2-01712f1cbf7e",
+    "word": "credit",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "ˈkredɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "信用；信誉；信任；信贷，赊欠；赞扬；学分"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "pay by credit card",
+        "trans": "以信用卡付款"
+      }
+    ]
+  },
+  {
+    "id": "a7e3803a-2ba5-466e-a8cb-6ee8eb294631",
+    "word": "crew",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "kruː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（车、船、飞机上的）全体工作人员；专业技术团队"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c20cab86-3594-41e2-904b-4544ccab4a00",
+    "word": "crime",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "kraɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "罪行；犯罪"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "commit a crime",
+        "trans": "犯罪"
+      },
+      {
+        "type": "word",
+        "word": "criminal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "罪犯"
+          },
+          {
+            "type": "adj",
+            "des": "犯罪的"
+          }
+        ],
+        "id": "23a18535-b67c-44de-8a09-6839eef32550"
+      }
+    ]
+  },
+  {
+    "id": "ef5e2878-60a5-4166-ba04-75374f77884a",
+    "word": "crisis",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "ˈkraɪsɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "危机",
+        "form": "[pl.] crises /ˈkraɪsiːz/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "95bf3ac9-ecf3-45a1-8562-36221c8d5cd8",
+    "word": "criterion",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "kraɪˈtɪəriən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "标准",
+        "form": "[pl.] criteria"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "14680580-3483-41cb-906e-bfca9410331d",
+    "word": "critical",
+    "sense": 1,
+    "page": 80,
+    "phonetic": "ˈkrɪtɪkəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "批评的，批判的；挑剔的；至关重要的；危急的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "critical thinking",
+        "trans": "批判性思维"
+      },
+      {
+        "type": "phrase",
+        "value": "be critical of",
+        "trans": "对……挑剔，对……吹毛求疵；批评，批判",
+        "example": [
+          {
+            "value": "Why are you so critical of everything I wear?",
+            "trans": "为什么你对我穿戴的每件东西都那么挑剔？"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "critic",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "批评家，评论家；批评者"
+          }
+        ],
+        "id": "e49e0069-5b83-4b2b-a9e7-3340d4f2aac0"
+      }
+    ]
+  },
+  {
+    "id": "82ed70b4-874e-4218-80c2-81fdb90764cb",
+    "word": "criticise, criticize",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "ˈkrɪtɪsaɪz",
+    "trans": [
+      {
+        "type": "v",
+        "des": "批评"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "criticism",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "批评"
+          }
+        ],
+        "id": "94ee9c9b-9db6-4d11-a799-2a8242205f1f"
+      }
+    ]
+  },
+  {
+    "id": "38c463c9-c1ad-43bb-8f74-ca24b238e2de",
+    "word": "crop",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "krɒp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "农作物，庄稼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fe7e3da6-06c8-4d5f-8c06-f132bee390ab",
+    "word": "cross",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "krɒs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "穿过，越过（道路、河流、沙漠等平面）；交叉；划线，删除"
+      },
+      {
+        "type": "n",
+        "des": "十字形；十字架"
+      },
+      {
+        "type": "adj",
+        "des": "交叉的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the Red Cross",
+        "trans": "红十字会"
+      },
+      {
+        "type": "word",
+        "word": "crossing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "十字路口；人行横道"
+          }
+        ],
+        "id": "6cfe5ccb-1dce-4020-9560-e09e9ecffa2a"
+      },
+      {
+        "type": "word",
+        "word": "crossword",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "纵横字谜"
+          }
+        ],
+        "id": "a9221fb1-523f-4743-bbb1-0ef7bdadc40f"
+      }
+    ]
+  },
+  {
+    "id": "40ef3787-87a9-4a1e-aa1c-61d0f311cb86",
+    "word": "crowd",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "kraʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "群；人群"
+      },
+      {
+        "type": "vt",
+        "des": "使挤满"
+      },
+      {
+        "type": "vi",
+        "des": "蜂拥；群集"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be crowded with",
+        "trans": "挤满……",
+        "example": [
+          {
+            "value": "The bus was crowded with passengers, but luckily it’s only a ten minutes’ drive to the railway station.",
+            "trans": "公交车上挤满了乘客，幸好到火车站只有十分钟车程。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "crowded",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "拥挤的"
+          }
+        ],
+        "id": "f89bc22f-efba-4df7-bfcd-12e670ad8ed3"
+      }
+    ]
+  },
+  {
+    "id": "9a79cea7-96d0-49cf-9837-de6b5d90b3f6",
+    "word": "crucial",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "ˈkruːʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "至关重要的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4a6a49ae-6815-4718-9a34-daebf79d4558",
+    "word": "cruel",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "kruːəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "残忍的；残酷的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cruelty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "残忍；残酷"
+          }
+        ],
+        "id": "7429f1e3-e0c2-48a6-bcae-0f4a6dd8b0b4"
+      }
+    ]
+  },
+  {
+    "id": "6f9ed169-4a11-441e-bacc-5dd18ace577f",
+    "word": "cry",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "kraɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "哭；叫喊"
+      },
+      {
+        "type": "n",
+        "des": "哭泣，哭声；叫喊，喊声"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "13faecd1-dd93-4ba0-ad0f-4cc64394bf14",
+    "word": "cuisine",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "kwɪˈziːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "烹饪，风味；菜肴"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1556a885-142a-44ee-b37a-969145917f77",
+    "word": "culture",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "ˈkʌltʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "文化"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cultural",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "文化的"
+          }
+        ],
+        "id": "ae3135e0-610f-45a6-bd95-fc9454d60f80"
+      },
+      {
+        "type": "word",
+        "word": "multicultural",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "多元文化的"
+          }
+        ],
+        "id": "afde9e8e-8c64-48aa-b1f4-79e808c2b89e"
+      }
+    ]
+  },
+  {
+    "id": "dfc4c4bd-5602-4a2a-8c00-2a95ebb768d8",
+    "word": "cup",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "kʌp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "杯子；奖杯"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "50eef5ad-c5ac-4bf8-a48f-0d831092d639",
+    "word": "cupboard",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "ˈkʌbəd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "碗橱；橱柜"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "834abab2-1244-4559-9aea-0229ebce682a",
+    "word": "cure",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "kjʊə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "治愈；改掉（坏习惯）"
+      },
+      {
+        "type": "n",
+        "des": "治愈，治疗；疗法，药物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "14b3cdbf-a130-430e-86ce-124d08fc79c8",
+    "word": "curious",
+    "sense": 1,
+    "page": 81,
+    "phonetic": "ˈkjʊəriəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "好奇的；奇怪的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be curious about",
+        "trans": "对……感到好奇",
+        "example": [
+          {
+            "value": "The first time I visited New York, I was curious about what I saw and heard.",
+            "trans": "第一次到纽约的时候，我对所见所闻都很好奇。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "curiosity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "好奇（心）；奇物，珍品"
+          }
+        ],
+        "id": "af58b996-bd0d-4974-a9d5-0a7efaac3bfa"
+      },
+      {
+        "type": "phrase",
+        "value": "arouse/satisfy/hold one’s curiosity",
+        "trans": "引起/满足/保持某人的好奇心"
+      }
+    ]
+  },
+  {
+    "id": "a7cce294-1a4a-4ae1-80f6-f578addf8c66",
+    "word": "current",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "ˈkʌrənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "现时的；通用的；流行的"
+      },
+      {
+        "type": "n",
+        "des": "（水、电、气等）流"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "currency",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（现在通用的）货币；通用，通行，流行"
+          }
+        ],
+        "id": "16333248-278f-4e54-b161-b7cdbaa1a7e0"
+      }
+    ]
+  },
+  {
+    "id": "46766bec-4a45-46c2-a84e-86678397967b",
+    "word": "curtain",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "ˈkɜːtən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "窗帘，门帘；幕，帷幕"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "draw the curtains",
+        "trans": "拉上窗帘"
+      }
+    ]
+  },
+  {
+    "id": "23e4b905-9367-40e8-8dfe-c439f0f931d4",
+    "word": "custom",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "ˈkʌstəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "风俗；习惯；（用复数或首字母大写形式）海关"
+      },
+      {
+        "type": "adj",
+        "des": "定做的，定制的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "customary",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "习俗的；习惯的"
+          }
+        ],
+        "id": "fbf98b80-4cf6-431d-9d25-9277b6adb79a"
+      },
+      {
+        "type": "word",
+        "word": "customize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "定做，定制"
+          }
+        ],
+        "id": "b76df3b9-3c8c-4be1-9f1a-38f6e0ba619d"
+      },
+      {
+        "type": "word",
+        "word": "custom-made",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "定做的，定制的"
+          }
+        ],
+        "id": "58bf6641-3b8d-464c-beb1-19b9cee8fd5d"
+      },
+      {
+        "type": "word",
+        "word": "ready-made",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "做好的，现成的"
+          }
+        ],
+        "id": "ac93d839-55d1-4093-9dca-a500a9c42ff2"
+      }
+    ]
+  },
+  {
+    "id": "8fe629ff-28f2-4a10-83fb-40838e91c661",
+    "word": "customer",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "ˈkʌstəmə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "顾客"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "524cb3ff-e464-4399-b7eb-8cf9afeef54b",
+    "word": "cut",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "kʌt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "切，割，剪；削减",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "切，割，剪；削减",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "切口；伤口"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cut down (on) /cut back (on)",
+        "trans": "削减"
+      },
+      {
+        "type": "phrase",
+        "value": "cut off",
+        "trans": "切断（水、电、煤等）"
+      },
+      {
+        "type": "word",
+        "word": "shortcut",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "近路，捷径"
+          }
+        ],
+        "example": [
+          {
+            "value": "There is no shortcut in doing anything and we won’t succeed unless we work hard.",
+            "trans": "做任何事情都没有捷径，要成功非下苦功不可。"
+          }
+        ],
+        "id": "e88cabd4-6d1f-4a9a-8178-aba685585abc"
+      },
+      {
+        "type": "phrase",
+        "value": "take a shortcut",
+        "trans": "抄近路，走捷径"
+      },
+      {
+        "type": "phrase",
+        "value": "a shortcut to",
+        "trans": "通往……的捷径"
+      }
+    ]
+  },
+  {
+    "id": "c2e6fd82-037e-4da9-948b-bdc20c17ded8",
+    "word": "cute",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "kjuːt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "可爱的，漂亮的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "886c1a34-c54b-4a68-8484-a7a2be3d2310",
+    "word": "cycle",
+    "sense": 1,
+    "page": 82,
+    "phonetic": "ˈsaɪkl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "自行车；周期，循环"
+      },
+      {
+        "type": "vi",
+        "des": "骑自行车；循环"
+      },
+      {
+        "type": "vt",
+        "des": "使循环"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "cyclist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "骑自行车的人"
+          }
+        ],
+        "id": "709ad4f9-86d3-403e-ae60-8eb5f5347ccd"
+      },
+      {
+        "type": "word",
+        "word": "motorcycle",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "摩托车"
+          }
+        ],
+        "id": "d29e7d92-4d07-47fd-88c5-6bdb2be0235b"
+      },
+      {
+        "type": "word",
+        "word": "motorcyclist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "骑摩托车的人"
+          }
+        ],
+        "id": "d71b65de-5ade-42ea-b9e1-8b2bd4d13eb2"
+      }
+    ]
+  }
+]

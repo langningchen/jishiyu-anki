@@ -1,0 +1,10 @@
+.venv/
+.work/
+.tmp_anki/
+.backup/
+.review/
+__pycache__/
+*.pyc
+
+images/*
+!images/.gitkeep

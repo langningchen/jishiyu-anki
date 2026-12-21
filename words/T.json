@@ -1,0 +1,5052 @@
+[
+  {
+    "id": "b8a14840-a9b1-414b-82bf-febc20c1bbb2",
+    "word": "table",
+    "sense": 1,
+    "page": 321,
+    "phonetic": "ˈteɪbl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "桌子；工作台；表格"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "59c52bde-1f92-403f-9237-a71127e104c7",
+        "word": "timetable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "时刻表；课程表"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "99f6c729-a794-4cef-9391-82b3567ef6d9",
+    "word": "tablet",
+    "sense": 1,
+    "page": 321,
+    "phonetic": "ˈtæblɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "药片；平板电脑"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "54a3b943-b638-42de-93d1-ea64c05802cf",
+    "word": "tackle",
+    "sense": 1,
+    "page": 321,
+    "phonetic": "ˈtækl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "应付，处理，解决"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "77734faf-dfc6-4e66-823f-facd666ddb78",
+    "word": "tail",
+    "sense": 1,
+    "page": 321,
+    "phonetic": "teɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "尾巴；尾部"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0f3a0d5b-0b35-4bb1-a0aa-c8c314a03d9e",
+    "word": "tailor",
+    "sense": 1,
+    "page": 321,
+    "phonetic": "ˈteɪlə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "裁缝"
+      },
+      {
+        "type": "vt",
+        "des": "裁制（衣服）；使适应特定需要"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a/the tailor’s",
+        "trans": "裁缝店"
+      },
+      {
+        "type": "phrase",
+        "value": "tailor ... to sth. /sb. / to do",
+        "trans": "使……适应特定需要",
+        "example": [
+          {
+            "value": "We can tailor the program to the patient’s needs.",
+            "trans": "我们可以根据病人的需要调整治疗方案。"
+          },
+          {
+            "value": "Arrangements can be tailored to meet individual requirements.",
+            "trans": "可以修改安排以满足个人的要求。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "26e5abf3-141f-4afa-9c11-2dd5e1a44eca",
+        "word": "tailored",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "定做的；特制的；适合的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c4669ec6-b1b9-4b2c-aff4-dc56b473d952",
+    "word": "take",
+    "sense": 1,
+    "page": 321,
+    "phonetic": "teɪk",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "拿；带走；带领；就（座、职）；吃，喝；服（药）；搭乘（交通工具）；量（体温等）；采取（措施等）；花费，需要（时间等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It takes sb. some time to do sth.",
+        "trans": "做某事花费某人多少时间",
+        "example": [
+          {
+            "value": "It took me three days to paint a landscape to celebrate my great-grandfather’s 100th birthday.",
+            "trans": "我花了三天时间画了一幅风景画，庆祝曾祖父的一百岁寿辰。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take in",
+        "trans": "吸收；接纳；理解；欺骗"
+      },
+      {
+        "type": "phrase",
+        "value": "take off",
+        "trans": "起飞；成功，受欢迎；脱下"
+      },
+      {
+        "type": "phrase",
+        "value": "take on",
+        "trans": "呈现；承担；雇用；接纳（乘客）",
+        "example": [
+          {
+            "value": "After being designed again, our Website is taking on a new look.",
+            "trans": "重新设计后，我们的网站焕然一新。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take over (from ...)",
+        "trans": "接管；取代；占上风"
+      },
+      {
+        "type": "phrase",
+        "value": "take up",
+        "trans": "开始从事；继续；占去（地方、时间、注意力等）",
+        "example": [
+          {
+            "value": "If you want to take up this job, you must first be trained for three months.",
+            "trans": "假如你想从事这项工作，你必须先接受三个月的训练。"
+          },
+          {
+            "value": "Fitness courses take up much of his spare time.",
+            "trans": "上健身课占去了他大量的业余时间。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take A for B",
+        "trans": "误认 A 为 B"
+      },
+      {
+        "type": "phrase",
+        "value": "take to sb. /sth. / doing",
+        "trans": "喜欢上……/养成做……的习惯"
+      },
+      {
+        "type": "word",
+        "id": "05a3cb18-43cd-4da6-8a95-a667092c511e",
+        "word": "intake",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "吸入（量）；摄取（量）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "fea3aa1c-ee75-4c60-a2f4-bd85da6a3ae6",
+        "word": "overtake",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "赶超"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "cc90a6b0-d639-4e40-ac1f-d8ab1b68a86b",
+        "word": "undertake",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "承担"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "undertake the task",
+        "trans": "承担任务"
+      },
+      {
+        "type": "word",
+        "id": "1f35ad9f-002e-4cf6-86fa-625b29a65243",
+        "word": "undertaking",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（重大或艰巨的）任务"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "74cba32a-414b-4340-b44f-22d87e64335e",
+    "word": "tale",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "teɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "故事；传说"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "951912a0-8e0c-4504-9cd4-1628774171bd",
+    "word": "talent",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "ˈtælənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "天赋，才能；天才，人才"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "64cb16b2-a664-4940-bea4-9ca0038b6ba1",
+        "word": "talented",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有天赋的；有才能的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "980d9060-d621-44be-b8a8-e257d6286e80",
+    "word": "talk",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "tɔːk",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "谈话，讲话；商谈，商讨"
+      },
+      {
+        "type": "n",
+        "des": "谈话，讲话；商谈，商讨"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "talk/speak of",
+        "trans": "谈到，说起",
+        "example": [
+          {
+            "value": "Talking of the welfare and working conditions of the company, all the employees said nothing.",
+            "trans": "说到公司的福利和工作条件，所有雇员都闭口不谈。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "eec44523-1612-4405-be43-f793ef6d417f",
+        "word": "talkative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "爱说话的；健谈的；多嘴的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eac0946a-c586-4c3d-a036-9549201679fb",
+    "word": "tall",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "tɔːl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "高（大）的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5ede8ab0-42d6-40bd-8c1b-ee8c56fa98ab",
+    "word": "tank",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "tæŋk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "箱；坦克"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0dc53998-b714-4344-b0c5-c179db710d21",
+    "word": "tap",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "tæp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "轻拍，轻敲",
+        "form": "-pp-"
+      },
+      {
+        "type": "n",
+        "des": "轻拍，轻敲",
+        "form": "-pp-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ee37f6ce-b953-43bb-8c83-de8505b68661",
+    "word": "tap",
+    "sense": 2,
+    "page": 322,
+    "phonetic": "tæp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "龙头，阀门"
+      },
+      {
+        "type": "v",
+        "des": "开发；利用",
+        "form": "-pp-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1c169a50-1223-47ce-bfe7-66e57413e462",
+    "word": "tape",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "teɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "带子；磁带；胶带；【体】终点线；卷尺"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8e0cd622-ebe9-4c53-8995-ee46b38cde1b",
+    "word": "target",
+    "sense": 1,
+    "page": 322,
+    "phonetic": "ˈtɑːɡɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "靶子；目标；对象"
+      },
+      {
+        "type": "vt",
+        "des": "以……为目标、对象"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "meet/achieve/reach the target",
+        "trans": "达到、实现目标"
+      },
+      {
+        "type": "phrase",
+        "value": "the target audience/group",
+        "trans": "目标观众/群体"
+      },
+      {
+        "type": "phrase",
+        "value": "be targeted at/on",
+        "trans": "针对……"
+      },
+      {
+        "type": "word",
+        "id": "bd6d0365-70bc-4966-8f1c-4e8b4b6c00d2",
+        "word": "targeted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有针对性的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "105bdd9a-697d-4b5b-a684-e6bed9a3e918",
+    "word": "task",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tɑːsk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "任务"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "a99ba198-6074-44f3-82a8-075d5cb28f8a",
+        "word": "multitask",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "同时处理多项任务"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f0439a60-8fa1-4383-b501-1ea32f3a478b",
+    "word": "taste",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "teɪst",
+    "trans": [
+      {
+        "type": "v",
+        "des": "尝，品尝；尝起来"
+      },
+      {
+        "type": "n",
+        "des": "味觉；味道；口味；喜好；品味"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/get a taste of",
+        "trans": "体验；领略",
+        "example": [
+          {
+            "value": "You can get a taste of the ancient life through this cultural trip.",
+            "trans": "你可以通过这次文化之旅体验古代的生活。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "to one’s taste",
+        "trans": "合乎某人的口味、喜好"
+      },
+      {
+        "type": "word",
+        "id": "716902ea-3594-4971-b9c2-da6d41fe7084",
+        "word": "tasty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "美味的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "fa67b53d-c36b-4f8b-81e1-2e51deed693b",
+        "word": "tasteless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无味的，不可口的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f0b9398c-f74c-4ed2-bd72-70709ca54c44",
+    "word": "tax",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tæks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "税"
+      },
+      {
+        "type": "vt",
+        "des": "对……征税"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "97187e14-2a8e-40ca-8128-60b0dee394ba",
+        "word": "taxpayer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "纳税人"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "121f6009-d765-48ff-883d-d97dc574f26e",
+    "word": "taxi",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "ˈtæksɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "出租汽车",
+        "form": "[pl.] ~(e)s"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "578a5db9-1a29-4e30-9903-5c38e8032858",
+    "word": "tea",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tiː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "茶；茶叶"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make tea/coffee",
+        "trans": "泡茶/冲咖啡"
+      },
+      {
+        "type": "phrase",
+        "value": "tea ceremony",
+        "trans": "茶道"
+      }
+    ]
+  },
+  {
+    "id": "76d0291a-63f6-4660-8a25-6ee9e31cee20",
+    "word": "teach",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tiːtʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "教，讲授；教书；教导"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "teach oneself ...",
+        "trans": "自学……"
+      }
+    ]
+  },
+  {
+    "id": "7bff597a-114a-4f46-80c7-6719d3d3ff31",
+    "word": "teacher",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "ˈtiːtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "教师，老师"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e81cfaed-df26-4585-8378-278ba635176a",
+    "word": "team",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tiːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "队；组"
+      },
+      {
+        "type": "v",
+        "des": "（使）协作，（使）合作"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "team work",
+        "trans": "团队合作"
+      },
+      {
+        "type": "word",
+        "id": "3acee19f-dfc1-4ec2-bc45-30def4bafefe",
+        "word": "teammate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "队友"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "55f54cb4-5cf1-420a-b018-88808df9aa28",
+    "word": "teapot",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "ˈtiːpɒt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "茶壶"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "78d79cd1-8fdc-447c-b598-78c91986f6b4",
+    "word": "tear",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）眼泪，泪珠"
+      },
+      {
+        "type": "vi",
+        "des": "流泪；含泪"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "70b77f79-09a7-493f-a2c2-8f70179385f3",
+    "word": "tear",
+    "sense": 2,
+    "page": 323,
+    "phonetic": "teə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "撕（开）；撕裂"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "tear down",
+        "trans": "拆毁（建筑物）"
+      }
+    ]
+  },
+  {
+    "id": "c350cb00-280b-47aa-960f-9e8b695c0a30",
+    "word": "technique",
+    "sense": 1,
+    "page": 323,
+    "phonetic": "tekˈniːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "技术；技巧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "3469f01e-1fcc-4e3f-8575-12d19be5ea76",
+        "word": "technical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "技术的；工艺的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "8513eed2-e236-46a5-a794-a8bea640e683",
+        "word": "technician",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "技师，技术员"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a35898f8-2086-4b2e-a444-9d33bf2026c4",
+    "word": "technology",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "tekˈnɒlədʒɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "技术"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "cb11c8b5-0cc8-4a07-8a34-1c0da1bd07c2",
+        "word": "technological",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "技术的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "62fcf4fd-50fb-4e22-9111-6f56f106a225",
+        "word": "biotechnology",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生物技术"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "94a47bf1-d524-40f4-beda-23581d7d75f7",
+        "word": "hitech, hi-tech",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "高科技"
+          },
+          {
+            "type": "adj",
+            "des": "高科技的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "63483eb7-2a81-41fb-aca7-a8ce19325154",
+    "word": "teen",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "tiːn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "十几岁的；青少年的"
+      },
+      {
+        "type": "n",
+        "des": "十几岁；青少年"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in one’s teens",
+        "trans": "在十几岁时"
+      }
+    ]
+  },
+  {
+    "id": "19d0cbbd-2d7e-448e-88c4-530c0496c27a",
+    "word": "teenager",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtiːneɪdʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（13—19岁的）青少年"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "fea544d8-91ca-4416-a7e3-a9338df90bc9",
+        "word": "teenage",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "十几岁的；青少年的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d05965d6-4c1d-4910-afef-64f523bdfebf",
+    "word": "telephone",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtelɪfəʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电话（机）"
+      },
+      {
+        "type": "v",
+        "des": "打电话"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ae0e216-c847-418c-80ba-893a07ae3bec",
+    "word": "telescope",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtelɪskəʊp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "望远镜"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "96b72976-1b4d-4c50-95d4-c7400b4c56b7",
+        "word": "scope",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "范围；机会，能力"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "87c91ee3-0771-4e45-92b7-9c729bb5b30f",
+    "word": "television",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtelɪvɪʒən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电视；电视机"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "1a8edcfe-9bec-42df-8ec8-4dca64ba8898",
+        "word": "televise",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "用电视播放"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b6fcc14e-7061-4010-9cce-0f761fa1dc6e",
+    "word": "tell",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "tel",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "告诉；讲述；吩咐；分辨"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "tell A from B = tell A and B apart",
+        "trans": "辨别 A 与 B",
+        "example": [
+          {
+            "value": "The twins look so much alike that it is difficult to tell them apart.",
+            "trans": "这对双胞胎长得如此相像，很难区分他们。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "0806ed26-9e55-49dd-8c55-b4bdef279242",
+        "word": "foretell",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "预言；预示"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "43ef3c2a-a6ea-417c-9030-9485bc510811",
+        "word": "retell",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "复述"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b34ff259-eb79-4cf2-a12b-ae801c8f6650",
+    "word": "temperature",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtemprətʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "温度；体温"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take one’s temperature",
+        "trans": "量体温"
+      },
+      {
+        "type": "word",
+        "id": "7f01144f-a6b9-4405-9b2b-809c855452d4",
+        "word": "temperate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "温带的；温和的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b296dcdf-bbcc-4b07-bc29-6d51f1891b8c",
+    "word": "temple",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtempl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "寺庙"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a5087153-4176-4856-8415-27dfa4fa60f3",
+    "word": "temporary",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "ˈtemprərɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "暂时的，临时的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "19496460-fdd8-41ed-b776-9357d3a5ce4f",
+    "word": "tempt",
+    "sense": 1,
+    "page": 324,
+    "phonetic": "tempt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "吸引；引诱"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "tempt sb. to do",
+        "trans": "吸引、引诱某人做",
+        "example": [
+          {
+            "value": "Many companies tempt consumers to buy their products through false ads.",
+            "trans": "许多公司用虚假广告引诱消费者购买其产品。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "a5efb5de-6bad-42d5-ac1c-22ddb3a8c873",
+        "word": "tempting",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "吸引人的；诱人的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "6c101524-7ff2-4822-812d-052071afd893",
+        "word": "temptation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "诱惑"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "resist the temptation of sth. / to do",
+        "trans": "抵制……的诱惑",
+        "example": [
+          {
+            "value": "It is a difficult problem for high school students whether they can resist the temptation of online games / to play online games.",
+            "trans": "能否抵御网络游戏的诱惑是摆在中学生面前的一道难题。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1a2de0c6-063b-4209-b107-ffa15b9b52da",
+    "word": "tend",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "tend",
+    "trans": [
+      {
+        "type": "v",
+        "des": "照管；护理（可与介词连用）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d464d6e6-09ec-441f-92e6-cc0b0d57c884",
+    "word": "tend",
+    "sense": 2,
+    "page": 325,
+    "phonetic": "tend",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "趋向；倾向"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "tend to do",
+        "trans": "往往；易于",
+        "example": [
+          {
+            "value": "If a person lives under great pressure for a long time, he tends to suffer from different diseases.",
+            "trans": "一个人如果长期生活在巨大的压力下，就容易患各种疾病。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fb7ad5e6-e70e-4be4-8fb7-a94b9cc26f54",
+    "word": "tendency",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "ˈtendənsɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "趋势；倾向"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "903b5f73-c248-4411-aca2-76aa07a6f3fb",
+    "word": "tennis",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "ˈtenɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "网球运动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "table tennis",
+        "trans": "乒乓球运动"
+      }
+    ]
+  },
+  {
+    "id": "2c5eb4d7-a390-4025-9160-c12d146292cc",
+    "word": "tension",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "ˈtenʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "绷紧；紧张"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "03638cc6-729c-41b8-9750-f50513a6a9b0",
+        "word": "tense",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "绷紧的；紧张的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a tense atmosphere/situation",
+        "trans": "紧张的气氛/局势"
+      }
+    ]
+  },
+  {
+    "id": "dee0994d-b3a0-4a5d-a651-6a53c96d9603",
+    "word": "tent",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "tent",
+    "trans": [
+      {
+        "type": "n",
+        "des": "帐篷"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6223b247-a95a-42e9-851c-e394e1a80fbf",
+    "word": "term",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "tɜːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "学期；期限；任期；术语；措辞；条款"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in terms of",
+        "trans": "在……方面，就……而言",
+        "example": [
+          {
+            "value": "In terms of facilities, the restaurant may not be ranked first.",
+            "trans": "就设施而言，这家饭店也许排不上第一。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in the long/short term",
+        "trans": "就长期/短期而言"
+      },
+      {
+        "type": "phrase",
+        "value": "terms and conditions",
+        "trans": "条款和条件，合同条款"
+      },
+      {
+        "type": "word",
+        "id": "6b2cebcb-4dfa-4fa3-9fdb-1920b3d388d2",
+        "word": "long-term",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "长期的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "709dd04f-18b7-4f14-a767-d5c0e4f3043f",
+    "word": "terrible",
+    "sense": 1,
+    "page": 325,
+    "phonetic": "ˈterəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "糟透的；可怕的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "491f915e-2110-49ce-a62b-a86419915d4f",
+        "word": "terribly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "非常，很"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "5e783050-bf4e-4b70-b5b4-9fd7e705c3e1",
+        "word": "terror",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "恐怖；恐惧"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "998cb788-c29a-4ef7-8e58-a8a0e9263aa4",
+        "word": "terrorist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "恐怖分子"
+          },
+          {
+            "type": "adj",
+            "des": "恐怖主义的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "8d7e0c00-db0e-4302-b9f5-4acc4f91eef9",
+        "word": "terrify",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使惊恐"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "ca370573-7a5b-44fa-b18e-4669b68bfdba",
+        "word": "terrific",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "极好的；极大的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7d2ad337-2ca6-4c75-89b1-e56170a21f7d",
+    "word": "territory",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ˈterɪtərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "领土；领域；地区"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a5daa69f-9664-4cc2-9f10-4ca861cd173b",
+    "word": "test",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "test",
+    "trans": [
+      {
+        "type": "n",
+        "des": "试验；测试；测验；化验；检验；考验"
+      },
+      {
+        "type": "vt",
+        "des": "试验；测试；测验；化验；检验；考验"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "efff99f9-c3c9-4a1f-935b-19365170e1b0",
+    "word": "text",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "tekst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "课文；文本；正文；（手机）短信"
+      },
+      {
+        "type": "vt",
+        "des": "向……发送短信"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "e21a4c67-7c6f-4489-9344-89c886dd63a8",
+        "word": "textbook",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "教科书，课本"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "122bf372-f96f-412a-9cad-fdb2682f5ead",
+    "word": "than",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðæn",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "比"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5abc2049-7169-4bba-8ee9-993813b007b1",
+    "word": "thank",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "θæŋk",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "感谢，谢谢"
+      },
+      {
+        "type": "n",
+        "des": "（常用复数）感谢，谢意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "thanks to",
+        "trans": "多亏；由于",
+        "example": [
+          {
+            "value": "Thanks to a series of new inventions, doctors can cure the disease.",
+            "trans": "多亏了一系列的新发明，医生们才能治愈这种疾病。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d21ac7be-73fc-446d-ab9f-f5849ce67265",
+        "word": "thankful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感谢的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "640009a2-c511-415d-9eef-dee6021b633b",
+        "word": "Thanksgiving (Day)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "感恩节"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e5703f1c-7230-4e0c-a6ca-612595e01fd1",
+    "word": "that",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðæt",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "那，那个"
+      },
+      {
+        "type": "adj",
+        "des": "那，那个"
+      },
+      {
+        "type": "adv",
+        "des": "那么"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e0433d58-1e1e-4da1-8f69-b808e9d08cb7",
+    "word": "the",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðiː, ðɪ, ðə",
+    "trans": [
+      {
+        "type": "art",
+        "des": "这（那）个；这（那）些"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d55b693b-4d0c-4676-a908-68820096982e",
+    "word": "theatre, theater",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ˈθɪətə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "戏院，剧院；电影院；戏剧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "go to the theatre",
+        "trans": "去看戏（或电影）"
+      },
+      {
+        "type": "word",
+        "id": "d7620ec0-7b34-4694-9773-6a57570d08f0",
+        "word": "theatric(al)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "戏剧（性）的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dc4d2991-9eed-43ce-8328-cf5b874d8f44",
+    "word": "theft",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "θeft",
+    "trans": [
+      {
+        "type": "n",
+        "des": "偷窃（罪）；失窃"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "48327164-db83-4a23-9721-22f5f9918f77",
+        "word": "thief",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "贼，小偷",
+            "form": "[pl.] thieves"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "23e5da55-73ec-4d4c-98c2-afa1206a0572",
+    "word": "their",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðeə(r)",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "他（她、它）们的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "68d52cec-5393-4deb-b91f-a827d20e392a",
+        "word": "theirs",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "pron",
+            "des": "他（她、它）们的（所有物）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c8f7b05c-3cac-4a0f-a604-806d6f90b96f",
+    "word": "them",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðəm, ðem",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "[宾格]他（她、它）们"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3e28e95d-8e82-481a-a943-9c40cdf2441f",
+    "word": "theme",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "θiːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "题目，主题"
+      },
+      {
+        "type": "vt",
+        "des": "赋予……主题"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "theme song/music/park",
+        "trans": "主题歌/音乐/公园"
+      }
+    ]
+  },
+  {
+    "id": "5bdbb645-8705-4a15-b498-a51122979e2f",
+    "word": "themselves",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðəmˈselvz",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "他（她、它）们自己"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8831a032-479a-4b79-a779-6cc5300ad464",
+    "word": "then",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ðen",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "那时；然后；那么，既然这样"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "from then on",
+        "trans": "从那时起（与一般过去时连用）"
+      },
+      {
+        "type": "phrase",
+        "value": "since then",
+        "trans": "从那时起至今（与现在完成时连用）"
+      }
+    ]
+  },
+  {
+    "id": "51793f9e-e3af-452b-b437-53139bef14ee",
+    "word": "theory",
+    "sense": 1,
+    "page": 326,
+    "phonetic": "ˈθɪərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "理论"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "53fdba8a-27c1-4741-ade1-0e70f8191b33",
+        "word": "theoretic(al)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "理论的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4cf93973-80fe-4c41-8fc8-facc2a819800",
+    "word": "there",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "ðeə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "在（向）那里；（用于表示存在）有"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "There is nothing more ... than ...",
+        "trans": "没有什么比……更……的了",
+        "example": [
+          {
+            "value": "It remains a mystery whether there exists water on the newly-discovered planet.",
+            "trans": "那个新发现的星球上是否有水还是一个谜。"
+          },
+          {
+            "value": "As for teachers, there is nothing more pleasant than seeing students make progress.",
+            "trans": "对老师而言，没有什么比看到学生取得进步更令人高兴的了。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f73aea0c-da61-4ac9-b67d-34f441786a36",
+    "word": "therefore",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "ˈðeəfɔː(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "因此"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f3d49083-971c-4ecc-a45a-850ddbcce994",
+    "word": "these",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "ðiːz",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "这些"
+      },
+      {
+        "type": "adj",
+        "des": "这些"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "945ffdd3-3aa0-4323-a9c1-dd21cfcb1f42",
+    "word": "they",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "ðeɪ",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "[主格]他（她、它）们"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9b4693a6-f9ff-4a13-9a03-8f1d57699b5b",
+    "word": "thick",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "θɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "厚的；粗的；浓（密）的；茂密的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1b469deb-46eb-493b-8138-ed10f76a090c",
+    "word": "thin",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "θɪn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "薄的；细的；瘦的",
+        "form": "thinner, thinnest"
+      },
+      {
+        "type": "v",
+        "des": "（使）变薄（或细、瘦）",
+        "form": "-nn-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e0bdee95-b39f-469a-8a31-5c62521cbbab",
+    "word": "thing",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "θɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "事（物）；东西；事情；（常用复数）情况"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "For one thing, ...; for another, ...",
+        "trans": "一则……；再则……"
+      },
+      {
+        "type": "phrase",
+        "value": "A is one thing, and B is another",
+        "trans": "A 是一回事，而 B 则是另一回事",
+        "example": [
+          {
+            "value": "Learning English is one thing, and speaking is another.",
+            "trans": "学英语是一回事，而说英语则是另一回事。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "42662a08-45e0-45f5-adf1-2db0cb48aed6",
+    "word": "think",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "θɪŋk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "想；认为；思考"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "think about",
+        "trans": "考虑"
+      },
+      {
+        "type": "phrase",
+        "value": "think of",
+        "trans": "想起，想到；考虑；为……着想"
+      },
+      {
+        "type": "phrase",
+        "value": "think of ... as",
+        "trans": "把……看作……"
+      },
+      {
+        "type": "phrase",
+        "value": "think over",
+        "trans": "仔细考虑"
+      },
+      {
+        "type": "phrase",
+        "value": "think twice (about/before ...)",
+        "trans": "再三考虑"
+      },
+      {
+        "type": "word",
+        "id": "8fe0a839-1bd6-4188-8238-0433170bced1",
+        "word": "thinker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "思考者；思想家"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d5e2e0ba-dfc7-4bd5-ad80-d7bf8d1a1d39",
+        "word": "rethink",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "重新考虑"
+          },
+          {
+            "type": "n",
+            "des": "重新考虑"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "39793051-ca19-4887-8480-7a4a9e20b069",
+    "word": "thinking",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "ˈθɪŋkɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "思考；思维；想法"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bb4839de-d3a8-4668-b194-1127910d1e0f",
+    "word": "thirsty",
+    "sense": 1,
+    "page": 327,
+    "phonetic": "ˈθɜːstɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "口渴的；渴望的；（土地等）缺水的，干旱的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be thirsty for sth.",
+        "trans": "渴望……"
+      },
+      {
+        "type": "word",
+        "id": "5a1f7545-124f-47ea-89fc-e36e8d779e0e",
+        "word": "thirst",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "口渴；渴望；缺水"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a thirst for knowledge",
+        "trans": "如饥似渴的求知欲"
+      }
+    ]
+  },
+  {
+    "id": "0bad39c1-5294-4081-88af-549f8e68c104",
+    "word": "this",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "ðɪs",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "这，这个"
+      },
+      {
+        "type": "adj",
+        "des": "这，这个"
+      },
+      {
+        "type": "adv",
+        "des": "这么"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c8d70ceb-ea3e-43cf-823f-fc15ff9f490e",
+    "word": "thorough",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "ˈθʌrə",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "彻底的；完全的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ba929d5f-4a97-4252-8cfa-fd473fb5ebef",
+    "word": "those",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "ðəʊz",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "那些"
+      },
+      {
+        "type": "adj",
+        "des": "那些"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "those who ...",
+        "trans": "那些……的人",
+        "example": [
+          {
+            "value": "Those who waste their life will achieve nothing in the end.",
+            "trans": "虚度年华的人终将一事无成。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6aadef34-5f59-48fe-a363-8afe03202cec",
+    "word": "though",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "ðəʊ",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "虽然，尽管"
+      },
+      {
+        "type": "adv",
+        "des": "然而（置于句末或句中）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ee07583b-eacb-491b-99a8-836529112659",
+    "word": "thought",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "θɔːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "想法；思考；思想"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "give a second thought to",
+        "trans": "重新考虑……",
+        "example": [
+          {
+            "value": "The thought of sleeping on the hard ground of the tent makes camping less attractive.",
+            "trans": "想到睡在帐篷的硬地上，野营就没那么诱人了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "on second thought(s)",
+        "trans": "重新考虑后"
+      },
+      {
+        "type": "word",
+        "id": "f5887fa4-dacc-455f-854e-7ffc5796c4de",
+        "word": "thoughtful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "考虑周到的，体贴的；沉思的；缜密思考的；富于思想的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "6a0a433c-eef5-4269-8165-74474f0c8dd7",
+        "word": "thoughtless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "欠考虑的；不顾及他人的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc7866b4-e956-4600-83d5-e8b6240b56ba",
+    "word": "thread",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "θred",
+    "trans": [
+      {
+        "type": "n",
+        "des": "线；线索，思路"
+      },
+      {
+        "type": "vt",
+        "des": "穿（针、线等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4ce12af2-ce51-4878-a2ae-6f2a09e8d74b",
+    "word": "threat",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "θret",
+    "trans": [
+      {
+        "type": "n",
+        "des": "威胁"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a threat to",
+        "trans": "对……的威胁",
+        "example": [
+          {
+            "value": "He is unlikely to be a threat to the Portuguese player in the final.",
+            "trans": "相信他不会在决赛中对这位葡萄牙运动员形成威胁。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "pose/present a threat to",
+        "trans": "对……造成威胁"
+      },
+      {
+        "type": "phrase",
+        "value": "under threat",
+        "trans": "受到威胁"
+      }
+    ]
+  },
+  {
+    "id": "e01c89f1-46e0-4ab4-b330-fa8aa8414174",
+    "word": "threaten",
+    "sense": 1,
+    "page": 328,
+    "phonetic": "ˈθretən",
+    "trans": [
+      {
+        "type": "v",
+        "des": "威胁"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be threatened with/by",
+        "trans": "受到……的威胁",
+        "example": [
+          {
+            "value": "Global warming has left some rare species of animals threatened with extinction.",
+            "trans": "全球气候变暖使得一些稀有动物濒临灭绝。"
+          },
+          {
+            "value": "The living things in this area are seriously threatened by industrial pollution.",
+            "trans": "该地区的生物正受到工业污染的严重威胁。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "threaten to do",
+        "trans": "威胁说要……"
+      }
+    ]
+  },
+  {
+    "id": "4d75b29b-5135-4f2f-81cf-33d3f0b0e330",
+    "word": "throat",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "θrəʊt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "咽喉，喉咙"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cd1d9962-497b-46b8-be23-41e26f86dc41",
+    "word": "through",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "θruː",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "穿过；通过"
+      },
+      {
+        "type": "adv",
+        "des": "穿过；通过"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6dd1983d-338e-4153-83f7-bb032aebb23e",
+    "word": "throughout",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "θruːˈaʊt",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "遍及；贯穿"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "abe91c28-ca7a-4a6e-b20c-9e9be868af65",
+    "word": "throw",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "θrəʊ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "投，掷，抛，扔"
+      },
+      {
+        "type": "n",
+        "des": "投掷（距离或高度）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "56dc341c-0f73-4498-8ba3-17e40fdc8043",
+    "word": "thunder",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "ˈθʌndə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "雷（声）；雷鸣般的响声，轰隆声"
+      },
+      {
+        "type": "vi",
+        "des": "打雷"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "d065752f-cebc-4c69-a7d5-761b91bd449b",
+        "word": "thunderstorm",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雷暴，雷雨"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "77ccec1f-4ecd-4df2-a011-ed570fc7b294",
+    "word": "thus",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "ðʌs",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "这样；因此"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "thus doing",
+        "trans": "因而……",
+        "example": [
+          {
+            "value": "\"Online concert\" has broken the limitation of time and space, thus providing a new opportunity for the future development of theaters.",
+            "trans": "“线上音乐会”不受时空的局限，为剧场未来发展提供了新机遇。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cabb9baa-9739-4382-bc35-d0599d41b165",
+    "word": "ticket",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "ˈtɪkɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "票；入场券；罚单"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a ticket for",
+        "trans": "……的票"
+      },
+      {
+        "type": "phrase",
+        "value": "single / one-way ticket",
+        "trans": "单程票"
+      },
+      {
+        "type": "phrase",
+        "value": "return / round-trip ticket",
+        "trans": "往返票"
+      }
+    ]
+  },
+  {
+    "id": "97ab3493-f9f0-4382-8ee9-5cef6b5d324d",
+    "word": "tide",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "taɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "潮（汐）；潮流，趋势"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "da0bd42a-c7ae-4a50-a01d-017563365226",
+    "word": "tidy",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "ˈtaɪdi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "整洁的；整齐的"
+      },
+      {
+        "type": "vt",
+        "des": "（常与表示向上的副词连用）使整洁；整理，收拾"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "11a83a15-40d8-44dc-ace2-19677a811a98",
+        "word": "untidy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不整洁的；不整齐的，凌乱的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc1515bd-6cbd-4f32-9431-c4ddda3b6da3",
+    "word": "tie",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "taɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "系，拴，扎；束缚",
+        "form": "tying"
+      },
+      {
+        "type": "n",
+        "des": "领带，领结；（常用复数）关系；（比赛等的）平局，等分"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be tied to / be tied up with",
+        "trans": "与……有关"
+      }
+    ]
+  },
+  {
+    "id": "46d4bb98-dbb4-471e-9b4e-923f43b182ff",
+    "word": "tiger",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "ˈtaɪɡə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "老虎"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "92b35807-4e21-4ca2-a5b4-be2b270908e6",
+    "word": "tight",
+    "sense": 1,
+    "page": 329,
+    "phonetic": "taɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "紧的；紧身的"
+      },
+      {
+        "type": "adv",
+        "des": "紧紧地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "bbb1a6f3-df6d-42a6-8c5a-d337f97202ef",
+        "word": "tighten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）变紧"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8b1b52e2-c4fd-450a-9495-43d0ef6b21a0",
+    "word": "time",
+    "sense": 1,
+    "page": 330,
+    "phonetic": "taɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "时间；（常用复数）时代；次；倍"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It’s time (for sb.) to do sth.",
+        "trans": "是（某人）做某事的时候了",
+        "example": [
+          {
+            "value": "The dishes he cooks look nice but taste bad, so it’s time for him to receive training.",
+            "trans": "他做的菜中看不中吃，是时候让他接受培训了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It’s high time that ...",
+        "trans": "是……的时候了"
+      },
+      {
+        "type": "phrase",
+        "value": "ahead of / behind time",
+        "trans": "提前/推迟",
+        "example": [
+          {
+            "value": "Considering his poor health, he retired two years ahead of time.",
+            "trans": "考虑到身体不好，他提前两年退休。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in time of",
+        "trans": "在……的时候",
+        "example": [
+          {
+            "value": "In time of difficulty, what we need is not complaint to each other but help of each other.",
+            "trans": "遇到困难的时候，我们需要的不是彼此的埋怨，而是相互帮助。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "all the time",
+        "trans": "一直，始终；总是"
+      },
+      {
+        "type": "phrase",
+        "value": "at the same time",
+        "trans": "同时"
+      },
+      {
+        "type": "phrase",
+        "value": "at any time/moment",
+        "trans": "随时"
+      },
+      {
+        "type": "phrase",
+        "value": "at times",
+        "trans": "有时"
+      },
+      {
+        "type": "phrase",
+        "value": "at one time",
+        "trans": "曾经，一度；一次，同时"
+      },
+      {
+        "type": "phrase",
+        "value": "at no time",
+        "trans": "决不"
+      },
+      {
+        "type": "phrase",
+        "value": "in no time",
+        "trans": "立刻"
+      },
+      {
+        "type": "phrase",
+        "value": "for the time being",
+        "trans": "暂时"
+      },
+      {
+        "type": "phrase",
+        "value": "in ancient/modern times",
+        "trans": "在古代/在现代"
+      },
+      {
+        "type": "phrase",
+        "value": "ahead of/behind the times",
+        "trans": "走在时代前面/跟不上时代潮流"
+      },
+      {
+        "type": "phrase",
+        "value": "by the time（连）",
+        "trans": "到……的时候",
+        "example": [
+          {
+            "value": "By the time he comes back next year, the gym will have been built.",
+            "trans": "等他明年回来，这个体育馆就建好了。"
+          },
+          {
+            "value": "By the time both sides reached an agreement, I had stayed in the hotel for more than one month.",
+            "trans": "到双方达成协议，我在宾馆已经住了一个多月了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "every/each time（连）",
+        "trans": "每当……",
+        "example": [
+          {
+            "value": "Every time his mother asks him to do housework, he always pretends to be reading.",
+            "trans": "每当妈妈叫他做家务，他总是假装在看书。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "(the) next time（连）",
+        "trans": "下一次……的时候"
+      },
+      {
+        "type": "phrase",
+        "value": "the first time（连）",
+        "trans": "第一次……的时候",
+        "example": [
+          {
+            "value": "The first time Mr. Smith visited Hangzhou, he was struck by the beauty of the West Lake.",
+            "trans": "史密斯先生第一次去杭州，就被西湖的美所打动。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "for the first time（副）",
+        "trans": "第一次",
+        "example": [
+          {
+            "value": "We met for the first time two years ago, and have been good friends since then.",
+            "trans": "我们是两年前初次相识的，自那以后我们就成了好朋友。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It is/was the first time that ...",
+        "trans": "这/那是第一次……",
+        "example": [
+          {
+            "value": "It’s the first time that he has won a championship at the school sports meet, isn’t it?",
+            "trans": "这是他第一次在校运会上获冠军称号，是吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "from time to time",
+        "trans": "有时，不时"
+      },
+      {
+        "type": "phrase",
+        "value": "in time",
+        "trans": "及时；迟早",
+        "example": [
+          {
+            "value": "I’ll be home in time for the TV program.",
+            "trans": "我能及时到家赶上看那个电视节目。"
+          },
+          {
+            "value": "I’ll be home in time to watch the TV program.",
+            "trans": "我能及时到家赶上看那个电视节目。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "on time",
+        "trans": "准时"
+      },
+      {
+        "type": "phrase",
+        "value": "over time",
+        "trans": "随着时间的流逝；久而久之"
+      },
+      {
+        "type": "phrase",
+        "value": "have a good/hard time (doing ...)",
+        "trans": "（祝你）过（或玩）得愉快／受苦"
+      },
+      {
+        "type": "phrase",
+        "value": "kill/pass time",
+        "trans": "消磨时间"
+      },
+      {
+        "type": "phrase",
+        "value": "make time for / to do",
+        "trans": "腾出时间……"
+      },
+      {
+        "type": "phrase",
+        "value": "take your time",
+        "trans": "别着急，慢慢来"
+      },
+      {
+        "type": "phrase",
+        "value": "As time passes by, ... = With time passing by, ...",
+        "trans": "随着时间流逝"
+      },
+      {
+        "type": "word",
+        "id": "730847fe-f723-4a04-9547-49c9543db92e",
+        "word": "timing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "时间；时间选择；时机掌握"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "cd60ca3f-0413-4b84-bc82-00a026604b50",
+        "word": "timely",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "及时的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "de391589-f464-4b69-b4eb-0632d50e0a5b",
+        "word": "overtime",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "超时；加班"
+          },
+          {
+            "type": "adj",
+            "des": "超时；加班"
+          },
+          {
+            "type": "adv",
+            "des": "超时；加班"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "4ace2efa-e27c-4ee1-819b-edf09a803425",
+        "word": "pastime",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "消遣，娱乐"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "dee9ae09-835e-4437-8385-edc0dae07db3",
+        "word": "real-time",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "【计】实时的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c2ec025b-0568-42db-b5bf-1f8ad0ad6195",
+    "word": "tiny",
+    "sense": 1,
+    "page": 332,
+    "phonetic": "ˈtaɪni",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "极小的，微小的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "90ed6247-5190-4273-9373-bcdce2aed617",
+    "word": "tip",
+    "sense": 1,
+    "page": 332,
+    "phonetic": "tɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "尖端；顶端"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c671be21-d46d-4be7-9cfc-e452a3630f5f",
+    "word": "tip",
+    "sense": 2,
+    "page": 332,
+    "phonetic": "tɪp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）倾斜；（使）倾翻",
+        "form": "-pp-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "tip the scale(s)/balance",
+        "trans": "使天平倾斜，使占优势"
+      }
+    ]
+  },
+  {
+    "id": "727b0ff2-20a1-42d0-9693-895ee9dc9834",
+    "word": "tip",
+    "sense": 3,
+    "page": 332,
+    "phonetic": "tɪp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "给小费",
+        "form": "-pp-"
+      },
+      {
+        "type": "n",
+        "des": "小费；建议，窍门"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "388de0dd-10ef-4137-afd8-d7dd4a02cecc",
+    "word": "tired",
+    "sense": 1,
+    "page": 332,
+    "phonetic": "ˈtaɪəd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "累的，疲劳的；厌烦的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be tired of",
+        "trans": "对……厌烦",
+        "example": [
+          {
+            "value": "He was tired of answering his little daughter’s continual questions.",
+            "trans": "他小女儿不断问问题，他回答得都烦了。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "8add7430-43e0-4e59-8131-b1b49de8402a",
+        "word": "tiredness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "疲倦"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "07be9a7f-9090-4a2b-930d-f31d3b1c7c9a",
+        "word": "tiring",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人疲倦的；令人厌倦的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "4d272bcf-6710-42b1-a077-601281af63ec",
+        "word": "tire",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使疲倦；使厌倦"
+          },
+          {
+            "type": "n",
+            "des": "轮胎",
+            "form": "= tyre"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "tire sb. out",
+        "trans": "使某人筋疲力尽",
+        "example": [
+          {
+            "value": "Although (they were) tired out, they still continued to search for the survivors of the accident.",
+            "trans": "虽然已筋疲力尽，他们还是继续搜寻事故中的幸存者。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "flat/spare tyre",
+        "trans": "瘪了的轮胎/备用轮胎"
+      },
+      {
+        "type": "word",
+        "id": "fc3e484b-c1c6-49f5-bc7d-299f65b2a40f",
+        "word": "tireless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不知疲倦的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "cb78aeb4-2211-489c-9604-4b6b04b4d267",
+        "word": "tiresome",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人厌烦的；讨厌的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b8c9bedf-f122-4200-9bfd-d566e207bf3f",
+    "word": "tissue",
+    "sense": 1,
+    "page": 332,
+    "phonetic": "ˈtɪʃjuː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "【生】组织；纸巾"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "192c1394-fe04-47c2-a079-79b7d906b173",
+    "word": "title",
+    "sense": 1,
+    "page": 332,
+    "phonetic": "ˈtaɪtl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "标题，题目；称号，头衔"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "38dabaa0-dd88-434e-98a8-cb1b0472f6a0",
+    "word": "to",
+    "sense": 1,
+    "page": 332,
+    "phonetic": "tuː, tʊ, tə",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "（表示方向）到，向，往；（表示间接关系）给……，于……"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0e57a84e-fc57-47ca-888c-354c750de5de",
+    "word": "to",
+    "sense": 2,
+    "page": 332,
+    "phonetic": "tuː, tʊ, tə",
+    "trans": [
+      {
+        "type": "v",
+        "des": "引导不定式"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "just to do",
+        "trans": "仅仅为了……",
+        "example": [
+          {
+            "value": "The fans waited outside the stadium for three hours just to have a look at the sports stars.",
+            "trans": "追星族在体育场外等了三小时就是为了一睹体坛明星们的风采。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "only to do",
+        "trans": "结果却……",
+        "example": [
+          {
+            "value": "I hurried to the airport, only to find that the plane had already taken off.",
+            "trans": "我匆忙赶往机场，不料飞机已经起飞了。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5b2ea2fb-85ed-481d-b289-419be7510fda",
+    "word": "toast",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "祝酒；干杯"
+      },
+      {
+        "type": "vt",
+        "des": "为……举杯祝酒（或干杯）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6391d1ad-e803-4fa4-bd0f-f81fc207b199",
+    "word": "toast",
+    "sense": 2,
+    "page": 333,
+    "phonetic": "təʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "烤面包（片），吐司"
+      },
+      {
+        "type": "v",
+        "des": "烤，烘"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "35c11225-b7f2-42a0-b459-9a8be54cede7",
+    "word": "tobacco",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təˈbækəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "烟草"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f39c976a-1382-4fad-99c1-09583dc90032",
+    "word": "today",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təˈdeɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "今天；当今"
+      },
+      {
+        "type": "adv",
+        "des": "今天；当今"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7b38d67c-bb06-4239-93c1-dd588bc4ee90",
+    "word": "together",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təˈɡeðə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "一起"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6428cfca-6df7-4265-94ed-c9922d538835",
+    "word": "toilet",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "ˈtɔɪlɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "厕所，卫生间，盥洗室；抽水马桶"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a6986083-a072-4a71-a69c-5ffab8527843",
+    "word": "tolerate",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "ˈtɒləreɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "忍受；容忍"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "ba6ad251-3c24-4fd9-adc7-010d5d0a6ea6",
+        "word": "tolerant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "忍受的；容忍的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "267d0a6d-b600-4796-a9f6-ec89efef8556",
+        "word": "tolerance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "忍受；容忍"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "94d693e2-296e-41b1-b983-3b80cb157953",
+        "word": "intolerable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无法忍受的；不能容忍的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "829d8eb4-bafc-451e-bcc8-18b8253951da",
+    "word": "tomato",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təˈmɑːtəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "西红柿，番茄",
+        "form": "[pl.] ~es"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "32f8b3cf-fd60-4d96-8cff-640a2d49f749",
+    "word": "tomorrow",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təˈmɒrəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "明天"
+      },
+      {
+        "type": "adv",
+        "des": "明天"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "40a78b08-386a-4fed-b124-ce42f810da8d",
+    "word": "ton",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "tʌn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "吨"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ab3c9a73-53fb-43a0-8cdb-3d9266064a63",
+    "word": "tone",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "语气，口吻；音调"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f1e1343f-f7de-4c47-ab21-d52911351ae4",
+    "word": "tongue",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "tʌŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "舌头；语言"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "mother tongue",
+        "trans": "母语"
+      },
+      {
+        "type": "phrase",
+        "value": "on the tip of one’s tongue",
+        "trans": "话在嘴边（却一时想不起来）"
+      }
+    ]
+  },
+  {
+    "id": "2364512c-1eb6-400b-98eb-b786d447ff8d",
+    "word": "tonight",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "təˈnaɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "今晚，今夜"
+      },
+      {
+        "type": "adv",
+        "des": "今晚，今夜"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6289439e-5ee6-45d4-a600-714d7e47f73f",
+    "word": "too",
+    "sense": 1,
+    "page": 333,
+    "phonetic": "tuː",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "也；太，过于"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "too ... (for sb.) to do",
+        "trans": "太……而（某人）不能做",
+        "example": [
+          {
+            "value": "The rules of the game are too complicated to explain in a few words.",
+            "trans": "这个游戏的规则太复杂，三言两语解释不清。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5a4c5fe4-42c5-4a8a-b165-f23fea29d7a1",
+    "word": "tool",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "tuːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工具"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "38796138-2649-44d1-a552-70463f593cc2",
+    "word": "tooth",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "tuːθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "牙齿",
+        "form": "[pl.] teeth /tiːθ/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fill/pull one’s tooth",
+        "trans": "补牙/拔牙"
+      },
+      {
+        "type": "word",
+        "id": "7bd4fc71-58ef-454e-a095-581ee21f6a2b",
+        "word": "toothbrush",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "牙刷"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bbf6df2e-fa2c-4946-9aca-81d744024789",
+    "word": "toothache",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "ˈtuːθeɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "牙痛"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "39cd9aff-7cc4-49a4-b0ee-7f91d6d0f40d",
+    "word": "top",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "tɒp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "顶端，顶部；顶点；最高地位"
+      },
+      {
+        "type": "adj",
+        "des": "顶端的；最高的"
+      },
+      {
+        "type": "vt",
+        "des": "给……加盖（或顶）；居……之上；是……之冠，为……之首"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the top of",
+        "trans": "在……的顶上或顶部"
+      },
+      {
+        "type": "phrase",
+        "value": "on the top of",
+        "trans": "在……的顶上"
+      },
+      {
+        "type": "phrase",
+        "value": "from top to bottom",
+        "trans": "从上到下；彻底地"
+      },
+      {
+        "type": "phrase",
+        "value": "top student",
+        "trans": "优等生，尖子生"
+      },
+      {
+        "type": "phrase",
+        "value": "top the list (of ...)",
+        "trans": "位居（……的）榜首"
+      }
+    ]
+  },
+  {
+    "id": "cfde185e-39c4-4c6d-b5eb-29ff36fc8f76",
+    "word": "topic",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "ˈtɒpɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "题目，话题；主题"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "718ffcb3-a31e-468d-ba1e-361ee34a6b2d",
+    "word": "total",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "ˈtəʊtl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "总（计）的；完全的"
+      },
+      {
+        "type": "n",
+        "des": "总数"
+      },
+      {
+        "type": "v",
+        "des": "总计；计算……的总和",
+        "form": "-ll-, -l-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "36234b99-8bff-4413-b112-c4180311ec28",
+    "word": "touch",
+    "sense": 1,
+    "page": 334,
+    "phonetic": "tʌtʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "触摸；接触；涉及；使感动"
+      },
+      {
+        "type": "n",
+        "des": "触摸；接触；触觉；修饰，润色"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep in touch with sb.",
+        "trans": "与某人保持联系",
+        "example": [
+          {
+            "value": "We were touched by the kindness of the local villagers.",
+            "trans": "当地村民的善良感动了我们。"
+          },
+          {
+            "value": "The kindness of the local villagers touched us.",
+            "trans": "当地村民的善良感动了我们。"
+          },
+          {
+            "value": "It is fast and convenient for us to keep in touch with friends by mobile phone.",
+            "trans": "用手机与朋友保持联系对我们来讲既快又方便。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "get in touch with sb.",
+        "trans": "与某人取得联系",
+        "example": [
+          {
+            "value": "With a lot of difficulty, I finally got in touch with her.",
+            "trans": "我费了九牛二虎之力，终于和她取得了联系。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be in touch with",
+        "trans": "与（某人）有联系；了解……"
+      },
+      {
+        "type": "phrase",
+        "value": "be out of touch with",
+        "trans": "与（某人）失去联系（表状态）；不了解……"
+      },
+      {
+        "type": "phrase",
+        "value": "lose touch with sb.",
+        "trans": "与某人失去联系（表动作）"
+      },
+      {
+        "type": "phrase",
+        "value": "touch on/upon",
+        "trans": "涉及"
+      },
+      {
+        "type": "word",
+        "id": "3a498cb1-f948-493a-9f20-8b103f94ddfb",
+        "word": "touching",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感人的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d8a6d6f8-b8a1-4526-b3e3-ede749dd0151",
+        "word": "untouched",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "未受影响的；未受损害的；原封未动的；未被提及的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "71746fbd-a855-4235-9abc-790ce92497d9",
+    "word": "tough",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "tʌf",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "坚韧的；艰难的；棘手的；强硬的；固执的；粗暴的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a00e7e56-85b2-482f-94f4-e0a84988aa46",
+    "word": "tour",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "tʊə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "游览，观光；参观；巡回演出（或比赛等）"
+      },
+      {
+        "type": "v",
+        "des": "游览，观光；参观；巡回演出（或比赛等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on a tour of/round/around",
+        "trans": "游览，参观；在（某地）巡回演出（或比赛）"
+      },
+      {
+        "type": "word",
+        "id": "21b7e177-e7fa-43d0-919e-cf3988fa4f92",
+        "word": "tourism",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "旅游（业）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "87b41edc-be6e-4e10-9542-9dfc05316ebd",
+        "word": "ecotourism",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生态旅游"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d23f19ec-03db-4499-b2e5-8382e9a95bdb",
+    "word": "tourist",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "ˈtʊərɪst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "旅游的"
+      },
+      {
+        "type": "n",
+        "des": "游客"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5df353ac-47d3-4faf-ad13-9bf7781a5436",
+    "word": "tournament",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "ˈtʊənəmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "锦标赛"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6103372a-897d-428b-bd88-16beda87e79f",
+    "word": "toward(s)",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "təˈwɔːd(z)",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "朝，向"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "67bbc71e-f610-4561-9d78-892e03f4bddb",
+    "word": "towel",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "ˈtaʊəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "毛巾；纸巾"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "805c2535-3d81-4938-bff9-9baa7b1847cd",
+    "word": "tower",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "ˈtaʊə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "塔；塔楼；（机场的）塔台"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e5e77524-e66d-45f4-be23-537d9c662078",
+    "word": "town",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "taʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "城镇"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5cb78b28-09a9-4e0b-8e11-9ceb17c9bca9",
+    "word": "toy",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "tɔɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "玩具"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e781ec34-6107-4abe-ab17-f4b29a72c128",
+    "word": "trace",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "treɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "痕迹；踪迹；足迹；小路，小径"
+      },
+      {
+        "type": "vt",
+        "des": "追踪；追溯"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be traced (back) to",
+        "trans": "追溯到……",
+        "example": [
+          {
+            "value": "Her fear of water can be traced back to a childhood accident.",
+            "trans": "她很怕水，起因可归于儿时的一次事故。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3b7b28f6-3d61-4c74-886e-c6662f39a5e5",
+    "word": "track",
+    "sense": 1,
+    "page": 335,
+    "phonetic": "træk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "踪迹；足迹；小径；路径；轨道；跑道"
+      },
+      {
+        "type": "vt",
+        "des": "跟踪；追踪"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep/lose track of",
+        "trans": "了解/不了解……的动态；与……保持/失去联系"
+      },
+      {
+        "type": "phrase",
+        "value": "be on track = be on the right track",
+        "trans": "步入正轨",
+        "example": [
+          {
+            "value": "I tried to get my life back on track after the pandemic.",
+            "trans": "此次疫情之后我力图使生活恢复正常。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "dd344cd3-5820-4014-80eb-8ab93f6f3c5e",
+        "word": "tracker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "追踪装置（或系统）；追踪者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f8783de6-d7bf-49db-b9c0-0dd8e6d021a0",
+    "word": "trade",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "treɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "贸易，交易；行业，职业"
+      },
+      {
+        "type": "v",
+        "des": "从事贸易，进行交易；交换"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "trade A for B",
+        "trans": "用 A 交换 B"
+      },
+      {
+        "type": "word",
+        "id": "129cae9e-fc22-41b9-af4d-e76f10dce39c",
+        "word": "trader",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "商人"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "d7f07d83-4456-4b66-b213-ef9eac18e8ea",
+        "word": "trademark",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "商标"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d902ff1c-8735-405c-86be-91fdfbef9188",
+    "word": "tradition",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "trəˈdɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "传统"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ca3ea443-e284-4a7e-8f59-cf723522994b",
+    "word": "traditional",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "trəˈdɪʃənəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "传统的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d90bfb37-6c71-4aee-90db-cfb35121eb99",
+    "word": "traffic",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "ˈtræfɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "交通（往来）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "busy/heavy traffic",
+        "trans": "交通繁忙/拥挤"
+      },
+      {
+        "type": "phrase",
+        "value": "traffic rules/regulations",
+        "trans": "交通规则"
+      }
+    ]
+  },
+  {
+    "id": "d37a5d33-50d1-4e0d-8c97-b66fd52cd4e5",
+    "word": "tragic",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "ˈtrædʒɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "悲剧的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "223e5da0-9740-4d06-8b27-a58d6d4d4ab3",
+        "word": "tragedy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "悲剧"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be9d1014-4b88-431f-b62c-11cb2a11797f",
+    "word": "train",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "treɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "火车；列车"
+      },
+      {
+        "type": "v",
+        "des": "（受）训练；培养"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "train sb. to do sth.",
+        "trans": "训练、培养某人做某事",
+        "example": [
+          {
+            "value": "Students should be trained to make effective use of reference books.",
+            "trans": "应该培养学生有效利用参考书。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "a64f8ee9-ff2a-4713-be79-3423edcfaced",
+        "word": "trainer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "教员，教练，驯兽师；（常用复数）运动鞋"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "c9b722b2-fd86-41d9-a6d4-0fc397aadbee",
+        "word": "trainee",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "受训者；学员；实习生"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "87ff06a0-8aae-4fae-9e7c-ab47e84f0531",
+    "word": "training",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "ˈtreɪnɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "训练；培养"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1d414afc-688b-4eaa-840f-eb6e1be7cb02",
+    "word": "transform",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "trænsˈfɔːm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "改造；改革；使改变性质"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "transform into",
+        "trans": "把……转变、改造成……",
+        "example": [
+          {
+            "value": "Whenever a camera is pointed at her, she will instantly transform herself into an outstanding star.",
+            "trans": "每当摄像机对准她的时候，她会立刻将自己变成一个出众的明星。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "8c0dd568-93f6-4dc4-abb9-c2e57fab0bbb",
+        "word": "transformation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "转变；变革"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "22ba065b-43a9-4710-9905-287e4e272c10",
+    "word": "transition",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "trænˈzɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "过渡；转变"
+      },
+      {
+        "type": "v",
+        "des": "过渡；转变"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "74264a24-0a81-450a-bd7f-c1c6f3357570",
+        "word": "transitional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "过渡的；转变的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "29d475aa-becf-4b3a-ac78-b3e80cf1f85c",
+    "word": "translate",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "trænsˈleɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "翻译；转变"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "d778d87f-70d4-4464-8d04-4ebe197f25df",
+        "word": "translation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "翻译；译文；转变"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "ad36104e-7f17-4a34-90d0-fad36e145ee5",
+        "word": "translator",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "译员，译者；翻译家；翻译程序"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "49aee233-4a6d-4812-9642-9cae8eb08685",
+    "word": "transport",
+    "sense": 1,
+    "page": 336,
+    "phonetic": "trænsˈpɔːt, ˈtrænspɔːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "运输",
+        "form": "/trænsˈpɔːt/ 动词读音"
+      },
+      {
+        "type": "n",
+        "des": "运输；交通（系统或工具）",
+        "form": "/ˈtrænspɔːt/ 名词读音；= transportation /ˌtrænspɔːˈteɪʃən/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "public transport",
+        "trans": "公共交通（系统或工具）"
+      },
+      {
+        "type": "phrase",
+        "value": "means of transport",
+        "trans": "交通工具"
+      }
+    ]
+  },
+  {
+    "id": "38315477-8d0b-46c5-b3a2-26bd6111d71a",
+    "word": "trap",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "træp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "陷阱；圈套；困境"
+      },
+      {
+        "type": "vt",
+        "des": "设陷阱捕捉；使落入圈套；使陷入困境",
+        "form": "-pp-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be trapped in",
+        "trans": "被困在……中；陷入……",
+        "example": [
+          {
+            "value": "They were trapped in the burning building, and it was uncertain whether they were alive.",
+            "trans": "他们被困在着火的大楼里，生死未卜。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c836a446-48b0-4d4d-af0e-60494e2bd311",
+    "word": "travel",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "ˈtrævl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "旅行；旅游",
+        "form": "-ll-, -l-"
+      },
+      {
+        "type": "n",
+        "des": "旅行；旅游"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "21a4dc9b-2604-4330-aea4-6f9c3be84b15",
+        "word": "travel(l)er",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "旅客；旅行（游）者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d4545b62-bfb3-46ca-9b7b-80edaa55798a",
+    "word": "treasure",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "ˈtreʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "财宝；珍宝"
+      },
+      {
+        "type": "vt",
+        "des": "珍爱，珍视；珍藏"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "095d4b08-4053-4f88-b152-6f8b89fa0cf6",
+    "word": "treat",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "triːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "对待，看待；处理；治疗；款待，请客"
+      },
+      {
+        "type": "n",
+        "des": "请客"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "treat ... as",
+        "trans": "把……看作……",
+        "example": [
+          {
+            "value": "I can’t stand being still treated as a child by my father.",
+            "trans": "我不能忍受父亲还像对小孩一样对待我。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "80b10f91-e28c-4acb-bb07-79272da272fb",
+        "word": "ill-treat",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "虐待",
+            "form": "= mistreat"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f11f5e1e-6277-4b1d-833d-17331b4a1ffb",
+    "word": "treatment",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "ˈtriːtmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "对待，待遇；处理；治疗，疗法"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3451350b-ce48-4395-99e7-282ba99ce339",
+    "word": "tree",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "triː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "树"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "91f2be05-8e68-4576-9636-fdd6605255ef",
+    "word": "tremendous",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "trɪˈmendəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "巨大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "32e3c67b-1cdf-41b8-b885-793295bde146",
+    "word": "trend",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "trend",
+    "trans": [
+      {
+        "type": "n",
+        "des": "趋势；倾向；时尚"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0d31b76d-bd15-4564-8f20-633fbbea9a94",
+    "word": "trial",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "ˈtraɪəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "试验；审判"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "trial and error",
+        "trans": "反复试验；不断摸索"
+      }
+    ]
+  },
+  {
+    "id": "18c94864-a4de-420a-b8dc-1a4252e6722f",
+    "word": "triangle",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "ˈtraɪæŋɡəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "三角形"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bb9af3da-b101-4bfc-a27b-5e30532faeea",
+    "word": "tribe",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "traɪb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "部落，部族"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "08b12768-d0cd-4c8f-a9f6-812a2e1b6adc",
+        "word": "tribal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "部落的，部族的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "838791c8-bb7c-437c-8a3c-f911eec55861",
+    "word": "trick",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "trɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "诡计；戏法；技巧；恶作剧"
+      },
+      {
+        "type": "vt",
+        "des": "欺诈"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "play a trick on sb.",
+        "trans": "捉弄某人"
+      },
+      {
+        "type": "word",
+        "id": "d5576f53-7cea-436d-b6b3-a16ba1c219bd",
+        "word": "tricky",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "狡猾的，奸诈的；棘手的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f144179f-8839-4d9f-ac82-92f38ef5fdfc",
+    "word": "trip",
+    "sense": 1,
+    "page": 337,
+    "phonetic": "trɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "旅行；旅游"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take/make a trip to = go on a trip to",
+        "trans": "去……旅行、旅游",
+        "example": [
+          {
+            "value": "Let’s take advantage of the seven-day holiday and take a trip to Hong Kong.",
+            "trans": "让我们利用这七天假期去香港旅游。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b3b9866e-2a18-48e6-87c7-b1df4535850f",
+    "word": "trouble",
+    "sense": 1,
+    "page": 338,
+    "phonetic": "ˈtrʌbl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "困难；烦恼；麻烦；纷争，动乱；故障"
+      },
+      {
+        "type": "v",
+        "des": "（使）烦恼；麻烦"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be in trouble",
+        "trans": "处于困境"
+      },
+      {
+        "type": "phrase",
+        "value": "get into trouble",
+        "trans": "陷入困境"
+      },
+      {
+        "type": "phrase",
+        "value": "make trouble",
+        "trans": "惹麻烦，惹事"
+      },
+      {
+        "type": "phrase",
+        "value": "take the trouble to do",
+        "trans": "费神做，不辞劳苦地去做",
+        "example": [
+          {
+            "value": "Hardly had I taken all the trouble to finish the task when she said it was not worth doing so at all.",
+            "trans": "我刚刚费尽周折完成了那项任务，她却说根本不值得那样做。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "ask/look for trouble",
+        "trans": "自找麻烦，自讨苦吃，自寻烦恼"
+      },
+      {
+        "type": "word",
+        "id": "5c1312ac-57e0-4777-9f15-8013a6b4e5de",
+        "word": "troubled",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "苦恼的，忧虑的；被扰乱的，混乱的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "67054a7d-8aa6-49ed-83fc-9f46431bc326",
+        "word": "troubling",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人苦恼的，令人忧虑的；令人感到棘手的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "7ea9e893-1580-4b05-a792-8b4254bdaee0",
+        "word": "troublesome",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人烦恼的；麻烦的；讨厌的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "ef237ea8-71cc-4ee1-b0d1-5532e4286482",
+        "word": "troublemaker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "麻烦制造者，惹是生非者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25a3342f-2103-4fa6-96ca-e5cedfae153e",
+    "word": "trousers",
+    "sense": 1,
+    "page": 338,
+    "phonetic": "ˈtraʊzəz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "裤子，长裤",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d3f49708-8337-4cd4-bce8-44302123a074",
+    "word": "truck",
+    "sense": 1,
+    "page": 338,
+    "phonetic": "trʌk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "卡车"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3c975f29-d940-440a-9ec1-5bf426550e33",
+    "word": "true",
+    "sense": 1,
+    "page": 338,
+    "phonetic": "truː",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "真的；真实的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be true of",
+        "trans": "适用于，符合"
+      },
+      {
+        "type": "phrase",
+        "value": "hold true (for ...)",
+        "trans": "同样适用（于……）",
+        "example": [
+          {
+            "value": "The old concept that white-collar workers make a better living than blue-collar workers no longer holds true.",
+            "trans": "白领会比蓝领更好地谋生这一旧观念已不再成立。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "too good to be true",
+        "trans": "好得令人难以置信"
+      },
+      {
+        "type": "word",
+        "id": "cd06fd82-3c49-4ef3-910b-52d1f589879f",
+        "word": "truly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "真实地；真正地；真诚地"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a057fe79-a439-4176-8974-7023fd31f4d2",
+    "word": "trunk",
+    "sense": 1,
+    "page": 338,
+    "phonetic": "trʌŋk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "树干；（大）旅行箱；（汽车后部的）行李箱；象鼻"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1600c12b-3212-45d3-839e-0b06c2549b35",
+    "word": "trust",
+    "sense": 1,
+    "page": 338,
+    "phonetic": "trʌst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "信任；可信赖的人（或事物）"
+      },
+      {
+        "type": "v",
+        "des": "信任；托付"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "4ba1a508-8cab-4c30-80e1-99291c82afc6",
+        "word": "distrust",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "不信任，怀疑"
+          },
+          {
+            "type": "n",
+            "des": "不信任，怀疑"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "id": "3ffc4e4a-6cc5-4d40-b0f5-86cc9bddd1a2",
+        "word": "trustworthy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "值得信赖的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9f094a69-251e-424c-98b6-d7a006b0a249",
+    "word": "truth",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "truːθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "真理；真相，实情"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to tell (you) the truth",
+        "trans": "说实话，老实说"
+      },
+      {
+        "type": "word",
+        "id": "4cd33940-f034-48f3-bed3-fc1cdd873b5e",
+        "word": "truthful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "诚实的；真实的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0e96b13d-266d-401c-9b37-1dbc66a143f3",
+    "word": "try",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "traɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "努力；试图；尝试；试验；审判；考验"
+      },
+      {
+        "type": "n",
+        "des": "尝试"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "try to do",
+        "trans": "努力做；企图做"
+      },
+      {
+        "type": "phrase",
+        "value": "try doing",
+        "trans": "尝试做",
+        "example": [
+          {
+            "value": "Can you try retelling the article in your own words?",
+            "trans": "你能尝试用自己的话复述这篇文章吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "try on",
+        "trans": "试穿"
+      },
+      {
+        "type": "phrase",
+        "value": "try out",
+        "trans": "试用；试验"
+      },
+      {
+        "type": "phrase",
+        "value": "give it a try",
+        "trans": "试一试"
+      }
+    ]
+  },
+  {
+    "id": "5b7e0926-6fcc-4ac4-9d93-00188c74e280",
+    "word": "T-shirt",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "ˈtiːʃɜːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "Ｔ恤衫"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "40364d9f-e4bd-4255-be20-62679bd3ee2d",
+    "word": "tube",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "tjuːb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "管子"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "test tube",
+        "trans": "试管"
+      }
+    ]
+  },
+  {
+    "id": "73cacfef-19b1-45fe-83cc-434c9e2bf292",
+    "word": "tune",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "tjuːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "曲子；曲调"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in / out of tune",
+        "trans": "合调/走调"
+      },
+      {
+        "type": "phrase",
+        "value": "in / out of tune with",
+        "trans": "与……一致/不一致"
+      }
+    ]
+  },
+  {
+    "id": "c4e51d0f-b1d6-4e93-92b3-4b444718289e",
+    "word": "tunnel",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "ˈtʌnəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "隧道；地道"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5e2238e2-29f0-4827-919f-4ce8ad28acee",
+    "word": "turkey",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "ˈtɜːki",
+    "trans": [
+      {
+        "type": "n",
+        "des": "火鸡"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "38c7ef81-a14d-4832-ba5f-ba380e1f30af",
+    "word": "turn",
+    "sense": 1,
+    "page": 339,
+    "phonetic": "tɜːn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）转动，（使）转向；（使）变成"
+      },
+      {
+        "type": "n",
+        "des": "转动，转向；轮到的机会"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "turn down",
+        "trans": "调低……的音量等；拒绝",
+        "example": [
+          {
+            "value": "Seeing Grandma a little sleepy, he drew the curtains and turned the TV down.",
+            "trans": "看到奶奶有些睡意，他拉上窗帘并把电视的音量调低了。"
+          },
+          {
+            "value": "His novel was turned down by publisher after publisher.",
+            "trans": "他的小说遭到一个又一个出版商的拒绝。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "turn up",
+        "trans": "调高……的音量等；出现"
+      },
+      {
+        "type": "phrase",
+        "value": "turn in",
+        "trans": "上交；拐弯进入"
+      },
+      {
+        "type": "phrase",
+        "value": "turn into",
+        "trans": "（使）变成；翻译",
+        "example": [
+          {
+            "value": "Only by striving can we turn our dreams into realities.",
+            "trans": "我们只有通过努力奋斗才能把理想变为现实。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "turn on/off",
+        "trans": "打开/关掉"
+      },
+      {
+        "type": "phrase",
+        "value": "turn out",
+        "trans": "关掉；生产，制造；结果"
+      },
+      {
+        "type": "phrase",
+        "value": "sth. /sb. turned out to be ... = It turned out that ...",
+        "trans": "结果是，原来是，证明是",
+        "example": [
+          {
+            "value": "The holiday intended to relax myself turned out to be a disaster.",
+            "trans": "本想让自己放松一下的假期结果却成了一场灾难。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "turn over",
+        "trans": "翻转；翻阅；移交；仔细考虑"
+      },
+      {
+        "type": "phrase",
+        "value": "turn to",
+        "trans": "求助于，求教于，查阅；（把注意力）转向",
+        "example": [
+          {
+            "value": "As far as I can see, he is a man you can trust and turn to when in trouble.",
+            "trans": "据我看，他是个可以信赖的人，一个有困难时可以求助的人。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "turning point",
+        "trans": "转折点；转机"
+      },
+      {
+        "type": "phrase",
+        "value": "It’s one’s turn to do sth.",
+        "trans": "轮到某人做某事",
+        "example": [
+          {
+            "value": "It’s your turn to host the class meeting this time.",
+            "trans": "这次轮到你主持班会了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take turns to do sth. = do sth. by turns",
+        "trans": "轮流做某事",
+        "example": [
+          {
+            "value": "The students take turns to work as volunteers at the nearby nursing home.",
+            "trans": "学生们轮流到附近的养老院做志愿者。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in turn",
+        "trans": "依次；转而"
+      },
+      {
+        "type": "phrase",
+        "value": "at the turn of the century/year",
+        "trans": "在世纪之交/在新年伊始（辞旧迎新之际）"
+      }
+    ]
+  },
+  {
+    "id": "91951466-800a-4866-acff-9b7860d25595",
+    "word": "twice",
+    "sense": 1,
+    "page": 340,
+    "phonetic": "twaɪs",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "两次；两倍"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0cc3febf-37ab-43b1-b18d-78f5d65746ad",
+    "word": "twin",
+    "sense": 1,
+    "page": 340,
+    "phonetic": "twɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "双胞胎之一"
+      },
+      {
+        "type": "adj",
+        "des": "孪生的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3f743a30-d2a1-4440-81fd-05428b220702",
+    "word": "type",
+    "sense": 1,
+    "page": 340,
+    "phonetic": "taɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "类型；品种"
+      },
+      {
+        "type": "v",
+        "des": "打字"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "id": "cf748314-f0bb-46ec-bf9a-18013493654e",
+        "word": "typist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "打字员"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dc49a6dd-278a-47a9-a16b-a88082537b6f",
+    "word": "typhoon",
+    "sense": 1,
+    "page": 340,
+    "phonetic": "taɪˈfuːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "台风"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "308626ad-2142-45ce-b823-6f6b71cc51de",
+    "word": "typical",
+    "sense": 1,
+    "page": 340,
+    "phonetic": "ˈtɪpɪkəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "典型的；有代表性的"
+      }
+    ],
+    "ext": []
+  }
+]

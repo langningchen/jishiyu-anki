@@ -1,0 +1,739 @@
+[
+ {
+  "id": "26b6d8e4-3ba7-4f09-b32b-ab3d114dd92f",
+  "word": "kangaroo",
+  "sense": 1,
+  "page": 180,
+  "phonetic": "kæŋgəˈruː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "袋鼠",
+    "form": "[pl.] ~(s)"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d7f03a9f-fc56-4335-bb7a-21129c49e153",
+  "word": "keep",
+  "sense": 1,
+  "page": 180,
+  "phonetic": "kiːp",
+  "trans": [
+   {
+    "type": "v",
+    "des": "保持；保存；抚养，饲养"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "keep (...) away from",
+    "trans": "（使……）远离",
+    "example": [
+     {
+      "value": "Her illness kept her away from work for several weeks.",
+      "trans": "她病得好几周无法上班。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep (...) off",
+    "trans": "（使……）不接近；（使……）不接触",
+    "example": [
+     {
+      "value": "Please keep your hands off the exhibits while visiting the museum.",
+      "trans": "参观博物馆时，请勿触摸展品。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep back",
+    "trans": "抑制（情感等）；拒绝透露，隐瞒"
+   },
+   {
+    "type": "word",
+    "word": "keeper",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "看守人；保管人；管理员；饲养员"
+     }
+    ],
+    "id": "b9ca9312-26b1-49f8-a7cf-66cf598a737a"
+   },
+   {
+    "type": "phrase",
+    "value": "keep doing",
+    "trans": "保持做"
+   },
+   {
+    "type": "phrase",
+    "value": "keep on doing",
+    "trans": "继续做",
+    "example": [
+     {
+      "value": "Keep on trying and your dream will come true.",
+      "trans": "继续努力，你会梦想成真的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep ... doing/done/adj./adv.",
+    "trans": "保持……处于某种状态",
+    "example": [
+     {
+      "value": "Out of my expectation, storage boxes make it so easy to keep things organized.",
+      "trans": "出乎我意料的是，收纳盒可以这么方便地使东西变得井井有条。"
+     },
+     {
+      "value": "Drinking only a cup of coffee will keep me awake all night.",
+      "trans": "只喝一杯咖啡就会使我整晚睡不着。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep ... from doing",
+    "trans": "阻止……做",
+    "example": [
+     {
+      "value": "His advice kept me from making a serious mistake.",
+      "trans": "他的建议使我没有犯严重的错误。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep sth. from sb.",
+    "trans": "不让某人知道某事",
+    "example": [
+     {
+      "value": "I think we ought to keep the truth from him until he’s better.",
+      "trans": "我想我们应该等他身体好些再告诉他实情。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep to",
+    "trans": "遵守；坚持；坚守；不离开",
+    "example": [
+     {
+      "value": "No matter how hard the rain falls and the wind blows, the police keep to their posts.",
+      "trans": "无论风多大、雨多急，警察一直坚守在岗位上。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "keep ... to oneself",
+    "trans": "对……守口如瓶"
+   },
+   {
+    "type": "phrase",
+    "value": "keep up with",
+    "trans": "跟上（人、潮流、形势等）",
+    "example": [
+     {
+      "value": "People find it harder and harder to keep up with the development of modern science.",
+      "trans": "人们发现越来越难跟上现代科学的发展。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f67ece0f-6f44-4cc3-b372-85259b6d486c",
+  "word": "kettle",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "ˈketl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "水壶"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a516286c-1412-4be5-8513-b27d5f21da2d",
+  "word": "key",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "kiː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "钥匙；（解决问题等的）关键；答案；（钢琴等的）键"
+   },
+   {
+    "type": "adj",
+    "des": "关键的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the key to ...",
+    "trans": "……的钥匙；……的关键；……的答案",
+    "example": [
+     {
+      "value": "The key to Robert’s success is hard work rather than talent.",
+      "trans": "Robert 成功的关键是努力而非天赋。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "479229c8-c891-43d2-a47f-90645720304a",
+  "word": "keyboard",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "ˈkiːbɔːd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "键盘"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a09c7147-7a15-496c-b61d-5c149c396cc9",
+  "word": "kick",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "kɪk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "踢"
+   },
+   {
+    "type": "n",
+    "des": "踢"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "kick off",
+    "trans": "（足球比赛）开球；开始"
+   },
+   {
+    "type": "phrase",
+    "value": "kick the habit",
+    "trans": "戒除恶习"
+   }
+  ]
+ },
+ {
+  "id": "5937ceaa-fda5-4655-8c2a-886a02ad9d1c",
+  "word": "kid",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "kɪd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "小孩；小山羊"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2a54d523-73f0-4bcc-ab55-7a9986aba0e2",
+  "word": "kid",
+  "sense": 2,
+  "page": 181,
+  "phonetic": "kɪd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "戏弄，开玩笑；欺骗，哄骗",
+    "form": "-dd-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b5d93295-ca45-4eef-a8b8-13e40c5afcc2",
+  "word": "kidnap",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "ˈkɪdnæp",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "诱拐；绑架",
+    "form": "-pp-, -p-"
+   },
+   {
+    "type": "n",
+    "des": "诱拐；绑架",
+    "form": "-pp-, -p-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a8a362d8-9270-4633-b707-e1cd3fb79c2d",
+  "word": "kill",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "kɪl",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "杀死；冻死，枯死；使丧生"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c2084971-16f1-4d18-a8e3-0f085a1aed82",
+  "word": "kilo",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "ˈkiːləʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "公斤，千克",
+    "form": "[pl.] ~s"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ed63bad3-155a-46f7-a825-46f20b6a3be6",
+  "word": "kilometre, kilometer",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "ˈkɪləʊmiːtə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "公里，千米"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "93b4ae2d-2fe1-49d6-b11c-e878bf580750",
+  "word": "kind",
+  "sense": 1,
+  "page": 181,
+  "phonetic": "kaɪnd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "亲切的，和蔼的；友好的；仁慈的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "kindly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "亲切地，和蔼地；友好地"
+     },
+     {
+      "type": "adj",
+      "des": "亲切的，和蔼的；友好的"
+     }
+    ],
+    "id": "9d14aaba-2a26-4994-8f8b-52d25e59a591"
+   },
+   {
+    "type": "word",
+    "word": "kindness",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "亲切；好意；仁慈"
+     }
+    ],
+    "id": "cd2eaf28-1e01-491b-b012-55a9437f1f38"
+   },
+   {
+    "type": "word",
+    "word": "unkind",
+    "id": "19377906-d2e4-419c-963c-034a9e748245",
+    "sense": 1,
+    "phonetic": "ʌnˈkaɪnd",
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不亲切的；不友善的；不仁慈的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "85303b4e-06df-4a74-a9e8-901e660e4720",
+  "word": "kind",
+  "sense": 2,
+  "page": 182,
+  "phonetic": "kaɪnd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "种类"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "all kinds/sorts of",
+    "trans": "各种各样的……"
+   },
+   {
+    "type": "phrase",
+    "value": "kind/sort of",
+    "trans": "稍微，有点"
+   }
+  ]
+ },
+ {
+  "id": "9fb5b856-7559-4ca4-9f1c-63fb5d1031ec",
+  "word": "kindergarten",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "ˈkɪndəgɑːtən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "幼儿园"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e25a67c6-1ee5-4728-972c-e4c86fbac020",
+  "word": "king",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "kɪŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "国王；大王，首屈一指者"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e73578e1-1af0-4fdf-9806-057490fe90e6",
+  "word": "kingdom",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "ˈkɪŋdəm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "王国；领域"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dc7802d0-bf6c-4165-9a52-bb63753d28bb",
+  "word": "kiss",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "kɪs",
+  "trans": [
+   {
+    "type": "v",
+    "des": "吻"
+   },
+   {
+    "type": "n",
+    "des": "吻"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "63e381d7-0c18-4d70-a4c7-56f8f0fed537",
+  "word": "kit",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "kɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "成套工具，工具包；配套元件；全套衣服及装备"
+   },
+   {
+    "type": "vt",
+    "des": "装备（常用被动）",
+    "form": "-tt-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a first-aid kit",
+    "trans": "一套急救用品，急救包"
+   }
+  ]
+ },
+ {
+  "id": "f1bd208e-53ab-490c-a403-b20cfd18fe1d",
+  "word": "kitchen",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "ˈkɪtʃɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "厨房"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0eeb6800-8bf6-45c0-85c2-7bf0927abcc9",
+  "word": "kite",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "kaɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "风筝"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a236caec-2e94-42f5-ae53-49439bab9a7d",
+  "word": "knee",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "niː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "膝；膝盖"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "kneel",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vi",
+      "des": "跪（下）"
+     }
+    ],
+    "id": "20e5e4ae-8980-4578-bf87-c100b77c5148"
+   }
+  ]
+ },
+ {
+  "id": "4e9b05ed-2efb-4611-b13e-a58d3badb541",
+  "word": "knife",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "naɪf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "刀",
+    "form": "[pl.] knives"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e994a6ca-5131-4003-ae68-86d0536ef3fd",
+  "word": "knit",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "nɪt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "编织",
+    "form": "-tt-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b3555e02-b5c3-482d-b76f-25272fe0b377",
+  "word": "knock",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "nɒk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "敲击；打击；碰撞"
+   },
+   {
+    "type": "n",
+    "des": "敲击；打击；碰撞"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "knock down",
+    "trans": "撞倒；击倒"
+   },
+   {
+    "type": "phrase",
+    "value": "knock out",
+    "trans": "淘汰，使出局"
+   },
+   {
+    "type": "phrase",
+    "value": "knock over",
+    "trans": "打翻；撞倒"
+   }
+  ]
+ },
+ {
+  "id": "c405e8ab-c0b3-4d9b-9f9c-aee58359f00a",
+  "word": "know",
+  "sense": 1,
+  "page": 182,
+  "phonetic": "nəʊ",
+  "trans": [
+   {
+    "type": "v",
+    "des": "知道；理解；通晓（语言等）；认识；能识别"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "know about",
+    "trans": "了解",
+    "example": [
+     {
+      "value": "I know little about the life background of the poet.",
+      "trans": "我对这位诗人的生活背景知之甚少。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be known to",
+    "trans": "被……所熟知",
+    "example": [
+     {
+      "value": "The warm-hearted postman is known to everyone in the lonely mountain village.",
+      "trans": "在那个偏僻的山村，人人都知道这个热心的邮递员。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "As we all know, ... = As is known to all, ... = It is known to all that ...",
+    "trans": "众所周知",
+    "example": [
+     {
+      "value": "As we all know, there is no shortcut in study.",
+      "trans": "众所周知，学习无捷径。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "get to know",
+    "trans": "认识了（表动作）"
+   },
+   {
+    "type": "word",
+    "word": "well-known",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有名的；众所周知的",
+      "form": "better-known, best-known"
+     }
+    ],
+    "id": "4a15ab7e-923f-4d3b-b009-0e2de2f45405"
+   },
+   {
+    "type": "word",
+    "word": "unknown",
+    "id": "3eb6ab6d-3250-4b28-ae82-60a2428debbd",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "未知的"
+     },
+     {
+      "type": "n",
+      "des": "未知的事物或地方"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fa05310e-c2ab-4fea-83e8-1445a0fcd59d",
+  "word": "knowledge",
+  "sense": 1,
+  "page": 183,
+  "phonetic": "ˈnɒlɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "知识；了解"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "acquire/obtain/gain/get knowledge",
+    "trans": "学习知识"
+   },
+   {
+    "type": "phrase",
+    "value": "broaden/widen/enlarge one’s knowledge",
+    "trans": "拓宽知识面"
+   },
+   {
+    "type": "phrase",
+    "value": "have a good knowledge of",
+    "trans": "精通，通晓"
+   },
+   {
+    "type": "word",
+    "word": "knowledgeable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "知识渊博的"
+     }
+    ],
+    "id": "9c0aecab-9a28-45da-851a-0a7c7fe9bdb9"
+   }
+  ]
+ }
+]

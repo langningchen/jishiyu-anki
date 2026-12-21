@@ -1,0 +1,2146 @@
+[
+ {
+  "id": "1bd922be-be5e-4320-9c23-6007a4e8dbe2",
+  "word": "object",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "əbˈdʒekt",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "反对，不赞成",
+    "form": "/əbˈdʒekt/ 动词读音"
+   },
+   {
+    "type": "n",
+    "des": "物体；对象；目标，宗旨；【语】宾语"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "object to",
+    "trans": "反对……",
+    "example": [
+     {
+      "value": "None of us objects to going camping at the weekend.",
+      "trans": "我们没人反对周末去野营。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "objection",
+    "id": "2d45396d-d907-43d9-ab68-38d81010e8ec",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "反对"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "objection to",
+    "trans": "反对……",
+    "example": [
+     {
+      "value": "His objection to going camping at the weekend disappointed me.",
+      "trans": "他反对周末去野营，让我很失望。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dd81b789-8e00-483f-b0db-b1f570b89fea",
+  "word": "objective",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "əbˈdʒektɪv",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "客观的"
+   },
+   {
+    "type": "n",
+    "des": "目的，目标"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a39d1eb4-a23f-4cae-b27c-fea17b214c96",
+  "word": "observe",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "əbˈzɜːv",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "观察；注意到；遵守（法律等）；庆祝（节日等）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "observation",
+    "id": "e50b9dbc-f6ca-415e-9464-7a8915ca3e7e",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "观察；注意"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "observer",
+    "id": "fe5c9076-b1ea-4071-93ec-48ee406397f5",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "观察者；观测者；遵守者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d83dcdea-01c1-4785-981f-f996473b1464",
+  "word": "obstacle",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "ˈɒbstəkl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "障碍（物）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "an obstacle to",
+    "trans": "对……的障碍",
+    "example": [
+     {
+      "value": "Lack of confidence is the biggest obstacle to investment in the region.",
+      "trans": "缺乏信心是在这一地区投资的最大障碍。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5eca75f3-71e3-478a-82df-ceec0a24339f",
+  "word": "obtain",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "əbˈteɪn",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "获得"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b93fd04c-0366-4aac-be28-8b12065b7b7b",
+  "word": "obviously",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "ˈɒbvɪəslɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "明显地，显然地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "It is obvious that ...",
+    "trans": "显而易见……",
+    "example": [
+     {
+      "value": "It is obvious that he is unwilling to do as he is asked to.",
+      "trans": "显而易见，他不愿意按吩咐去做。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4613d0ec-ac7b-4415-b117-94e6450d557e",
+  "word": "occasion",
+  "sense": 1,
+  "page": 222,
+  "phonetic": "əˈkeɪʒən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "场合；时刻"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on ... occasion(s)",
+    "trans": "在……场合/时候",
+    "example": [
+     {
+      "value": "Informal clothes are not suitable on this occasion.",
+      "trans": "这种场合不适合穿随便的衣服。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "on occasion",
+    "trans": "偶尔"
+   },
+   {
+    "type": "word",
+    "word": "occasional",
+    "id": "46b4c4c3-f77c-490c-945f-b16527e1eabd",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "偶尔的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ce2aa65f-8d72-44fb-9f45-9fabb40971a7",
+  "word": "occupation",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ˌɒkjʊˈpeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "工作，职业；占据，占有"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b5b9381c-aaa8-4465-8d1c-4e847a9c557d",
+  "word": "occupy",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ˈɒkjʊpaɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "占据，占有；使忙碌，使从事"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be occupied with sth. / in doing = occupy oneself with sth. / in doing",
+    "trans": "忙于；从事；专心于",
+    "example": [
+     {
+      "value": "These days Jack is occupied in preparing for his wedding.",
+      "trans": "这些天，杰克正忙于筹备他的婚礼。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8883b850-ac4c-46ab-be6f-7a0e666f7569",
+  "word": "occur",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "əˈkɜː(r)",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "发生；被想起",
+    "form": "-rr-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "It (never) occurred to sb. that ...",
+    "trans": "某人突然（从没）想到……",
+    "example": [
+     {
+      "value": "It occurred to me that I had left my umbrella in the cinema.",
+      "trans": "我突然想起雨伞忘在电影院了。"
+     },
+     {
+      "value": "It never occurred to me that Tom would be elected chairman of the Students’ Union.",
+      "trans": "我没有想到汤姆会被选为学生会主席。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "sth. occurred to sb.",
+    "trans": "某人突然想到……",
+    "example": [
+     {
+      "value": "A wonderful idea occurred to me when I woke up this morning.",
+      "trans": "今早醒来时，我突然想到一个很棒的点子。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "occurrence",
+    "id": "bb00d4c5-3c3f-4079-98ae-605800f57302",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "发生（的事情）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5c228825-8891-4bfe-b50b-0ff6dcc767a2",
+  "word": "ocean",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ˈəʊʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "洋，海洋"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "12bad948-ab50-4cd3-8439-c27e1811a14a",
+  "word": "o’clock",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "əˈklɒk",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "……点钟"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "77e89fe4-cf6d-4deb-b20d-a10bc21b0280",
+  "word": "odd",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ɒd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "奇怪的；奇数的；不成对的；临时的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b3be9ea1-e005-4287-940e-98ca6ea848b4",
+  "word": "of",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ɒv, əv",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "……的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be of",
+    "trans": "具有……"
+   }
+  ]
+ },
+ {
+  "id": "bd76a985-3f41-443e-8e5c-055ad31ac06b",
+  "word": "off",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ɒf",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "离开；中断"
+   },
+   {
+    "type": "prep",
+    "des": "从……离开"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5bd708bf-eaf2-4545-9da7-e4addf7f3ed4",
+  "word": "offer",
+  "sense": 1,
+  "page": 223,
+  "phonetic": "ˈɒfə(r)",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "（主动）提供；提议；出价"
+   },
+   {
+    "type": "n",
+    "des": "（主动）提供；提议；出价"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "offer sb. sth. = offer sth. to sb.",
+    "trans": "提供某人某物",
+    "example": [
+     {
+      "value": "He suggested that we (should) offer more courses to the students.",
+      "trans": "他建议我们应该向学生开设更多的课程。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "offer to do",
+    "trans": "主动提出做某事",
+    "example": [
+     {
+      "value": "Although she lives alone with no relatives or friends, all her neighbours offer to help her.",
+      "trans": "虽然她孤身一人，无亲无故，但邻居们都向她伸出了援助之手。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "job offer",
+    "trans": "工作机会"
+   },
+   {
+    "type": "phrase",
+    "value": "special offer",
+    "trans": "特价商品；特价销售"
+   }
+  ]
+ },
+ {
+  "id": "1f01cc30-e8c4-48ea-8114-3af14da0aea9",
+  "word": "office",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "ˈɒfɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "办公室；办事处；公职，官职"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "box office",
+    "trans": "售票处；票房"
+   },
+   {
+    "type": "phrase",
+    "value": "take/leave office",
+    "trans": "就职/离职"
+   }
+  ]
+ },
+ {
+  "id": "862f9573-1c82-4358-b8df-67cbd8175ab3",
+  "word": "officer",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "ˈɒfɪsə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "军官；警官"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d54f2078-703e-4464-854b-3fca0fae4edd",
+  "word": "official",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "əˈfɪʃəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "官方的；正式的"
+   },
+   {
+    "type": "n",
+    "des": "官员"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1c49cea3-5994-40af-a050-f67a49768423",
+  "word": "often",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "ˈɒfən",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "经常，常常"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "all too often",
+    "trans": "时常；太频繁"
+   },
+   {
+    "type": "phrase",
+    "value": "more often than not",
+    "trans": "往往；多半；通常"
+   }
+  ]
+ },
+ {
+  "id": "352f1a9c-7854-44bf-971e-3afa3ff1c02b",
+  "word": "oil",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "ɔɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "油；石油；汽油"
+   },
+   {
+    "type": "vt",
+    "des": "给……加润滑油"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "oily",
+    "id": "4f8bd9b3-b46e-4ab6-8c68-dd92e56b6533",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "油腻的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "95526d89-ea01-4885-890a-1136c6b45861",
+  "word": "OK, okay",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "ˌəʊˈkeɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "可以；不错"
+   },
+   {
+    "type": "adj",
+    "des": "可以；不错"
+   },
+   {
+    "type": "interj",
+    "des": "好；行"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "71c9155a-36a7-4a1b-9d43-c8db5219079a",
+  "word": "old",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "əʊld",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "年老的；……岁的；旧的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "old and young = young and old",
+    "trans": "老老少少"
+   }
+  ]
+ },
+ {
+  "id": "be23936d-5e76-4f07-9d34-d63b44f6d103",
+  "word": "Olympics",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "əʊˈlɪmpɪks",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（用定冠词）奥林匹克运动会",
+    "form": "= the Olympic Games"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "Olympic",
+    "id": "649f94d7-9463-4c74-9c63-e5468177aaad",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "奥林匹克运动会的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0fed2490-ac89-4559-953a-42cc6e40e293",
+  "word": "on",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "ɒn",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "在……上；在……时候；关于"
+   },
+   {
+    "type": "adv",
+    "des": "（穿、戴）上；继续；（灯等）开着"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "On/Upon doing ...",
+    "trans": "一……就",
+    "example": [
+     {
+      "value": "On/Upon handing in the paper, I realized that I missed a question.",
+      "trans": "我刚交卷就意识到少回答了一个问题。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "01367416-f78e-432a-962d-7204f702945b",
+  "word": "once",
+  "sense": 1,
+  "page": 224,
+  "phonetic": "wʌns",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "一次；曾经"
+   },
+   {
+    "type": "conj",
+    "des": "一旦"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "all at once",
+    "trans": "突然；同时"
+   },
+   {
+    "type": "phrase",
+    "value": "once and for all",
+    "trans": "一劳永逸地，彻底地"
+   },
+   {
+    "type": "phrase",
+    "value": "once in a while",
+    "trans": "偶尔"
+   },
+   {
+    "type": "phrase",
+    "value": "once upon a time",
+    "trans": "从前"
+   }
+  ]
+ },
+ {
+  "id": "70378e19-314f-41ab-90c0-cb5a8b96719a",
+  "word": "one",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "wʌn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "一；一个"
+   },
+   {
+    "type": "pron",
+    "des": "（泛指）一个人"
+   },
+   {
+    "type": "adj",
+    "des": "一；一个"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "one (...) after another",
+    "trans": "一个接一个（的……）"
+   },
+   {
+    "type": "word",
+    "word": "oneself",
+    "id": "4c37ae70-97a4-4bd4-af1a-24c8f31e4f3c",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "pron",
+      "des": "自己；亲自"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "076e5249-5af3-4537-8695-ea40a3b8796c",
+  "word": "onion",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˈʌnjən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "洋葱"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "cb692aad-fe0f-4d71-94bd-cb81a2588875",
+  "word": "online",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˌɒnˈlaɪn",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "在线的；网上的"
+   },
+   {
+    "type": "adv",
+    "des": "在线地；在网上地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "offline",
+    "id": "89b7f557-20db-4f12-bf25-2abb1d6465dd",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "离线的（地）；未联网的（地）"
+     },
+     {
+      "type": "adv",
+      "des": "离线的（地）；未联网的（地）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fd5248b1-9cfc-4090-84b6-c6ae3a0973a7",
+  "word": "only",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˈəʊnlɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "仅仅，只有"
+   },
+   {
+    "type": "adj",
+    "des": "仅仅，只有；（子、女）独生的",
+    "form": "仅作定语"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "Only + adverbial + partial inversion",
+    "trans": "只有……才……",
+    "example": [
+     {
+      "value": "Only when there is a power cut will we realize how important electricity is.",
+      "trans": "只有当停电的时候我们才意识到电有多么重要。"
+     },
+     {
+      "value": "Only by keeping doing exercise can human beings live a longer life.",
+      "trans": "只有持之以恒地锻炼才能使人延年益寿。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4925d92e-2540-4f5f-a589-8a1c719c64c7",
+  "word": "onto",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˈɒntʊ",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "到……上"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "696206ba-cda9-4340-82ea-d2264fb98df7",
+  "word": "open",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˈəʊpən",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "开着的；开放的"
+   },
+   {
+    "type": "v",
+    "des": "打开；开放"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be open to",
+    "trans": "对……开放",
+    "example": [
+     {
+      "value": "The newly-built art gallery will be open to citizens for free from the beginning of next year.",
+      "trans": "新建成的美术馆将从明年初开始免费对市民开放。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in the open (air)",
+    "trans": "在户外；在野外"
+   },
+   {
+    "type": "word",
+    "word": "opening",
+    "id": "932acf26-1310-4f5f-825f-48f69db29fc7",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "开始的"
+     },
+     {
+      "type": "n",
+      "des": "开，启；开始；开端"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "opener",
+    "id": "fab1be64-dba4-48b8-894b-a154b633610a",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "开启工具；开启者"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8d132df8-6214-49a9-8449-a3abf6e58be9",
+  "word": "opera",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˈɒpərə",
+  "trans": [
+   {
+    "type": "n",
+    "des": "歌剧；歌剧院",
+    "form": "= opera house"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "Beijing opera",
+    "trans": "京剧"
+   }
+  ]
+ },
+ {
+  "id": "80014e5d-5abb-4ddc-a717-23ff7d5132b2",
+  "word": "operation",
+  "sense": 1,
+  "page": 225,
+  "phonetic": "ˌɒpəˈreɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "操作，运转；经营，营业；手术；作战（行动）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "operate",
+    "id": "c6fa5c9a-4b89-4d29-9f63-6e203ceced4f",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "操作，运转；经营，营业；动手术；作战"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "operate on",
+    "trans": "为……动手术"
+   }
+  ]
+ },
+ {
+  "id": "256c246a-d63d-46f9-b726-52134232686b",
+  "word": "operator",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "ˈɒpəreɪtə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "操作员；话务员"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "operational",
+    "id": "33bb34f4-e867-4d05-9c8d-4cd864d958c3",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "操作的，运转的；运营的，业务的；可使用的，能运转的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3e32cc5d-fbe8-4e1b-a734-f2b2b31f639d",
+  "word": "opinion",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "əˈpɪnjən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "观点；评价"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in one’s opinion",
+    "trans": "依某人的观点"
+   },
+   {
+    "type": "phrase",
+    "value": "have a good/poor opinion of",
+    "trans": "对……评价高/低"
+   },
+   {
+    "type": "phrase",
+    "value": "public opinion",
+    "trans": "舆论；民意"
+   }
+  ]
+ },
+ {
+  "id": "6ba1a2a7-3741-40a4-9117-96d3df986cf5",
+  "word": "opponent",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "əˈpəʊnənt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "对手；反对者"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "7dacc873-4aa6-4a53-b35e-a845310e4222",
+  "word": "opportunity",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "ˌɒpəˈtjuːnətɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "机会"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a golden/superb opportunity",
+    "trans": "绝好的机会"
+   },
+   {
+    "type": "phrase",
+    "value": "an opportunity to do / of doing",
+    "trans": "做……的机会",
+    "example": [
+     {
+      "value": "The annual tourist festival gives the city an opportunity to show its unique charm to the world.",
+      "trans": "一年一度的旅游节让这个城市有机会向世界展示其独特风韵。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "catch/seize/grasp an opportunity",
+    "trans": "抓住机会"
+   }
+  ]
+ },
+ {
+  "id": "cacc05d7-e64f-43b0-8a1d-7f37657f7668",
+  "word": "oppose",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "əˈpəʊz",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "反对；使对立"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be opposed to",
+    "trans": "反对；与……相反",
+    "example": [
+     {
+      "value": "My family are strongly opposed to my plan to live by myself.",
+      "trans": "我的家人强烈反对我独自生活的计划。"
+     },
+     {
+      "value": "My family strongly oppose my plan to live by myself.",
+      "trans": "我的家人强烈反对我独自生活的计划。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "as opposed to",
+    "trans": "与……相反；与……对照"
+   },
+   {
+    "type": "word",
+    "word": "opposing",
+    "id": "2cac00ce-ead2-4611-aa6e-5df14741a630",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "反对的；对立的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "opposition",
+    "id": "6f1e7a18-7dbe-40cc-8e02-85e3b9c8f844",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "反对；对立"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4d1ce47b-6a8f-46cc-b82c-5c591b8e1117",
+  "word": "opposite",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "ˈɒpəzɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "对立物，对立面"
+   },
+   {
+    "type": "adj",
+    "des": "相反的；反对的；对面的"
+   },
+   {
+    "type": "adv",
+    "des": "在对面"
+   },
+   {
+    "type": "prep",
+    "des": "在……对面"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6b4e4136-b921-4555-9516-c1091738e0d1",
+  "word": "optimistic",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "ˌɒptɪˈmɪstɪk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "乐观（主义）的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "optimist",
+    "id": "9261efed-e3f2-44f6-a1eb-7016787a2023",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "乐观主义者，乐天派"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "optimism",
+    "id": "0d898bb6-4033-4372-9b1b-3014b9834eb6",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "乐观（主义）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1e5382a2-8057-494b-bbc0-5cb17b4031ca",
+  "word": "option",
+  "sense": 1,
+  "page": 226,
+  "phonetic": "ˈɒpʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "选择；选择权；选修科目，选课"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "optional",
+    "id": "c9c28fba-0d96-4b2c-a0f0-0a97206201a8",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可选择的；选修的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "opt",
+    "id": "bbc57f67-62cb-4330-b7a6-3ecd0e3ef694",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vi",
+      "des": "选择（与该词后接介词连用）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "189ec2db-c4a0-4007-9451-3dba03f7775f",
+  "word": "or",
+  "sense": 1,
+  "page": 227,
+  "phonetic": "ɔː(r)",
+  "trans": [
+   {
+    "type": "conj",
+    "des": "或者；否则，要不然"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "… or you will look for trouble",
+    "trans": "否则你将自找麻烦",
+    "example": [
+     {
+      "value": "Never get involved in that matter, or you will look for trouble.",
+      "trans": "千万别卷入那件事，否则你将自找麻烦。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "or else",
+    "trans": "（连）或者；否则，要不然"
+   },
+   {
+    "type": "phrase",
+    "value": "... or so",
+    "trans": "……左右，大约……"
+   }
+  ]
+ },
+ {
+  "id": "f7ffc03c-7aa6-4a55-8735-3af2e5f4e720",
+  "word": "oral",
+  "sense": 1,
+  "page": 227,
+  "phonetic": "ˈɔːrəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "口头的；口述的；口的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f08bbce8-d14c-4baf-bd3f-314f021f5e3f",
+  "word": "orange",
+  "sense": 1,
+  "page": 227,
+  "phonetic": "ˈɒrɪndʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "橙，柑，橘；橙黄色"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5dbcedee-2d8f-4703-85ea-e0743d96d0a7",
+  "word": "orbit",
+  "sense": 1,
+  "page": 227,
+  "phonetic": "ˈɔːbɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（天体等运行的）轨道"
+   },
+   {
+    "type": "v",
+    "des": "绕（……的）轨道运行；使（卫星）进入轨道"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "orbital",
+    "id": "ef05b4b5-63da-40fd-b350-3f3e5ab84148",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "轨道的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f36745ee-1d79-405b-8df2-a3a97cf4f80b",
+  "word": "order",
+  "sense": 1,
+  "page": 227,
+  "phonetic": "ˈɔːdə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "顺序；整齐；秩序；（常用复数）命令；订购"
+   },
+   {
+    "type": "vt",
+    "des": "命令；整理；订购；叫（饭菜、饮料等）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in order (for sb.) to do",
+    "trans": "为了（让某人）做……",
+    "example": [
+     {
+      "value": "In order for his mum to have a good rest, Xiao Wang cleaned up the sink and the cupboard.",
+      "trans": "为了让妈妈好好休息，小王将水槽和碗橱擦得干干净净。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in order that",
+    "trans": "（连）为了……",
+    "example": [
+     {
+      "value": "Teachers should listen to students more attentively in order that they can meet their needs better.",
+      "trans": "教师应更专注地倾听学生，以便更好地满足他们的需求。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in order",
+    "trans": "按顺序；有序，整齐；状况良好",
+    "example": [
+     {
+      "value": "Put these lecture notes in order and don’t leave them in a mess.",
+      "trans": "把这些讲义顺一顺，不要放得乱七八糟的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in good/bad order",
+    "trans": "井然有序/乱七八糟；状况良好/不佳"
+   },
+   {
+    "type": "phrase",
+    "value": "out of order",
+    "trans": "杂乱；状况不好，出故障",
+    "example": [
+     {
+      "value": "Yesterday afternoon the lift was out of order suddenly, and three people were trapped in it for half an hour.",
+      "trans": "昨天下午电梯突然出故障，三个人被关了半小时。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "place an order (for sth.)",
+    "trans": "订购（某物），下单"
+   },
+   {
+    "type": "phrase",
+    "value": "May I have/take your order(s)?",
+    "trans": "（在餐厅里等）您要点餐吗？"
+   },
+   {
+    "type": "phrase",
+    "value": "order sb. to do sth.",
+    "trans": "命令某人做某事"
+   },
+   {
+    "type": "word",
+    "word": "orderly",
+    "id": "a94afab1-dd72-475b-a4f5-bfed9a228890",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "整齐的；有秩序的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "disorder",
+    "id": "7c9264b4-dd4c-413c-89fd-f454d8833d07",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "杂乱，混乱；（身心机能的）失调，紊乱，疾病"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "disorderly",
+    "id": "0e35c6d1-0d3e-4ec9-a727-0f8d41e59cc5",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "杂乱的，混乱的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4fad20df-3300-40ae-9270-8de44a2d9f87",
+  "word": "ordinary",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˈɔːdɪnərɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "普通的，平常的；平凡的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c21686d1-b42f-450d-af55-966b11953820",
+  "word": "organ",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˈɔːgən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "器官；机构；（管）风琴"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3c7750f3-58df-457b-9359-77125fb17725",
+  "word": "organic",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ɔːˈgænɪk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "器官的；有机体的，生物的；有机的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "organism",
+    "id": "9fe6233e-b62c-4fac-8cca-ea5423d06c6d",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "有机体；生物（尤指微生物）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7aeaf0d5-c6f5-417f-b5f9-e6d159e6d1f4",
+  "word": "organisation, organization",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˌɔːgənaɪˈzeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "机构，组织"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "organise, organize",
+    "id": "6dea8398-ca00-4c02-a2fc-a07bceba792b",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "组织"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "organized",
+    "id": "7bff3b38-9c7c-42ae-80ee-5f0e458c9753",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有组织的；有条理的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "organizer",
+    "id": "710df744-657f-4e9a-ae09-e110e60a1505",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "组织者"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "organizational",
+    "id": "81ec6a96-fbfa-4dc6-8adc-6412b86d80a2",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "组织（上）的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0e9228ff-18eb-40dd-a53a-dcbba5eb3649",
+  "word": "origin",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˈɒrɪdʒɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "起源；起因；出身，血统"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "originate",
+    "id": "70e75f70-f3da-4975-b944-9e6cd8286480",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "起源；创始"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "originate in/from",
+    "trans": "起源于……",
+    "example": [
+     {
+      "value": "The characters originating from ancient Chinese literature have gained a new life in the online game.",
+      "trans": "那些源自中国古代文学的角色在这个网络游戏里获得了新生。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a52b8970-572f-4267-8333-0effcfd37804",
+  "word": "original",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "əˈrɪdʒənəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "起初的，原先的；原作的，原创的"
+   },
+   {
+    "type": "n",
+    "des": "原作；原创作品"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "originality",
+    "id": "e7568431-dd8e-4998-b860-f00fa727c4ea",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "独创性"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cf7c7e5f-fbe5-48dc-b05b-12cb249f07c6",
+  "word": "other",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˈʌðə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "其他的"
+   },
+   {
+    "type": "pron",
+    "des": "其他的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "other than",
+    "trans": "除了（用于否定句）；不同于（用于肯定句）"
+   }
+  ]
+ },
+ {
+  "id": "d5e95f52-f84f-4a9f-a3cb-9b13ce7c0056",
+  "word": "otherwise",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˈʌðəwaɪz",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "否则，不然"
+   },
+   {
+    "type": "conj",
+    "des": "否则，不然"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0ef4b7b1-d59d-4d46-bf24-7fdd267d83e6",
+  "word": "ought",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ɔːt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "应该（与不定式连用）",
+    "form": "to v. aux."
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "cb6012ac-9585-4507-bb9a-68434ea75387",
+  "word": "our",
+  "sense": 1,
+  "page": 228,
+  "phonetic": "ˈaʊə(r)",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "我们的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "695b1c3d-dc26-4f12-99e2-2974d9306401",
+  "word": "ours",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈaʊəz",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "我们的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e117ec84-c73f-4f62-84da-b904d106ae83",
+  "word": "ourselves",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˌaʊəˈselvz",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "我们自己"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f7624d59-8f90-4a02-9b69-490548fbcf36",
+  "word": "out",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "aʊt",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "出；在（向）外"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "out of",
+    "trans": "出于；缺乏，没有",
+    "example": [
+     {
+      "value": "Out of curiosity he began to follow a magic career at an early age.",
+      "trans": "出于好奇，年幼的他走上了魔术生涯。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "outer",
+    "id": "7037f077-3bc8-4394-9a41-026803282b2d",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "外面的，外部的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "outer space",
+    "trans": "外太空"
+   },
+   {
+    "type": "word",
+    "word": "outing",
+    "id": "6564064a-5f1a-4569-bde0-b5f7233c6bf2",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "远足，短途旅游"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "go for an outing",
+    "trans": "去郊游"
+   },
+   {
+    "type": "word",
+    "word": "outward",
+    "id": "8aa1c14a-a13e-4acd-af08-994b334e74c6",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "向外的"
+     },
+     {
+      "type": "adv",
+      "des": "向外",
+      "form": "= outwards"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3e26977c-3cb7-4cd6-9638-9ad0d514f8ee",
+  "word": "outcome",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈaʊtkʌm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "结果"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dd11d4a7-924a-4b9c-a259-a053cf92b314",
+  "word": "outgoing",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈaʊtgəʊɪŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "外向的，爱交际的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "69b97e23-c18d-40f3-887d-8b30e6879861",
+  "word": "outline",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈaʊtlaɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "提纲，要点；外形，轮廓"
+   },
+   {
+    "type": "vt",
+    "des": "概述，概括"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "draw/make an outline (of ...)",
+    "trans": "（对……）列提纲、要点"
+   }
+  ]
+ },
+ {
+  "id": "164fcc59-8bb0-48a4-8fbd-a8c3a985e3f3",
+  "word": "outlook",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈaʊtlʊk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "观点，看法；景色，景致；前景"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "outlook on",
+    "trans": "对……的看法、态度",
+    "example": [
+     {
+      "value": "Despite countless hardships, he still has a positive outlook on life.",
+      "trans": "历经磨难，他对人生依然十分积极。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "96184c6c-9eba-49cd-8b2f-a487b0633f9f",
+  "word": "output",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈaʊtpʊt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "产量；【计】输出"
+   },
+   {
+    "type": "vt",
+    "des": "【计】输出",
+    "form": "-tt-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "48e8e2d7-65ce-41d3-906b-aeb837789aad",
+  "word": "outside",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˌaʊtˈsaɪd",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "在（……）外面"
+   },
+   {
+    "type": "adv",
+    "des": "在外面"
+   },
+   {
+    "type": "adj",
+    "des": "外面的"
+   },
+   {
+    "type": "n",
+    "des": "外面"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "outsider",
+    "id": "c124786d-cf09-4dbb-82ad-10fb21f054ca",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "外人；局外人"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1d34f171-915d-42a7-b5f2-a6a1efe3824d",
+  "word": "outstanding",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "aʊtˈstændɪŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "突出的；出众的，杰出的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "81f24c44-0f08-4f99-a649-6a2aecdf1aa8",
+  "word": "over",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈəʊvə(r)",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "在……上面；越过；超过"
+   },
+   {
+    "type": "adv",
+    "des": "至另一边；遍及地；结束"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b7276384-5ef9-4caf-b837-885f5f237921",
+  "word": "overall",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˈəʊvərɔːl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "总的；全面的"
+   },
+   {
+    "type": "adv",
+    "des": "总的说来"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1aeccaa2-4410-4a1a-bac1-21996aa0e1e0",
+  "word": "overcome",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˌəʊvəˈkʌm",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "克服"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c2083d80-fa4e-4236-ba96-7860c110c899",
+  "word": "overseas",
+  "sense": 1,
+  "page": 229,
+  "phonetic": "ˌəʊvəˈsiːz",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（在）海外的"
+   },
+   {
+    "type": "adv",
+    "des": "在（向）海外"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "home and overseas",
+    "trans": "海内外的"
+   }
+  ]
+ },
+ {
+  "id": "364c6b97-6344-4b7e-b1ec-b95237c9dd12",
+  "word": "owe",
+  "sense": 1,
+  "page": 230,
+  "phonetic": "əʊ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "欠；归功于，归因于；感激"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "owe sb. sth. / owe sth. to sb.",
+    "trans": "欠某人某物",
+    "example": [
+     {
+      "value": "I owe you an apology, and you must have found my attitude very annoying.",
+      "trans": "我应向你道歉，你一定觉得我的态度挺让人讨厌的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "owe ... to",
+    "trans": "（应）把……归功于（或归因于）……",
+    "example": [
+     {
+      "value": "The engineer is easy to approach and always owes his success to his colleagues’ help.",
+      "trans": "那位工程师平易近人，总是将自己的成功归功于同事们的帮助。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "owing",
+    "id": "fb086e16-d8bf-4ce3-a03c-14bd99832d89",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "欠着的，未付的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "owing to",
+    "trans": "（介）由于，因为",
+    "example": [
+     {
+      "value": "Owing to the rising oil price, more people are using public transport.",
+      "trans": "由于油价上涨，更多的人使用公共交通工具。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f71de122-1295-42d8-821c-9ec798063519",
+  "word": "own",
+  "sense": 1,
+  "page": 230,
+  "phonetic": "əʊn",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "自己的"
+   },
+   {
+    "type": "vt",
+    "des": "拥有"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on one’s own = by oneself",
+    "trans": "单独；靠自己"
+   },
+   {
+    "type": "word",
+    "word": "owner",
+    "id": "f5874778-25a2-4692-bb68-8651c0e5d8ba",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "物主，业主，所有人"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "ownership",
+    "id": "373e1e52-4630-4716-a07c-09d20e431850",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "所有权"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a580a521-be33-4eca-af84-595325d9c261",
+  "word": "oxygen",
+  "sense": 1,
+  "page": 230,
+  "phonetic": "ˈɒksɪdʒən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "氧；氧气"
+   }
+  ],
+  "ext": []
+ }
+]

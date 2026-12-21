@@ -1,0 +1,4635 @@
+[
+  {
+    "id": "1d1fcb49-5db0-4277-90b5-c02642ec79d2",
+    "word": "baby",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbeɪbi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "婴儿；（动物）幼崽"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "babysit",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "代人临时照看小孩，当临时保姆",
+            "form": "-tt-"
+          }
+        ],
+        "id": "afebb6bc-1694-4a51-a2b6-a67d18ee63e6"
+      },
+      {
+        "type": "word",
+        "word": "babysitter",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "代人临时照看小孩的人，临时保姆"
+          }
+        ],
+        "id": "6db65280-eb2b-4105-8708-9f8706a694d5"
+      }
+    ]
+  },
+  {
+    "id": "56ca010c-14d1-4a30-a3f3-348c6fe0bf1f",
+    "word": "back",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "bæk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "背（部）；背面；后面"
+      },
+      {
+        "type": "adj",
+        "des": "后面的"
+      },
+      {
+        "type": "adv",
+        "des": "向后；往回"
+      },
+      {
+        "type": "v",
+        "des": "支持；（使）后退"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "back up",
+        "trans": "支持"
+      }
+    ]
+  },
+  {
+    "id": "f5b75793-722c-4a20-887a-b7756f87619e",
+    "word": "background",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbækgraʊnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "背景"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4eb98095-e403-4ed8-9236-55b3ae7bd286",
+    "word": "backward",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbækwəd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "向后的；落后的"
+      },
+      {
+        "type": "adv",
+        "des": "向后"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "64251268-60c1-4d92-bcac-8950c5984a62",
+    "word": "bacon",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbeɪkən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "培根，熏猪肉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a6c0068d-52c6-4472-8412-36e0dd013f4f",
+    "word": "bad",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "bæd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "坏的",
+        "form": "worse, worst"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be bad for",
+        "trans": "对……有害",
+        "example": [
+          {
+            "value": "Every drug has some side effects which may be bad for ones health.",
+            "trans": "每一种药物都有副作用，对健康可能造成损害。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "badly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "坏；差；严重地，厉害地；（通常与表示需要、想要的动词连用）迫切地",
+            "form": "worse, worst"
+          }
+        ],
+        "id": "67b8ab6b-0599-4e37-b6c0-04a492c2c92f"
+      }
+    ]
+  },
+  {
+    "id": "e8a63574-ed0e-487e-890c-5617539d27c8",
+    "word": "badminton",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbædmɪntən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "羽毛球运动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bd39b609-e87d-4694-89e5-5b8e8ae525ae",
+    "word": "bag",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "bæg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "包，袋；袋状物"
+      },
+      {
+        "type": "vt",
+        "des": "把……装进袋子；捕获",
+        "form": "-gg-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7ac69185-1481-4582-ab23-c1e298168142",
+    "word": "bakery",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbeɪkəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "面包（糕饼）店"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bake",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "烘，焙，烤"
+          }
+        ],
+        "id": "03951d0a-17d0-463d-aa95-13b3cb172a69"
+      },
+      {
+        "type": "word",
+        "word": "baker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "面包师；面包商"
+          }
+        ],
+        "id": "39bdbd32-7fe2-4ff7-9118-07372370e682"
+      }
+    ]
+  },
+  {
+    "id": "e3648e05-79d3-40bc-b1cf-1a4dfb174e14",
+    "word": "balance",
+    "sense": 1,
+    "page": 30,
+    "phonetic": "ˈbæləns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "平衡；天平，秤；结存；差额"
+      },
+      {
+        "type": "v",
+        "des": "（使）平衡；权衡"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep the balance of nature",
+        "trans": "保持生态平衡"
+      },
+      {
+        "type": "phrase",
+        "value": "upset/disturb/destroy the balance of nature",
+        "trans": "破坏生态平衡"
+      },
+      {
+        "type": "word",
+        "word": "balanced",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "平衡的"
+          }
+        ],
+        "id": "e7e84bfc-ac69-4fda-af2a-93dcac7d92bc"
+      },
+      {
+        "type": "word",
+        "word": "unbalanced",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不平衡的"
+          }
+        ],
+        "id": "95b210ed-ec0b-42bb-93b7-350a31a5d201"
+      },
+      {
+        "type": "word",
+        "word": "unbalance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不平衡"
+          }
+        ],
+        "id": "29609010-d09f-4de2-af81-cff08e94f06d"
+      }
+    ]
+  },
+  {
+    "id": "0327901a-77c7-4fc8-b0d3-72d12fec9078",
+    "word": "ball",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "球"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "079b07a1-5232-4a1e-8c1f-19fa5005b284",
+    "word": "ball",
+    "sense": 2,
+    "page": 31,
+    "phonetic": "bɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "舞会"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e7902c75-c368-4ee9-a104-2ec22fa7ec23",
+    "word": "ballet",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "ˈbæleɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "芭蕾舞（剧）；芭蕾舞团"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d0a7d988-6f1f-4847-b514-c947ad3d4a5f",
+    "word": "balloon",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bəˈluːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "气球"
+      },
+      {
+        "type": "vi",
+        "des": "乘气球上升（或飞行）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "770a58c2-2265-4fac-a19e-75f7cb4565cf",
+    "word": "bamboo",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "ˌbæmˈbuː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "竹",
+        "form": "[pl.] ~s"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "06ed2e30-49c6-437a-9436-9a874b123aaf",
+    "word": "ban",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bæn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "禁止；取缔，查禁",
+        "form": "-nn-"
+      },
+      {
+        "type": "n",
+        "des": "禁止；禁令"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "ban ... from doing",
+        "trans": "禁止……做",
+        "example": [
+          {
+            "value": "Some ads on losing weight have been banned from being broadcast on TV.",
+            "trans": "一些减肥广告已经在电视上停播了。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "35fae8a1-83ab-4c8f-94c4-fd5488dd3830",
+    "word": "banana",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bəˈnɑːnə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "香蕉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "41a83ecc-b60c-4d95-99f5-63db83f47016",
+    "word": "band",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bænd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "群，伙，队；乐队"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "eb583088-2b00-4960-be3a-a8adb9520d56",
+    "word": "band",
+    "sense": 2,
+    "page": 31,
+    "phonetic": "bænd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "带；带状物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bandage",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "绷带"
+          },
+          {
+            "type": "vt",
+            "des": "用绷带包扎"
+          }
+        ],
+        "id": "5518f927-cea2-41bd-a3c2-d9f3b1469453"
+      }
+    ]
+  },
+  {
+    "id": "3224c7d4-1335-4f12-a597-b7e439b8939a",
+    "word": "bank",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bæŋk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "岸；堤"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "77b904ec-a474-4e17-8187-4696bc555dd5",
+    "word": "bank",
+    "sense": 2,
+    "page": 31,
+    "phonetic": "bæŋk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "银行"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "banking",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "银行业"
+          }
+        ],
+        "id": "69a6280d-72a8-4e46-908d-f0f692da8ae9"
+      },
+      {
+        "type": "word",
+        "word": "banker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "银行家"
+          }
+        ],
+        "id": "28386e4a-8a6f-49e7-a863-e434eed00a6c"
+      }
+    ]
+  },
+  {
+    "id": "a8bf7f48-0032-4a5a-a232-81eb2ca12400",
+    "word": "bar",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bɑː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "棒，条；酒吧"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "103ee150-722b-4ff0-a152-7d6078c79dca",
+    "word": "barbecue",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "ˈbɑːbɪkjuː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "户外烧烤"
+      },
+      {
+        "type": "v",
+        "des": "烧烤"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d6bea10b-2f28-4ae6-9859-33d0c6490cdc",
+    "word": "barely",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "ˈbeəli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "几乎不；仅仅"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bare",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "赤裸的；勉强的"
+          }
+        ],
+        "id": "16914026-dd65-4b22-a80c-784512051362"
+      }
+    ]
+  },
+  {
+    "id": "c72e903e-b123-4f18-a8fd-53d19e50d5fe",
+    "word": "bark",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "bɑːk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（狗等）吠；厉声说话"
+      },
+      {
+        "type": "n",
+        "des": "（狗等的）吠声"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "95d32ce9-230e-4959-93f9-4669115c5501",
+    "word": "barrier",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "ˈbæriə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "障碍（物）；栅栏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a barrier to",
+        "trans": "对……的障碍",
+        "example": [
+          {
+            "value": "Lack of confidence is a psychological barrier to success.",
+            "trans": "缺乏信心是阻碍成功的心理因素。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "470cc3e2-59d5-4fb8-af18-a85c0c4753e4",
+    "word": "base",
+    "sense": 1,
+    "page": 31,
+    "phonetic": "beɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "基，底；基础；基地"
+      },
+      {
+        "type": "vt",
+        "des": "把……置于基座上；把……建立在基础上；（常用被动）设立（总部）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "base ... on/upon",
+        "trans": "把……放在……基础之上",
+        "example": [
+          {
+            "value": "We should base our opinions on the facts instead of approving or disapproving blindly.",
+            "trans": "我们应该以事实为基础发表观点，而不是盲目赞成或反对。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be based on/upon",
+        "trans": "以……为基础",
+        "example": [
+          {
+            "value": "The movie based on a true story is very moving.",
+            "trans": "这部以真人真事为原型的电影很感人。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a19b2132-086f-4d29-84e8-5273ceabf4c5",
+    "word": "baseball",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbeɪsbɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "棒球（运动）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d823fa72-2671-4584-a4bc-2d75f8ba2780",
+    "word": "basement",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbeɪsmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地下室"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6c17c803-3a26-4d44-ba68-354011a40e13",
+    "word": "basic",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbeɪsɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "基础的；基本的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "basically",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "基本上"
+          }
+        ],
+        "id": "6b643c62-ab8f-408d-aead-12555833c642"
+      }
+    ]
+  },
+  {
+    "id": "15a8aa89-2714-4f6b-808d-b2f4dd0e6c1a",
+    "word": "basin",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbeɪsən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "盆，洗脸盆；洗涤槽；盆地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c59572f1-93d1-4433-b823-0dd9cffdf23b",
+    "word": "basis",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbeɪsɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "基础；根据",
+        "form": "[pl.] bases /ˈbeɪsiːz/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on the basis of",
+        "trans": "根据……；基于……",
+        "example": [
+          {
+            "value": "On the basis of those facts, we can reach the following conclusion.",
+            "trans": "根据那些事实，我们可以得出下面的结论。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "on a regular/permanent/daily basis",
+        "trans": "定期地/永久地/每日"
+      }
+    ]
+  },
+  {
+    "id": "78ae96d5-f398-4a64-bfd9-323b27e1fc14",
+    "word": "basket",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbɑːskɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "篮，篓，筐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "585b50c6-e160-4487-89dc-e92fc585f361",
+    "word": "basketball",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbɑːskɪtbɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "篮球（运动）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e561f346-eca8-4af8-9051-0bda001beddc",
+    "word": "bat",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "bæt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "击球；打，击",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "球拍，球棒"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c6940100-b938-450b-8129-8e0a6e5e8c1f",
+    "word": "bat",
+    "sense": 2,
+    "page": 32,
+    "phonetic": "bæt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蝙蝠"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "119eee93-fd6b-47cb-8c4c-a694f7960261",
+    "word": "bath",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "bɑːθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "洗澡；浴室；浴盆"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bathe",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "洗澡；游泳"
+          }
+        ],
+        "id": "ad6e6623-c444-45ca-96a8-8bcd03fc4bf5"
+      },
+      {
+        "type": "word",
+        "word": "sunbathe",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "沐日光浴"
+          }
+        ],
+        "id": "72d5ee15-f74e-4554-8047-f5a52f787c10"
+      }
+    ]
+  },
+  {
+    "id": "d6f7d739-28a4-4bbb-894c-0327e0e06dcb",
+    "word": "bathroom",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbɑːθruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "浴室，盥洗室"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "258df7e3-a5fa-43b6-875a-7bb190d6ab39",
+    "word": "battery",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbætəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电池（组）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f34eca77-c20c-4dd7-aec4-5f424629e73b",
+    "word": "battle",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˈbætl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "战役，战斗；搏斗"
+      },
+      {
+        "type": "vi",
+        "des": "战斗；搏斗"
+      },
+      {
+        "type": "vt",
+        "des": "与……作战（或斗争）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b5f98f53-7b43-4a92-96fc-658293992ed1",
+    "word": "bay",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "beɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（海或湖泊的）湾"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8bd6f81c-d584-431d-a3f3-19ab30533e96",
+    "word": "BC, B.C.",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "ˌbiː ˈsiː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公元前"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5ced0732-a3ab-41ca-84cc-1e10ea981448",
+    "word": "be",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "biː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "是"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e6a61c72-b092-40bd-8a67-3a611cc909f6",
+    "word": "beach",
+    "sense": 1,
+    "page": 32,
+    "phonetic": "biːtʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "海滩；海滨；湖（江）滨"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at/on the beach",
+        "trans": "在海滩"
+      }
+    ]
+  },
+  {
+    "id": "51f5477e-cc5a-444f-968f-5223d77b7f5a",
+    "word": "bean",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "biːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "豆；豆类"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6eb94c1c-c709-440d-9bb4-aae2fde6a4c3",
+    "word": "bean curd",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "ˈbiːnkɜːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "豆腐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8aff9660-831d-4e0c-bde0-ed5af41f99ed",
+    "word": "bear",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "beə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "忍受（常用于否定或疑问句）；承受；生育；拥有；怀有"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "can’t bear/stand (sb.) doing",
+        "trans": "不能忍受（某人）做",
+        "example": [
+          {
+            "value": "The historical novel is so attractive that I can’t bear putting it down.",
+            "trans": "这部历史小说引人入胜，我简直爱不释手。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "bear (keep) sth. in mind / bear (keep) in mind that ...",
+        "trans": "牢记……",
+        "example": [
+          {
+            "value": "We’ll bear your advice in mind when buying a house.",
+            "trans": "买房子的时候，我们会记住你的忠告。"
+          },
+          {
+            "value": "Wherever you go, bear in mind that when in Rome, do as the Romans do.",
+            "trans": "无论你到何处，都要牢记在心；入国问禁，入乡随俗。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unbearable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无法忍受的"
+          }
+        ],
+        "id": "bb58d070-c010-4e01-886d-df0fbe1e64f0"
+      },
+      {
+        "type": "word",
+        "word": "airborne",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "空气传播的"
+          }
+        ],
+        "id": "313a00c4-b811-49c2-81c9-98e382525d24"
+      }
+    ]
+  },
+  {
+    "id": "4d98aa31-569d-4fb9-b058-6431a032d1bc",
+    "word": "bear",
+    "sense": 2,
+    "page": 33,
+    "phonetic": "beə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "熊",
+        "form": "[pl.] ~(s)"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d74c4a6f-d9ff-4828-bea7-df21bf33fc5a",
+    "word": "beard",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "bɪəd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胡须"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c5fe111a-3c40-404b-b8a5-91d87ca99e91",
+    "word": "beat",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "biːt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "击打；打败；（心脏等）跳动"
+      },
+      {
+        "type": "n",
+        "des": "击打（声）；（心脏等的）跳动；（音乐的）节拍"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "unbeatable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可战胜的；无与伦比的"
+          }
+        ],
+        "id": "e77bfc5c-f87c-4c35-8b4e-30edb4991ff6"
+      },
+      {
+        "type": "word",
+        "word": "heartbeat",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "心跳"
+          }
+        ],
+        "id": "7bdc161b-0d86-4029-9a00-676dcafe9932"
+      }
+    ]
+  },
+  {
+    "id": "6f8587aa-5987-4184-a1fd-1c9ef61f9b61",
+    "word": "beautiful",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "ˈbjuːtəfəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "美丽的；出色的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "94b04b24-4cd5-442e-b1db-597acaa33055",
+    "word": "beauty",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "ˈbjuːti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "美；美人；美景"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "beautify",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "美化"
+          }
+        ],
+        "id": "77ca3087-1949-4d56-b7d3-7a7e93585ad2"
+      }
+    ]
+  },
+  {
+    "id": "9698eb0d-f08f-401e-b598-0d324d5c765f",
+    "word": "because",
+    "sense": 1,
+    "page": 33,
+    "phonetic": "bɪˈkɒz",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "因为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "because of",
+        "trans": "因为",
+        "example": [
+          {
+            "value": "Because of the bad weather, the flight from Shanghai to Beijing was delayed nearly two hours.",
+            "trans": "由于天气恶劣，从上海飞往北京的航班延误了近两小时。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "76e2e114-bfdd-43af-a5fc-36bc4f06f87f",
+    "word": "become",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "bɪˈkʌm",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "变成，变得；成为"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "49f4812f-b513-4682-9c2f-377190336aca",
+    "word": "bed",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "bed",
+    "trans": [
+      {
+        "type": "n",
+        "des": "床；（河、海等的）床"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bedtime",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "就寝时间"
+          },
+          {
+            "type": "adj",
+            "des": "适用于临睡前的"
+          }
+        ],
+        "id": "b0436efb-7e3d-4a45-af85-2f3b54c218d0"
+      },
+      {
+        "type": "phrase",
+        "value": "bedtime story",
+        "trans": "睡前故事"
+      }
+    ]
+  },
+  {
+    "id": "289b5071-6a88-4873-a4ef-1460454d68b4",
+    "word": "bedroom",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "ˈbedruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "卧室"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9a5e1384-899d-40d5-aa55-5807c64184a8",
+    "word": "beef",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "biːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "牛肉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "62f3af4f-0524-448d-a043-fd8c34afc084",
+    "word": "beer",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "bɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "啤酒"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ec198249-5e25-4a49-a283-8f1324a45eac",
+    "word": "before",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "bɪˈfɔː(r)",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……之前"
+      },
+      {
+        "type": "conj",
+        "des": "在……之前"
+      },
+      {
+        "type": "adv",
+        "des": "在（向）前；以前"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It was (not) / will (not) be some time before ...",
+        "trans": "（没）过多久发生……事",
+        "example": [
+          {
+            "value": "It was many years before the secret was finally revealed.",
+            "trans": "过了许多年这一秘密才被泄露出来。"
+          },
+          {
+            "value": "It won’t be long before the professor finishes his experiment.",
+            "trans": "过不了多久教授就将完成他的实验。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "... before sb. could do sth.",
+        "trans": "某人还没来得及做某事就……",
+        "example": [
+          {
+            "value": "He hung up in a hurry before I could remind him to keep the secret.",
+            "trans": "我还没来得及提醒他要保守这个秘密他就匆匆挂了电话。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "before it is too late",
+        "trans": "趁现在还不太迟",
+        "example": [
+          {
+            "value": "Compliment those you love and care for before it is too late.",
+            "trans": "趁一切还来得及，去赞美你爱着、关心着的人吧。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "as before",
+        "trans": "像以前一样"
+      },
+      {
+        "type": "phrase",
+        "value": "than before",
+        "trans": "比以前更……"
+      }
+    ]
+  },
+  {
+    "id": "f3865630-4f13-4459-a41b-37dda58e29d8",
+    "word": "beg",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "beɡ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "乞求，恳求",
+        "form": "-gg-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "beggar",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "乞丐"
+          }
+        ],
+        "id": "12a13121-8521-4003-8137-4d48e7d244bb"
+      }
+    ]
+  },
+  {
+    "id": "a7d10cd8-e75e-4999-b9db-6683bb6f804c",
+    "word": "begin",
+    "sense": 1,
+    "page": 34,
+    "phonetic": "bɪˈɡɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "开始",
+        "form": "-nn-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "begin/start with",
+        "trans": "由……开始",
+        "example": [
+          {
+            "value": "It is known to all that knowledge begins with practice.",
+            "trans": "众所周知，知识始于实践。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "beginning",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "开始，开端"
+          }
+        ],
+        "id": "b79356d5-f21d-4197-9454-f01b519de8e5"
+      },
+      {
+        "type": "phrase",
+        "value": "at the beginning of",
+        "trans": "在……之初"
+      },
+      {
+        "type": "phrase",
+        "value": "from the beginning",
+        "trans": "从一开始"
+      },
+      {
+        "type": "phrase",
+        "value": "from beginning to end",
+        "trans": "从头到尾，自始至终"
+      },
+      {
+        "type": "word",
+        "word": "beginner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "初学者，新手；创始者"
+          }
+        ],
+        "id": "9092c4e6-92e4-4630-aa8d-7eb16f870ee8"
+      }
+    ]
+  },
+  {
+    "id": "a1677fc1-7ef6-4815-a13b-c948615103ae",
+    "word": "behalf",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "bɪˈhɑːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "利益；方面；支持"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on behalf of",
+        "trans": "代表……一方；作为……的代言人；为了……的利益",
+        "example": [
+          {
+            "value": "On behalf of the whole class, he will express sincere gratitude to the teachers at the New Year Party.",
+            "trans": "他将代表全班同学在新年晚会上向老师们表示真诚的感谢。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f75518a1-3f2e-4585-b1f3-be2f91e4582e",
+    "word": "behave",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "bɪˈheɪv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "行为，表现；举止端正"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "behave well/badly",
+        "trans": "举止得当/恶劣"
+      },
+      {
+        "type": "phrase",
+        "value": "behave oneself",
+        "trans": "行为检点，守规矩"
+      },
+      {
+        "type": "word",
+        "word": "well-behaved",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "行为端正的"
+          }
+        ],
+        "id": "f889c749-5848-4fd2-a2d3-d83dfcfc93f0"
+      },
+      {
+        "type": "word",
+        "word": "misbehave",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）行为不端"
+          }
+        ],
+        "id": "8088d16b-5634-4b31-b127-aa6d9bac754f"
+      }
+    ]
+  },
+  {
+    "id": "9bc80c78-4060-4ad2-84bd-40cf50066544",
+    "word": "behavio(u)r",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "bɪˈheɪvjə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "行为；举止；表现"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "behavio(u)ral",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "行为的"
+          }
+        ],
+        "id": "8d85e064-019b-4303-932c-1370ea7de463"
+      }
+    ]
+  },
+  {
+    "id": "81763276-c628-47fa-8dfa-ed1aae93f19d",
+    "word": "behind",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "bɪˈhaɪnd",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……之后"
+      },
+      {
+        "type": "adv",
+        "des": "在（向）后"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fall/be behind (...) in ...",
+        "trans": "在……方面落后（于……）",
+        "example": [
+          {
+            "value": "China no longer falls behind developed countries in many fields.",
+            "trans": "在许多领域中国都不再落后于发达国家。"
+          },
+          {
+            "value": "China is no longer behind developed countries in many fields.",
+            "trans": "在许多领域中国都不再落后于发达国家。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0ef4ab8c-9483-4bf2-8e11-57b482109f1c",
+    "word": "being",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "ˈbiːɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "存在；人，生物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "come into being",
+        "trans": "形成"
+      },
+      {
+        "type": "word",
+        "word": "well-being",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "健康；幸福"
+          }
+        ],
+        "id": "3d2e1f29-f784-48f8-8eb2-c4bbb8e9578c"
+      }
+    ]
+  },
+  {
+    "id": "8fb1e597-9966-472f-b7d9-d7ee519bd0d5",
+    "word": "belief",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "bɪˈliːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "相信，信任；信念，信仰"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "disbelief",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不信，怀疑"
+          }
+        ],
+        "id": "34b48e20-21c5-4358-bdbb-22f45f97c75b"
+      }
+    ]
+  },
+  {
+    "id": "b7991950-c8b6-4413-8020-afd0c5b015de",
+    "word": "believe",
+    "sense": 1,
+    "page": 35,
+    "phonetic": "bɪˈliːv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "相信；认为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is generally believed/considered/thought that ... = sth./sb. be generally believed/considered/thought to do",
+        "trans": "人们普遍认为……",
+        "example": [
+          {
+            "value": "It is generally believed that smoking does harm to health.",
+            "trans": "人们普遍认为吸烟有害健康。"
+          },
+          {
+            "value": "Smoking is generally believed to do harm to health.",
+            "trans": "人们普遍认为吸烟有害健康。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "believe in",
+        "trans": "信任；相信……有价值；相信……的存在，信仰",
+        "example": [
+          {
+            "value": "I don’t believe in these so-called health foods.",
+            "trans": "我不相信这些所谓的保健食品有什么价值。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "believe it or not",
+        "trans": "信不信由你"
+      },
+      {
+        "type": "word",
+        "word": "unbelievable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "难以置信的"
+          }
+        ],
+        "id": "70c6f4e4-0612-40ee-966f-8c3fff67e59e"
+      }
+    ]
+  },
+  {
+    "id": "bdb48a1d-dea4-4888-b633-ad07946538d8",
+    "word": "bell",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "bel",
+    "trans": [
+      {
+        "type": "n",
+        "des": "铃（声）；钟（声）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "ring the bell",
+        "trans": "按铃"
+      },
+      {
+        "type": "word",
+        "word": "doorbell",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "门铃"
+          }
+        ],
+        "id": "d95cd283-674e-4aa2-90f0-d17ce7a5c7bd"
+      }
+    ]
+  },
+  {
+    "id": "a43a7231-7bb4-4b12-9685-0cd08aa65bd5",
+    "word": "belong",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "bɪˈlɒŋ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "属（于）；应被放置（在某处）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "belong to",
+        "trans": "属于",
+        "example": [
+          {
+            "value": "Honor belongs to those who face up to difficulties to explore the mystery of the universe.",
+            "trans": "荣誉属于那些勇于面对困难去探索宇宙奥秘的人。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "belongings",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "所有物，财产"
+          }
+        ],
+        "id": "b4d4740f-de2b-45db-be1d-2d466c4217db"
+      }
+    ]
+  },
+  {
+    "id": "7262c8f2-d0ab-482e-bee8-8c60785d7d04",
+    "word": "below",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "bɪˈləʊ",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……下面"
+      },
+      {
+        "type": "adv",
+        "des": "在下面"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ca34f40-79be-4921-b291-8f1de53f32f2",
+    "word": "belt",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "belt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "带，皮带，腰带；地带"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "seat/safety belt",
+        "trans": "安全带"
+      }
+    ]
+  },
+  {
+    "id": "ea1b8e11-48c9-457a-9ff6-acf9e2340584",
+    "word": "bend",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "bend",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）弯曲；弯腰"
+      },
+      {
+        "type": "n",
+        "des": "弯曲（处）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3e218175-4fb6-4c92-8c8e-0c493a761fbc",
+    "word": "beneath",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "bɪˈniːθ",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……下面"
+      },
+      {
+        "type": "adv",
+        "des": "在下面"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dc64a71a-684c-4fa4-ad31-8af7eef7e6de",
+    "word": "benefit",
+    "sense": 1,
+    "page": 36,
+    "phonetic": "ˈbenɪfɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "有益于；得益"
+      },
+      {
+        "type": "n",
+        "des": "利益，益处；救济金，抚恤金；义演，义赛"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "sth. benefit sb. = sb. benefit from sth.",
+        "trans": "某事物使某人受益，某人得益于某事物",
+        "example": [
+          {
+            "value": "I benefit a lot from the experience of working as a volunteer.",
+            "trans": "做志愿者的经历让我受益匪浅。"
+          },
+          {
+            "value": "The experience of working as a volunteer benefits me a lot.",
+            "trans": "做志愿者的经历让我受益匪浅。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "beneficial",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有益的"
+          }
+        ],
+        "id": "a9edf8c6-9292-47e0-86e8-a3bda6af3bed"
+      },
+      {
+        "type": "phrase",
+        "value": "be beneficial to",
+        "trans": "有益于……",
+        "example": [
+          {
+            "value": "Garbage classification is beneficial to environmental protection.",
+            "trans": "垃圾分类有利环保。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "97c493fa-f575-49c6-beaf-c022672ac507",
+    "word": "beside",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪˈsaɪd",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……旁边"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "346046c1-b4d9-4a7f-a5d8-046528611520",
+    "word": "besides",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪˈsaɪdz",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "除……之外（还）"
+      },
+      {
+        "type": "adv",
+        "des": "而且，此外"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c8ffd0d7-be61-428c-afb9-fe5f89568313",
+    "word": "best",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "best",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "最好的"
+      },
+      {
+        "type": "adv",
+        "des": "最好地；最"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do/try one’s best to do",
+        "trans": "竭尽全力做",
+        "example": [
+          {
+            "value": "Though he is not rich, he does his best to help the students in poor areas.",
+            "trans": "虽然他并不富裕，但还是尽力帮助贫困地区的学生。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at best",
+        "trans": "至多；充其量"
+      },
+      {
+        "type": "phrase",
+        "value": "make the best/most of",
+        "trans": "最有效利用……"
+      }
+    ]
+  },
+  {
+    "id": "b9039ae5-8be2-4f89-8622-066cfe96b8ac",
+    "word": "bet",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bet",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打赌",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "打赌",
+        "form": "-tt-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1cdc62da-bbf1-48d3-a76c-7893c6ce7c66",
+    "word": "better",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "ˈbetə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "更好的（地）"
+      },
+      {
+        "type": "adv",
+        "des": "更好的（地）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "had better (not) do",
+        "trans": "最好（不）做",
+        "example": [
+          {
+            "value": "You’d better not play with fire, or you may hurt yourself.",
+            "trans": "你最好不要玩火，会伤到自己的。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c85f4a34-4c58-4953-ad65-97bcae220049",
+    "word": "between",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪˈtwiːn",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在（两者）之间"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in between",
+        "trans": "介于……之间；在中间"
+      }
+    ]
+  },
+  {
+    "id": "9e6606d0-7ceb-49a5-b950-48b76ec84b37",
+    "word": "beyond",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪˈjɒnd",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "超过；（用于否定或疑问句）除了"
+      },
+      {
+        "type": "adv",
+        "des": "在更远处"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be beyond sb.",
+        "trans": "使某人无法想象（或理解、做等）"
+      },
+      {
+        "type": "phrase",
+        "value": "beyond one’s ability",
+        "trans": "超出某人的能力"
+      }
+    ]
+  },
+  {
+    "id": "de4da3ef-e6c4-4a7d-96c9-182152d2fc65",
+    "word": "big",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪɡ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "大的",
+        "form": "bigger, biggest"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ca8488db-9575-49ff-a817-7fb37ef6a745",
+    "word": "bike",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "baɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "自行车"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e7738736-93d2-4ef7-864b-b9100a07cdf0",
+    "word": "bill",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "账单，账款；议案，法案；纸币，钞票"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f10db231-1b38-47bd-b7cc-9cdfa94ae26f",
+    "word": "billion",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "ˈbɪljən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "10 亿；大量"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d2f8cd79-cc40-4522-bd62-6c1d56c2ecc0",
+    "word": "bin",
+    "sense": 1,
+    "page": 37,
+    "phonetic": "bɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "箱子，容器"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dustbin",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "垃圾箱"
+          }
+        ],
+        "id": "da1be9c1-42a7-4f46-af30-9edf2f4f9189"
+      }
+    ]
+  },
+  {
+    "id": "6a508fde-bc46-4cac-8c3d-f1bef8ac5d6e",
+    "word": "bind",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "baɪnd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "捆绑，捆扎；使黏合；使结合，使关系密切；约束，束缚"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7fdfc610-5076-48a8-8b09-b45da2d26e98",
+    "word": "biology",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "baɪˈɒlədʒi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "生物学"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "biological",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "生物学的"
+          }
+        ],
+        "id": "570506f9-21cf-4015-8803-e06d13bba9f1"
+      },
+      {
+        "type": "word",
+        "word": "biologist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生物学家"
+          }
+        ],
+        "id": "f453d6c3-bb63-4179-a4a8-98e4e95f5ad6"
+      }
+    ]
+  },
+  {
+    "id": "7765e4ec-d003-4436-becc-5ffb335508a0",
+    "word": "bird",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "bɜːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "鸟"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9f5eb57f-d887-404a-b8eb-71037cf7df15",
+    "word": "birth",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "bɜːθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "出生，诞生；产生"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "give birth to",
+        "trans": "生……；产生……"
+      }
+    ]
+  },
+  {
+    "id": "e0cdafb2-8087-4c2b-be62-a0628f6442ba",
+    "word": "birthday",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "ˈbɜːθdeɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "生日"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cda9c6cb-ed6f-42ca-8b57-1afb09ef7153",
+    "word": "biscuit",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "ˈbɪskɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "饼干",
+        "form": "[pl.] ~(s)"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e4d107f4-f946-4ba1-8321-91e9acd502a9",
+    "word": "bit",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "bɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "少许，一点儿"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "not a bit",
+        "trans": "一点也不"
+      },
+      {
+        "type": "phrase",
+        "value": "do one’s bit",
+        "trans": "尽自己的一份力量"
+      }
+    ]
+  },
+  {
+    "id": "fe2bb012-5ac4-43d8-bd43-c82092757af7",
+    "word": "bite",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "baɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "咬；叮，蜇"
+      },
+      {
+        "type": "n",
+        "des": "咬；叮，蜇"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6422efc2-1f88-46ac-a2af-754589b6cecc",
+    "word": "bitter",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "ˈbɪtə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "味苦的；痛苦的；激烈的；严寒的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dbfd4fa5-c2ec-4272-9201-188fe536c324",
+    "word": "black",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "blæk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "黑色（的）"
+      },
+      {
+        "type": "n",
+        "des": "黑色（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ca5bd76-6027-4af2-ba08-1bd85dbb46c5",
+    "word": "blackboard",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "ˈblækbɔːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "黑板"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cf75ac37-e4a9-4ec1-a452-f33bdc091849",
+    "word": "blame",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "bleɪm",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "指责，责怪"
+      },
+      {
+        "type": "n",
+        "des": "指责，责怪"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "blame sb. for",
+        "trans": "因……指责某人",
+        "example": [
+          {
+            "value": "Critics blamed the documentary for its one-sided presentation of the situation.",
+            "trans": "评论家指责那部纪录片片面地反映了当时的事态。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "blame sth. on sb.",
+        "trans": "把……归咎于某人",
+        "example": [
+          {
+            "value": "You shouldn’t blame it on her, for she is innocent.",
+            "trans": "你不应该将此事归咎于她，她是无辜的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be to blame for",
+        "trans": "应对……负责",
+        "example": [
+          {
+            "value": "The children are not to blame for what happened yesterday.",
+            "trans": "昨天发生的事怪不得孩子们。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "25e32669-c904-4eee-9e3b-f8ae98a3141e",
+    "word": "blank",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "blæŋk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "空白（处）；空白表格"
+      },
+      {
+        "type": "adj",
+        "des": "空白的；茫然的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6c4c9751-bf4c-4325-9412-832ec853ca03",
+    "word": "blanket",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "ˈblæŋkɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "毯子；覆盖物，覆盖层"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "afe2a80a-bf44-44fd-85b9-5a94c65d039d",
+    "word": "bleed",
+    "sense": 1,
+    "page": 38,
+    "phonetic": "bliːd",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "流血"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "444b28ec-2cca-4a75-b696-a6e1a54ca407",
+    "word": "bless",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bles",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "保佑；祝福"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "42ecbfeb-5f59-4e3a-a4e9-75fe664d6e65",
+    "word": "blind",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "blaɪnd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "失明的；视而不见的；盲目的"
+      },
+      {
+        "type": "vt",
+        "des": "使失明；使看不见"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "blindness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "失明；盲目；无知"
+          }
+        ],
+        "id": "b61bff50-7d4f-4e40-85b1-45f2ce6dfd96"
+      }
+    ]
+  },
+  {
+    "id": "aeefda85-3498-4de2-9ef6-8564a457914f",
+    "word": "block",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "blɒk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大块；大楼；街区；障碍物"
+      },
+      {
+        "type": "vt",
+        "des": "堵塞，封锁（道路等）；阻止，妨碍"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9073eb29-5c91-4702-9c88-b76aea293248",
+    "word": "blog",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "blɒɡ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "博客"
+      },
+      {
+        "type": "v",
+        "des": "写博客",
+        "form": "-gg-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "blogger",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "写博客的人"
+          }
+        ],
+        "id": "37367894-9bcd-40de-9547-b872869bc51c"
+      },
+      {
+        "type": "word",
+        "word": "microblog",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "微博"
+          }
+        ],
+        "id": "a3b20991-81f9-4303-b7bd-41c9b07d5974"
+      }
+    ]
+  },
+  {
+    "id": "1bc90f6c-6b0a-40f2-9852-07026629e6bd",
+    "word": "blood",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "blʌd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "血，血液"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bloody",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "流血的；血腥的"
+          }
+        ],
+        "id": "b276815e-b1f8-47db-b884-cd226b27ddb3"
+      }
+    ]
+  },
+  {
+    "id": "3b5d8d39-1725-4be0-b618-53362a8b6165",
+    "word": "blossom",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "ˈblɒsəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（果树）花；开花，花期"
+      },
+      {
+        "type": "vi",
+        "des": "开花；成长，发展；繁荣，兴旺"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9ec38889-2f1f-447a-a130-e87d76fec0f8",
+    "word": "blouse",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "blaʊz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（妇女、儿童穿的）短上衣；女衬衫"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a214e431-ed84-440a-bb2d-c35da1906b46",
+    "word": "blow",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bləʊ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "吹"
+      },
+      {
+        "type": "n",
+        "des": "吹"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "blow up",
+        "trans": "爆炸"
+      }
+    ]
+  },
+  {
+    "id": "8f4d681b-52e6-4e62-8856-b0b4f124f7a5",
+    "word": "blow",
+    "sense": 2,
+    "page": 39,
+    "phonetic": "bləʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "打击"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "04fcf00a-5969-4fbc-a6c2-3fc963bb0bb2",
+    "word": "blue",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bluː",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "蓝色（的）"
+      },
+      {
+        "type": "n",
+        "des": "蓝色（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "98cc3bc4-1e87-4c26-8318-17bbafabc908",
+    "word": "board",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bɔːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "板，木板；船舷；董事会"
+      },
+      {
+        "type": "v",
+        "des": "上（船、飞机、车等）；（使）寄宿"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "notice board",
+        "trans": "布告栏"
+      },
+      {
+        "type": "phrase",
+        "value": "on board",
+        "trans": "在船（火车、公共汽车、飞机等）上"
+      },
+      {
+        "type": "phrase",
+        "value": "boarding school",
+        "trans": "寄宿学校"
+      },
+      {
+        "type": "word",
+        "word": "cardboard",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "硬纸板"
+          }
+        ],
+        "id": "41344134-4808-41d1-a46d-a532c0dd4f9a"
+      }
+    ]
+  },
+  {
+    "id": "772840c5-78bb-406f-8cbe-abdfaa3f9b0a",
+    "word": "boat",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bəʊt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "船"
+      },
+      {
+        "type": "vi",
+        "des": "乘船；划船"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "lifeboat",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "救生艇"
+          }
+        ],
+        "id": "b4a552f8-1922-4b9a-ab00-56d78aea1964"
+      }
+    ]
+  },
+  {
+    "id": "52713502-2ebd-4072-90d0-4a3fde6eb73d",
+    "word": "body",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "ˈbɒdi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "身体，躯体；尸体；团体，组织"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bodily",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "身体的"
+          }
+        ],
+        "id": "ed9fd92e-91e6-42f6-bf36-cc7d2418db6e"
+      }
+    ]
+  },
+  {
+    "id": "7030638e-cdfe-4d14-a18b-fa46aefffbed",
+    "word": "boil",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bɔɪl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "沸腾；煮沸；烹煮"
+      },
+      {
+        "type": "n",
+        "des": "沸腾；煮沸；烹煮"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "64c3edf3-e2fd-4c20-ab78-1265ac2fd443",
+    "word": "bomb",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bɒm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "炸弹"
+      },
+      {
+        "type": "v",
+        "des": "投弹（于），轰炸"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "43eca075-bc72-473a-84e9-7e37a6873b1e",
+    "word": "bond",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bɒnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "纽带，关系；结合，黏合；债券"
+      },
+      {
+        "type": "v",
+        "des": "（使）建立亲密关系；（使）牢固结合，（使）黏合"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "64770acf-97f1-41eb-8da4-e59fa17a29d2",
+    "word": "bone",
+    "sense": 1,
+    "page": 39,
+    "phonetic": "bəʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "骨头"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4567df0d-d6e6-4972-b9fa-98498b781983",
+    "word": "bonus",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "ˈbəʊnəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "额外给予的东西；奖金，津贴，红利；意外收获；（附带的）好处，优点"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "an added bonus",
+        "trans": "额外的好处"
+      }
+    ]
+  },
+  {
+    "id": "b3a97819-e439-48c4-8037-fc3c5457a548",
+    "word": "book",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "bʊk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "书；本子"
+      },
+      {
+        "type": "v",
+        "des": "预订（票、座位、房间等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "booking office",
+        "trans": "售票处"
+      },
+      {
+        "type": "word",
+        "word": "bookish",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "书呆子气的"
+          }
+        ],
+        "id": "9903b8c9-7e0d-40c6-9451-d2bd5f5ab18a"
+      },
+      {
+        "type": "word",
+        "word": "booklet",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "小册子"
+          }
+        ],
+        "id": "554be5db-5f24-4014-9b64-e6460ca3b2b7"
+      },
+      {
+        "type": "word",
+        "word": "e-book",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "电子书"
+          }
+        ],
+        "id": "bd1db432-e122-4f1b-997e-a646e0716e90"
+      },
+      {
+        "type": "word",
+        "word": "bookshop",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "书店"
+          }
+        ],
+        "id": "e87446f8-c9bb-44a2-ae16-91fd14ac1dfd"
+      },
+      {
+        "type": "word",
+        "word": "handbook",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "手册；指南"
+          }
+        ],
+        "id": "f667ab00-30e2-455f-8233-b817d066be6f"
+      }
+    ]
+  },
+  {
+    "id": "321c49af-6034-4e04-a8c3-121191573450",
+    "word": "boom",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "buːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "繁荣；暴涨；（发出）隆隆声"
+      },
+      {
+        "type": "v",
+        "des": "繁荣；暴涨；（发出）隆隆声"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "47ca8fee-c415-4be9-ab73-879d5acefe95",
+    "word": "boost",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "buːst",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "推动，促进；增加，提高"
+      },
+      {
+        "type": "n",
+        "des": "推动，促进；增加，提高"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "950df94c-1de0-432c-92cf-7862bf9c3ab3",
+    "word": "boot",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "buːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）靴子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f10a645d-8c9e-4c9d-82b7-6df487d79b7c",
+    "word": "border",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "ˈbɔːdə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "边；边界"
+      },
+      {
+        "type": "v",
+        "des": "毗邻，（和……）接壤"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "44673e4e-b393-4985-aee4-62f15f93f6b1",
+    "word": "bored",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "bɔːd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "感到厌烦的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be bored with",
+        "trans": "对……感到厌烦",
+        "example": [
+          {
+            "value": "I’m really bored with trying every means to please my boss all the time.",
+            "trans": "一直要想方设法讨好老板，真让我厌烦。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "bore",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使厌烦"
+          }
+        ],
+        "id": "2c78ad0f-cba7-47b4-b87d-78eafe25572e"
+      },
+      {
+        "type": "word",
+        "word": "boredom",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "厌烦；无聊"
+          }
+        ],
+        "id": "be5a23e1-3d74-4448-b597-99f9e4f2fb6f"
+      }
+    ]
+  },
+  {
+    "id": "4a882d5f-c330-4165-83af-46d5526f0a17",
+    "word": "boring",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "ˈbɔːrɪŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "令人厌烦的；乏味的，无聊的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1c5849c7-4f59-4f01-8cb2-299c93a9e117",
+    "word": "born",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "bɔːn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "出生的；天生的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be born with",
+        "trans": "生来具有……",
+        "example": [
+          {
+            "value": "He was born with a good memory, and will never forget whatever he has seen only once.",
+            "trans": "他天生记性好，能过目不忘。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be born equal/rich",
+        "trans": "生来平等/富有"
+      },
+      {
+        "type": "word",
+        "word": "inborn",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "天生的"
+          }
+        ],
+        "id": "ccb69fe8-9ba5-46bd-bb4c-bb4f0b794d72"
+      },
+      {
+        "type": "word",
+        "word": "newborn",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "新生的"
+          },
+          {
+            "type": "n",
+            "des": "新生儿"
+          }
+        ],
+        "id": "f077437c-ab06-47b5-bc8b-a602c55bf726"
+      }
+    ]
+  },
+  {
+    "id": "6c64107f-85a5-42e8-9471-ee2eba8116fe",
+    "word": "borrow",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "ˈbɒrəʊ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "借"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "798b6522-c06f-4dee-9bc1-1cceec49bf19",
+    "word": "boss",
+    "sense": 1,
+    "page": 40,
+    "phonetic": "bɒs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "老板，上司"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bossy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "爱发号施令的，专横的"
+          }
+        ],
+        "id": "eefedfe8-9e0a-4606-9214-c55218474464"
+      }
+    ]
+  },
+  {
+    "id": "a52797ad-2e94-4252-b5db-34fbb272e354",
+    "word": "botanic(al)",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "bəˈtænɪk(əl)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "植物（学）的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "botany",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "植物学；（一个地区的）植物生态"
+          }
+        ],
+        "id": "30a0947e-8a24-4a47-aed6-5a784b419d04"
+      },
+      {
+        "type": "word",
+        "word": "botanist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "植物学家"
+          }
+        ],
+        "id": "c8a7dd3d-ad33-4ee2-8760-86a2079d7f88"
+      }
+    ]
+  },
+  {
+    "id": "92281f40-b34e-4de3-9ee6-125a5c41c96f",
+    "word": "both",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "bəʊθ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（两者）都"
+      },
+      {
+        "type": "pron",
+        "des": "（两者）都"
+      },
+      {
+        "type": "adv",
+        "des": "（两者）都"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "82013996-0462-463b-b9b2-1dcf6fb47bc0",
+    "word": "bother",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "ˈbɒðə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "打扰；麻烦；使烦恼"
+      },
+      {
+        "type": "vi",
+        "des": "担心，烦恼；麻烦"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "bother to do",
+        "trans": "特意做；费心做（常用于否定或疑问句）",
+        "example": [
+          {
+            "value": "Lots of people don’t bother to go through a marriage ceremony these days.",
+            "trans": "很多人如今不费心举办婚礼了。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "bothersome",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "麻烦的"
+          }
+        ],
+        "id": "f90f8300-0f69-46b6-bffe-fb2cf5c5fd6f"
+      }
+    ]
+  },
+  {
+    "id": "c559f9b9-a306-4b7c-8c47-c9041111e212",
+    "word": "bottle",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "ˈbɒtl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "瓶"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bf2de67d-667a-49e1-94cd-65ba41e87842",
+    "word": "bottom",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "ˈbɒtəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "底（部）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the bottom of",
+        "trans": "在……的底部"
+      },
+      {
+        "type": "phrase",
+        "value": "from the bottom of one’s heart",
+        "trans": "从心底里，发自内心地"
+      }
+    ]
+  },
+  {
+    "id": "a3a9f9e3-da47-4742-b4eb-bff7f4c3e14a",
+    "word": "bounce",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "baʊns",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）弹起，（使）反弹；（使）跳跃"
+      },
+      {
+        "type": "n",
+        "des": "（使）弹起，（使）反弹；（使）跳跃"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "66346751-0bdd-4143-a5ec-1c7dacb99b6f",
+    "word": "bound",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "baʊnd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "必然的；受约束的，有义务的；（构成复合词）被限制的，被束缚的"
+      },
+      {
+        "type": "n",
+        "des": "（用复数）界限；限制；范围"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be bound to do",
+        "trans": "一定会……；有义务……"
+      }
+    ]
+  },
+  {
+    "id": "b3a59fbd-6ef7-41b0-94b8-51e9b89d5890",
+    "word": "boundary",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "ˈbaʊndəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "边界，分界线；界限"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f35712e9-fb70-43e2-96c0-a2b926a25e76",
+    "word": "bow",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "baʊ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "鞠躬"
+      },
+      {
+        "type": "n",
+        "des": "鞠躬"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b481c41a-4e1e-44cd-8098-dc9e1e59bf0c",
+    "word": "bow",
+    "sense": 2,
+    "page": 41,
+    "phonetic": "bəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "弓，弓形物；弧状物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1d0c1862-3c8c-4ae2-a3d6-3fa29d8f5bfd",
+    "word": "bowl",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "bəʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "碗；碗状物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a8e1e172-caf2-4661-a9fb-729eca09f7f9",
+    "word": "bowl",
+    "sense": 2,
+    "page": 41,
+    "phonetic": "bəʊl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打保龄球"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0bbcc5c1-bab7-401d-aaf6-a128e6bc2c6a",
+    "word": "bowling",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "ˈbəʊlɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "保龄球运动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5d2af1cc-57a4-4e06-9de3-264d9f468176",
+    "word": "box",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "bɒks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "箱，盒"
+      },
+      {
+        "type": "vt",
+        "des": "把……装箱（或盒等）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1acb2d5b-0527-4973-98e0-ab8c5962738f",
+    "word": "box",
+    "sense": 2,
+    "page": 41,
+    "phonetic": "bɒks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一拳，一掌，耳光"
+      },
+      {
+        "type": "v",
+        "des": "拳打，掌击，打耳光；（和某人）打拳击"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "boxer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "拳击手"
+          }
+        ],
+        "id": "4a04c549-27a9-4032-a935-86d60d321bc1"
+      }
+    ]
+  },
+  {
+    "id": "add3d6aa-b55a-4b02-8dc9-85b2efc484a0",
+    "word": "boxing",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "ˈbɒksɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "拳击；拳术"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "41bbce54-9f74-4428-8ac2-1aeb8dc774ec",
+    "word": "boy",
+    "sense": 1,
+    "page": 41,
+    "phonetic": "bɔɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "男孩"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c8e5b019-7d7c-4b78-82bb-174b28e5046e",
+    "word": "brain",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "breɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "脑；（常用复数）头脑，智力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "brainy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有头脑的，聪明的"
+          }
+        ],
+        "id": "80271520-30d8-4782-b0b5-0c419b2ac530"
+      },
+      {
+        "type": "word",
+        "word": "brainstorm",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "头脑风暴，集思广益"
+          },
+          {
+            "type": "v",
+            "des": "头脑风暴，集思广益"
+          }
+        ],
+        "id": "aa92e4e4-2a76-44f8-9787-e45760ae2db8"
+      }
+    ]
+  },
+  {
+    "id": "f49bb031-dedf-4c57-b197-874b6a459e23",
+    "word": "branch",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "brɑːntʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "树枝；分支（如分店、分部、分行等）"
+      },
+      {
+        "type": "v",
+        "des": "分岔；（使）分支"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1c5d5125-82bd-4ed4-b58e-52ea06a52807",
+    "word": "brave",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "breɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "勇敢的"
+      },
+      {
+        "type": "vt",
+        "des": "勇敢面对"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "bravery",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "勇敢"
+          }
+        ],
+        "id": "fb7ef6e7-f745-42cd-b79f-539fe76be895"
+      }
+    ]
+  },
+  {
+    "id": "2e3fa3cc-72d0-4209-824f-1e8e2ceffdaf",
+    "word": "bread",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "bred",
+    "trans": [
+      {
+        "type": "n",
+        "des": "面包",
+        "form": "[U]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "18103f81-c7e5-4a50-9f66-af7330a68631",
+    "word": "break",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "breɪk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打破；违反；中断"
+      },
+      {
+        "type": "n",
+        "des": "间歇；课间休息；暂停"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "break away from",
+        "trans": "从……逃离；从……脱离，与……断绝关系"
+      },
+      {
+        "type": "phrase",
+        "value": "break down",
+        "trans": "出故障；垮掉；崩溃"
+      },
+      {
+        "type": "phrase",
+        "value": "break in / break into sp.",
+        "trans": "强行闯入"
+      },
+      {
+        "type": "phrase",
+        "value": "break into tears/laughter",
+        "trans": "突然大哭/大笑"
+      },
+      {
+        "type": "phrase",
+        "value": "break out",
+        "trans": "爆发",
+        "example": [
+          {
+            "value": "The rescue team managed to get there soon after the earthquake broke out.",
+            "trans": "救援队在地震发生后不久就设法赶到了那里。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "break through",
+        "trans": "突破"
+      },
+      {
+        "type": "phrase",
+        "value": "break up",
+        "trans": "打碎；（使）（关系）破裂"
+      },
+      {
+        "type": "word",
+        "word": "broken",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "损坏了的；断续的"
+          }
+        ],
+        "id": "359bddea-38df-4953-bc72-026e1b60d148"
+      },
+      {
+        "type": "word",
+        "word": "breakthrough",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "突破"
+          }
+        ],
+        "id": "670d0ed7-41be-404e-9671-8e3e4cf5fb22"
+      },
+      {
+        "type": "phrase",
+        "value": "make a breakthrough",
+        "trans": "取得突破"
+      },
+      {
+        "type": "word",
+        "word": "outbreak",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "爆发"
+          }
+        ],
+        "id": "f162d3ab-38df-4918-bc82-5b90136ed068"
+      }
+    ]
+  },
+  {
+    "id": "caee76a4-089a-4412-b58c-eb4048ea9d81",
+    "word": "breakfast",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "ˈbrekfəst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "早餐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "266f7d1a-3b47-4fa3-aca4-69af09ff55eb",
+    "word": "breast",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "brest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胸部；乳房"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2cd58eb7-b534-4355-a38a-a930e8f98bbf",
+    "word": "breath",
+    "sense": 1,
+    "page": 42,
+    "phonetic": "breθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "呼吸"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "out of breath",
+        "trans": "喘不过气来"
+      },
+      {
+        "type": "phrase",
+        "value": "lose one’s breath",
+        "trans": "喘不过气来"
+      },
+      {
+        "type": "phrase",
+        "value": "hold one’s breath",
+        "trans": "屏息"
+      },
+      {
+        "type": "word",
+        "word": "breathless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "喘不过气来的；屏息的；激动的"
+          }
+        ],
+        "id": "3266efde-2884-4197-b5db-221e583b4007"
+      },
+      {
+        "type": "word",
+        "word": "breathtaking",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "激动人心的；令人惊叹的；惊人的"
+          }
+        ],
+        "id": "cdb4afed-f278-4e66-bfd1-03fc2309b7db"
+      }
+    ]
+  },
+  {
+    "id": "6cf7fee1-1090-45c7-af37-3dc59ecf1973",
+    "word": "breathe",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "briːð",
+    "trans": [
+      {
+        "type": "v",
+        "des": "呼吸"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7e0e2ddc-9346-4ac1-8082-575038e40048",
+    "word": "brick",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "brɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "砖；积木"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b4585b3c-5ef2-423c-acf1-f2bf165fc077",
+    "word": "bride",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "braɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "新娘"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c9542a8a-ad9b-4f87-87c1-d29a9fab0e2e",
+    "word": "bridegroom",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "ˈbraɪdgruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "新郎"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c9a617f7-6347-4e1a-b80d-d8fe8942473d",
+    "word": "bridge",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "brɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "桥；桥梁，纽带；桥牌"
+      },
+      {
+        "type": "vt",
+        "des": "架桥于；把……连接起来；弥合"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5df33877-b674-46a6-a0cd-7e529f217a0c",
+    "word": "brief",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "briːf",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "简短的；短暂的"
+      },
+      {
+        "type": "vt",
+        "des": "向……介绍基本情况；概述"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in brief",
+        "trans": "简言之"
+      }
+    ]
+  },
+  {
+    "id": "8eb26adf-07a3-4a9e-a3c0-1fa4fafc31f1",
+    "word": "bright",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "braɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "明亮的；鲜艳的；灿烂的；聪明的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c57bd5d4-b732-434a-a792-ec1f7ee39d50",
+    "word": "brilliant",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "ˈbrɪljənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "光辉灿烂的；鲜艳明亮的；才华横溢的；极好的，卓越的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "brilliance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "光辉灿烂；鲜艳明亮；才华横溢；出色"
+          }
+        ],
+        "id": "3f9552ee-728d-4c21-b1e3-55d7388366bb"
+      }
+    ]
+  },
+  {
+    "id": "8dfb8af0-fccb-49fc-99af-c1383d0c71df",
+    "word": "bring",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "brɪŋ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "带来"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "bring ... to",
+        "trans": "给……带来……",
+        "example": [
+          {
+            "value": "Street artists have brought brilliant colours to old neighbourhoods with their creativity.",
+            "trans": "街头艺术家运用创意将鲜艳明亮的色彩带进了老社区。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "bring about",
+        "trans": "引起，导致"
+      },
+      {
+        "type": "phrase",
+        "value": "bring in",
+        "trans": "引进"
+      },
+      {
+        "type": "phrase",
+        "value": "bring out",
+        "trans": "显现出……；使……问世"
+      },
+      {
+        "type": "phrase",
+        "value": "bring sb. to",
+        "trans": "使某人恢复知觉"
+      },
+      {
+        "type": "phrase",
+        "value": "bring up",
+        "trans": "抚养长大",
+        "example": [
+          {
+            "value": "Parents must be equally responsible for bringing up children.",
+            "trans": "父母双方必须对养育子女承担同等的责任。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "18cd4c73-59d8-4482-a56f-72d68fd524c8",
+    "word": "broad",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "brɔːd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "宽的；广阔的；广泛的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "broaden",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "拓宽"
+          }
+        ],
+        "id": "e7a5d311-cc31-4b28-97c5-e8f5e761bd3c"
+      }
+    ]
+  },
+  {
+    "id": "5b100303-5309-4019-9236-28972a0dd582",
+    "word": "broadcast",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "ˈbrɔːdkɑːst",
+    "trans": [
+      {
+        "type": "v",
+        "des": "广播，播出"
+      },
+      {
+        "type": "n",
+        "des": "广播，播出"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "broadcaster",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "播音员；广播电台，电视台"
+          }
+        ],
+        "id": "1f8ac5c8-de7b-48e0-9af8-0f637d56b533"
+      }
+    ]
+  },
+  {
+    "id": "f9b62352-0e0d-4bf9-bde8-63d6dcfe543d",
+    "word": "brochure",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "ˈbrəʊʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小册子；情况介绍手册"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5a1b8c2a-46d5-4b92-bf5c-9930e7a55143",
+    "word": "brother",
+    "sense": 1,
+    "page": 43,
+    "phonetic": "ˈbrʌðə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "兄弟"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9e9ce9b4-5e61-47ca-8649-48fe0c4a1d9a",
+    "word": "brown",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "braʊn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "棕色（的）"
+      },
+      {
+        "type": "n",
+        "des": "棕色（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a0e035e0-a22f-476e-a246-868929874f14",
+    "word": "brush",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "brʌʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "刷子；画笔"
+      },
+      {
+        "type": "vt",
+        "des": "刷"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "68b844d4-feba-4253-a490-be70bdda5dab",
+    "word": "budget",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "ˈbʌdʒɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "预算（案）"
+      },
+      {
+        "type": "v",
+        "des": "编入预算"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f755ce24-b9aa-4591-9272-1e603eb74dd3",
+    "word": "buffet",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "ˈbʊfeɪ, bʊˈfeɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "自助餐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "61157037-e7d5-469a-be0a-64751ae728d5",
+    "word": "build",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "bɪld",
+    "trans": [
+      {
+        "type": "v",
+        "des": "建造；发展；积聚；增长"
+      },
+      {
+        "type": "n",
+        "des": "体形，体格"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "build up one’s confidence/body",
+        "trans": "树立信心/增强体质"
+      },
+      {
+        "type": "word",
+        "word": "rebuild",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "重建"
+          }
+        ],
+        "id": "635a066a-5cf1-4394-8e3b-154ffe08f8ba"
+      },
+      {
+        "type": "word",
+        "word": "newly-built",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "新建的"
+          }
+        ],
+        "id": "9e506960-92f7-45cf-88d1-14f675ea5072"
+      },
+      {
+        "type": "word",
+        "word": "built-in",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "内置的；固有的"
+          }
+        ],
+        "id": "fa8c489f-4d36-4e13-99c5-0c13e422f903"
+      }
+    ]
+  },
+  {
+    "id": "da55f7e0-961f-4be7-8128-c081d3c2da32",
+    "word": "building",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "ˈbɪldɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "建筑物；建造"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "96d83333-2baf-4490-849b-1706229b1df4",
+    "word": "bunch",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "bʌntʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "束；串"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8a9def65-9a74-497f-9151-a0447c6d919a",
+    "word": "burn",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "bɜːn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "燃烧；烧焦；烧伤，晒伤；发热；发光"
+      },
+      {
+        "type": "n",
+        "des": "烧（烫、灼）伤"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "502de64b-d313-4722-ada7-6c4b7d0aff4a",
+    "word": "burst",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "bɜːst",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）爆炸，（使）爆裂；爆发"
+      },
+      {
+        "type": "n",
+        "des": "（使）爆炸，（使）爆裂；爆发"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "burst into",
+        "trans": "突然发作，突然……起来；突然闯入"
+      },
+      {
+        "type": "phrase",
+        "value": "burst into tears/laughter = burst out crying/laughing",
+        "trans": "突然大哭/大笑起来",
+        "example": [
+          {
+            "value": "At the exciting news, I couldn’t help bursting into tears.",
+            "trans": "听到那一激动人心的消息，我情不自禁地大哭起来。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "outburst",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "爆发"
+          }
+        ],
+        "id": "81ac428f-b308-4c9a-8696-9fb23835e433"
+      }
+    ]
+  },
+  {
+    "id": "e7fe515c-6f3f-4d78-91e1-dd7b6d3e29ab",
+    "word": "bury",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "ˈberi",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "掩埋；埋藏；掩藏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be buried in = bury oneself in",
+        "trans": "埋头于……，专心于……",
+        "example": [
+          {
+            "value": "The writer was so buried in his writing that he forgot his serious illness.",
+            "trans": "这位作家专心致志于写作，以致忘了自己重病在身。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f81ea23c-ae48-4115-92a8-48d9514519a4",
+    "word": "bus",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "bʌs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公共汽车"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1e17bf68-5950-4f12-98b8-d939ef72b6e7",
+    "word": "bush",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "bʊʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "灌木（丛）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "17a5d8be-1fe8-4a23-9fd9-13dbb4d98a16",
+    "word": "business",
+    "sense": 1,
+    "page": 44,
+    "phonetic": "ˈbɪznɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "商业；生意；业务；商店，公司"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "business hours",
+        "trans": "营业时间"
+      },
+      {
+        "type": "phrase",
+        "value": "on business",
+        "trans": "因公出差"
+      },
+      {
+        "type": "phrase",
+        "value": "do business",
+        "trans": "做生意"
+      },
+      {
+        "type": "phrase",
+        "value": "none of your business",
+        "trans": "不关你的事"
+      },
+      {
+        "type": "word",
+        "word": "businessman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "商人",
+            "form": "[pl.] -men"
+          }
+        ],
+        "id": "d03645c0-4de5-46c5-9821-6202b0265348"
+      }
+    ]
+  },
+  {
+    "id": "6cec0ecf-b573-4ace-b01a-e2f31e83a812",
+    "word": "busy",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "ˈbɪzi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "忙的，繁忙的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be busy with sth. / be busy doing",
+        "trans": "忙于……",
+        "example": [
+          {
+            "value": "Don’t disturb James, as he is busy practicing for the school concert.",
+            "trans": "不要打扰 James，他正忙于学校音乐会的操练。"
+          },
+          {
+            "value": "Don’t disturb James, as he is busy with the practice for the school concert.",
+            "trans": "不要打扰 James，他正忙于学校音乐会的操练。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "81198959-d160-4e0f-98cf-b996cc9d0aef",
+    "word": "but",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "bʌt",
+    "trans": [
+      {
+        "type": "conj",
+        "des": "但是"
+      },
+      {
+        "type": "prep",
+        "des": "除了（排除）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "not ... but ...",
+        "trans": "不是……而是……",
+        "example": [
+          {
+            "value": "What young people lack now is not book knowledge but practical experience.",
+            "trans": "现在年轻人所缺乏的，不是书本知识，而是实践经验。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "not only ... but (also) ...",
+        "trans": "不仅……而且……",
+        "example": [
+          {
+            "value": "He not only realized his weakness but also desired to overcome it.",
+            "trans": "他不仅意识到了自己的弱点，而且想克服它。"
+          },
+          {
+            "value": "Not only did he realize his weakness, but also he desired to overcome it.",
+            "trans": "他不仅意识到了自己的弱点，而且想克服它。（倒装句）"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "can do nothing but do",
+        "trans": "什么都不能做，只得……",
+        "example": [
+          {
+            "value": "We can do nothing but wait for further notice.",
+            "trans": "除了等待进一步通知，我们别无他法。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "nothing but",
+        "trans": "只有；只不过"
+      },
+      {
+        "type": "phrase",
+        "value": "anything but",
+        "trans": "根本不"
+      },
+      {
+        "type": "phrase",
+        "value": "but for",
+        "trans": "（介）要不是"
+      }
+    ]
+  },
+  {
+    "id": "36a31e6a-b287-4749-9112-29f265f4f6d3",
+    "word": "butcher",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "ˈbʊtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "屠夫；肉食品商"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "36ae9f5d-f219-4013-9735-ef717d18f319",
+    "word": "butter",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "ˈbʌtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "黄油"
+      },
+      {
+        "type": "vt",
+        "des": "涂黄油于"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "af3d3c87-8537-4988-8539-8d5a2bd6ddc9",
+    "word": "button",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "ˈbʌtn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "纽扣；按钮"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "press the button",
+        "trans": "按按钮"
+      }
+    ]
+  },
+  {
+    "id": "630a9e1b-ba79-47c9-a7db-2f036320b776",
+    "word": "buy",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "baɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "购买"
+      },
+      {
+        "type": "vi",
+        "des": "购物"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a5327703-e3a3-4764-821c-1f2a9ab72588",
+    "word": "by",
+    "sense": 1,
+    "page": 45,
+    "phonetic": "baɪ",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……旁边；（表示方法、手段）通过；（表时间）在……之前，（一般与完成时连用）到……为止；（表行为者）被……；由……所写（或画等）"
+      },
+      {
+        "type": "adv",
+        "des": "在旁边；经过"
+      }
+    ],
+    "ext": []
+  }
+]

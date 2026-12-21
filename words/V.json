@@ -1,0 +1,1121 @@
+[
+ {
+  "id": "aeb8a7ce-ef37-42ba-a162-7f632bfdaee8",
+  "word": "vacation",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "vəˈkeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "假期；休假"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "cc80bb50-1b42-4473-811f-7245dddebdb9",
+  "word": "valley",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈvæli",
+  "trans": [
+   {
+    "type": "n",
+    "des": "山谷，溪谷；流域"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d9626e01-62fd-4471-9b2c-daac331761fc",
+  "word": "valuable",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈvæljuəbl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "贵重的；有价值的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "4c7e29be-5fd4-429c-a969-f59b17514192",
+    "word": "invaluable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "无价的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8b5b22e2-92e0-4b51-bb0e-5bd7f745bfed",
+  "word": "value",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈvæljuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "价值；（常用复数）价值观"
+   },
+   {
+    "type": "vt",
+    "des": "估价，评价；重视，珍视"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "4555b10a-a3c2-4442-a9d7-fb6b9b76016d",
+    "word": "valueless",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "无价值的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "7d31f15f-d0dd-4c5a-b036-ac69b7be6e01",
+    "word": "overvalue",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "高估；过于重视"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "6a83a8f0-ac50-4471-ba1d-c108cdd13689",
+    "word": "undervalue",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "低估；轻视"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1f352b58-07f2-4ccf-91e9-3fa252b3c36b",
+  "word": "variation",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˌveəriˈeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "变化"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ab605923-cd40-475f-90c3-07e6a129fe49",
+  "word": "variety",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "vəˈraɪəti",
+  "trans": [
+   {
+    "type": "n",
+    "des": "种类；多样化"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a (wide/large/great) variety of",
+    "trans": "各种各样的……",
+    "example": [
+     {
+      "value": "There are a wide variety of Christmas cards on the shelf, which makes it hard for us to choose.",
+      "trans": "货架上圣诞卡种类繁多，令我们难以选择。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9dd7592c-8114-4f8a-9e45-72469b176317",
+  "word": "various",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈveəriəs",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "各种各样的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "71c2f11c-842a-4d92-81ee-7ebead4e6c04",
+  "word": "vary",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈveəri",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）变化"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "vary from person to person",
+    "trans": "因人而异"
+   },
+   {
+    "type": "word",
+    "id": "9d8f7e7d-b82a-4b47-8949-1e0f504112ab",
+    "word": "varied",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "各种各样的；富有变化的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "0e41635e-eba3-4353-a3a5-4d3b79ca6de0",
+    "word": "variable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可变的；多变的"
+     },
+     {
+      "type": "n",
+      "des": "可变因素"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "13bb30de-c4f7-4c92-b88a-b2dda6b39e78",
+  "word": "vase",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "vɑːz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "花瓶"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d6d05094-2907-47bf-9ef0-a3de94fc2517",
+  "word": "vast",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "vɑːst",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "广阔的；巨大的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6f832b53-d70d-4d91-b98c-3107412d533c",
+  "word": "vegetable",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈvedʒtəbl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）蔬菜"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "0242a205-767a-44a1-ac11-7d195ce78b3a",
+    "word": "vegetarian",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "素食（主义）者"
+     },
+     {
+      "type": "adj",
+      "des": "吃素的；素食的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "53bc52d3-fad1-4659-9f1b-0ec4ce340d9b",
+    "word": "vegetation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（总称）植物，植被"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6f8d601c-49fa-4b70-becf-1cd08540aafc",
+  "word": "vehicle",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈviːɪkl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "交通工具，车辆"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1a2441c3-fb58-45e8-99a5-4692c4a66ff4",
+  "word": "venue",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈvenjuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（事件的）发生地点；（活动的）举办场所"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "587f5548-3df6-456e-8008-abf0b1932956",
+  "word": "version",
+  "sense": 1,
+  "page": 345,
+  "phonetic": "ˈvɜːʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "版本；译本；说法"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a996ee3d-210d-40c5-8f94-449d1abd4a26",
+  "word": "very",
+  "sense": 1,
+  "page": 346,
+  "phonetic": "ˈveri",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "很，非常"
+   },
+   {
+    "type": "adj",
+    "des": "正是的，恰好的（置于名词前）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "07f46ed4-d2a8-4e82-a2e3-736c4beffaef",
+  "word": "victim",
+  "sense": 1,
+  "page": 346,
+  "phonetic": "ˈvɪktɪm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "受害者；牺牲品；灾民"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "fall victim to",
+    "trans": "成为……的受害者（或牺牲品）"
+   }
+  ]
+ },
+ {
+  "id": "afbd4d95-d981-4e08-bfc9-726b2fffaf9e",
+  "word": "victory",
+  "sense": 1,
+  "page": 346,
+  "phonetic": "ˈvɪktəri",
+  "trans": [
+   {
+    "type": "n",
+    "des": "胜利"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "925b5668-af57-46e1-b275-89df55dd8319",
+  "word": "video",
+  "sense": 1,
+  "page": 346,
+  "phonetic": "ˈvɪdiəʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "电视；录像"
+   },
+   {
+    "type": "adj",
+    "des": "电视的；录像的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "deea4ce5-24e3-4180-9220-b4db06b01349",
+    "word": "videotape",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "录像带"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7d157b8a-1436-4958-bf17-cef2cf44d3b8",
+  "word": "view",
+  "sense": 1,
+  "page": 346,
+  "phonetic": "vjuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "看；视野；景色；看法，观点"
+   },
+   {
+    "type": "vt",
+    "des": "看；观看；查看"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "come into view/sight",
+    "trans": "进入视野",
+    "example": [
+     {
+      "value": "Climbing to the top of the mountain, you can have a good view of the whole city.",
+      "trans": "爬上山顶，你就能俯瞰整个城市了。"
+     },
+     {
+      "value": "When I reached the top of the mountain, a clear blue lake came into view.",
+      "trans": "当我到达山顶时，一个清澈碧蓝的湖泊映入我的眼帘。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "disappear from view/sight",
+    "trans": "从视野中消失",
+    "example": [
+     {
+      "value": "The UFO disappeared from view before we could see it clearly.",
+      "trans": "我们还没看清楚飞碟的样子，它就从视野中消失了。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "in view of",
+    "trans": "鉴于，考虑到"
+   },
+   {
+    "type": "phrase",
+    "value": "in one's view = from one's point of view",
+    "trans": "依某人看来"
+   },
+   {
+    "type": "phrase",
+    "value": "view ... as",
+    "trans": "把……看作……",
+    "example": [
+     {
+      "value": "Curiosity and imagination are often viewed as the key to success.",
+      "trans": "好奇心和想象力常常被认为是成功的关键。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "746190bb-0657-41fa-856d-dc8ab777691c",
+    "word": "viewer",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "电视观众"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "6f5da6f6-3a95-462f-98fd-0e4681712356",
+    "word": "overview",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "概述；纵览"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "4527bc58-60e9-4b39-9e5c-6f68c940df83",
+    "word": "preview",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "预习；预演；预映；预展"
+     },
+     {
+      "type": "n",
+      "des": "预习；预演；预映；预展"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1d4ae48d-29af-45fd-84fa-e9faf626278c",
+    "word": "viewpoint",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "观点"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bf5a5afb-7486-4b80-a362-581fcba54519",
+  "word": "village",
+  "sense": 1,
+  "page": 346,
+  "phonetic": "ˈvɪlɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "村庄"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "2ef73943-accc-475b-9e26-0cbd245e4509",
+    "word": "villager",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "村民"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5e1025de-4293-4cc2-8adb-d485f56ca6aa",
+  "word": "violence",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvaɪələns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "暴力；猛烈，强烈"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "dc0e8a88-6f2d-4195-8fdb-abf90c05c3a2",
+    "word": "violent",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "暴力的；猛烈的，剧烈的，强烈的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37243eac-e34f-4236-94cf-9c353989db9b",
+  "word": "violin",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˌvaɪəˈlɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "小提琴"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "895051ed-323c-4113-b15d-f9687ef26c67",
+    "word": "violinist",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "小提琴手"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0a69471c-5984-4e22-bf9c-ebc544209f80",
+  "word": "virtual",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɜːtʃuəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "事实上的；【计】虚拟的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "virtual reality",
+    "trans": "虚拟现实"
+   }
+  ]
+ },
+ {
+  "id": "f9cae9e7-9bdf-4b37-939f-bfe982565999",
+  "word": "virtue",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɜːtʃuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "美德；优点，长处"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "98803f8b-ac83-4010-a8d1-525dd96a3d19",
+  "word": "virus",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvaɪərəs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "病毒"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "ad8aff0e-8a39-4d01-afbc-5539ca216418",
+    "word": "viral",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "病毒（性）的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "go viral",
+    "trans": "像病毒一样传播开来；走红"
+   },
+   {
+    "type": "word",
+    "id": "cde6b1ba-6dfc-439a-94d9-0ac9d73cd9e6",
+    "word": "anti-virus",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "【计】抗病毒的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9e8df904-0740-4e25-a6ef-fc00a8806ad8",
+  "word": "visible",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɪzəbl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "看得见的，可见的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "ffd1a30c-b96a-4aa6-b31c-f8d54b55da59",
+    "word": "invisible",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "看不见的；无形的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "8df9f542-7626-4b57-9213-49f9102649fe",
+    "word": "visibility",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "能见度；可见性；关注度"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0269a993-cf52-409d-b6e4-a2a39123c0e3",
+  "word": "vision",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɪʒən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "视力，视觉；视野；眼力，远见；幻想；憧憬"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f2afc9fb-cbc7-4326-b276-edf3c1e1cafc",
+  "word": "visit",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɪzɪt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "拜访；访问；参观；游览"
+   },
+   {
+    "type": "n",
+    "des": "拜访；访问；参观；游览"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on a visit to",
+    "trans": "访问、参观……"
+   },
+   {
+    "type": "phrase",
+    "value": "pay a visit to / pay ... a visit",
+    "trans": "拜访、参观……"
+   }
+  ]
+ },
+ {
+  "id": "732c9ff2-5095-4d3f-b252-31329f7700ff",
+  "word": "visitor",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɪzɪtə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "访客；访问者；参观者；游客"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "49625670-49f1-427d-9fba-588b5ae53de4",
+  "word": "visual",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɪʒuəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "视觉的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "d78f7707-d256-44f0-8c31-47ed6672c830",
+    "word": "visualize, visualise",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "可视化；想象，设想"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "1b470cb4-d414-46df-a8ac-2da553aa805b",
+    "word": "audio-visual",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "视听的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "audio-visual aids",
+    "trans": "视听教具"
+   }
+  ]
+ },
+ {
+  "id": "732119cb-eaa4-4032-be3a-13a6c633bf06",
+  "word": "vital",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvaɪtəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（有）生命的；充满生机的，朝气蓬勃的；极其重要的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "vital signs",
+    "trans": "生命体征（指脉搏、体温、呼吸等）"
+   },
+   {
+    "type": "word",
+    "id": "61fd4f42-5389-481f-8033-9d764b886876",
+    "word": "vitality",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "活力；精力"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c895cba7-7938-4a08-ab57-1a0ec81d5c06",
+  "word": "vivid",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "ˈvɪvɪd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "生动的；逼真的，栩栩如生的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "de360dae-b741-432b-95fc-f4362c80e84f",
+  "word": "vocabulary",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "vəˈkæbjələri",
+  "trans": [
+   {
+    "type": "n",
+    "des": "词汇（量）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a large/small vocabulary",
+    "trans": "词汇量大/小"
+   },
+   {
+    "type": "phrase",
+    "value": "enlarge one's vocabulary",
+    "trans": "扩大词汇量"
+   }
+  ]
+ },
+ {
+  "id": "c8b3726c-0910-436d-880e-f315193ea967",
+  "word": "vocation",
+  "sense": 1,
+  "page": 347,
+  "phonetic": "vəʊˈkeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "职业，行业；才能，素质"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "ff3fddc5-4b03-45a3-b7a2-f0362fe28a43",
+    "word": "vocational",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "职业的；行业的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0453b121-b6ea-4ec4-bb71-63b48a6589d5",
+  "word": "voice",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "vɔɪs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "嗓音；发言权"
+   },
+   {
+    "type": "vt",
+    "des": "（用言语）表达"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in a loud/low voice",
+    "trans": "大声/低声"
+   },
+   {
+    "type": "phrase",
+    "value": "raise/lower one's voice",
+    "trans": "提高/压低嗓门"
+   },
+   {
+    "type": "phrase",
+    "value": "voice one's opinion",
+    "trans": "表达观点"
+   }
+  ]
+ },
+ {
+  "id": "38891db5-a51a-4ecf-84df-7990a5156ef9",
+  "word": "volcano",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "vɒlˈkeɪnəʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "火山",
+    "form": "[pl.] ~(e)s"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "0452dc17-9395-47bb-bcc4-07e7a4e733e4",
+    "word": "volcanic",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "火山的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e7d7a26b-262e-474e-b71a-4e6802d6498a",
+  "word": "volleyball",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "ˈvɒlibɔːl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "排球（运动）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3f253324-3eab-4062-81dd-b9f1a60a99c7",
+  "word": "volume",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "ˈvɒljuːm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "体积，容积；卷，册；量；音量"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "edcc3a18-b840-49eb-baec-3fccbbcedfd4",
+  "word": "volunteer",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "ˌvɒlənˈtɪə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "志愿者"
+   },
+   {
+    "type": "adj",
+    "des": "志愿（者）的"
+   },
+   {
+    "type": "v",
+    "des": "自愿"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "volunteer to do",
+    "trans": "自愿做",
+    "example": [
+     {
+      "value": "More and more university graduates volunteer to work in remote areas.",
+      "trans": "越来越多的大学毕业生自告奋勇去边远地区工作。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "842446ce-a88c-499b-ad40-a69b6f23fb6e",
+    "word": "voluntary",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "志愿的；自愿的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c0ae97fa-dd34-4d2e-bc72-40746931f12e",
+  "word": "vote",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "vəʊt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "投票；选举（权）；选票"
+   },
+   {
+    "type": "vi",
+    "des": "投票；选举；表决"
+   },
+   {
+    "type": "vt",
+    "des": "投票决定（或选举等）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "vote for/against",
+    "trans": "投票赞成/反对"
+   },
+   {
+    "type": "word",
+    "id": "164c5bcd-6bec-4c2d-b189-b35b72ccf4cf",
+    "word": "voter",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "投票人；选举人"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bf16299e-6499-40b5-a665-7adfca4cb69c",
+  "word": "voyage",
+  "sense": 1,
+  "page": 348,
+  "phonetic": "ˈvɔɪɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "航海；航天；航行"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "go on / make / take a voyage",
+    "trans": "在水上（或太空）航行"
+   }
+  ]
+ }
+]

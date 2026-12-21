@@ -1,0 +1,3811 @@
+[
+ {
+  "id": "8c8a0eff-abdd-4bf0-8405-6a60f8fe9f21",
+  "word": "lab",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "læb",
+  "trans": [
+   {
+    "type": "n",
+    "des": "实验室"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d22e9811-74d8-44ef-b5f0-1d26acfa1ada",
+  "word": "label",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "ˈleɪbəl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "标签"
+   },
+   {
+    "type": "vt",
+    "des": "贴标签于",
+    "form": "-ll-, -l-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "label ... (as) ...",
+    "trans": "（尤指不公正地）把……称为……",
+    "example": [
+     {
+      "value": "It is unfair to label a little baby as naughty.",
+      "trans": "硬说一个小小的婴儿淘气是不公平的。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9aae549b-4c0b-46df-bec2-b7be411822b4",
+  "word": "labo(u)r",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "ˈleɪbə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "劳动（通常指体力劳动）；劳动力"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "laborious",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "费力的，辛苦的"
+     }
+    ],
+    "id": "1e714bf2-96bb-4d6a-a973-b638ccd3b266"
+   }
+  ]
+ },
+ {
+  "id": "952c129d-6a08-4afc-ab00-ec28a57f131a",
+  "word": "lack",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "læk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "缺乏"
+   },
+   {
+    "type": "vt",
+    "des": "缺乏"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "(a) lack of",
+    "trans": "……的缺乏",
+    "example": [
+     {
+      "value": "Lack of good education made him miss the job.",
+      "trans": "缺乏良好的教育使他与这份工作失之交臂。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "for lack of",
+    "trans": "因缺乏……",
+    "example": [
+     {
+      "value": "The building of the subway has to be put off for lack of funds and labor.",
+      "trans": "由于缺乏资金和人力，地铁修建不得不推迟。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "lack sth.",
+    "trans": "缺乏某物",
+    "example": [
+     {
+      "value": "Though she lacked money, she managed to send her son to university.",
+      "trans": "尽管缺钱，她还是设法把儿子送进了大学。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9abc017a-9152-4015-bb73-2f2dc09515eb",
+  "word": "ladder",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "ˈlædə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "梯子；（社会、事业或机构中）晋升的阶梯"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "07afd263-6627-44e4-b2fd-2ad27133ce73",
+  "word": "lady",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "ˈleɪdɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "女士"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1c16e0b8-6ccd-465f-9dc4-26baa5ff40bf",
+  "word": "lake",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "leɪk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "湖"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2219dbf8-763d-4bed-9754-dfa337ee2f24",
+  "word": "lamb",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "læm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "小羊；羔羊肉"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ac116af2-6a7a-49bb-b51e-1e2c612d1fa6",
+  "word": "lamp",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "læmp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "灯"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "75c04cb0-4f3f-429e-82af-db1f6c6804b0",
+  "word": "land",
+  "sense": 1,
+  "page": 184,
+  "phonetic": "lænd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "陆地；土地；国土"
+   },
+   {
+    "type": "v",
+    "des": "（使）着陆，（使）登陆；获得"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "landfill",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "垃圾填埋（场）"
+     }
+    ],
+    "id": "d5016598-f794-4f61-9a88-8edc0f5b3524"
+   },
+   {
+    "type": "word",
+    "word": "landowner",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "土地所有者，地主"
+     }
+    ],
+    "id": "5ec4709c-a2f5-4d01-9afb-35cda0292d31"
+   },
+   {
+    "type": "word",
+    "word": "mainland",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "大陆"
+     }
+    ],
+    "id": "5710b56a-3502-4054-acaa-fea6abc9fc71"
+   }
+  ]
+ },
+ {
+  "id": "4042f9ba-4b2f-46f7-ad51-510e63d3915a",
+  "word": "landscape",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "ˈlændskeɪp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "风景（画）；全景，形势"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ee16147b-5dca-4cf4-b21b-461de20c7d6a",
+  "word": "language",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "ˈlæŋgwɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "语言"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "body language",
+    "trans": "肢体语言"
+   }
+  ]
+ },
+ {
+  "id": "6c75711b-a548-4971-a097-adee10f89329",
+  "word": "lantern",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "ˈlæntən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "灯笼"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the Lantern Festival",
+    "trans": "元宵节"
+   }
+  ]
+ },
+ {
+  "id": "d9a518b2-346f-4bc4-a8f9-4e305c4ece27",
+  "word": "lap",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "læp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（坐着时的）大腿部；（跑道的）一圈；一段行程；重叠部分"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "overlap",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）部分重叠",
+      "form": "-pp-"
+     },
+     {
+      "type": "n",
+      "des": "重叠（部分）"
+     }
+    ],
+    "id": "02154959-7a26-4696-9142-ac0c86d2ba24"
+   }
+  ]
+ },
+ {
+  "id": "e81857e6-e9cb-4446-90d4-ff30a7f0f77f",
+  "word": "laptop",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "ˈlæptɒp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "笔记本电脑"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bca6d180-ff1f-4b8d-9c13-637317ef12bc",
+  "word": "large",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "lɑːdʒ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "大的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "largely",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "很大程度上；主要地"
+     }
+    ],
+    "id": "77f4e475-986e-47b5-a09b-1203cde1b587"
+   },
+   {
+    "type": "word",
+    "word": "enlarge",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "扩大；放大（照片）"
+     }
+    ],
+    "id": "589b4644-18cf-4554-b4d2-39f99348281b"
+   }
+  ]
+ },
+ {
+  "id": "c1a50947-98b1-4e1a-b98e-ba2ecbd380e4",
+  "word": "last",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "lɑːst",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "最近过去的；最后的；最不可能的"
+   },
+   {
+    "type": "adv",
+    "des": "上次；最后地"
+   },
+   {
+    "type": "n",
+    "des": "最后的人（或事物）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "last but not least",
+    "trans": "最后但并不是最不重要的一点（用以叙述最后的理由）"
+   }
+  ]
+ },
+ {
+  "id": "66c19ca3-345b-490e-9279-78c33c660d49",
+  "word": "last",
+  "sense": 2,
+  "page": 185,
+  "phonetic": "lɑːst",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "持续"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "last sb. some time",
+    "trans": "足够某人维持一段时间",
+    "example": [
+     {
+      "value": "If managed properly, the money can last me three months.",
+      "trans": "如果管理得好，这笔钱够我用三个月。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "last long/well",
+    "trans": "经久耐用"
+   },
+   {
+    "type": "word",
+    "word": "lasting",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "持久的，长久的"
+     }
+    ],
+    "id": "7bb2a6ac-beb4-446a-8393-f4ac9572df66"
+   },
+   {
+    "type": "word",
+    "word": "everlasting",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "永久的；持久的"
+     }
+    ],
+    "id": "d5750b3c-4788-47ad-87fb-d51d3ac43d3f"
+   }
+  ]
+ },
+ {
+  "id": "6da8da64-35f7-499e-93df-a491b104bc9d",
+  "word": "late",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "leɪt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "迟的，晚的；已故的"
+   },
+   {
+    "type": "adv",
+    "des": "迟地，晚地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "lately",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "近来，最近（多与现在完成时连用）"
+     }
+    ],
+    "id": "94b0da4e-edc3-4017-8155-f5828ddd9def"
+   }
+  ]
+ },
+ {
+  "id": "074d3125-a88e-430c-ba37-5ab871147920",
+  "word": "later",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "ˈleɪtə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "较晚的"
+   },
+   {
+    "type": "adv",
+    "des": "较晚地；后来，以后"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "later on",
+    "trans": "后来，以后"
+   }
+  ]
+ },
+ {
+  "id": "f192e677-6fd8-487d-959a-c197b981c526",
+  "word": "latest",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "ˈleɪtɪst",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "最近的，最新的；最晚的"
+   },
+   {
+    "type": "adv",
+    "des": "最晚地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the latest news",
+    "trans": "最新消息"
+   }
+  ]
+ },
+ {
+  "id": "54645c8f-4105-4b4e-9d9d-a1c52c7af803",
+  "word": "laugh",
+  "sense": 1,
+  "page": 185,
+  "phonetic": "lɑːf",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（大）笑"
+   },
+   {
+    "type": "n",
+    "des": "（大）笑"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "laugh at",
+    "trans": "嘲笑；因……而发笑；（对于困难等）一笑置之"
+   },
+   {
+    "type": "word",
+    "word": "laughter",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "笑（声）"
+     }
+    ],
+    "id": "97879266-4ca8-4efd-b253-291d523a2556"
+   }
+  ]
+ },
+ {
+  "id": "693ade02-da98-48dc-bf80-15800f313e27",
+  "word": "launch",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "lɔːntʃ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "发射；发起；发布（新产品）"
+   },
+   {
+    "type": "n",
+    "des": "发射；发起；发布（新产品）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "launch a campaign/drive to do",
+    "trans": "发起一场……运动",
+    "example": [
+     {
+      "value": "The government has recently launched a campaign to restore law and order.",
+      "trans": "政府最近发起了一场恢复法治的运动。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4de0ba0a-d6ce-48fe-a5ef-7b0b5c121330",
+  "word": "laundry",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "ˈlɔːndrɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "洗衣店，洗衣房；洗好（或待洗）的衣物；洗衣"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "84f31077-4fd2-4b3b-ba20-6a44cc2886dd",
+  "word": "law",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "lɔː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "法律，法规；法则"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "keep/break the law",
+    "trans": "守法/违法"
+   },
+   {
+    "type": "word",
+    "word": "lawmaker",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "立法者"
+     }
+    ],
+    "id": "4961fd09-25f8-49a8-860e-1098f544bf8a"
+   },
+   {
+    "type": "word",
+    "word": "mother-in-law",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "婆婆；岳母"
+     }
+    ],
+    "id": "bac7ad3a-4437-4cca-9277-fbf669b3067b"
+   }
+  ]
+ },
+ {
+  "id": "5766d714-57bc-4db2-b2a4-995e6c14a212",
+  "word": "lawn",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "lɔːn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "草坪"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "18101e9c-d6a5-45a7-ae70-5e0275d87012",
+  "word": "lawyer",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "ˈlɔːjə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "律师"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b7a0c71d-5b35-46b1-ab54-8e042a19e808",
+  "word": "lay",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "leɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "放置；下（蛋）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "lay off",
+    "trans": "解雇"
+   },
+   {
+    "type": "phrase",
+    "value": "lay out",
+    "trans": "摊开；布置；设计；列出；阐明"
+   },
+   {
+    "type": "word",
+    "word": "layout",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "布局；设计"
+     }
+    ],
+    "id": "f2346d3e-d6fd-4e7e-9db4-bd2d02014b65"
+   }
+  ]
+ },
+ {
+  "id": "76d9cbeb-423b-45ac-a982-c998355a0929",
+  "word": "layer",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "ˈleɪə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "层"
+   },
+   {
+    "type": "v",
+    "des": "分层"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "55b28d08-b071-4f98-b5fb-7a80a2b9f38e",
+  "word": "lazy",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "ˈleɪzɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "懒惰的；懒散的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "laziness",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "懒惰；懒散"
+     }
+    ],
+    "id": "1c621c24-6f49-472f-96a4-c4579a9029f3"
+   }
+  ]
+ },
+ {
+  "id": "628ad85a-2099-423d-8e1f-6b80b6f11c54",
+  "word": "lead",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "led",
+  "trans": [
+   {
+    "type": "n",
+    "des": "铅；铅笔芯"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9e00a9a0-1b79-43c7-9a57-ea4898ce3e67",
+  "word": "lead",
+  "sense": 2,
+  "page": 186,
+  "phonetic": "liːd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "领（路）；通向；领导；导致"
+   },
+   {
+    "type": "n",
+    "des": "指引；领导；领先地位"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "lead to",
+    "trans": "导致；通向",
+    "example": [
+     {
+      "value": "Eating too much sugar can lead to health problems.",
+      "trans": "糖摄入过多会引发健康问题。"
+     },
+     {
+      "value": "Excuse me, does this road lead to the railway station?",
+      "trans": "请问，这条路通向火车站吗？"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "take the lead",
+    "trans": "领先；带头"
+   },
+   {
+    "type": "word",
+    "word": "leading",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "主要的；一流的"
+     }
+    ],
+    "id": "9fb15938-562b-4777-a393-c6c7ff8fb6da"
+   },
+   {
+    "type": "word",
+    "word": "mislead",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "误导"
+     }
+    ],
+    "id": "85ffd92c-b54a-41ad-8e2c-3679fb42767a"
+   }
+  ]
+ },
+ {
+  "id": "ae217956-19cb-4829-b5bb-6167528ebef8",
+  "word": "leader",
+  "sense": 1,
+  "page": 186,
+  "phonetic": "ˈliːdə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "领袖，领导者；向导"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "04926900-4992-433f-a52e-cef69f5f2589",
+  "word": "leadership",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "ˈliːdəʃɪp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "领导（力）；领导地位；领导层"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4ce4a1ea-19aa-4e62-a278-fdf84fd9bf30",
+  "word": "leaf",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "liːf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "叶；（书籍等的）一页",
+    "form": "[pl.] leaves"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "turn over a new leaf",
+    "trans": "翻开新的一页"
+   },
+   {
+    "type": "phrase",
+    "value": "leaf through",
+    "trans": "匆匆翻阅，浏览"
+   },
+   {
+    "type": "word",
+    "word": "leaflet",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "传单；小册子；散页印刷品"
+     }
+    ],
+    "id": "c1a2f127-6b54-47b7-a812-f629c666894d"
+   }
+  ]
+ },
+ {
+  "id": "ca60cfd8-fb86-4add-9d8d-a9078d2c7d9a",
+  "word": "league",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "liːg",
+  "trans": [
+   {
+    "type": "n",
+    "des": "联盟；协会，社团"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8fc08c35-04c9-4b27-984d-177bdfe414f4",
+  "word": "leak",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "liːk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "（使）泄漏；（使）泄露"
+   },
+   {
+    "type": "n",
+    "des": "（使）泄漏；（使）泄露；裂缝；漏洞"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d27e063e-ff4c-4719-ac57-6dfd75705208",
+  "word": "lean",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "liːn",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "倾斜；倚靠；依靠；倾向"
+   },
+   {
+    "type": "n",
+    "des": "倾斜；倚靠；依靠；倾向"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "025e4e16-d4c1-4d6f-9124-c531b1d4aea7",
+  "word": "leap",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "liːp",
+  "trans": [
+   {
+    "type": "v",
+    "des": "跳"
+   },
+   {
+    "type": "n",
+    "des": "跳"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8e2942bf-34e9-4f09-b6d7-35d176848156",
+  "word": "learn",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "lɜːn",
+  "trans": [
+   {
+    "type": "v",
+    "des": "学习；得知"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "learn from",
+    "trans": "从……中学习；向……学习",
+    "example": [
+     {
+      "value": "If you can learn from failure, you can avoid repeating the same mistake.",
+      "trans": "如果你能从失败中吸取教训，你就能避免重蹈覆辙。"
+     },
+     {
+      "value": "We should learn from each other and make progress together.",
+      "trans": "我们应该互相学习，共同进步。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "learn about",
+    "trans": "了解到……",
+    "example": [
+     {
+      "value": "Wide reading enables us to learn about what we are interested in.",
+      "trans": "广泛阅读能使我们了解感兴趣的东西。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "learn sth. /that",
+    "trans": "得知……",
+    "example": [
+     {
+      "value": "How did they react when they learned the news?",
+      "trans": "他们得知这个消息有什么反应？"
+     },
+     {
+      "value": "Learning that he would participate in the final competition to be held in Beijing, he was too excited to fall asleep the whole night.",
+      "trans": "得知要参加即将在北京举行的决赛，他激动得整夜难以入眠。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "learning",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "学习；学问，学识"
+     }
+    ],
+    "id": "c11935a2-91b3-421f-a9a1-b85a5f500de6"
+   },
+   {
+    "type": "word",
+    "word": "learned",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有学问的，博学的；精通的"
+     }
+    ],
+    "id": "5138eaf6-5397-4ec2-a2b7-cd193f51d79f"
+   },
+   {
+    "type": "word",
+    "word": "learner",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "学习者"
+     }
+    ],
+    "id": "3695943a-fb10-41ad-8423-b1ad7d362046"
+   }
+  ]
+ },
+ {
+  "id": "c549c482-f79e-4e0c-80c9-7a9456fbd5c1",
+  "word": "least",
+  "sense": 1,
+  "page": 187,
+  "phonetic": "liːst",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "最少"
+   },
+   {
+    "type": "adv",
+    "des": "最少；最不（置于形容词、副词前）"
+   },
+   {
+    "type": "pron",
+    "des": "最少"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "at least",
+    "trans": "至少"
+   },
+   {
+    "type": "phrase",
+    "value": "not the least / not in the least",
+    "trans": "一点也不"
+   }
+  ]
+ },
+ {
+  "id": "eecb80bb-b55d-4e32-9b87-145b9b464a1a",
+  "word": "leather",
+  "sense": 1,
+  "page": 188,
+  "phonetic": "ˈleðə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "皮革"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "73aba3b5-7fdb-4815-98b5-687b90ce65f2",
+  "word": "leave",
+  "sense": 1,
+  "page": 188,
+  "phonetic": "liːv",
+  "trans": [
+   {
+    "type": "v",
+    "des": "离开；留给；遗忘；交托"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "leave for sp.",
+    "trans": "出发去某地"
+   },
+   {
+    "type": "phrase",
+    "value": "leave ... doing/done/adj./adv.",
+    "trans": "留下……处于某种状态",
+    "example": [
+     {
+      "value": "During the meeting yesterday, Peter suddenly gave a strange speech, leaving everyone confused.",
+      "trans": "昨天会议期间，彼得突然发表了一通奇怪的演讲，搞得大家一头雾水。"
+     },
+     {
+      "value": "Don’t leave the light on when you are not in the room.",
+      "trans": "不在房间的时候别让灯开着。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "leave sb. alone",
+    "trans": "丢下某人不管",
+    "example": [
+     {
+      "value": "For the sake of safety, children shouldn’t be left alone at home.",
+      "trans": "为了安全起见，小孩不应该被单独留在家里。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "leave ... behind",
+    "trans": "留下；落下",
+    "example": [
+     {
+      "value": "I got left behind in maths at school.",
+      "trans": "在校时我的数学跟不上。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "leave ... to sb.",
+    "trans": "把……留给某人",
+    "example": [
+     {
+      "value": "The scientist left nothing to his children but piles of books.",
+      "trans": "这位科学家留给他子女的唯一东西就是堆积如山的书籍。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "leave sb. to do sth.",
+    "trans": "委托、留给某人做某事"
+   },
+   {
+    "type": "phrase",
+    "value": "leave out",
+    "trans": "遗漏；省去，删除；不考虑，忽视"
+   },
+   {
+    "type": "word",
+    "word": "left",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "剩余的（置于名词后）"
+     }
+    ],
+    "id": "817f602e-3592-48bd-962c-f732ce0141fa"
+   },
+   {
+    "type": "word",
+    "word": "leftover",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（常用复数）剩菜，剩饭；剩余物"
+     },
+     {
+      "type": "adj",
+      "des": "剩余的"
+     }
+    ],
+    "id": "f9e820a7-8382-4954-ac5b-230282d7e1fa"
+   }
+  ]
+ },
+ {
+  "id": "b635fd92-c85e-44ec-bcd6-83211bd58dc2",
+  "word": "leave",
+  "sense": 2,
+  "page": 188,
+  "phonetic": "liːv",
+  "trans": [
+   {
+    "type": "n",
+    "des": "准假；假期"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "ask for leave",
+    "trans": "请假"
+   },
+   {
+    "type": "phrase",
+    "value": "on leave",
+    "trans": "休假"
+   },
+   {
+    "type": "phrase",
+    "value": "sick leave",
+    "trans": "病假"
+   }
+  ]
+ },
+ {
+  "id": "7b5ce38c-f509-4fc7-9b8e-0c415bf7542b",
+  "word": "lecture",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "ˈlektʃə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（做）讲座，讲课，（作）演讲；教训"
+   },
+   {
+    "type": "v",
+    "des": "（做）讲座，讲课，（作）演讲；教训"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "give/attend a lecture",
+    "trans": "（老师）做讲座/（学生）听讲座"
+   },
+   {
+    "type": "word",
+    "word": "lecturer",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "讲演者；讲师"
+     }
+    ],
+    "id": "bba67273-8226-4277-acb4-2adb22ff4944"
+   }
+  ]
+ },
+ {
+  "id": "752315fc-713e-4054-9215-e64b94b87f89",
+  "word": "left",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "left",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "左边（的）"
+   },
+   {
+    "type": "n",
+    "des": "左边"
+   },
+   {
+    "type": "adv",
+    "des": "向左"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "add34899-1883-46ff-ad73-08c0945e3811",
+  "word": "leg",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "leg",
+  "trans": [
+   {
+    "type": "n",
+    "des": "腿（部）；一段行程（航程、赛程）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "81f5c8c7-0f99-4934-bd41-cedecf44d683",
+  "word": "legal",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "ˈliːgəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "法律（上）的；合法的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "830c77b7-e7dc-4e2f-89f2-405341ea5913",
+  "word": "leisure",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "ˈleʒə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "空闲（的），闲暇（的）"
+   },
+   {
+    "type": "n",
+    "des": "空闲，闲暇"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "leisurely",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "悠闲的（地）；从容的（地）"
+     },
+     {
+      "type": "adv",
+      "des": "悠闲的（地）；从容的（地）"
+     }
+    ],
+    "id": "8c89f8a6-3c25-46a0-bbe1-09000b2f27ad"
+   }
+  ]
+ },
+ {
+  "id": "87fb9d59-e3d8-4089-8a1d-77d24ba4175e",
+  "word": "lemon",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "ˈlemən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "柠檬（汁）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0e06c5d5-ced5-4ed0-a9d0-9a4ec732a17c",
+  "word": "lend",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "lend",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "借给"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e47b2b87-ce0e-4299-a157-e1262dc544f5",
+  "word": "length",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "leŋθ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "长度"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "lengthen",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）变长"
+     }
+    ],
+    "id": "840ee29a-96fb-4272-8b36-4db835e1d1ee"
+   },
+   {
+    "type": "word",
+    "word": "lengthy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "漫长的；冗长的"
+     }
+    ],
+    "id": "8fee4a7f-200a-4000-bc86-100087f68836"
+   }
+  ]
+ },
+ {
+  "id": "5f65ee3d-8112-438c-a4d0-74be7a48d9d8",
+  "word": "less",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "les",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "较少"
+   },
+   {
+    "type": "adv",
+    "des": "较少；较不（置于形容词、副词前）"
+   },
+   {
+    "type": "pron",
+    "des": "较少"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "less than",
+    "trans": "少于，不足"
+   },
+   {
+    "type": "word",
+    "word": "lessen",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "减少；降低；减轻"
+     }
+    ],
+    "id": "d5cde5bb-3988-4976-9fbe-bbaae7c9eb9e"
+   }
+  ]
+ },
+ {
+  "id": "49e685a8-5d49-4061-b850-d2fb09362568",
+  "word": "lesson",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "ˈlesən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "课；（常用复数）功课；教训"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "learn/draw a lesson from",
+    "trans": "从……中吸取教训",
+    "example": [
+     {
+      "value": "They should learn a lesson from this incident; he who plays with fire will surely get burnt.",
+      "trans": "他们应从这件事中吸取教训：玩火者必自焚。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "teach sb. a lesson",
+    "trans": "给某人一个教训",
+    "example": [
+     {
+      "value": "The unexpected accident taught him a lesson that too much happiness leads to sadness.",
+      "trans": "这次意外事故使他学到了“乐极生悲”这个教训。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "give a(n) ... lesson",
+    "trans": "（老师）上……课"
+   },
+   {
+    "type": "phrase",
+    "value": "have a(n) ... lesson",
+    "trans": "（学生）上……课"
+   }
+  ]
+ },
+ {
+  "id": "35b93062-0e1f-46b5-9ba7-734d5d56425c",
+  "word": "let",
+  "sense": 1,
+  "page": 189,
+  "phonetic": "let",
+  "trans": [
+   {
+    "type": "v",
+    "des": "让；出租"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "let sb. down",
+    "trans": "让某人失望",
+    "example": [
+     {
+      "value": "He didn’t let down those who had helped him, and won the first prize in the competition.",
+      "trans": "他没有辜负帮助过他的人，在比赛中获得了一等奖。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "let go (of)",
+    "trans": "松手，放开，释放；放弃，摒弃"
+   },
+   {
+    "type": "phrase",
+    "value": "let out",
+    "trans": "放出，释放；发出（声音）；泄露（秘密）；出租"
+   },
+   {
+    "type": "word",
+    "word": "outlet",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "出口；发泄途径；折扣店"
+     }
+    ],
+    "id": "e49b4181-024b-4db2-acac-5d8e94dfe155"
+   }
+  ]
+ },
+ {
+  "id": "a520aa96-c68d-43c3-a657-9ad7d5a39563",
+  "word": "letter",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "ˈletə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "信；字母"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "answer (reply to) a letter",
+    "trans": "回信"
+   }
+  ]
+ },
+ {
+  "id": "3aac1a31-ed9b-45eb-afbc-e5255ae23288",
+  "word": "level",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "ˈlevəl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "水平；等级；含量"
+   },
+   {
+    "type": "adj",
+    "des": "平的"
+   },
+   {
+    "type": "v",
+    "des": "（使）变平",
+    "form": "-ll-, -l-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "above sea level",
+    "trans": "海拔"
+   },
+   {
+    "type": "phrase",
+    "value": "level off",
+    "trans": "趋向平缓，趋于稳定"
+   }
+  ]
+ },
+ {
+  "id": "5f504e0f-9609-4cb3-9b33-658b57972720",
+  "word": "liberation",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "ˌlɪbəˈreɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "解放（运动）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "liberate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "解放；使获自由"
+     }
+    ],
+    "id": "7448e8a7-d243-4b34-bf6a-f728561dc52e"
+   }
+  ]
+ },
+ {
+  "id": "3a6e430c-54bc-4c5c-b66f-37c69beb8dc6",
+  "word": "liberty",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "ˈlɪbətɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（言论、行动等的）自由"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2f1cd44c-638f-422f-9e82-7976377b517d",
+  "word": "librarian",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "laɪˈbreərɪən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "图书馆管理员"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3b98a1ca-c7be-4a0e-ab7f-cdde2ba82249",
+  "word": "library",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "ˈlaɪbrərɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "图书馆"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e2328478-8050-4811-82d0-e572f17a7fe2",
+  "word": "license, licence",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "ˈlaɪsəns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "许可（证）；执照"
+   },
+   {
+    "type": "vt",
+    "des": "许可；给……发许可证"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a driving license = a driver’s license",
+    "trans": "驾照"
+   }
+  ]
+ },
+ {
+  "id": "74ca0496-38d7-41d9-beab-9c64c2876408",
+  "word": "lie",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "laɪ",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "躺；平放；位于",
+    "form": "lay, lain, lying"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "lie in",
+    "trans": "在于……",
+    "example": [
+     {
+      "value": "The beauty of life lies not in how happy you are but in how happy others are because of you.",
+      "trans": "生活的美妙不在于你有多快乐，而在于你能给别人带来多少快乐。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f5cd8028-284f-4168-a8fe-619bac771654",
+  "word": "lie",
+  "sense": 2,
+  "page": 190,
+  "phonetic": "laɪ",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "说谎",
+    "form": "lied, lied, lying"
+   },
+   {
+    "type": "n",
+    "des": "谎话"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "liar",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "说谎的人"
+     }
+    ],
+    "id": "234eae95-ac31-4a43-962a-c4837d94d9a8"
+   }
+  ]
+ },
+ {
+  "id": "6c79c074-9e06-4049-9af7-56c5fbc49106",
+  "word": "life",
+  "sense": 1,
+  "page": 190,
+  "phonetic": "laɪf",
+  "trans": [
+   {
+    "type": "n",
+    "des": "生活；人生；生命",
+    "form": "[pl.] lives"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "live/lead a ... life",
+    "trans": "过着……的生活",
+    "example": [
+     {
+      "value": "It is hard to believe that the millionaire lived an extremely simple life.",
+      "trans": "难以置信，那位百万富翁过着一种极为简朴的生活。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "all one’s life",
+    "trans": "一生"
+   },
+   {
+    "type": "phrase",
+    "value": "in one’s later life",
+    "trans": "在晚年"
+   },
+   {
+    "type": "phrase",
+    "value": "come to life",
+    "trans": "复苏，苏醒；恢复生气；变得生动",
+    "example": [
+     {
+      "value": "Soon, with the return of the farmers and fishermen, the village came to life again.",
+      "trans": "农民和渔夫都回来了，小村不久又恢复了生气。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "bring ... to life",
+    "trans": "使复苏，使苏醒；使恢复生气；使变得生动",
+    "example": [
+     {
+      "value": "Flowers can bring a dull room back to life.",
+      "trans": "鲜花可使沉闷的房间恢复生气。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "bring new life to",
+    "trans": "给……注入新的生命"
+   },
+   {
+    "type": "phrase",
+    "value": "true to life",
+    "trans": "真实的；逼真的"
+   },
+   {
+    "type": "word",
+    "word": "lifelong",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "终生的"
+     }
+    ],
+    "id": "0a9b4087-9c42-4c93-b78a-1e45f1f94f6c"
+   },
+   {
+    "type": "word",
+    "word": "lifetime",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "一生（的）"
+     },
+     {
+      "type": "adj",
+      "des": "一生（的）"
+     }
+    ],
+    "id": "f9883709-e77d-44d9-9c63-a0cc8be91211"
+   }
+  ]
+ },
+ {
+  "id": "08da1615-5218-472a-98f3-e6b60e9b5b53",
+  "word": "lift",
+  "sense": 1,
+  "page": 191,
+  "phonetic": "lɪft",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "举起；提高（情绪、声音）"
+   },
+   {
+    "type": "n",
+    "des": "电梯"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "give sb. a lift/ride",
+    "trans": "让某人搭便车"
+   },
+   {
+    "type": "word",
+    "word": "uplifting",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "令人振奋的"
+     }
+    ],
+    "id": "2e846d64-6eab-44db-b236-16f4c788806c"
+   }
+  ]
+ },
+ {
+  "id": "f331eece-19de-45cc-9c3d-8c973371a095",
+  "word": "light",
+  "sense": 1,
+  "page": 191,
+  "phonetic": "laɪt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "轻的；（音乐、心情等）轻松的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "lighten",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）变轻；（使）变轻松"
+     }
+    ],
+    "id": "cd6e0843-c30c-469f-9be9-cbf4ee64cf90"
+   }
+  ]
+ },
+ {
+  "id": "6210bb45-16da-4b37-9211-c180d914c432",
+  "word": "light",
+  "sense": 2,
+  "page": 191,
+  "phonetic": "laɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "光；灯"
+   },
+   {
+    "type": "adj",
+    "des": "明亮的；浅色的"
+   },
+   {
+    "type": "v",
+    "des": "点燃；（使）变亮（过去分词置于名词前表示“被点燃的”）",
+    "form": "lit；lighted"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in a new light",
+    "trans": "从新的角度；用新的眼光"
+   },
+   {
+    "type": "phrase",
+    "value": "in light of",
+    "trans": "根据；鉴于"
+   },
+   {
+    "type": "phrase",
+    "value": "come to light",
+    "trans": "暴露"
+   },
+   {
+    "type": "phrase",
+    "value": "bring ... to light",
+    "trans": "揭露"
+   },
+   {
+    "type": "phrase",
+    "value": "throw/cast light on",
+    "trans": "阐明"
+   },
+   {
+    "type": "phrase",
+    "value": "light up",
+    "trans": "（脸、眼）容光焕发，露出喜色；照亮，变亮"
+   },
+   {
+    "type": "word",
+    "word": "lighting",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "照明；布光"
+     }
+    ],
+    "id": "0d9765ea-f348-4f5c-8a09-f9dc34c3c942"
+   },
+   {
+    "type": "word",
+    "word": "lighten",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）变亮"
+     }
+    ],
+    "id": "7b42c1d6-927b-40f4-a746-4b3d46c96cb6"
+   },
+   {
+    "type": "word",
+    "word": "lightning",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "闪电"
+     },
+     {
+      "type": "adj",
+      "des": "闪电似的，极快的"
+     }
+    ],
+    "id": "28f32022-d666-4890-93fc-7f72366943f2"
+   },
+   {
+    "type": "word",
+    "word": "lighthouse",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "灯塔"
+     }
+    ],
+    "id": "d6f426f4-63b7-4b54-beab-ac13a3fe8565"
+   }
+  ]
+ },
+ {
+  "id": "4c29803c-7279-45d6-8e07-fb711db284cc",
+  "word": "like",
+  "sense": 1,
+  "page": 191,
+  "phonetic": "laɪk",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "像"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "unlike",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "prep",
+      "des": "不像，和……不同"
+     },
+     {
+      "type": "adj",
+      "des": "不像的，不同的"
+     }
+    ],
+    "id": "7ad8e9b3-c4a2-4729-a6eb-6a95822e9d91"
+   },
+   {
+    "type": "word",
+    "word": "alike",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "一样地；相似地"
+     },
+     {
+      "type": "adj",
+      "des": "同样的；相像的"
+     }
+    ],
+    "id": "09625065-c471-4429-add6-895652a3105f"
+   }
+  ]
+ },
+ {
+  "id": "d4b02d54-75b2-4d49-84aa-d53f2ffa9744",
+  "word": "like",
+  "sense": 2,
+  "page": 192,
+  "phonetic": "laɪk",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "喜欢；想要"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "one’s likes and dislikes",
+    "trans": "某人的好恶"
+   },
+   {
+    "type": "word",
+    "word": "dislike",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "不喜欢"
+     },
+     {
+      "type": "n",
+      "des": "不喜欢"
+     }
+    ],
+    "id": "1368da3d-bf55-4b2b-8ef0-029cabede9b2"
+   },
+   {
+    "type": "phrase",
+    "value": "dislike doing",
+    "trans": "不喜欢做"
+   }
+  ]
+ },
+ {
+  "id": "717fe407-60b0-4ccb-b9aa-2dd37586cf48",
+  "word": "likely",
+  "sense": 1,
+  "page": 192,
+  "phonetic": "ˈlaɪklɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "很可能"
+   },
+   {
+    "type": "adv",
+    "des": "很可能"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "sth./sb. be likely to do / It is likely that ...",
+    "trans": "很可能……",
+    "example": [
+     {
+      "value": "Only those who face challenges bravely are likely to succeed.",
+      "trans": "只有勇敢面对挑战的人才有可能成功。"
+     },
+     {
+      "value": "It is likely that only those who face challenges bravely will succeed.",
+      "trans": "只有勇敢面对挑战的人才有可能成功。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "unlikely",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不太可能的"
+     }
+    ],
+    "id": "43959010-cf0e-4fa2-80a2-87430df3a106"
+   },
+   {
+    "type": "word",
+    "word": "likelihood",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "可能性"
+     }
+    ],
+    "id": "17ca6d7e-8c4d-4640-a853-805af665688a"
+   }
+  ]
+ },
+ {
+  "id": "60d17bd6-17cf-4cbb-a73f-4f4342bf2a57",
+  "word": "limit",
+  "sense": 1,
+  "page": 192,
+  "phonetic": "ˈlɪmɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "限制"
+   },
+   {
+    "type": "vt",
+    "des": "限制"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "limit ... to",
+    "trans": "把……限定在……内",
+    "example": [
+     {
+      "value": "As Senior Three students, we shouldn’t limit our ideals to college education.",
+      "trans": "作为高三学生，我们不应该将理想局限于大学教育。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "without limit",
+    "trans": "无限地；无限制地；毫无节制地"
+   },
+   {
+    "type": "word",
+    "word": "limitation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "限制"
+     }
+    ],
+    "id": "4ceadb9e-2baf-4b82-8b8f-7aa10301346e"
+   },
+   {
+    "type": "word",
+    "word": "limitless",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "无限的；无限制的"
+     }
+    ],
+    "id": "58d904c9-abde-4b40-8159-8d3e8bef6e82"
+   },
+   {
+    "type": "word",
+    "word": "unlimited",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "无限的；无限制的"
+     }
+    ],
+    "id": "6d6b4e2c-7192-4255-8ae0-00c6d00bb46b"
+   }
+  ]
+ },
+ {
+  "id": "8e61b01d-6666-4c6d-851e-99f6cf0fd1e2",
+  "word": "limited",
+  "sense": 1,
+  "page": 192,
+  "phonetic": "ˈlɪmɪtɪd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "有限的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "cef35c99-3675-4edf-a2ed-95d900caca0a",
+  "word": "line",
+  "sense": 1,
+  "page": 192,
+  "phonetic": "laɪn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "线；行，排，列；电话线"
+   },
+   {
+    "type": "vt",
+    "des": "沿……排列"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in / out of line with",
+    "trans": "与……一致/不一致"
+   },
+   {
+    "type": "phrase",
+    "value": "The line is busy/engaged.",
+    "trans": "电话占线。"
+   },
+   {
+    "type": "phrase",
+    "value": "line up",
+    "trans": "排队（等候）；（使）排成行"
+   },
+   {
+    "type": "word",
+    "word": "underline",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "在……之下划线；强调"
+     }
+    ],
+    "id": "777b9e2d-9e9e-40d7-b73d-c8895a10cc7c"
+   },
+   {
+    "type": "word",
+    "word": "hotline",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "热线（电话）"
+     }
+    ],
+    "id": "fa1b6bf6-ba51-43c9-8a41-ed8b1662bdde"
+   }
+  ]
+ },
+ {
+  "id": "a4a6ef41-6860-4893-a4c0-42dff73ab1c6",
+  "word": "link",
+  "sense": 1,
+  "page": 192,
+  "phonetic": "lɪŋk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "连接；联系"
+   },
+   {
+    "type": "n",
+    "des": "连接；联系"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "link A to/with B",
+    "trans": "把 A 与 B 连接/联系起来"
+   },
+   {
+    "type": "phrase",
+    "value": "be linked to/with",
+    "trans": "与……有关"
+   }
+  ]
+ },
+ {
+  "id": "49f99a62-9e9d-4e1b-a578-d7310e6566b8",
+  "word": "lion",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlaɪən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "狮子"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "87a63943-a65a-4b84-a7a8-ee9919f8a6c5",
+  "word": "liquid",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪkwɪd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "液体（的）；液态（的）"
+   },
+   {
+    "type": "adj",
+    "des": "液体（的）；液态（的）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c39ddd42-991f-407c-b937-7f589d40debc",
+  "word": "list",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "lɪst",
+  "trans": [
+   {
+    "type": "n",
+    "des": "一览表，清单"
+   },
+   {
+    "type": "vt",
+    "des": "把……列成（或列入）一览表；列举"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "on the list",
+    "trans": "在清单上"
+   },
+   {
+    "type": "phrase",
+    "value": "make a list of",
+    "trans": "把……列一张清单",
+    "example": [
+     {
+      "value": "Make a list of what you want to buy before going to the supermarket.",
+      "trans": "去超市前将所需物品列个清单。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be listed as",
+    "trans": "被列为……",
+    "example": [
+     {
+      "value": "Many animals are listed as endangered species.",
+      "trans": "许多动物都被列为濒危物种。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "7d688fd2-ba78-4ee2-9c05-02e77fd1507c",
+  "word": "listen",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪsən",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "听；听从"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "listener",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "听众"
+     }
+    ],
+    "id": "850950f8-834f-4516-a530-2f8b424a9c98"
+   }
+  ]
+ },
+ {
+  "id": "67d75401-087c-4f74-9b8f-99135014f201",
+  "word": "literally",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪtərəlɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "字面上地；真地，确实地"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d862e0c3-29c5-457e-9c76-66207dcbe712",
+  "word": "literary",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪtərərɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "文学的；精通文学的；书面的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "literacy",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "读写能力，识字；（某领域的）知识，能力；精通文学"
+     }
+    ],
+    "id": "7e1f6c72-e493-46c8-bfa6-cfb2223262ef"
+   },
+   {
+    "type": "word",
+    "word": "literate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有读写能力的；通晓的；精通文学的"
+     },
+     {
+      "type": "n",
+      "des": "有文化的人"
+     }
+    ],
+    "id": "8d258e76-891b-4658-9e80-6d10b38e0830"
+   },
+   {
+    "type": "word",
+    "word": "illiterate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不会读写的；无知的"
+     },
+     {
+      "type": "n",
+      "des": "文盲"
+     }
+    ],
+    "id": "2896d8f9-bad0-45f1-86e0-d32d508a5a06"
+   }
+  ]
+ },
+ {
+  "id": "bb8b655a-47ac-442e-ba7c-606a369a163f",
+  "word": "literature",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪtərətʃə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "文学（作品）；文献"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "fbfa36bf-f262-4c6c-a43f-eb4f1fef66a0",
+  "word": "litter",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪtə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "垃圾"
+   },
+   {
+    "type": "v",
+    "des": "乱扔垃圾"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "litterbin",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "垃圾箱"
+     }
+    ],
+    "id": "712f08a6-d3fa-47b9-931f-93c9c95520ef"
+   }
+  ]
+ },
+ {
+  "id": "8516e42e-122d-4009-9cc9-ed632e78f33c",
+  "word": "little",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "ˈlɪtl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（直接用）少量，一点儿；（无冠词）很少，几乎没有；小的"
+   },
+   {
+    "type": "pron",
+    "des": "少量；一点儿；很少，几乎没有"
+   },
+   {
+    "type": "adv",
+    "des": "少量；一点儿；很少，几乎没有",
+    "form": "less, least"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "not a little",
+    "trans": "相当多的；相当地"
+   },
+   {
+    "type": "phrase",
+    "value": "little by little",
+    "trans": "一点一点地，逐渐地"
+   }
+  ]
+ },
+ {
+  "id": "e60a7100-f942-4e87-ae7b-0fc66b14c1d9",
+  "word": "live",
+  "sense": 1,
+  "page": 193,
+  "phonetic": "lɪv",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "居住；生活；活"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "live by doing sth.",
+    "trans": "靠……过活，以……为生",
+    "example": [
+     {
+      "value": "Their families have lived by fishing for generations.",
+      "trans": "他们家几代人都以捕鱼为生。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "live on sth.",
+    "trans": "以……为主食；靠（……钱）生活",
+    "example": [
+     {
+      "value": "A family just can’t live on a 500-dollar income a month in America.",
+      "trans": "在美国，每月收入 500 美元根本没法养活一家人。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "live up to",
+    "trans": "达到；符合；不辜负",
+    "example": [
+     {
+      "value": "He failed to live up to his parents’ expectations.",
+      "trans": "他辜负了父母的期望。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "live with",
+    "trans": "忍受，容忍"
+   },
+   {
+    "type": "word",
+    "word": "liv(e)able",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "适于居住的"
+     }
+    ],
+    "id": "1282a21b-c0b8-4a97-92d8-9082f1ab4270"
+   },
+   {
+    "type": "word",
+    "word": "livelihood",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "生计"
+     }
+    ],
+    "id": "84062252-e738-4b7a-b731-ca8162fc0fd0"
+   },
+   {
+    "type": "word",
+    "word": "outlive",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "比……活得长；在（事故等）中幸存"
+     }
+    ],
+    "id": "57c17852-9248-4f7b-a491-5bf1ddcaf533"
+   },
+   {
+    "type": "word",
+    "word": "short-lived",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "短命的；短暂的"
+     }
+    ],
+    "id": "600700c7-8337-4db9-bc9d-8c6797371aea"
+   }
+  ]
+ },
+ {
+  "id": "0a15c041-14fb-492d-a08e-390ca3d5a553",
+  "word": "live",
+  "sense": 2,
+  "page": 194,
+  "phonetic": "laɪv",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "活的；现场直播的"
+   },
+   {
+    "type": "adv",
+    "des": "现场直播地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be broadcast live",
+    "trans": "现场直播……",
+    "example": [
+     {
+      "value": "The opening ceremony of the Winter Olympics was broadcast live to the whole world and was spoken highly of.",
+      "trans": "冬奥会开幕式对全球进行了实况转播，获得了高度赞誉。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de5fce5c-9ae7-4ff9-9896-241c18dd57ad",
+  "word": "lively",
+  "sense": 1,
+  "page": 194,
+  "phonetic": "ˈlaɪvlɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "活泼的；充满活力的；逼真的，生动的，栩栩如生的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e43a5d92-2ff4-47cc-a181-71adb9081bf3",
+  "word": "living",
+  "sense": 1,
+  "page": 194,
+  "phonetic": "ˈlɪvɪŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "活（着）的；（语言）仍在使用的"
+   },
+   {
+    "type": "n",
+    "des": "生计"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "make/earn a/one’s living (by ...)",
+    "trans": "（靠……）谋生",
+    "example": [
+     {
+      "value": "She makes a living by growing flowers in the small mountain village.",
+      "trans": "她在那个小山村以种花为生。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "37aa3dbe-4419-460e-93f9-00ab830e581a",
+  "word": "load",
+  "sense": 1,
+  "page": 194,
+  "phonetic": "ləʊd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "装载；上客"
+   },
+   {
+    "type": "n",
+    "des": "负荷；负担"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a load of = loads of",
+    "trans": "大量，许多"
+   },
+   {
+    "type": "word",
+    "word": "unload",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "卸载；让（人）下车"
+     }
+    ],
+    "id": "93513bb2-2782-4cda-a0be-854c666fa91f"
+   },
+   {
+    "type": "word",
+    "word": "overload",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使负荷过重；使负担过重"
+     },
+     {
+      "type": "n",
+      "des": "超载负荷"
+     }
+    ],
+    "id": "0749d142-f9b8-445b-984e-5f536c1d00a1"
+   },
+   {
+    "type": "word",
+    "word": "workload",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "工作量，工作负荷"
+     }
+    ],
+    "id": "2054af59-05b2-446c-b896-367c772f3d46"
+   }
+  ]
+ },
+ {
+  "id": "983f937f-676f-4d35-8aa2-0b45c907750d",
+  "word": "loan",
+  "sense": 1,
+  "page": 194,
+  "phonetic": "ləʊn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "贷款；借出"
+   },
+   {
+    "type": "vt",
+    "des": "贷款；借出"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "73112365-625d-4549-92cd-6d1f118b2e61",
+  "word": "local",
+  "sense": 1,
+  "page": 194,
+  "phonetic": "ˈləʊkəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "当地的；地方性的"
+   },
+   {
+    "type": "n",
+    "des": "（常用复数）当地居民，本地人"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9e34a987-1a34-49df-85fc-53e9a5a117df",
+  "word": "location",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "ləʊˈkeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "位置，地点；定位"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "locate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "确定……的位置；使……坐落于"
+     }
+    ],
+    "example": [
+     {
+      "value": "Rescue planes are trying to locate the missing sailors.",
+      "trans": "救援飞机正在努力查明失踪水手的下落。"
+     },
+     {
+      "value": "Where shall we locate our new office in Shanghai?",
+      "trans": "在上海我们可以在哪里设立我们的新办事处呢？"
+     }
+    ],
+    "id": "802dfb63-54c4-42dc-ac76-c418b14bde15"
+   },
+   {
+    "type": "phrase",
+    "value": "be located in",
+    "trans": "坐落于……",
+    "example": [
+     {
+      "value": "The stadium is located in the city center, which makes it easy for all the people to get there.",
+      "trans": "这个体育场位于市中心，这使大家很容易到达那里。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "relocate",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）迁移；重新安置"
+     }
+    ],
+    "id": "de397ba5-f128-402b-a504-0cbfc25d90fe"
+   }
+  ]
+ },
+ {
+  "id": "f4c17a41-58f9-4dc0-a88d-6f3be9ae1829",
+  "word": "lock",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "lɒk",
+  "trans": [
+   {
+    "type": "v",
+    "des": "锁"
+   },
+   {
+    "type": "n",
+    "des": "锁"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "unlock",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "开锁"
+     }
+    ],
+    "id": "a1033f76-8ad8-4774-9858-8663df2209f3"
+   },
+   {
+    "type": "word",
+    "word": "unlocked",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "未上锁的"
+     }
+    ],
+    "id": "075275aa-2020-4e66-93ed-8d9ef1480529"
+   }
+  ]
+ },
+ {
+  "id": "74ae6b59-2825-437b-813b-43526420cc4a",
+  "word": "locker",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "ˈlɒkə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "锁柜"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4b9d42b0-a85e-40d0-b6d2-b8a44cf201b7",
+  "word": "log",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "lɒg",
+  "trans": [
+   {
+    "type": "n",
+    "des": "原木；木料"
+   },
+   {
+    "type": "v",
+    "des": "采伐；【计】登录",
+    "form": "-gg-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d51e1948-6593-466d-b2f3-ca62924b1553",
+  "word": "logical",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "ˈlɒdʒɪkl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "逻辑（学）的；符合逻辑的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "logic",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "逻辑（学）"
+     }
+    ],
+    "id": "937cc5ee-12e7-4225-9712-f40bb776b614"
+   },
+   {
+    "type": "word",
+    "word": "illogical",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不合逻辑的"
+     }
+    ],
+    "id": "4910c240-a95d-453b-b6ca-1ebd8e615236"
+   }
+  ]
+ },
+ {
+  "id": "4a526f02-3b91-4e66-970c-a5ff12b29e9b",
+  "word": "London",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "ˈlʌndən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "伦敦（英国首都）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "Londoner",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "伦敦人"
+     }
+    ],
+    "id": "27df63e8-3703-48ae-9d62-7f56d703d3f7"
+   }
+  ]
+ },
+ {
+  "id": "84663eb0-8fce-4fc5-b331-8298c64af5bc",
+  "word": "lonely",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "ˈləʊnlɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "寂寞的，孤独的；（置于名词前）偏僻的，人迹罕至的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "loneliness",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "寂寞，孤独"
+     }
+    ],
+    "id": "ea902ed2-81b2-466b-a39d-0ef8d9d8c55c"
+   }
+  ]
+ },
+ {
+  "id": "a26dd7d4-20b5-440d-bf3a-bdba7eef4743",
+  "word": "long",
+  "sense": 1,
+  "page": 195,
+  "phonetic": "lɒŋ",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "渴望"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "long for sth.",
+    "trans": "渴望某物",
+    "example": [
+     {
+      "value": "Many people who struggle in big cities long for the pleasure of a slow-paced life.",
+      "trans": "许多在大都市里奋斗的人向往慢节奏生活的乐趣。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "long (for sb.) to do",
+    "trans": "渴望（某人）做",
+    "example": [
+     {
+      "value": "He longed to do something for those kids suffering from AIDS.",
+      "trans": "他渴望能为那些艾滋病儿做些事情。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1f3849d0-a7a1-431c-b98e-f595fc853fc3",
+  "word": "long",
+  "sense": 2,
+  "page": 196,
+  "phonetic": "lɒŋ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "长的；长时间的"
+   },
+   {
+    "type": "adv",
+    "des": "长久地；长期地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "no longer",
+    "trans": "不再",
+    "example": [
+     {
+      "value": "To people’s delight, the Suzhou River is no longer what it used to be.",
+      "trans": "人们高兴的是，苏州河不再是以前的样子了。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "as long as",
+    "trans": "只要（连）; 长达；与……一样长",
+    "example": [
+     {
+      "value": "As long as you have a dream, you may find a stage of your own.",
+      "trans": "只要有梦想，你就可能找到自己的舞台。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "before long",
+    "trans": "不久以后"
+   }
+  ]
+ },
+ {
+  "id": "c3ad776e-2b05-40d0-8b35-c49ea19bb734",
+  "word": "look",
+  "sense": 1,
+  "page": 196,
+  "phonetic": "lʊk",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "看；看起来，显得"
+   },
+   {
+    "type": "n",
+    "des": "看；表情；（常用复数）容貌，美貌"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "look after",
+    "trans": "照顾",
+    "example": [
+     {
+      "value": "Sit down for a while, and I will look after these six pieces of luggage.",
+      "trans": "你坐一会，我来看管这六件行李。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "look around/about",
+    "trans": "环视，向四下看；东张西望"
+   },
+   {
+    "type": "phrase",
+    "value": "look back on/upon/to",
+    "trans": "回顾",
+    "example": [
+     {
+      "value": "We should not only look back on the past but also look forward to the future.",
+      "trans": "我们不仅要回顾过去，更要展望未来。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "look down on/upon",
+    "trans": "轻视",
+    "example": [
+     {
+      "value": "Teachers shouldn’t look down on the students who make trouble occasionally.",
+      "trans": "老师不应该看不起偶尔制造麻烦的学生。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "look for",
+    "trans": "寻找"
+   },
+   {
+    "type": "phrase",
+    "value": "look forward to",
+    "trans": "盼望，期待",
+    "example": [
+     {
+      "value": "We are looking forward to attending the opening ceremony of the art festival.",
+      "trans": "我们盼望能参加艺术节开幕式。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "look into",
+    "trans": "调查"
+   },
+   {
+    "type": "phrase",
+    "value": "look on",
+    "trans": "旁观"
+   },
+   {
+    "type": "phrase",
+    "value": "look on/upon ... as",
+    "trans": "把……看作……"
+   },
+   {
+    "type": "phrase",
+    "value": "look out",
+    "trans": "注意，小心"
+   },
+   {
+    "type": "phrase",
+    "value": "look out of",
+    "trans": "从……朝外看"
+   },
+   {
+    "type": "phrase",
+    "value": "look over",
+    "trans": "察看"
+   },
+   {
+    "type": "phrase",
+    "value": "look through",
+    "trans": "浏览；检查；看穿，识破"
+   },
+   {
+    "type": "phrase",
+    "value": "look to",
+    "trans": "依靠，指望"
+   },
+   {
+    "type": "phrase",
+    "value": "look up ... (in ...)",
+    "trans": "（在词典、参考书等中）查阅……",
+    "example": [
+     {
+      "value": "You needn’t look up every new word you come across in reading.",
+      "trans": "阅读时，你不必碰到生词就查词典。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "look up to",
+    "trans": "尊敬，敬仰"
+   },
+   {
+    "type": "word",
+    "word": "overlook",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "忽视；俯视，眺望"
+     }
+    ],
+    "example": [
+     {
+      "value": "The pretty and comfortable rooms overlook a flower-filled garden.",
+      "trans": "从那些漂亮、舒适的房间可以看见一个花团锦簇的花园。"
+     }
+    ],
+    "id": "3b7f80ac-4e51-47c0-8a82-9ee9f1df48d8"
+   }
+  ]
+ },
+ {
+  "id": "3a9f9e9a-9ea3-4bf5-a11b-eb202fa8010f",
+  "word": "loose",
+  "sense": 1,
+  "page": 197,
+  "phonetic": "luːs",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "松的；松散的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "loosen",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "松开；放松"
+     }
+    ],
+    "id": "0b0fd8bc-031b-47e3-b75d-4f6e829d811d"
+   }
+  ]
+ },
+ {
+  "id": "d2e636eb-3b74-4eec-977b-9cbd5fcd8e8d",
+  "word": "lose",
+  "sense": 1,
+  "page": 197,
+  "phonetic": "luːz",
+  "trans": [
+   {
+    "type": "v",
+    "des": "失去；损失；丢失；输掉；（钟、表）走慢"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "lose oneself = lose one’s way = be/get lost",
+    "trans": "迷路"
+   },
+   {
+    "type": "word",
+    "word": "lost",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "失去的；丢失的；输掉的；迷路的；迷惘的；沉迷的"
+     }
+    ],
+    "id": "baede94a-4b48-499e-ba6f-822f486f4819"
+   },
+   {
+    "type": "phrase",
+    "value": "be lost in",
+    "trans": "沉迷于……",
+    "example": [
+     {
+      "value": "Lost in thought, she didn’t notice what was going on outside.",
+      "trans": "陷入沉思，她没有注意到外面发生的事情。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "the Lost and Found",
+    "trans": "失物招领处"
+   },
+   {
+    "type": "word",
+    "word": "loser",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（比赛等的）输者，败者；失败者"
+     }
+    ],
+    "id": "5d4693ee-e47f-4d78-b673-57d70bfedb30"
+   }
+  ]
+ },
+ {
+  "id": "40fb2067-2a13-4e95-ab13-75c55ca210bc",
+  "word": "loss",
+  "sense": 1,
+  "page": 197,
+  "phonetic": "lɒs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "失去；损失；丢失；输，失利"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "at a loss (wh- / for sth.)",
+    "trans": "茫然不知所措",
+    "example": [
+     {
+      "value": "The teacher asked her a question so suddenly that she was at a loss how to answer it.",
+      "trans": "老师冷不丁问了她一个问题，她不知如何回答。"
+     },
+     {
+      "value": "The teacher asked her a question so suddenly that she was at a loss for an answer.",
+      "trans": "老师冷不丁问了她一个问题，她不知如何回答。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "53460537-41b8-4e11-b7b3-d74ae2109df5",
+  "word": "lot",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "lɒt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "许多；抽签；（作某种用途的）一块地，场地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "draw lots",
+    "trans": "抽签（决定）"
+   },
+   {
+    "type": "word",
+    "word": "lottery",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "彩票抽奖；碰运气的事"
+     }
+    ],
+    "id": "a67f663c-cab1-423d-9b6c-8d956180f930"
+   }
+  ]
+ },
+ {
+  "id": "74ad0a5d-525d-48c0-b4ba-0df5efb92905",
+  "word": "loud",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "laʊd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "响亮的，大声的；嘈杂的，喧闹的"
+   },
+   {
+    "type": "adv",
+    "des": "大声地"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "loudly",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "大声地；嘈杂地，喧闹地"
+     }
+    ],
+    "id": "f2e4610d-4ab0-4911-9a87-ec2d4f2904ac"
+   }
+  ]
+ },
+ {
+  "id": "22ecbbd6-a7a3-41c3-bcdc-c4b0dffa92ac",
+  "word": "love",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "lʌv",
+  "trans": [
+   {
+    "type": "v",
+    "des": "爱；喜欢"
+   },
+   {
+    "type": "n",
+    "des": "爱；喜欢"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "fall in love with",
+    "trans": "爱上……"
+   },
+   {
+    "type": "word",
+    "word": "loving",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "爱的；爱好……的，钟爱……的（构成复合词）"
+     }
+    ],
+    "id": "6905e91a-7483-49b2-b48d-4815ae946181"
+   },
+   {
+    "type": "word",
+    "word": "lov(e)able",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可爱的"
+     }
+    ],
+    "id": "9cf632c0-b314-4b59-9858-36c8f3ceab62"
+   },
+   {
+    "type": "word",
+    "word": "lover",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "爱好者；情人"
+     }
+    ],
+    "id": "13e49ef5-485a-4b15-a0b9-c86a3239ae3d"
+   },
+   {
+    "type": "word",
+    "word": "beloved",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "深爱的"
+     }
+    ],
+    "id": "a0a82701-80c8-4367-a9b6-1444cd60ef5c"
+   }
+  ]
+ },
+ {
+  "id": "73f5a8c5-bd27-4b44-b317-f0b95f9de150",
+  "word": "lovely",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ˈlʌvlɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "可爱的；好看的；美好的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "25b21f9f-1af8-48d8-a2e3-8988011b5683",
+  "word": "low",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ləʊ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "低"
+   },
+   {
+    "type": "adv",
+    "des": "低"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "31318671-51a5-45bc-a766-75a97f798575",
+  "word": "lower",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ˈləʊə(r)",
+  "trans": [
+   {
+    "type": "v",
+    "des": "降低"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "47882028-9ba2-4bbb-a93a-724c65cfec8a",
+  "word": "luck",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "lʌk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "运气；幸运"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "try one’s luck",
+    "trans": "碰碰运气"
+   }
+  ]
+ },
+ {
+  "id": "67958cef-8032-4d8a-bcaf-3c17e517ec9a",
+  "word": "lucky",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ˈlʌkɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "幸运的",
+    "form": "luckier, luckiest"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "unlucky",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不幸的；不吉利的"
+     }
+    ],
+    "id": "4058ad73-3533-4394-a534-09633bea2b5d"
+   }
+  ]
+ },
+ {
+  "id": "d4606596-76df-44de-922f-dd8f73db2d42",
+  "word": "luggage",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ˈlʌgɪdʒ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "行李"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6ee990c4-17c7-47e9-8a9a-02fe53b946b5",
+  "word": "lunar",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ˈluːnə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "月球的；月亮的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the lunar New Year",
+    "trans": "农历新年"
+   }
+  ]
+ },
+ {
+  "id": "c80ee8c2-8d57-4378-b0e4-92762d7f2b0b",
+  "word": "lunch",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "lʌntʃ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "午餐"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "02a2fcc4-cb93-4f26-b95c-eec4f0e103a7",
+  "word": "lung",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "lʌŋ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "肺"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "473f5a81-ed4f-4202-ba2c-1c69cf3d6ff8",
+  "word": "luxury",
+  "sense": 1,
+  "page": 198,
+  "phonetic": "ˈlʌkʃərɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "奢侈（品）；豪华"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "luxurious",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "奢侈的；豪华的"
+     }
+    ],
+    "id": "43934777-b32e-4f53-86e3-46f5b3a84f6f"
+   }
+  ]
+ }
+]

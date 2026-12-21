@@ -1,0 +1,5551 @@
+[
+  {
+    "id": "a824af7b-be2a-44cb-8f9a-0e87e9550044",
+    "word": "daily",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "ˈdeɪlɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "每日的；日常的"
+      },
+      {
+        "type": "adv",
+        "des": "每日"
+      },
+      {
+        "type": "n",
+        "des": "日报"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in one’s daily life",
+        "trans": "在日常生活中"
+      }
+    ]
+  },
+  {
+    "id": "7cca4742-0ac2-469c-8e9b-4b83d69df33d",
+    "word": "damage",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "ˈdæmɪdʒ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "损害；损坏"
+      },
+      {
+        "type": "n",
+        "des": "损害；损坏"
+      },
+      {
+        "type": "n",
+        "des": "（用复数）赔偿金"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bdc6e11e-abfd-4a31-b45f-499712c9d62f",
+    "word": "damp",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "dæmp",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "潮湿（的）"
+      },
+      {
+        "type": "n",
+        "des": "潮湿（的）"
+      },
+      {
+        "type": "vt",
+        "des": "使潮湿"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e4e5347e-edcf-4c74-abea-6a7d1bb481e9",
+    "word": "dance",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "dɑːns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "舞蹈；舞会"
+      },
+      {
+        "type": "v",
+        "des": "跳舞；跳动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dancer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "舞者"
+          }
+        ],
+        "id": "42575e72-4426-46cd-b1bf-afa123a4b805"
+      }
+    ]
+  },
+  {
+    "id": "1ad940a1-c4ea-4b84-a26a-1902e32afa32",
+    "word": "danger",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "ˈdeɪndʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "危险"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in danger (of ...)",
+        "trans": "处于（……的）危险中",
+        "example": [
+          {
+            "value": "He remains unconscious and is in danger of losing his life at any moment.",
+            "trans": "他仍然昏迷不醒，随时有生命危险。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "out of danger",
+        "trans": "脱离危险"
+      },
+      {
+        "type": "word",
+        "word": "endanger",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "危及；使濒危"
+          }
+        ],
+        "id": "bd59ea48-c877-4020-a081-160792108989"
+      },
+      {
+        "type": "phrase",
+        "value": "endangered species",
+        "trans": "濒危物种"
+      }
+    ]
+  },
+  {
+    "id": "0f9edea7-10e4-449b-98d3-13d83099a17a",
+    "word": "dangerous",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "ˈdeɪndʒərəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "危险的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "440deb87-220b-42c8-99bb-50535a934e0a",
+    "word": "dare",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "deə(r)",
+    "trans": [
+      {
+        "type": "aux",
+        "des": "敢（作情态动词时不用于肯定句）"
+      },
+      {
+        "type": "vt",
+        "des": "敢（作情态动词时不用于肯定句）"
+      }
+    ],
+    "ext": [],
+    "example": [
+      {
+        "value": "Since he was stuck in a lift a year ago, he hasn’t dared to get back into one.",
+        "trans": "自从一年前被困在电梯里之后，他就再也没敢乘过电梯。"
+      }
+    ]
+  },
+  {
+    "id": "cc87c491-2823-44cb-853a-c04f67c31601",
+    "word": "dark",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "dɑːk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "黑暗的；深色的，黑的"
+      },
+      {
+        "type": "n",
+        "des": "黑暗，暗处；天黑"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the dark",
+        "trans": "在黑暗中；一无所知"
+      },
+      {
+        "type": "word",
+        "word": "darkness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "黑暗"
+          }
+        ],
+        "id": "0528736d-25d5-4578-bf48-f3b94f23ec38"
+      }
+    ]
+  },
+  {
+    "id": "9cfe7652-a90f-4ea7-bd8c-114d7c3f7370",
+    "word": "data",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "ˈdeɪtə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "数据；资料",
+        "form": "datum /ˈdeɪtəm/ 的复数"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "688ec3ba-9e48-4f31-861d-6fe8f98b84ac",
+    "word": "database",
+    "sense": 1,
+    "page": 83,
+    "phonetic": "ˈdeɪtəbeɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "数据库"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c223b5f2-d03b-45a1-aa0f-d02a5b9f973b",
+    "word": "date",
+    "sense": 1,
+    "page": 84,
+    "phonetic": "deɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "日期；（男女间的）约会"
+      },
+      {
+        "type": "vt",
+        "des": "给……注明日期；确定……的年代；与（异性朋友）约会"
+      },
+      {
+        "type": "vi",
+        "des": "追溯；约会"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "out of date",
+        "trans": "过时的；过期的（作定语时用连字符形式）"
+      },
+      {
+        "type": "phrase",
+        "value": "to date",
+        "trans": "至今"
+      },
+      {
+        "type": "phrase",
+        "value": "date from = date back to",
+        "trans": "追溯到，始于（用一般现在时）",
+        "example": [
+          {
+            "value": "These well-preserved historical buildings date back to the 1560s.",
+            "trans": "这些保存完好的历史建筑可以追溯到16世纪60年代。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "outdated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "过时的"
+          }
+        ],
+        "id": "2a9ce289-5028-4720-a065-8fc8200519ef"
+      },
+      {
+        "type": "word",
+        "word": "up-to-date",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "最新的（置于名词前，否则用分写形式）"
+          }
+        ],
+        "id": "3550cf47-06a6-465b-832c-424e458b39c8"
+      }
+    ]
+  },
+  {
+    "id": "8950e2da-1cc5-42b6-bae0-7c23162b09f7",
+    "word": "daughter",
+    "sense": 1,
+    "page": 84,
+    "phonetic": "ˈdɔːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "女儿"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "66755513-d8aa-4868-87df-d50198919db3",
+    "word": "dawn",
+    "sense": 1,
+    "page": 84,
+    "phonetic": "dɔːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "黎明，拂晓；开端"
+      },
+      {
+        "type": "vi",
+        "des": "破晓；开始；被理解，被领悟"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at dawn",
+        "trans": "天亮时"
+      },
+      {
+        "type": "phrase",
+        "value": "It dawned on sb. that/wh- ...",
+        "trans": "某人开始明白、领悟……",
+        "example": [
+          {
+            "value": "When I reached the first station, it suddenly dawned on me that I was on the wrong train.",
+            "trans": "我到第一站时，突然发觉自己坐错火车了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "sth. dawned on sb.",
+        "trans": "某人开始明白、领悟……",
+        "example": [
+          {
+            "value": "The awful truth dawned on him.",
+            "trans": "他开始认识到可怕的事实。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "99d7c976-0c66-4c8c-9746-d7a223f16c8b",
+    "word": "day",
+    "sense": 1,
+    "page": 84,
+    "phonetic": "deɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "天，日子；白天；时代"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to this day",
+        "trans": "至今（与现在完成时连用）"
+      },
+      {
+        "type": "phrase",
+        "value": "the other day",
+        "trans": "前几天"
+      },
+      {
+        "type": "phrase",
+        "value": "day after day",
+        "trans": "日复一日"
+      },
+      {
+        "type": "phrase",
+        "value": "day by day",
+        "trans": "一天天地"
+      },
+      {
+        "type": "phrase",
+        "value": "day and night",
+        "trans": "日以继夜"
+      },
+      {
+        "type": "phrase",
+        "value": "in one’s school days",
+        "trans": "在学生时代"
+      },
+      {
+        "type": "word",
+        "word": "daybreak",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "破晓，黎明"
+          }
+        ],
+        "id": "d9ba677f-5506-400e-8390-0f6594598699"
+      },
+      {
+        "type": "word",
+        "word": "daylight",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "日光；日间"
+          }
+        ],
+        "id": "a433c099-8382-473d-ba1d-29a6465944bf"
+      },
+      {
+        "type": "word",
+        "word": "daytime",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "白天（的）"
+          },
+          {
+            "type": "adj",
+            "des": "白天（的）"
+          }
+        ],
+        "id": "c8bf6b25-ca24-46dd-9e68-9a9e8f0b9868"
+      },
+      {
+        "type": "phrase",
+        "value": "in the daytime",
+        "trans": "在白天"
+      },
+      {
+        "type": "word",
+        "word": "day-to-day",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "每天的；日常的"
+          }
+        ],
+        "id": "fdea1539-9b04-49c1-9caa-e304428c3a53"
+      }
+    ]
+  },
+  {
+    "id": "1a7f7014-fa37-4912-8fee-b3672a230ba1",
+    "word": "dead",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "ded",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "死亡的；死一般的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "deadly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "致命的"
+          }
+        ],
+        "id": "a9ff570f-06a3-446d-bd63-f31e14d01684"
+      }
+    ]
+  },
+  {
+    "id": "5464e993-0e5c-4910-98a1-91f9e443823f",
+    "word": "deadline",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "ˈdedlaɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "最后期限"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "set a deadline for",
+        "trans": "设定……的截止时间"
+      },
+      {
+        "type": "phrase",
+        "value": "meet/miss the deadline",
+        "trans": "赶上/错过截止时间"
+      }
+    ]
+  },
+  {
+    "id": "d1722241-3c95-49c4-ac28-39cbd53f0aa1",
+    "word": "deaf",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "def",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "聋的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "deafen",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使聋"
+          }
+        ],
+        "id": "763b53ca-dc82-4213-8df6-a085d9437fa9"
+      }
+    ]
+  },
+  {
+    "id": "786a537a-cc87-4d22-a84e-b879588ad4e2",
+    "word": "deal",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "diːl",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "处理，对付；涉及，论及"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "deal with",
+        "trans": "处理，对付（常用于疑问句）；与……打交道；涉及，论及",
+        "example": [
+          {
+            "value": "He didn’t know how to deal with the situation because of his inexperience.",
+            "trans": "由于经验不足，他不知道如何处理这情形。"
+          },
+          {
+            "value": "We’d better not deal with those who always fail to keep their promises.",
+            "trans": "我们最好不要与言而无信的人打交道。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9f0f04bc-1db0-4e1b-9f41-7d4ca9b0ff97",
+    "word": "deal",
+    "sense": 2,
+    "page": 85,
+    "phonetic": "diːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "数量；交易"
+      },
+      {
+        "type": "vi",
+        "des": "交易"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a great/good deal of",
+        "trans": "大量的（修饰不可数名词）"
+      },
+      {
+        "type": "phrase",
+        "value": "a big deal",
+        "trans": "大事，要事"
+      },
+      {
+        "type": "word",
+        "word": "dealer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "商人；经销商"
+          }
+        ],
+        "id": "11483e18-0bb3-48d2-8621-7c47ce08f98d"
+      }
+    ]
+  },
+  {
+    "id": "8eb49f7a-dc01-4e37-a156-2a32684ba4b2",
+    "word": "dear",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "dɪə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "亲爱的；昂贵的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5fa659d8-79c4-487b-877e-a04fd228bfd5",
+    "word": "death",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "deθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "死；死亡"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "04732d45-8bae-4ae7-8d54-311b0a84a40e",
+    "word": "debate",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "dɪˈbeɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "辩论；争论"
+      },
+      {
+        "type": "n",
+        "des": "辩论；争论"
+      },
+      {
+        "type": "n",
+        "des": "辩论会，辩论赛"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "debatable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有争议的"
+          }
+        ],
+        "id": "f8d2c25a-e084-489a-b1dc-768ebf0e09be"
+      }
+    ]
+  },
+  {
+    "id": "176c470c-17ee-487e-be23-fb8977a17c85",
+    "word": "debt",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "det",
+    "trans": [
+      {
+        "type": "n",
+        "des": "欠债；债务"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in/out of debt",
+        "trans": "负债/不负债"
+      }
+    ]
+  },
+  {
+    "id": "6386ed43-e997-4994-82d0-f8f40f25527c",
+    "word": "decade",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "ˈdekeɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "十年"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "daa01a56-9c26-46c4-a38c-5b3882b885ec",
+    "word": "decent",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "ˈdiːsənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "像样的；得体的；正派的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8cd8e24f-a248-4a2b-8bf4-c904a4b7f151",
+    "word": "decide",
+    "sense": 1,
+    "page": 85,
+    "phonetic": "dɪˈsaɪd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "决定；确定"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "decide (not) to do",
+        "trans": "决定（不）做",
+        "example": [
+          {
+            "value": "I’ve decided not to attend the dinner party unless you promise to go with me.",
+            "trans": "我决定不出席晚宴，除非你答应和我一起去。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eb484116-a799-48a9-96f4-5c77906b0c26",
+    "word": "decision",
+    "sense": 1,
+    "page": 86,
+    "phonetic": "dɪˈsɪʒən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "决定"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make a decision",
+        "trans": "做决定",
+        "example": [
+          {
+            "value": "Please make a decision as early as possible, or you’ll miss the good chance.",
+            "trans": "请尽早做出决定，不然你会坐失良机。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "one’s/a/the decision to do",
+        "trans": "做……的决定"
+      },
+      {
+        "type": "word",
+        "word": "decisive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "决定性的；果断的"
+          }
+        ],
+        "id": "9a10e48c-2509-49df-b158-154e33a757b4"
+      },
+      {
+        "type": "word",
+        "word": "decision-making",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "决策"
+          }
+        ],
+        "id": "87d552aa-11f2-4ca9-ad3f-58afa128fa9d"
+      }
+    ]
+  },
+  {
+    "id": "dcf441f8-ca7e-485b-81ec-3f53f1a569fb",
+    "word": "declare",
+    "sense": 1,
+    "page": 86,
+    "phonetic": "dɪˈkleə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "宣布；声明；（向海关）申报（应纳税物品）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "declaration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "宣布；宣言"
+          }
+        ],
+        "id": "01318d1e-fee6-439b-80c1-a54b0982dd43"
+      }
+    ]
+  },
+  {
+    "id": "6df0d979-6cf0-4b5a-a7de-aef5ce0faa01",
+    "word": "decline",
+    "sense": 1,
+    "page": 86,
+    "phonetic": "dɪˈklaɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "谢绝，婉言拒绝"
+      },
+      {
+        "type": "vi",
+        "des": "减少，下降；衰退"
+      },
+      {
+        "type": "n",
+        "des": "减少，下降；衰退"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8e76a794-f80d-48f4-857d-b8b1ac4f6c93",
+    "word": "decorate",
+    "sense": 1,
+    "page": 86,
+    "phonetic": "ˈdekəreɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "装饰；装潢"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "decoration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "装饰，装潢；（常用复数）装饰物"
+          }
+        ],
+        "id": "c3e0868e-55bb-418c-913f-d418cc925159"
+      },
+      {
+        "type": "word",
+        "word": "decorative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "装饰（性）的"
+          }
+        ],
+        "id": "4d31e026-ea2a-46a8-bbe6-66921c011317"
+      }
+    ]
+  },
+  {
+    "id": "e1d44f36-9095-46ab-b525-7a413da8a8df",
+    "word": "decrease",
+    "sense": 1,
+    "page": 86,
+    "phonetic": "dɪˈkriːs, ˈdiːkriːs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "减少，降低",
+        "form": "动词读音 /dɪˈkriːs/"
+      },
+      {
+        "type": "n",
+        "des": "减少，降低",
+        "form": "名词读音 /ˈdiːkriːs/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2d5f03cd-edc2-4bb3-9f80-dd3d433be448",
+    "word": "dedicate",
+    "sense": 1,
+    "page": 86,
+    "phonetic": "ˈdedɪkeɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "奉献"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "dedicate ... to",
+        "trans": "把……奉献给……",
+        "example": [
+          {
+            "value": "After filming, the director dedicated six months to editing his movie.",
+            "trans": "拍摄完成后，导演花了六个月剪辑影片。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "dedicate oneself to = be dedicated to",
+        "trans": "献身于；致力于",
+        "example": [
+          {
+            "value": "The surgeon immediately dedicated himself to the next operation before he could take a good rest.",
+            "trans": "这位外科医生还没来得及好好休息就立即投入到下一场手术中。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "dedicated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "献身的；投入的，专注的"
+          }
+        ],
+        "id": "d0ea04a2-1d6b-4bc0-af4a-d0767829728a"
+      },
+      {
+        "type": "word",
+        "word": "dedication",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "奉献；献身"
+          }
+        ],
+        "id": "78d33ee5-5d99-48b7-83ca-354c0f807df7"
+      },
+      {
+        "type": "phrase",
+        "value": "dedication to",
+        "trans": "献身于；致力于"
+      }
+    ]
+  },
+  {
+    "id": "b56fb3c7-2ab1-4268-a069-451c482e7b21",
+    "word": "deed",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "diːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "事情；行为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do good deeds",
+        "trans": "做好事"
+      }
+    ]
+  },
+  {
+    "id": "8ef12d18-b8b8-48a7-b0a6-d7107a4ecb9d",
+    "word": "deep",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "diːp",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "深"
+      },
+      {
+        "type": "adv",
+        "des": "深"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "deeply",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "深深地"
+          }
+        ],
+        "id": "66067a26-1de3-4ff2-b08a-74dae403dc65"
+      },
+      {
+        "type": "word",
+        "word": "deepen",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）变深"
+          }
+        ],
+        "id": "0c090e50-f2b4-4253-b788-5d9b2c0c2d2b"
+      }
+    ]
+  },
+  {
+    "id": "3d6a2dfa-79ee-45e8-9786-52d900a8055d",
+    "word": "deer",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "鹿",
+        "form": "[pl.] ~"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ab0d482b-74cc-43f4-9bac-9de88fece40d",
+    "word": "defeat",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈfiːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "打败"
+      },
+      {
+        "type": "n",
+        "des": "打败"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bd0494b3-d2c0-4288-8ece-ec9386a3ad8f",
+    "word": "defence, defense",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈfens",
+    "trans": [
+      {
+        "type": "n",
+        "des": "防御，保卫；辩护"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "defensive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "防御的，保卫的；辩护的"
+          }
+        ],
+        "id": "b80065b0-5e91-4e9e-90a7-7de82ec7334b"
+      }
+    ]
+  },
+  {
+    "id": "48cddab2-7770-4564-af4d-6735f35d1748",
+    "word": "defend",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈfend",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "防御，保卫；为……辩护"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "460d5c61-d455-488d-bb5d-0035105fa7f4",
+    "word": "definitely",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "ˈdefɪnɪtlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "确定地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "95399fa5-e215-4ad1-a310-85e9ee5dd192",
+    "word": "definition",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "ˌdefɪˈnɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "定义"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "define",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "给……下定义；确定"
+          }
+        ],
+        "id": "293df67f-e9cd-4383-915c-7d0e5681f8d4"
+      }
+    ]
+  },
+  {
+    "id": "dd978305-c900-4e9a-965a-7e2af762b85e",
+    "word": "degree",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈɡriː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "程度；度数；学位"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to some/a certain degree",
+        "trans": "在某种程度上"
+      },
+      {
+        "type": "phrase",
+        "value": "to a great/large degree",
+        "trans": "在很大程度上"
+      },
+      {
+        "type": "phrase",
+        "value": "a doctor’s/master’s degree",
+        "trans": "博士/硕士学位"
+      }
+    ]
+  },
+  {
+    "id": "9c255270-b610-4ef5-8d25-c7372f98fb14",
+    "word": "delay",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈleɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "推迟，延期；耽搁，延误"
+      },
+      {
+        "type": "n",
+        "des": "推迟，延期；耽搁，延误"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "delay doing",
+        "trans": "推迟做",
+        "example": [
+          {
+            "value": "As the book needs further revising, he has delayed publishing the book until next year.",
+            "trans": "由于需要作进一步修改，他将书推迟到明年出版。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "without delay",
+        "trans": "毫不迟延地；不容耽搁"
+      }
+    ]
+  },
+  {
+    "id": "8b1514be-b062-4b93-9953-8b9d80a17240",
+    "word": "delete",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈliːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "删除"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "04c79546-8f57-4f92-b444-02a2ee40800e",
+    "word": "delicate",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "ˈdelɪkət",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "精致的；纤细的；脆弱的；易碎的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "db770e70-9729-4ffb-ab67-71bd2b14e3bd",
+    "word": "delicious",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈlɪʃəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "美味的，可口的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "87711d8c-d689-44d6-8667-e0892bfd3253",
+    "word": "delight",
+    "sense": 1,
+    "page": 87,
+    "phonetic": "dɪˈlaɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使高兴"
+      },
+      {
+        "type": "n",
+        "des": "高兴"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to one’s (great) delight",
+        "trans": "令某人（大为）高兴的是"
+      },
+      {
+        "type": "word",
+        "word": "delighted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感到高兴的"
+          }
+        ],
+        "id": "88b01f3b-6c71-4908-a6f9-f8f25e949fb0"
+      },
+      {
+        "type": "word",
+        "word": "delightful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人高兴的"
+          }
+        ],
+        "id": "fc8b30df-6048-438d-ab33-c8fee83816e6"
+      }
+    ]
+  },
+  {
+    "id": "e1b97a52-4c53-4de6-a3eb-8fb36133264f",
+    "word": "deliver",
+    "sense": 1,
+    "page": 88,
+    "phonetic": "dɪˈlɪvə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "递送；发表（演讲等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "deliver sth. to sb.",
+        "trans": "递送某物给某人"
+      },
+      {
+        "type": "word",
+        "word": "delivery",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "递送（物）；演讲方式"
+          }
+        ],
+        "id": "3ce0d7d0-f2e3-4cf3-a524-3790773c3139"
+      },
+      {
+        "type": "phrase",
+        "value": "special/express delivery",
+        "trans": "快递"
+      },
+      {
+        "type": "phrase",
+        "value": "on delivery",
+        "trans": "送达时，货到时"
+      }
+    ]
+  },
+  {
+    "id": "17da417a-389f-4484-ad03-c1858c8537a9",
+    "word": "demand",
+    "sense": 1,
+    "page": 88,
+    "phonetic": "dɪˈmɑːnd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "要求；需要"
+      },
+      {
+        "type": "n",
+        "des": "要求；需要"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "demand to do",
+        "trans": "要求做",
+        "example": [
+          {
+            "value": "He demanded to go abroad for further study, but was refused by his company.",
+            "trans": "他要求出国进修，但被公司拒绝了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "meet one’s demand(s) for sth.",
+        "trans": "满足某人对某物的要求、需求",
+        "example": [
+          {
+            "value": "Our school is making every effort to meet students’ demands for after-class activities.",
+            "trans": "我校正不遗余力地满足学生对课外活动的需求。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in demand",
+        "trans": "有需求的；受欢迎的",
+        "example": [
+          {
+            "value": "It was an unusually hot summer and air conditioners were in great/high demand.",
+            "trans": "那是个格外炎热的夏天，空调的需求量非常大。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "demanding",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "要求高的"
+          }
+        ],
+        "id": "64e10f8b-6c12-4a71-aaba-ec05a1cee4f5"
+      }
+    ]
+  },
+  {
+    "id": "fc79adbb-65dd-433b-8d8b-5952504c5dc7",
+    "word": "demonstrate",
+    "sense": 1,
+    "page": 88,
+    "phonetic": "ˈdemənstreɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "证明；展示；示范"
+      },
+      {
+        "type": "vi",
+        "des": "进行示威游行"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "demonstration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "证明；展示；示范；示威游行"
+          }
+        ],
+        "id": "2842e68f-e7ca-47e5-8deb-fc73189e5c21"
+      }
+    ],
+    "example": [
+      {
+        "value": "At the exhibition, the company’s sales manager demonstrated the new type of electronic toys that children were looking forward to.",
+        "trans": "在展览会上，公司销售经理展示了孩子们翘首以盼的新型电子玩具。"
+      }
+    ]
+  },
+  {
+    "id": "493c48cc-c72a-4d12-afdf-98a45bd8ef83",
+    "word": "dentist",
+    "sense": 1,
+    "page": 88,
+    "phonetic": "ˈdentɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "牙医"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the dentist’s",
+        "trans": "牙医诊所"
+      },
+      {
+        "type": "word",
+        "word": "dental",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "牙齿的；牙科的"
+          }
+        ],
+        "id": "923a0eb0-d09a-4680-9136-228cce5165f2"
+      }
+    ]
+  },
+  {
+    "id": "b7247390-4a86-4566-83a2-36f92361f103",
+    "word": "deny",
+    "sense": 1,
+    "page": 88,
+    "phonetic": "dɪˈnaɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "否认；拒绝（给予、接受、相信）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "deny doing",
+        "trans": "否认做",
+        "example": [
+          {
+            "value": "He denied breaking the traffic rules and blamed the truck driver for the accident.",
+            "trans": "他否认违反交通规则，而将事故责任推到卡车司机身上。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "There is no denying that ...",
+        "trans": "无可否认",
+        "example": [
+          {
+            "value": "There is no denying that the environment has a great effect on the growth of children.",
+            "trans": "无可否认，环境对孩子们的成长有很大的影响。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "denial",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "否认；拒绝（给予、接受、相信）"
+          }
+        ],
+        "id": "4edb9334-e5e6-4058-806b-556a5dff807b"
+      },
+      {
+        "type": "word",
+        "word": "undeniable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不可否认的"
+          }
+        ],
+        "id": "ae225a64-ca00-4822-9696-e6e822e97b90"
+      }
+    ]
+  },
+  {
+    "id": "3abe6576-25c5-4590-8d29-dedc9d0d55f3",
+    "word": "department",
+    "sense": 1,
+    "page": 89,
+    "phonetic": "dɪˈpɑːtmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "部门；（大学的）系"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "department store",
+        "trans": "百货商店"
+      }
+    ]
+  },
+  {
+    "id": "17768e1e-65f2-4f52-b834-c4a97ff08fd4",
+    "word": "departure",
+    "sense": 1,
+    "page": 89,
+    "phonetic": "dɪˈpɑːtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "离开，出发"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "depart",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "离开，出发"
+          }
+        ],
+        "id": "18d45ecc-e965-4c65-9eb5-8fae7f0b14e3"
+      }
+    ]
+  },
+  {
+    "id": "b2570b8c-185f-4eeb-af92-1737a4e15a5e",
+    "word": "depend",
+    "sense": 1,
+    "page": 89,
+    "phonetic": "dɪˈpend",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "依靠，依赖；取决于"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "depend on ... for sth. /to do/as",
+        "trans": "依靠……以获得/做/作为",
+        "example": [
+          {
+            "value": "Human beings depend on fish for protein/to get protein/as a source of protein.",
+            "trans": "人类依靠鱼作为蛋白质的来源。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "depend (mainly) on",
+        "trans": "（主要）取决于……",
+        "example": [
+          {
+            "value": "Whether a book sells well depends on many factors.",
+            "trans": "一本书是否畅销取决于诸多因素。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "That/It (all) depends.",
+        "trans": "那得看情况而定。"
+      },
+      {
+        "type": "word",
+        "word": "dependent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "依靠的，依赖的；视……而定的"
+          }
+        ],
+        "id": "532d154d-eb2b-4a12-a69c-aa3f905f6377"
+      },
+      {
+        "type": "phrase",
+        "value": "be dependent on",
+        "trans": "依靠；取决于",
+        "example": [
+          {
+            "value": "Whoever wants to survive must be dependent on society.",
+            "trans": "凡是想要生存的人都要依靠社会。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "dependence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "依靠，依赖"
+          }
+        ],
+        "id": "874d48f8-36b5-4ddf-bd90-44b823fac944"
+      },
+      {
+        "type": "word",
+        "word": "dependable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可靠的，可信赖的"
+          }
+        ],
+        "id": "dd4ce211-4176-442d-bb96-c9b9eb985358"
+      },
+      {
+        "type": "word",
+        "word": "interdependent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "相互依赖的"
+          }
+        ],
+        "id": "f079bf17-7b7d-46f5-93cb-835e8e07a5fa"
+      }
+    ]
+  },
+  {
+    "id": "9b4e764e-4180-4c20-a171-bd0a78a42b41",
+    "word": "depress",
+    "sense": 1,
+    "page": 89,
+    "phonetic": "dɪˈpres",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使抑郁，使沮丧；使萧条，使不景气"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "depressed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "沮丧的；患抑郁症的；萧条的"
+          }
+        ],
+        "id": "b18d3a5a-a988-4381-81c1-9f2b66e51e2f"
+      },
+      {
+        "type": "word",
+        "word": "depressing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人抑郁的，令人沮丧的"
+          }
+        ],
+        "id": "448b9b31-5328-4d32-a48a-02ce4c49a792"
+      },
+      {
+        "type": "word",
+        "word": "depression",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "沮丧；抑郁症；萧条"
+          }
+        ],
+        "id": "ebf87b7e-5cd6-4710-8826-0a7d54028315"
+      },
+      {
+        "type": "phrase",
+        "value": "economic depression",
+        "trans": "经济萧条"
+      },
+      {
+        "type": "word",
+        "word": "depressive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "抑郁（症）的"
+          }
+        ],
+        "id": "a756512b-3c72-4b24-8aae-38347b4fe57c"
+      }
+    ]
+  },
+  {
+    "id": "0ac9b88a-ad56-4009-a8fc-7226701cd0e6",
+    "word": "depth",
+    "sense": 1,
+    "page": 90,
+    "phonetic": "depθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "深（度）；深处"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "in-depth",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "深入的"
+          }
+        ],
+        "id": "7864aae8-6671-4586-898d-bc6e860374f1"
+      }
+    ]
+  },
+  {
+    "id": "261e67fa-e561-45f0-a6ce-019fb7f5a09d",
+    "word": "describe",
+    "sense": 1,
+    "page": 90,
+    "phonetic": "dɪˈskraɪb",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "描述，形容"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "describe ... as",
+        "trans": "把……描述成……",
+        "example": [
+          {
+            "value": "Hong Kong is often described as an international financial and business center.",
+            "trans": "人们经常将香港描述成国际金融与商业中心。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "As is described/shown in the picture/chart, ...",
+        "trans": "如图所示"
+      }
+    ]
+  },
+  {
+    "id": "98362296-dd54-49af-a5e8-faba5251fca1",
+    "word": "description",
+    "sense": 1,
+    "page": 90,
+    "phonetic": "dɪˈskrɪpʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "描述，形容"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "beyond description/words/expression",
+        "trans": "难以描述，无法形容"
+      }
+    ]
+  },
+  {
+    "id": "9edd75d5-7735-474a-95a6-c9496eec8d0e",
+    "word": "desert",
+    "sense": 1,
+    "page": 90,
+    "phonetic": "ˈdezət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "沙漠，荒漠"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dba5de41-3dbf-494d-83e4-574f03ae804c",
+    "word": "desert",
+    "sense": 2,
+    "page": 90,
+    "phonetic": "dɪˈzɜːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "遗弃，抛弃"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "deserted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "空寂无人的；被遗弃的"
+          }
+        ],
+        "id": "1303750f-526c-4814-a1fd-8c7ad7d30cf9"
+      }
+    ]
+  },
+  {
+    "id": "3868fda2-dc03-4396-bda0-50d4574e9812",
+    "word": "deserve",
+    "sense": 1,
+    "page": 90,
+    "phonetic": "dɪˈzɜːv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "应得；值得"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "deserve sth. /to do",
+        "trans": "应得……",
+        "example": [
+          {
+            "value": "Whoever points out our shortcomings deserves a reward.",
+            "trans": "不管谁指出我们的缺点都应受到回报。"
+          },
+          {
+            "value": "Whoever points out our shortcomings deserves to be rewarded.",
+            "trans": "不管谁指出我们的缺点都应受到回报。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "deserve doing/to be done",
+        "trans": "值得被做",
+        "example": [
+          {
+            "value": "Those scientists who devote all their life to the outer space exploration deserve learning from.",
+            "trans": "毕生致力于外太空探索的科学家们是值得学习的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "deserve it",
+        "trans": "自作自受，活该"
+      },
+      {
+        "type": "word",
+        "word": "deserving",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "应得的；值得的；值得帮助的"
+          }
+        ],
+        "id": "246272c9-dfc7-4554-bc91-42daad9ac0db"
+      }
+    ]
+  },
+  {
+    "id": "bcefacaf-4621-46c9-995c-9dc63be6f87a",
+    "word": "design",
+    "sense": 1,
+    "page": 90,
+    "phonetic": "dɪˈzaɪn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "设计"
+      },
+      {
+        "type": "n",
+        "des": "设计；图案"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "designer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "设计师"
+          }
+        ],
+        "id": "eb774a6f-9568-41f4-bbe2-771e33af66df"
+      }
+    ]
+  },
+  {
+    "id": "99f5b572-6fb2-4cfb-9608-c30091c08a31",
+    "word": "desire",
+    "sense": 1,
+    "page": 91,
+    "phonetic": "dɪˈzaɪə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "渴望（不用于进行时）"
+      },
+      {
+        "type": "n",
+        "des": "渴望（不用于进行时）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "desire sth.",
+        "trans": "渴望某物"
+      },
+      {
+        "type": "phrase",
+        "value": "desire (sh.) to do",
+        "trans": "渴望（某人）做",
+        "example": [
+          {
+            "value": "We desire you to reply to our letter early.",
+            "trans": "希望你早点给我们回信。"
+          },
+          {
+            "value": "We desire your early reply to our letter.",
+            "trans": "希望你早点给我们回信。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a/one’s desire for sth. /to do",
+        "trans": "……的渴望",
+        "example": [
+          {
+            "value": "He overestimated their desire for peace.",
+            "trans": "他高估了他们对和平的渴望。"
+          },
+          {
+            "value": "She felt an overwhelming desire to return home.",
+            "trans": "她感到想回家的愿望难以遏制。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "desirable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "值得要的，合意的"
+          }
+        ],
+        "id": "aacab6a6-d03b-4250-bb49-89c38e444f27"
+      }
+    ]
+  },
+  {
+    "id": "b6865782-a672-462b-b83b-2de3ec96967e",
+    "word": "desk",
+    "sense": 1,
+    "page": 91,
+    "phonetic": "desk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "书桌，办公桌；服务台"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "deskmate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "同桌"
+          }
+        ],
+        "id": "7b7f50cd-e2ed-4e27-8761-2bd6d0ddb7ef"
+      },
+      {
+        "type": "word",
+        "word": "desktop",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（电脑等）台式的"
+          },
+          {
+            "type": "n",
+            "des": "桌面；台式电脑；【计】桌面"
+          }
+        ],
+        "id": "8c8f6511-8a1a-42c1-aaa6-12af32fc2de8"
+      }
+    ]
+  },
+  {
+    "id": "079bff3c-09ff-4a45-8197-45e1634646f0",
+    "word": "desperate",
+    "sense": 1,
+    "page": 91,
+    "phonetic": "ˈdespərət",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "不顾一切的；绝望的；很渴望的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be desperate for sth. /to do",
+        "trans": "很渴望……",
+        "example": [
+          {
+            "value": "He was so desperate for a job that he would have done anything.",
+            "trans": "他太想找份工作了，什么事都愿意干。"
+          },
+          {
+            "value": "He was so desperate to find a job that he would have done anything.",
+            "trans": "他太想找份工作了，什么事都愿意干。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be in desperate need of sth. = desperately need sth.",
+        "trans": "急需某物"
+      }
+    ]
+  },
+  {
+    "id": "9c83c0b8-02dc-453f-874f-4fca76b366a5",
+    "word": "despite",
+    "sense": 1,
+    "page": 91,
+    "phonetic": "dɪˈspaɪt",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "尽管"
+      }
+    ],
+    "ext": [],
+    "example": [
+      {
+        "value": "Despite many difficulties, we will do our best to carry out our plan.",
+        "trans": "尽管困难重重，我们仍将努力执行我们的计划。"
+      },
+      {
+        "value": "Despite the fact that there are many difficulties, we will do our best to carry out our plan.",
+        "trans": "尽管困难重重，我们仍将努力执行我们的计划。"
+      }
+    ]
+  },
+  {
+    "id": "0a95753b-deed-4ccb-9bce-732ba5e593ff",
+    "word": "dessert",
+    "sense": 1,
+    "page": 91,
+    "phonetic": "dɪˈzɜːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "甜点"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b3cac5ea-6764-40ec-a3f6-317668e89d2e",
+    "word": "destination",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "ˌdestɪˈneɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "目的地，终点"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "deb2268c-a3b4-4ad5-9066-9942a3d2d630",
+    "word": "destroy",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈstrɔɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "破坏；毁灭"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "destruction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "破坏；毁灭"
+          }
+        ],
+        "id": "c8ed3226-2ccb-4fd7-88d5-df577e6bc64a"
+      },
+      {
+        "type": "word",
+        "word": "destructive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "破坏性的；毁灭性的"
+          }
+        ],
+        "id": "58936652-7270-4398-ac0b-4eb65ab3336a"
+      }
+    ]
+  },
+  {
+    "id": "ade50042-5b5b-4c11-97e1-d5257e11673e",
+    "word": "detail",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "ˈdiːteɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "细节"
+      },
+      {
+        "type": "vt",
+        "des": "详述，详细说明"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in detail",
+        "trans": "详细地"
+      },
+      {
+        "type": "word",
+        "word": "detailed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "详细的"
+          }
+        ],
+        "id": "20490100-da06-4fc3-8d8e-8ece7d3e22f0"
+      }
+    ]
+  },
+  {
+    "id": "f7502d7b-eb41-4632-89ac-7dc6e2ec0bda",
+    "word": "detect",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈtekt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "发现；察觉；探测"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "detection",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "发现；察觉；探测"
+          }
+        ],
+        "id": "496fc91d-bdc7-4080-929a-e339c71fb667"
+      }
+    ]
+  },
+  {
+    "id": "bb3906af-2b48-44b6-a7d2-9b710b3538f7",
+    "word": "detective",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈtektɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "侦探（的）"
+      },
+      {
+        "type": "adj",
+        "des": "侦探（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "775e25bd-daff-4901-9c56-ad656483a35d",
+    "word": "determine",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈtɜːmɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）下决心；确定"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "determine to do",
+        "trans": "下决心做（不用于一般现在时）",
+        "example": [
+          {
+            "value": "She has determined not to let her parents down at any cost.",
+            "trans": "她下定决心不惜任何代价不让父母失望。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "determined",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "决心的；坚定的"
+          }
+        ],
+        "id": "9a0468fc-afbf-4d90-ab31-b8e48fdf3508"
+      },
+      {
+        "type": "phrase",
+        "value": "be determined to do",
+        "trans": "下决心做",
+        "example": [
+          {
+            "value": "She is determined not to let her parents down at any cost.",
+            "trans": "她下定决心不惜任何代价不让父母失望。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "determination",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "决心；坚定；果断；确定"
+          }
+        ],
+        "id": "526d8f20-a638-4041-8a89-3a93d58e1b51"
+      },
+      {
+        "type": "phrase",
+        "value": "one’s determination to do sth.",
+        "trans": "某人做某事的决心"
+      }
+    ]
+  },
+  {
+    "id": "e45a7594-3f20-470f-986e-ec833ee6150b",
+    "word": "develop",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈveləp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "发展；开发；培养；生长，发育；患上（疾病）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "developed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "发达的"
+          }
+        ],
+        "id": "f2fdcdd0-175e-4aaf-98b8-d2a30a25ef2b"
+      },
+      {
+        "type": "word",
+        "word": "developing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "发展中的"
+          }
+        ],
+        "id": "ab5cec64-14dc-4852-9a95-56b67391cc78"
+      },
+      {
+        "type": "word",
+        "word": "developer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "开发者；开发商"
+          }
+        ],
+        "id": "a85a5a44-df94-4eeb-9e14-ed1180feaab7"
+      }
+    ]
+  },
+  {
+    "id": "cc31fde6-6278-4da3-bb04-dbd0365889b0",
+    "word": "development",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈveləpmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "发展；开发"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "with the (fast/rapid) development of",
+        "trans": "随着……的（快速）发展",
+        "example": [
+          {
+            "value": "With the fast development of modern technology, good medicine doesn’t taste bitter any longer.",
+            "trans": "随着现代技术的高速发展，良药不再苦口。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "97393212-df1e-4c2a-bc7e-aef4349a4f3e",
+    "word": "device",
+    "sense": 1,
+    "page": 92,
+    "phonetic": "dɪˈvaɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "装置，设备"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "893e52a6-3760-4d20-b781-17a080d18e0a",
+    "word": "devote",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "dɪˈvəʊt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "奉献"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "devote ... to",
+        "trans": "把……奉献给……",
+        "example": [
+          {
+            "value": "She devotes all her energy to teaching, which is admirable.",
+            "trans": "她把全部精力花在教学上，令人肃然起敬。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "devote oneself to = be devoted to",
+        "trans": "献身于；致力于",
+        "example": [
+          {
+            "value": "Those who are devoted to science have promoted the development of society.",
+            "trans": "那些为科学献身的人们推动了社会的发展。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "devoted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "献身的；忠实的；挚爱的"
+          }
+        ],
+        "id": "512f3c1d-73a3-42a9-8179-13517c16b89e"
+      },
+      {
+        "type": "word",
+        "word": "devotion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "奉献，献身；忠诚；挚爱"
+          }
+        ],
+        "id": "0091c00d-6508-4427-ae72-78ff777790c9"
+      },
+      {
+        "type": "phrase",
+        "value": "devotion to",
+        "trans": "献身于；致力于"
+      }
+    ]
+  },
+  {
+    "id": "8de1eecb-8c98-4d0e-afa5-4a6d1bfa75e4",
+    "word": "diagnose",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdaɪəɡnəʊz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "诊断（疾病）；判断（问题）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "diagnosis",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "诊断；判断",
+            "form": "[pl.] diagnoses"
+          }
+        ],
+        "id": "c4d6863f-1462-4f31-b819-793bc1f32693"
+      }
+    ]
+  },
+  {
+    "id": "23d991a0-1b89-48a7-9960-c24100b6cf41",
+    "word": "diagram",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdaɪəɡræm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "图表；图解；示意图"
+      },
+      {
+        "type": "vt",
+        "des": "以图表示",
+        "form": "-mm-, -m-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f91ab200-5570-4d59-8a71-8806c680b7f2",
+    "word": "dialog(ue)",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdaɪəlɒɡ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "对话；对白"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "57d55e79-a7ee-407c-843e-ab1cc107acd6",
+    "word": "diamond",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdaɪəmənd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "钻石，金刚石"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "27adfe06-faad-412d-8550-65ac789ac25a",
+    "word": "diary",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdaɪərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "日记，日志"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep a diary",
+        "trans": "记日记"
+      }
+    ]
+  },
+  {
+    "id": "129259b8-01d7-4b4c-a6a6-5eb01ad04385",
+    "word": "dictionary",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdɪkʃənərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "词典，字典"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "turn to/refer to/consult the dictionary",
+        "trans": "查词典"
+      }
+    ]
+  },
+  {
+    "id": "c4107cba-ad92-4327-9e4d-cf2713c0b960",
+    "word": "die",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "daɪ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "死；枯萎",
+        "form": "dying"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "die out",
+        "trans": "灭绝；消失"
+      },
+      {
+        "type": "phrase",
+        "value": "be dying for sth. /to do",
+        "trans": "渴望……"
+      },
+      {
+        "type": "word",
+        "word": "dying",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "垂死的；临终的"
+          }
+        ],
+        "id": "63bc020b-6177-4505-876b-1e9de8333fbd"
+      }
+    ]
+  },
+  {
+    "id": "d5830d43-2898-49f9-b091-cce5f6bef58d",
+    "word": "diet",
+    "sense": 1,
+    "page": 93,
+    "phonetic": "ˈdaɪət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "饮食；节食"
+      },
+      {
+        "type": "vi",
+        "des": "节食"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "go/be on a diet",
+        "trans": "节食",
+        "example": [
+          {
+            "value": "I prefer to do more sports rather than go on a diet to lose weight.",
+            "trans": "比起节食，我宁愿多做运动来减肥。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a (well-)balanced diet",
+        "trans": "（营养）均衡的膳食"
+      },
+      {
+        "type": "phrase",
+        "value": "diet food/pills",
+        "trans": "减肥食品/减肥药"
+      },
+      {
+        "type": "word",
+        "word": "dietary",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "饮食的"
+          }
+        ],
+        "id": "39526837-611f-4def-9e1d-555edf977f51"
+      }
+    ]
+  },
+  {
+    "id": "bfffa86b-8c0f-46dc-b7cb-a18a6a0eb461",
+    "word": "differ",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "ˈdɪfə(r)",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "不同；意见不合，有分歧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "differ from ... (in ...) = be different from ... (in ...)",
+        "trans": "（在……方面）与……不同",
+        "example": [
+          {
+            "value": "He differs completely from his sister in appearance and character.",
+            "trans": "他在外貌和性格上都与妹妹截然不同。"
+          },
+          {
+            "value": "He is completely different from his sister in appearance and character.",
+            "trans": "他在外貌和性格上都与妹妹截然不同。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "24269d4c-ff7b-45da-96c5-c0409ff914db",
+    "word": "difference",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "ˈdɪfərəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "差别，不同（之处）；分歧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make a/no difference (to ...)",
+        "trans": "产生/不产生差别；（对……）有/无影响",
+        "example": [
+          {
+            "value": "Whether the subway runs properly makes a big difference to the public transport in Shanghai.",
+            "trans": "地铁运行是否正常对上海的公共交通有很大的影响。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "245923ef-22a3-4af0-a695-e39064144037",
+    "word": "different",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "ˈdɪfərənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "不同的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b614567b-d2ec-403d-979d-ce440e3a6809",
+    "word": "difficult",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "ˈdɪfɪkəlt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "困难的；艰难的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cd9912df-2caf-48be-a863-c39a81376154",
+    "word": "difficulty",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "ˈdɪfɪkəltɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "困难"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "meet with difficulty",
+        "trans": "遇到困难",
+        "example": [
+          {
+            "value": "Don’t give up halfway whatever difficulty you meet with.",
+            "trans": "无论遇到什么困难都不要半途而废。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have difficulty/trouble (in) doing",
+        "trans": "做某事有困难",
+        "example": [
+          {
+            "value": "I don’t think you’ll have any difficulty finding the boys’ dormitory.",
+            "trans": "我认为你找到男生宿舍不会有困难。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "without any difficulty",
+        "trans": "毫无困难地"
+      }
+    ]
+  },
+  {
+    "id": "24e941a5-68b2-4cb2-b591-6f966f8a486a",
+    "word": "dig",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "dɪɡ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "挖掘",
+        "form": "-gg-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "943edba5-6a28-4bef-ba35-068ace932d58",
+    "word": "digest",
+    "sense": 1,
+    "page": 94,
+    "phonetic": "dɪˈdʒest, daɪˈdʒest, ˈdaɪdʒest",
+    "trans": [
+      {
+        "type": "v",
+        "des": "消化，吸收",
+        "form": "动词读音 /dɪˈdʒest, daɪˈdʒest/"
+      },
+      {
+        "type": "n",
+        "des": "摘要；文摘",
+        "form": "名词读音 /ˈdaɪdʒest/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "digestion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "消化，吸收"
+          }
+        ],
+        "id": "0783d06f-e8f1-4ed0-a871-cf9ed745c082"
+      },
+      {
+        "type": "word",
+        "word": "digestive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "消化的；助消化的"
+          }
+        ],
+        "id": "6ba47ad4-9a66-41c4-b257-8bbb93cb8f11"
+      }
+    ]
+  },
+  {
+    "id": "6ea4bf38-0801-4557-b478-0088c2e077d5",
+    "word": "digital",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˈdɪdʒɪtəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "数字的；数码的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "digit",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（从 0 到 9 的任何一个）数字；数位"
+          }
+        ],
+        "id": "e3904006-159e-4110-827e-bf346d8a4204"
+      }
+    ]
+  },
+  {
+    "id": "401f7515-a96c-44e9-ad66-81a6a55b283d",
+    "word": "dignity",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˈdɪɡnətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "尊严"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ab1bb03-ca1e-4a46-8763-a491cfece796",
+    "word": "dimension",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "daɪˈmenʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（空间的）维度；尺寸；规模，范围，程度；方面"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dimensional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "……维的（构成复合词）"
+          }
+        ],
+        "id": "0556ac5d-bc15-470b-b85d-2b7c08c2ce60"
+      }
+    ]
+  },
+  {
+    "id": "4be5ea68-9438-400c-b63e-58f08a622cb8",
+    "word": "dining",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˈdaɪnɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "进餐，吃饭"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "dining room/hall",
+        "trans": "餐厅"
+      },
+      {
+        "type": "word",
+        "word": "dine",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "进餐，吃饭"
+          }
+        ],
+        "id": "59838a65-ffb0-47d2-b2c2-c307cd363ea1"
+      },
+      {
+        "type": "phrase",
+        "value": "dine/eat out",
+        "trans": "外出用餐，下馆子"
+      },
+      {
+        "type": "word",
+        "word": "diner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "用餐者；小餐馆"
+          }
+        ],
+        "id": "52a36bc1-1ed4-41bf-9946-c3b7de54bf09"
+      }
+    ]
+  },
+  {
+    "id": "9a33a76f-6a0a-43a9-a83e-00dff8b96644",
+    "word": "dinner",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˈdɪnə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "晚餐，正餐；晚宴"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fbcb92f3-d4c1-4fc4-99da-a65919bee984",
+    "word": "dinosaur",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˈdaɪnəsɔː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "恐龙"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "66d2dfd9-9635-4733-92c3-a1ee5f825bfc",
+    "word": "direct",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "dɪˈrekt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "指导，指引；指挥（乐队），导演（电影等）；指示，命令；使指向，使针对"
+      },
+      {
+        "type": "adj",
+        "des": "直接的；直达的；直率的"
+      },
+      {
+        "type": "adv",
+        "des": "直达地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "indirect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "间接的"
+          }
+        ],
+        "id": "9d23be16-13d0-4f48-be47-ad4b66417e8b"
+      }
+    ]
+  },
+  {
+    "id": "56660e2a-e74f-432a-9378-b10a22532a97",
+    "word": "direction",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "dɪˈrekʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "方向；（常用复数）指示，说明；指导"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the direction of",
+        "trans": "朝着……的方向",
+        "example": [
+          {
+            "value": "At the second crossroads, we went in different directions.",
+            "trans": "在第二个十字路口，我们分道扬镳了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in/from all directions",
+        "trans": "向/从四面八方"
+      },
+      {
+        "type": "phrase",
+        "value": "follow the directions/instructions",
+        "trans": "遵照指示、说明"
+      }
+    ]
+  },
+  {
+    "id": "df24a908-f7bb-42ca-91de-372f51723a8c",
+    "word": "director",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "dɪˈrektə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "主管；董事；导演"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3221fb06-3f5f-48cb-9db5-f0db23c937e9",
+    "word": "directory",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "dɪˈrektərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "名录，电话号码簿；【计】目录"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4d57ae8e-1675-48d7-8a82-96006f97ada6",
+    "word": "dirty",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˈdɜːtɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "脏的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dirt",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "污物，灰尘"
+          }
+        ],
+        "id": "3c86dac2-f81e-4e36-a1e1-61f8e3300b23"
+      }
+    ]
+  },
+  {
+    "id": "79e1ab78-ef3c-4b8e-95fd-aef087b3e699",
+    "word": "disability",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˌdɪsəˈbɪlətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "残疾；无能力"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4f3bfe49-299c-4bdc-b047-46e740eeb9bb",
+    "word": "disabled",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "dɪsˈeɪbld",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "残疾的；丧失能力的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "disable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使残疾；使丧失能力"
+          }
+        ],
+        "id": "31804254-056a-4207-9e5f-33f67eb164e1"
+      }
+    ]
+  },
+  {
+    "id": "5ddba51f-0006-430b-9fe7-cf8d1ee33718",
+    "word": "disappear",
+    "sense": 1,
+    "page": 95,
+    "phonetic": "ˌdɪsəˈpɪə(r)",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "消失"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "disappearance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "消失"
+          }
+        ],
+        "id": "c9e1988c-04ff-41d7-89ce-d6d5b21e6943"
+      }
+    ]
+  },
+  {
+    "id": "d62e7d70-ae99-4ed9-ace7-503e751385bf",
+    "word": "disappointed",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "ˌdɪsəˈpɔɪntɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "感到失望的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be disappointed with/to do/that",
+        "trans": "对……感到失望",
+        "example": [
+          {
+            "value": "Judging from his expression, the interviewer was greatly disappointed with the interviewees.",
+            "trans": "从考官的表情判断，他对面试者大失所望。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "disappointing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人失望的；扫兴的"
+          }
+        ],
+        "id": "660f3e31-b71f-4ab4-bd3d-89075a1683e9"
+      },
+      {
+        "type": "word",
+        "word": "disappoint",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使失望；使扫兴"
+          }
+        ],
+        "id": "d5693ec3-4e80-47dd-8fed-6490162c6472"
+      },
+      {
+        "type": "word",
+        "word": "disappointment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "失望；扫兴"
+          }
+        ],
+        "id": "d2961fb8-1486-45f2-964f-328441f1121c"
+      },
+      {
+        "type": "phrase",
+        "value": "to one’s disappointment",
+        "trans": "令某人失望的是",
+        "example": [
+          {
+            "value": "To her disappointment, the dress she wanted to buy was not available in her color and size.",
+            "trans": "令她失望的是，她想买的连衣裙没有她要的颜色和尺码。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8b0fed98-44db-4530-b6e7-e3794921335b",
+    "word": "disaster",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "dɪˈzɑːstə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "灾难"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "natural disaster",
+        "trans": "自然灾害"
+      },
+      {
+        "type": "phrase",
+        "value": "disaster area",
+        "trans": "灾区"
+      },
+      {
+        "type": "word",
+        "word": "disastrous",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "灾难性的"
+          }
+        ],
+        "id": "7cb55f8c-4ecb-4bee-9bd0-7e39663b2713"
+      }
+    ]
+  },
+  {
+    "id": "3447f3da-f628-4da3-af15-76908a1eba64",
+    "word": "discipline",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "ˈdɪsɪplɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "纪律；学科"
+      },
+      {
+        "type": "vt",
+        "des": "训练；惩罚；自制"
+      },
+      {
+        "type": "n",
+        "des": "训练；惩罚；自制"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "disciplinary",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "纪律的；训练的；惩罚的；学科的"
+          }
+        ],
+        "id": "f80a03f7-996f-43b7-a448-c30df31fbb96"
+      },
+      {
+        "type": "word",
+        "word": "self-discipline",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "自律"
+          }
+        ],
+        "id": "7aaff446-d45c-4403-9742-8f64034b50bd"
+      }
+    ]
+  },
+  {
+    "id": "4e0b18bb-68c0-42f8-b344-d80d52ff1279",
+    "word": "discount",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "ˈdɪskaʊnt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打折"
+      },
+      {
+        "type": "n",
+        "des": "折扣"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "eb69879f-664d-479b-8e2b-f75636cc947b",
+    "word": "discover",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "dɪsˈkʌvə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "发现"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a1eb60df-933f-4225-b94a-2f30e7f27767",
+    "word": "discovery",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "dɪsˈkʌvəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "发现"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2041ff2b-72e5-48f2-853a-e102db4e9929",
+    "word": "discrimination",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "dɪˌskrɪmɪˈneɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "歧视；区别对待"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "discriminate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "歧视；区别对待"
+          }
+        ],
+        "id": "d2e11573-4379-405f-9685-e8f1344d667f"
+      },
+      {
+        "type": "phrase",
+        "value": "discriminate against/in favor of",
+        "trans": "歧视/偏袒"
+      },
+      {
+        "type": "word",
+        "word": "discriminatory",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "歧视的；不公平的"
+          }
+        ],
+        "id": "543c8340-5727-4e2e-9752-4ea3c9ac5a0d"
+      }
+    ]
+  },
+  {
+    "id": "7105ee22-82f5-465f-8b6b-a8dd757dc2d5",
+    "word": "discuss",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "dɪsˈkʌs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "讨论"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "233fc704-a4fb-43e4-80b6-5126be05ee64",
+    "word": "discussion",
+    "sense": 1,
+    "page": 96,
+    "phonetic": "dɪsˈkʌʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "讨论"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a discussion about/on",
+        "trans": "对……进行讨论",
+        "example": [
+          {
+            "value": "The students are having a heated discussion about whether they should wear school uniforms.",
+            "trans": "同学们正在热烈讨论是否有必要穿校服。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c201989c-b8e8-4bbe-906e-455af05e868d",
+    "word": "disease",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪˈziːz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "疾病"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ab1566aa-7b3c-4324-9a59-24b4f889b995",
+    "word": "dish",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "菜肴；盘，碟；（用复数）餐具"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dishwasher",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "洗碗机；洗碗工"
+          }
+        ],
+        "id": "e00d25c5-8988-462c-a9ac-6e94aceea05b"
+      }
+    ]
+  },
+  {
+    "id": "4eec8000-f589-4724-b06c-b12690cea136",
+    "word": "disk, disc",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪsk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "圆盘；唱片；光盘，磁盘"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ceaffb47-cf31-4438-b75c-620aaa55a39f",
+    "word": "dismiss",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪsˈmɪs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "解雇；解散；不予考虑，摒弃；摒除"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "254329fa-2b6a-4fcb-b015-91ad19ac94b8",
+    "word": "display",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪsˈpleɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "展示；（计算机等）显示"
+      },
+      {
+        "type": "n",
+        "des": "展示；（计算机等）显示"
+      },
+      {
+        "type": "n",
+        "des": "（计算机等的）显示器"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a38e86dc-e732-4374-a396-c13492fc22a0",
+    "word": "distance",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "ˈdɪstəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "距离；远处"
+      },
+      {
+        "type": "vt",
+        "des": "使远离；使疏远"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at a distance",
+        "trans": "隔开一段距离"
+      },
+      {
+        "type": "phrase",
+        "value": "in the distance",
+        "trans": "在远处"
+      },
+      {
+        "type": "phrase",
+        "value": "from a distance",
+        "trans": "由远处"
+      },
+      {
+        "type": "phrase",
+        "value": "distance education/learning",
+        "trans": "远程教育"
+      }
+    ]
+  },
+  {
+    "id": "bf138164-c6c5-4a84-94c3-19b50020012c",
+    "word": "distant",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "ˈdɪstənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "远的；疏远的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d3725a92-db5a-42a3-a57e-68b7c94ae9e1",
+    "word": "distinct",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪˈstɪŋkt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有区别的，不同的；明显的，清楚的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "distinction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "区别"
+          }
+        ],
+        "id": "09f7d37d-255b-42ae-b11b-26452f0a6a01"
+      },
+      {
+        "type": "word",
+        "word": "distinctive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有特色的；与众不同的"
+          }
+        ],
+        "id": "9f15ac0d-a300-44f6-9483-18cb9319e9b0"
+      }
+    ]
+  },
+  {
+    "id": "70b9a47a-f3e6-4365-9f99-7a1ff5b5c36e",
+    "word": "distinguish",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪˈstɪŋɡwɪʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "区别；认出；显示……的特征"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "distinguish A from B = distinguish between A and B",
+        "trans": "区别 A 与 B",
+        "example": [
+          {
+            "value": "At what age are children able to distinguish right from wrong?",
+            "trans": "儿童到什么年龄才能明辨是非？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "distinguish A from B",
+        "trans": "使 A 有别于 B",
+        "example": [
+          {
+            "value": "There is something about music that distinguishes it from all other art forms.",
+            "trans": "音乐的某种特质使其有别于所有其他艺术形式。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "distinguish oneself",
+        "trans": "表现突出，出名"
+      },
+      {
+        "type": "word",
+        "word": "distinguished",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "卓越的，杰出的，著名的；高贵的"
+          }
+        ],
+        "id": "5ac8e6cb-6e07-4462-89f2-d3523eabf25c"
+      }
+    ]
+  },
+  {
+    "id": "54b694d5-ee5e-451e-8f7a-1eb3e3ae381f",
+    "word": "distracting",
+    "sense": 1,
+    "page": 97,
+    "phonetic": "dɪˈstræktɪŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "令人分心的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "distract",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使分心；转移（注意力）"
+          }
+        ],
+        "id": "cae223a5-0f8f-4495-9e5e-fe0db0ca3140"
+      },
+      {
+        "type": "phrase",
+        "value": "distract sb. from = distract one’s attention from",
+        "trans": "使某人分心；分散某人的注意力",
+        "example": [
+          {
+            "value": "Tom admits that playing video games sometimes distracts him from his homework.",
+            "trans": "汤姆承认玩电子游戏有时会使他无心做作业。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "distraction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "分心（的事物）"
+          }
+        ],
+        "id": "57b032aa-9239-4240-99d7-828906e8957c"
+      }
+    ]
+  },
+  {
+    "id": "ad76f286-f8cc-47a3-91c8-bf0e91bcb7b1",
+    "word": "distressing",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "dɪˈstresɪŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "令人痛苦的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "distressed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "痛苦的"
+          }
+        ],
+        "id": "40da6792-4c74-4399-a90f-fa4acd43559c"
+      },
+      {
+        "type": "word",
+        "word": "distress",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使痛苦"
+          },
+          {
+            "type": "n",
+            "des": "痛苦"
+          }
+        ],
+        "id": "971fc684-f930-40f5-926c-380a374c13eb"
+      }
+    ]
+  },
+  {
+    "id": "7883e3e2-9693-4eca-8e31-9d525d995dbf",
+    "word": "distribution",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "ˌdɪstrɪˈbjuːʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "分发；分配；分销；分布"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "distribute",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "分发；分配；分销；使分布"
+          }
+        ],
+        "id": "3e08c4c4-84a2-4d49-8bb2-a96b43e5043e"
+      }
+    ]
+  },
+  {
+    "id": "d59113ce-361b-48bb-bfb9-5918db6725bf",
+    "word": "district",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "ˈdɪstrɪkt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "行政区；地区"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "aa60b620-25c8-42a2-a57a-4f8f8b222f05",
+    "word": "disturb",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "dɪˈstɜːb",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "打扰；扰乱；使不安"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "disturbing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人不安的"
+          }
+        ],
+        "id": "0185d9f9-8c6d-462a-bf76-7da3a49b52ad"
+      },
+      {
+        "type": "word",
+        "word": "disturbance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "打扰；扰乱"
+          }
+        ],
+        "id": "236d7bbb-4f24-4a54-a11f-6f7e4d14e2c5"
+      }
+    ]
+  },
+  {
+    "id": "d524f569-d65b-4110-8e99-49051ce0f2f2",
+    "word": "dive",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "daɪv",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "潜水；跳水；突然下降"
+      },
+      {
+        "type": "n",
+        "des": "潜水；跳水；突然下降"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "diver",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "潜水员；跳水运动员"
+          }
+        ],
+        "id": "5b4415d4-7b8e-4a66-8093-36b3a0657bd7"
+      }
+    ]
+  },
+  {
+    "id": "da8a3ed3-f098-4398-8c44-1717a22b6ad4",
+    "word": "diverse",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "daɪˈvɜːs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "不同的，相异的；多种多样的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "diversity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "差异，不同；多样性"
+          }
+        ],
+        "id": "7b8c237b-70f5-4eb8-8232-99dde937d0f1"
+      },
+      {
+        "type": "phrase",
+        "value": "a (great/wide/rich) diversity of",
+        "trans": "各种各样的……"
+      }
+    ]
+  },
+  {
+    "id": "1209e874-eb8e-4f7d-88df-c9ee7dd53547",
+    "word": "divide",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "dɪˈvaɪd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "分开，划分；【数】除"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "divide ... into",
+        "trans": "把……分成……",
+        "example": [
+          {
+            "value": "Does it give people inconvenience to divide a country into four time zones?",
+            "trans": "把一个国家分成四个时区是否会给人们带来不便呢？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "divide ... between/among",
+        "trans": "把……分给……",
+        "example": [
+          {
+            "value": "She divides her leisure between reading and walking.",
+            "trans": "她将闲暇时间分别用在看书和散步上。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "divided",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "分开的；有分歧的"
+          }
+        ],
+        "id": "bff6373e-ff16-4b6d-b27d-4f7ed4471fae"
+      }
+    ]
+  },
+  {
+    "id": "a33951e7-638f-4b90-87dc-5f05689f5703",
+    "word": "division",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "dɪˈvɪʒən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "分开；分歧；部门；除法"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ff984dd8-4e95-4f5f-9197-c29ccbab5abe",
+    "word": "dizzy",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "ˈdɪzi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "头晕目眩的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dizziness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "眩晕"
+          }
+        ],
+        "id": "5fad16f3-0906-4189-8a09-033af9e3f07b"
+      }
+    ]
+  },
+  {
+    "id": "2c394558-2755-44d1-bfdd-92acf5fb68cd",
+    "word": "do",
+    "sense": 1,
+    "page": 98,
+    "phonetic": "duː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "做，干"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do well/badly in",
+        "trans": "在……上做得好/不好",
+        "example": [
+          {
+            "value": "Considering his poor health these days, he did well in the mid-term examination.",
+            "trans": "考虑到他最近身体不好，这次期中考试他已经考得很好了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do with",
+        "trans": "处理，对待（常与疑问词连用）；以……将就",
+        "example": [
+          {
+            "value": "The doctors only have a rough idea of what to do with this disease.",
+            "trans": "医生们只是粗略知道如何处理这种疾病。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do without",
+        "trans": "没有……也行，没有……而将就"
+      },
+      {
+        "type": "phrase",
+        "value": "do away with",
+        "trans": "废除（规划、制度等）"
+      },
+      {
+        "type": "phrase",
+        "value": "dos (do’s) and don’ts (don’ts)",
+        "trans": "规章制度，注意事项；行为准则"
+      },
+      {
+        "type": "word",
+        "word": "undo",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "解开，松开；取消，废除"
+          }
+        ],
+        "id": "fb455ff5-a06c-4e67-b189-cabcf60e3fca"
+      }
+    ],
+    "example": [
+      {
+        "value": "Do cover your mouth and nose with tissues when sneezing.",
+        "trans": "打喷嚏时，务必用纸巾遮住口鼻。（强调句）"
+      }
+    ]
+  },
+  {
+    "id": "9253889d-004c-4994-a557-ad256eca54ea",
+    "word": "doctor",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "ˈdɒktə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "医生；博士"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "see a doctor",
+        "trans": "看医生"
+      }
+    ]
+  },
+  {
+    "id": "1f85c52e-9cb3-44c1-9213-942d571278c7",
+    "word": "document",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "ˈdɒkjumənt, ˈdɒkjument",
+    "trans": [
+      {
+        "type": "n",
+        "des": "文件，文档；证件"
+      },
+      {
+        "type": "vt",
+        "des": "记录，记载；用文件证明"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "documentary",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "文件的；书面的；纪实的"
+          },
+          {
+            "type": "n",
+            "des": "纪录片"
+          }
+        ],
+        "id": "c20fc01c-62ee-4ff8-9aa1-e228fe4d3a24"
+      }
+    ]
+  },
+  {
+    "id": "09054b56-d03b-4666-8c00-3154e6134ac9",
+    "word": "dog",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "dɒɡ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "狗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ea91f87b-1764-4eba-81ff-b719f6427f2c",
+    "word": "dollar",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "ˈdɒlə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "元（美国、加拿大等国的货币单位，符号为 $）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ab0ac996-3a60-4cb6-b755-e275a4e6ee12",
+    "word": "dolphin",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "ˈdɒlfɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "海豚"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5049b8d2-e731-4c27-ba76-8084e8721417",
+    "word": "domain",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "dəʊˈmeɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "领域，范围；领土，领地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "84e87deb-4177-45fe-91ca-5d941b2d36eb",
+    "word": "domestic",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "dəʊˈmestɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "家庭的；驯养的；国内的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "domestic animals",
+        "trans": "家畜"
+      }
+    ]
+  },
+  {
+    "id": "c9a41214-0e05-4b05-b64c-7586a3848bd9",
+    "word": "dominate",
+    "sense": 1,
+    "page": 99,
+    "phonetic": "ˈdɒmɪneɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "支配，处于支配地位；占优势"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dominant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "支配的；占优势的"
+          }
+        ],
+        "id": "63397c93-6149-4786-8be9-e15b1e5e94f0"
+      },
+      {
+        "type": "word",
+        "word": "dominance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "支配（地位）；优势"
+          }
+        ],
+        "id": "69863e0e-c9cd-47f4-bb0f-a139b2c716f8"
+      }
+    ]
+  },
+  {
+    "id": "26ee5e66-3f02-41e9-9c12-cd093aa99cdc",
+    "word": "donate",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "dəʊˈneɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "捐赠"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "donate ... to",
+        "trans": "捐赠……给……",
+        "example": [
+          {
+            "value": "We think it necessary to donate money to the earthquake victims.",
+            "trans": "我们认为有必要为地震灾民捐款。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "donation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "捐赠（物）"
+          }
+        ],
+        "id": "05b784b0-9812-4b92-b2df-00db506f35b6"
+      },
+      {
+        "type": "word",
+        "word": "donor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "捐赠者"
+          }
+        ],
+        "id": "e557fc9e-acf9-4297-9355-aa0ce42495e4"
+      }
+    ]
+  },
+  {
+    "id": "a05c0804-9b72-4c72-8af2-fd5cb8502660",
+    "word": "door",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "dɔː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "门"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "next door (to ...)",
+        "trans": "在（……的）隔壁（作定语时用连字符形式）"
+      },
+      {
+        "type": "word",
+        "word": "indoor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "室内的"
+          }
+        ],
+        "id": "57ae8428-a84e-4bf2-8d80-2cbfe043b6b7"
+      },
+      {
+        "type": "word",
+        "word": "indoors",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "在室内"
+          }
+        ],
+        "id": "57295ea8-abb3-445d-bf8b-28d459b1fbe1"
+      },
+      {
+        "type": "word",
+        "word": "outdoor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "户外的；露天的；野外的"
+          }
+        ],
+        "id": "27f52b78-29b9-4f74-8a25-2ecb6462f2ec"
+      },
+      {
+        "type": "word",
+        "word": "outdoors",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "在户外；在露天；在野外"
+          }
+        ],
+        "id": "0cbbadab-9c82-4a38-8189-02c05991b2f8"
+      }
+    ]
+  },
+  {
+    "id": "1fba7a82-2c56-4181-8a79-3b0650e67871",
+    "word": "dormitory",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "ˈdɔːmɪtəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "寝室，宿舍"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ebf0ff03-40b1-481f-acc5-09bb36424686",
+    "word": "dot",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "dɒt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "点"
+      },
+      {
+        "type": "vt",
+        "des": "散布于；布满；点缀",
+        "form": "-tt-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "228546c8-68cd-49c4-8693-6823f7c87800",
+    "word": "double",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "ˈdʌbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "两倍的，加倍的"
+      },
+      {
+        "type": "v",
+        "des": "（使）加倍"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "785f36a5-b87f-4a11-9626-8a1b61a48334",
+    "word": "doubt",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "daʊt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "怀疑"
+      },
+      {
+        "type": "n",
+        "des": "怀疑"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "There is no doubt that ... = No/Without/Beyond doubt ...",
+        "trans": "毫无疑问",
+        "example": [
+          {
+            "value": "There is no doubt that taking a plane is safer than taking a car.",
+            "trans": "毋庸置疑，坐飞机比坐汽车安全。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "doubtful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "怀疑的；可疑的"
+          }
+        ],
+        "id": "12d4b4db-ea10-44ad-bde9-1d5699384f9e"
+      },
+      {
+        "type": "word",
+        "word": "undoubted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无疑的（置于名词前）"
+          }
+        ],
+        "id": "2b506feb-1555-4b69-b945-3fe5e1474ee6"
+      }
+    ]
+  },
+  {
+    "id": "3659eceb-d4dc-44b4-a6d4-739284532163",
+    "word": "down",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "daʊn",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "向下；在下"
+      },
+      {
+        "type": "prep",
+        "des": "向下；在下"
+      },
+      {
+        "type": "adj",
+        "des": "情绪低落的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be/go/come down with",
+        "trans": "由于……病倒",
+        "example": [
+          {
+            "value": "A few months ago, I was down with a terrible cold which ended in a persistent bad cough.",
+            "trans": "几个月前，我得了很严重的感冒，最终演变成了持续的咳嗽。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "downward",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "向下的"
+          },
+          {
+            "type": "adv",
+            "des": "向下"
+          }
+        ],
+        "id": "9a570c69-9bbe-48fb-a618-f7ed693a1b81"
+      }
+    ]
+  },
+  {
+    "id": "57a3c77b-facd-471f-8006-84c543c372a5",
+    "word": "download",
+    "sense": 1,
+    "page": 100,
+    "phonetic": "ˈdaʊnləʊd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "【计】下载"
+      },
+      {
+        "type": "n",
+        "des": "【计】下载"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "upload",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "【计】上传"
+          },
+          {
+            "type": "n",
+            "des": "【计】上传"
+          }
+        ],
+        "id": "cdfe7d98-063b-491a-8e11-3dcd6f2f78a7"
+      }
+    ]
+  },
+  {
+    "id": "28ac9635-9bbc-4e8c-b546-2a03228a7e76",
+    "word": "downstairs",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "ˈdaʊnˈsteəz",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "往（在）楼下"
+      },
+      {
+        "type": "adj",
+        "des": "楼下（的）"
+      },
+      {
+        "type": "n",
+        "des": "楼下（的）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "upstairs",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "往（在）楼上"
+          },
+          {
+            "type": "adj",
+            "des": "楼上（的）"
+          },
+          {
+            "type": "n",
+            "des": "楼上（的）"
+          }
+        ],
+        "id": "9a800caf-55b4-436c-b998-95a57f3b6f1e"
+      }
+    ]
+  },
+  {
+    "id": "ac03610f-bdbd-410d-8d1b-3b1af814c8c8",
+    "word": "downtown",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "ˈdaʊnˈtaʊn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "商业区（的），市中心（的）"
+      },
+      {
+        "type": "n",
+        "des": "商业区（的），市中心（的）"
+      },
+      {
+        "type": "adv",
+        "des": "往（在）商业区，往（在）市中心"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the downtown (area)",
+        "trans": "在商业区，在市中心"
+      }
+    ]
+  },
+  {
+    "id": "b92d5df2-5d36-465c-9b8b-f1428b60a675",
+    "word": "dozen",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "ˈdʌzən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一打，十二个"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "dozens of",
+        "trans": "几十个"
+      },
+      {
+        "type": "phrase",
+        "value": "by the dozen/hour",
+        "trans": "按打/小时计算"
+      }
+    ]
+  },
+  {
+    "id": "a58716c7-4acf-4632-ba03-d242bfb00007",
+    "word": "draft",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "drɑːft",
+    "trans": [
+      {
+        "type": "n",
+        "des": "草稿；草案；草图"
+      },
+      {
+        "type": "v",
+        "des": "起草，草拟；作（……的）草图"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0610c879-8587-4768-835f-5ddfd257e69c",
+    "word": "drag",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "dræɡ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "（沉重缓慢或费力地）拖，拉",
+        "form": "-gg-"
+      },
+      {
+        "type": "vi",
+        "des": "拖着脚步走；拖沓地进行"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e16ac384-d77e-473b-86a8-1382143bf19f",
+    "word": "dragon",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "ˈdræɡən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "龙"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fb6bdf16-4dd1-40b0-9ab3-dd9df896d21f",
+    "word": "drama",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "ˈdrɑːmə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "戏剧；剧本"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "11739277-41c0-4bb9-8cc1-a943f0635934",
+    "word": "dramatic",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "drəˈmætɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "戏剧（性）的；给人深刻印象的；显著的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dramatically",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "戏剧性地；引人注目地；显著地"
+          }
+        ],
+        "id": "157391e5-dfe9-4fa0-9f16-e874cc40d482"
+      }
+    ]
+  },
+  {
+    "id": "2b788f84-dcb1-4c02-959f-2b164a28ce8d",
+    "word": "draw",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "drɔː",
+    "trans": [
+      {
+        "type": "v",
+        "des": "拉；拔（牙等）；吸引；画，描绘；提取（存款等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be drawing near = be approaching = be coming",
+        "trans": "正在临近",
+        "example": [
+          {
+            "value": "As the College Entrance Examination is drawing near, more and more students begin to be concerned about the universities and majors they want to choose.",
+            "trans": "随着高考的临近，越来越多的学生开始关心自己要选的大学和专业了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "draw up",
+        "trans": "草拟，制定"
+      },
+      {
+        "type": "word",
+        "word": "drawing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "图画，素描"
+          }
+        ],
+        "id": "f2094695-9a99-4120-bdce-eb225c623f73"
+      },
+      {
+        "type": "word",
+        "word": "drawback",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "缺点，缺陷"
+          }
+        ],
+        "id": "6b268187-b1e0-4f1c-ac15-a569cb7a49c7"
+      }
+    ]
+  },
+  {
+    "id": "d27beb03-904f-4d79-bb3a-6748d3877e93",
+    "word": "drawer",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "drɔː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "抽屉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "68359ba2-7b75-4472-b3f4-bbda61fbd6c3",
+    "word": "dream",
+    "sense": 1,
+    "page": 101,
+    "phonetic": "driːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "梦；梦想，理想"
+      },
+      {
+        "type": "adj",
+        "des": "梦想中的，理想的"
+      },
+      {
+        "type": "v",
+        "des": "做梦；梦想"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "realize/achieve/fulfill one’s dream",
+        "trans": "实现梦想"
+      },
+      {
+        "type": "phrase",
+        "value": "one’s dream come true",
+        "trans": "梦想实现",
+        "example": [
+          {
+            "value": "After many sleepless nights and great efforts, they finally realized their dream.",
+            "trans": "经过许多不眠之夜和艰辛努力，他们终于美梦成真了。"
+          },
+          {
+            "value": "After many sleepless nights and great efforts, their dream finally came true.",
+            "trans": "经过许多不眠之夜和艰辛努力，他们终于美梦成真了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "beyond one’s wildest dreams = not/never in one’s wildest dreams",
+        "trans": "做梦也想不到"
+      },
+      {
+        "type": "phrase",
+        "value": "dream of/that",
+        "trans": "梦见；梦想",
+        "example": [
+          {
+            "value": "The child is dreaming of landing on the moon some day.",
+            "trans": "这个孩子梦想着有朝一日能登上月球。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "daydream",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "白日梦"
+          },
+          {
+            "type": "vi",
+            "des": "做白日梦"
+          }
+        ],
+        "id": "a9c06594-2072-4181-a685-8b70640acba9"
+      }
+    ]
+  },
+  {
+    "id": "54a57b5e-2fc3-40d2-b79b-2a065f85cf69",
+    "word": "dress",
+    "sense": 1,
+    "page": 102,
+    "phonetic": "dres",
+    "trans": [
+      {
+        "type": "n",
+        "des": "连衣裙；（外穿的）衣服；礼服"
+      },
+      {
+        "type": "v",
+        "des": "（为……）穿衣"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be dressed in",
+        "trans": "穿着……",
+        "example": [
+          {
+            "value": "The girl dressed in white was of many gifts, which left a deep impression on me.",
+            "trans": "那个穿白衣服的女孩多才多艺，给我留下了深刻印象。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "dress well",
+        "trans": "穿着得体"
+      },
+      {
+        "type": "phrase",
+        "value": "dress up",
+        "trans": "盛装打扮"
+      },
+      {
+        "type": "word",
+        "word": "well-dressed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "穿着讲究的"
+          }
+        ],
+        "id": "55ddce71-e81f-428d-9dcc-0aa4bacabe89"
+      }
+    ]
+  },
+  {
+    "id": "19a56138-b928-44d6-bbbc-68267622ac34",
+    "word": "drill",
+    "sense": 1,
+    "page": 102,
+    "phonetic": "drɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "钻头；操练"
+      },
+      {
+        "type": "v",
+        "des": "钻孔；操练"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f38c4bb4-c06b-4654-b3d7-f73a0c4e61af",
+    "word": "drink",
+    "sense": 1,
+    "page": 102,
+    "phonetic": "drɪŋk",
+    "trans": [
+      {
+        "type": "v",
+        "des": "喝；喝酒"
+      },
+      {
+        "type": "n",
+        "des": "饮料；酒"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "drinking water",
+        "trans": "饮用水"
+      },
+      {
+        "type": "phrase",
+        "value": "soft drink",
+        "trans": "软饮料（不含酒精的饮料）"
+      },
+      {
+        "type": "word",
+        "word": "drunk",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "酒醉的"
+          },
+          {
+            "type": "n",
+            "des": "醉汉"
+          }
+        ],
+        "id": "5e73042c-fb8f-45af-815a-3165860bb536"
+      },
+      {
+        "type": "word",
+        "word": "drunken",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "酒醉的（置于名词前）"
+          }
+        ],
+        "id": "fe712ee6-5a7e-4055-8cac-1da39a744362"
+      }
+    ]
+  },
+  {
+    "id": "a1796387-807c-4ea8-b9de-98efd8ecc769",
+    "word": "drive",
+    "sense": 1,
+    "page": 102,
+    "phonetic": "draɪv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "驾车；驱赶；逼迫；驱动"
+      },
+      {
+        "type": "n",
+        "des": "驾驶；驱动力；运动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "drive sb. home/to sp.",
+        "trans": "开车送某人回家/去某地"
+      },
+      {
+        "type": "phrase",
+        "value": "driving test",
+        "trans": "驾照考试"
+      },
+      {
+        "type": "phrase",
+        "value": "driving force",
+        "trans": "推动力"
+      }
+    ]
+  },
+  {
+    "id": "00e8837f-b590-496c-a9fa-fd8cc7552420",
+    "word": "driver",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "ˈdraɪvə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "驾驶员，司机；驱动因素"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "62003a8f-b4e1-4add-b6f5-95160e883fdc",
+    "word": "drop",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "drɒp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）掉落；（使）滴下；下降；放弃",
+        "form": "-pp-"
+      },
+      {
+        "type": "n",
+        "des": "滴；下降"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "drop in (on sb. / at sp.)",
+        "trans": "顺便拜访（某人/某地）"
+      },
+      {
+        "type": "phrase",
+        "value": "drop out (of school)",
+        "trans": "退学，辍学"
+      }
+    ]
+  },
+  {
+    "id": "2945ece1-4e25-4315-a838-7dfcc7ac7f87",
+    "word": "drought",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "draʊt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "干旱"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "58491eb3-a49b-4e2a-b4de-a8aaed89776c",
+    "word": "drown",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "draʊn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）淹死，（使）溺死"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a drowning child",
+        "trans": "溺水儿童"
+      }
+    ]
+  },
+  {
+    "id": "c3b057c0-e010-47c1-a18d-0ea7867a0d56",
+    "word": "drug",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "drʌg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "药物；麻醉药；毒品"
+      },
+      {
+        "type": "v",
+        "des": "用药麻醉；吸毒",
+        "form": "-gg-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take drugs",
+        "trans": "吸毒"
+      },
+      {
+        "type": "word",
+        "word": "drugstore",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "药店；杂货店"
+          }
+        ],
+        "id": "ddf58853-37a0-4fab-b1d7-9ee05ac8b89b"
+      }
+    ]
+  },
+  {
+    "id": "d6de9390-dd46-45ca-adea-44c3770b3b4a",
+    "word": "dry",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "draɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "干的"
+      },
+      {
+        "type": "v",
+        "des": "（使）变干"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "dry up",
+        "trans": "（使）干涸"
+      },
+      {
+        "type": "word",
+        "word": "dryer, drier",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "烘干机；吹风机"
+          }
+        ],
+        "id": "1805ea2b-d534-4324-9de0-eae1e0595c53"
+      }
+    ]
+  },
+  {
+    "id": "c08df50b-68f0-4f97-88f9-631b642f73e3",
+    "word": "duck",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "dʌk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "鸭",
+        "form": "[pl.] ~(s)"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ac22820c-cd30-44b2-85b0-68ad8a2502ef",
+    "word": "due to",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "djuː",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "由于，因为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "due",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "应得的；应给的；到期的；预定（应到）的"
+          }
+        ],
+        "id": "28d5ae2e-2aa2-4cc6-8f46-67c6a59a8874"
+      },
+      {
+        "type": "phrase",
+        "value": "in due course/time",
+        "trans": "在适当的时候"
+      },
+      {
+        "type": "word",
+        "word": "overdue",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "过期的；晚点的"
+          }
+        ],
+        "id": "70404732-bc3e-4955-8ea2-923f2c5f04eb"
+      }
+    ],
+    "example": [
+      {
+        "value": "Due to her strong will to live, she survived the air crash.",
+        "trans": "因为有着强烈的求生欲望，她在这次空难中幸存下来了。"
+      }
+    ]
+  },
+  {
+    "id": "fea88a3d-5516-4873-8927-79ce97f1a578",
+    "word": "duly",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "ˈdjuːlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "适当地；按时地；不出所料地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d4bf0427-bca5-4bb8-bb59-4d7cc6a89318",
+    "word": "dumpling",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "ˈdʌmplɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "饺子；汤团"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "39a1c99b-733b-4168-b3bf-c65d64b75f15",
+    "word": "duration",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "djuəˈreɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "持续时间"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "durable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "耐用的；经穿的；持久的"
+          }
+        ],
+        "id": "796afbb7-de02-48b6-a41b-66fa1ccc18b9"
+      }
+    ]
+  },
+  {
+    "id": "9fe62be5-ee34-45a9-99d1-fd65baf82ba5",
+    "word": "during",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "ˈdjuərɪŋ",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "在……期间"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1833dccf-b6ff-4df4-bc33-64b554ec5b94",
+    "word": "dust",
+    "sense": 1,
+    "page": 103,
+    "phonetic": "dʌst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "灰尘，尘土"
+      },
+      {
+        "type": "v",
+        "des": "除去灰尘，擦灰"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "dusty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "多尘的；灰尘覆盖的"
+          }
+        ],
+        "id": "103b2be1-33fd-4177-a4b5-a267fa731b24"
+      }
+    ]
+  },
+  {
+    "id": "f052939e-8c80-4480-bcaf-6a9800eb201f",
+    "word": "duty",
+    "sense": 1,
+    "page": 104,
+    "phonetic": "ˈdjuːtɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "责任，义务；职责；关税"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on/off duty",
+        "trans": "值班/不值班"
+      },
+      {
+        "type": "phrase",
+        "value": "do one’s duty/part",
+        "trans": "尽职，尽本分"
+      },
+      {
+        "type": "phrase",
+        "value": "It’s one’s duty to do sth.",
+        "trans": "做某事是某人的责任",
+        "example": [
+          {
+            "value": "It is every citizen’s duty to protect the environment.",
+            "trans": "保护环境是每个公民的职责。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "dutiful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "尽职的"
+          }
+        ],
+        "id": "4cae2294-8459-465e-af4b-5c83e9a5eb12"
+      }
+    ]
+  },
+  {
+    "id": "93bae49c-dc54-4756-880f-a4e11f2627bd",
+    "word": "dynamic",
+    "sense": 1,
+    "page": 104,
+    "phonetic": "daɪˈnæmɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "充满活力的；动态的；动力的"
+      },
+      {
+        "type": "n",
+        "des": "（用复数）动态；动力；（用复数）动力学"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2a6bb388-24f1-4bc7-bdc3-e44d15bde2bf",
+    "word": "dynasty",
+    "sense": 1,
+    "page": 104,
+    "phonetic": "ˈdɪnəstɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "朝代，王朝"
+      }
+    ],
+    "ext": []
+  }
+]

@@ -1,0 +1,4848 @@
+[
+  {
+    "id": "5cde7b82-a7d7-41fd-a228-342fae4b0dfb",
+    "word": "each",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "iːtʃ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（两者以上）每个"
+      },
+      {
+        "type": "pron",
+        "des": "（两者以上）每个"
+      },
+      {
+        "type": "adv",
+        "des": "（两者以上）每个"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "each other",
+        "trans": "互相（可表示两者或两者以上）"
+      },
+      {
+        "type": "phrase",
+        "value": "one another",
+        "trans": "互相（通常表示三者以上）"
+      }
+    ]
+  },
+  {
+    "id": "a6e1be51-0aca-47cd-9ea3-9a8677019794",
+    "word": "eager",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ˈiːgə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "渴望的；热切的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be eager for sth.",
+        "trans": "渴望某物",
+        "example": [
+          {
+            "value": "He was tired of the noisy city and was eager for a quiet country life.",
+            "trans": "他厌倦了喧嚣的城市，而渴望一种宁静的乡村生活。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be eager (for sb.) to do",
+        "trans": "渴望（某人）做；急于……",
+        "example": [
+          {
+            "value": "Not only do the young enjoy the sport, but also many middle-aged people are eager to have a try.",
+            "trans": "不仅年轻人爱好这项运动，许多中年人也跃跃欲试。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "eagerness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "渴望"
+          }
+        ],
+        "id": "fe4120ee-61b3-4536-8107-e6b979bf6e8f"
+      }
+    ]
+  },
+  {
+    "id": "e8390669-b8b7-4d65-846f-f0878651f00c",
+    "word": "eagle",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ˈiːgl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "鹰，雕"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "324c40f9-2aa1-4077-8c36-f223c4f38538",
+    "word": "ear",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "耳朵"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "turn a deaf ear to",
+        "trans": "对……置若罔闻"
+      }
+    ]
+  },
+  {
+    "id": "748b83d2-7caf-47a9-9cb8-57a40ba0506e",
+    "word": "early",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ˈɜːlɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "早的（地）",
+        "form": "earlier, earliest"
+      },
+      {
+        "type": "adv",
+        "des": "早的（地）",
+        "form": "earlier, earliest"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8054e2cb-a6c0-423d-a1a2-28880fd68d4f",
+    "word": "earn",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ɜːn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "赚得，挣得；获得"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "earnings",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "收入；收益",
+            "form": "[pl.]"
+          }
+        ],
+        "id": "14dd156e-2296-47ba-a87f-cd35182822f6"
+      }
+    ]
+  },
+  {
+    "id": "b92c1e6a-b3b7-4b79-89e9-d4bca4011831",
+    "word": "earth",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ɜːθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地球；陆地；土"
+      },
+      {
+        "type": "vt",
+        "des": "用土掩盖"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on earth",
+        "trans": "究竟，到底（用于疑问词后加强语气）",
+        "example": [
+          {
+            "value": "I wonder why on earth he has quit such a well-paid job.",
+            "trans": "我不知道他究竟为什么辞去了这样一份高薪工作。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unearth",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "发掘；揭露"
+          }
+        ],
+        "id": "b6419df5-006a-4fdd-9e89-8e635bee1c50"
+      }
+    ]
+  },
+  {
+    "id": "71d57af6-4ed1-4b1a-9da3-b034c52c0694",
+    "word": "earthquake",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "ˈɜːθkweɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地震"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "quake",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "颤抖；震动；地震"
+          },
+          {
+            "type": "vi",
+            "des": "颤抖；震动"
+          }
+        ],
+        "id": "f5e43695-ef8b-4f31-84f2-3cd5311666b1"
+      }
+    ]
+  },
+  {
+    "id": "1c656766-d08c-41f4-9a9d-2253a6cf15c3",
+    "word": "ease",
+    "sense": 1,
+    "page": 105,
+    "phonetic": "iːz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "安逸；容易"
+      },
+      {
+        "type": "vt",
+        "des": "减轻，缓解；使安心，使宽慰"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at ease",
+        "trans": "安逸；自在；不拘束",
+        "example": [
+          {
+            "value": "He never feels at ease before strangers.",
+            "trans": "他在陌生人面前总是感到很不自在。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "with ease",
+        "trans": "容易地",
+        "example": [
+          {
+            "value": "Nobody can achieve success with ease.",
+            "trans": "任何人都不可能轻而易举获得成功。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "30811fc5-b9ad-4519-aacb-6f6152dc2fed",
+    "word": "east",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "iːst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "东方；（常用大写首字母）东方（国家）"
+      },
+      {
+        "type": "adj",
+        "des": "东方的；（常用大写首字母）东方国家（的）"
+      },
+      {
+        "type": "adv",
+        "des": "向东"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "eastward",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "向东的"
+          },
+          {
+            "type": "adv",
+            "des": "向东"
+          }
+        ],
+        "id": "c24c8979-27e9-4049-a28d-ec0316034c20"
+      }
+    ]
+  },
+  {
+    "id": "38c6a2ec-0028-4d04-9f28-95229cfd8083",
+    "word": "eastern",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "ˈiːstən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "东方的；东部的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "94873033-71f6-41a9-b11b-0c8c495ced4e",
+    "word": "easy",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "ˈiːzɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "容易的；安逸的；舒适的；随和的",
+        "form": "easier, easiest"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take it easy",
+        "trans": "别急；放松"
+      },
+      {
+        "type": "word",
+        "word": "uneasy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不安的；不舒服的"
+          }
+        ],
+        "id": "96137df6-4ae9-417b-b07d-499ec2bfeec2"
+      },
+      {
+        "type": "word",
+        "word": "easygoing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "脾气随和的"
+          }
+        ],
+        "id": "8bb82d94-d0d3-4c45-8080-0190e76695db"
+      }
+    ]
+  },
+  {
+    "id": "37d47aac-02f3-4d90-a1d6-9d71cbe95088",
+    "word": "eat",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "iːt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "吃；侵蚀；毁坏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "eat up",
+        "trans": "吃光；耗尽"
+      },
+      {
+        "type": "word",
+        "word": "overeat",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "吃得过多，暴食"
+          }
+        ],
+        "id": "a591e5ff-abf1-4215-8a8a-f278d1d7ae36"
+      }
+    ]
+  },
+  {
+    "id": "69a2d07b-eb8b-419c-8b58-dfc55515cf9f",
+    "word": "ecology",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "iːˈkɒlədʒɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "生态（学）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "ecological",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "生态（学）的"
+          }
+        ],
+        "id": "04f3b261-025f-42ce-940f-51cef9ba6984"
+      },
+      {
+        "type": "word",
+        "word": "ecologist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生态学家"
+          }
+        ],
+        "id": "7e34348a-d87b-4bab-881b-3e83a7c3e8a2"
+      }
+    ]
+  },
+  {
+    "id": "7283d45c-97b1-4b10-b5f9-ae8535775c6a",
+    "word": "economic",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "ˌiːkəˈnɒmɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "经济（学）的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "economy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "经济（情况）；节约（措施）"
+          }
+        ],
+        "id": "b04038f6-70ee-4da7-95fe-12f701eda78f"
+      },
+      {
+        "type": "word",
+        "word": "economical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "经济的，节约的；（人）节俭的"
+          }
+        ],
+        "id": "f75cb208-c83f-4c2f-8f35-ef072dfb5acc"
+      },
+      {
+        "type": "word",
+        "word": "uneconomical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不经济的；浪费的"
+          }
+        ],
+        "id": "2a4d0ac8-25a4-44fb-9048-0e4097c16e3c"
+      },
+      {
+        "type": "word",
+        "word": "economics",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "经济学"
+          }
+        ],
+        "id": "2b2373d0-b75b-44f0-8edd-c037d864fc5f"
+      },
+      {
+        "type": "word",
+        "word": "economist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "经济学家"
+          }
+        ],
+        "id": "610553f8-b2d1-497a-88b0-45ca9ca84e5d"
+      }
+    ]
+  },
+  {
+    "id": "b1193e0a-6e22-4ed3-a5ac-5ad928f1d6bb",
+    "word": "edge",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "edʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "边，边缘；刀刃；优势"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "cutting edge",
+        "trans": "前沿，尖端（位于名词前时作定语）；优势"
+      },
+      {
+        "type": "phrase",
+        "value": "competitive edge",
+        "trans": "竞争优势"
+      },
+      {
+        "type": "phrase",
+        "value": "be a double-edged sword",
+        "trans": "是一把双刃剑，既有优点也有缺点"
+      }
+    ]
+  },
+  {
+    "id": "3c337379-988b-4f53-b942-6de1180b9f26",
+    "word": "editor",
+    "sense": 1,
+    "page": 106,
+    "phonetic": "ˈedɪtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "编辑；编者"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "edit",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "编辑"
+          }
+        ],
+        "id": "fe2d39d6-9868-4fbd-96c2-32765c8e2265"
+      },
+      {
+        "type": "word",
+        "word": "edition",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "版，版本"
+          }
+        ],
+        "id": "abb0c864-a649-4f13-8a6b-7a8b98b3677d"
+      },
+      {
+        "type": "word",
+        "word": "editorial",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "编辑的；社论的"
+          },
+          {
+            "type": "n",
+            "des": "社论"
+          }
+        ],
+        "id": "aa232491-96d4-4c6c-a698-948d110c7c17"
+      }
+    ]
+  },
+  {
+    "id": "07b8160f-dc13-40c6-9eb4-faf1cb52e451",
+    "word": "education",
+    "sense": 1,
+    "page": 107,
+    "phonetic": "ˌedjuːˈkeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "教育"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "receive higher/college education",
+        "trans": "接受高等教育，接受大学教育"
+      },
+      {
+        "type": "word",
+        "word": "educate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "教育"
+          }
+        ],
+        "id": "e66949e9-ddfe-4dc0-aeaa-b7f7ada2d362"
+      },
+      {
+        "type": "phrase",
+        "value": "educate sb. to do",
+        "trans": "教育某人做",
+        "example": [
+          {
+            "value": "The campaign is intended to educate the public to respect the environment.",
+            "trans": "这一运动旨在教育公众爱护环境。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "well-educated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "受过良好教育的；有教养的"
+          }
+        ],
+        "id": "315d5ed4-fb09-48c7-8bed-426963c2b866"
+      },
+      {
+        "type": "word",
+        "word": "educational",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "教育的"
+          }
+        ],
+        "id": "c592170f-f639-460d-bb58-907f51cb4ba7"
+      }
+    ]
+  },
+  {
+    "id": "8516935e-ec42-4ae6-abc7-a31a0a2ae77b",
+    "word": "educator",
+    "sense": 1,
+    "page": 107,
+    "phonetic": "ˈedjuːkeɪtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "教师；教育家"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a52cccdf-6024-42a5-9e7a-8e105a75ca05",
+    "word": "effect",
+    "sense": 1,
+    "page": 107,
+    "phonetic": "ɪˈfekt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "影响；效力，作用；结果"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have an effect / effects on",
+        "trans": "对……有影响/效果",
+        "example": [
+          {
+            "value": "The medicine has an immediate effect on cough.",
+            "trans": "这种药对治疗咳嗽有立竿见影的效果。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "the effects of A on B",
+        "trans": "A 对 B 的影响/效果",
+        "example": [
+          {
+            "value": "In recent years, the effects of tourism on the environment have attracted people’s attention.",
+            "trans": "近年来，旅游业对环境的影响引起了人们的关注。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "bring/carry/put ... into effect",
+        "trans": "实施（法律等）"
+      },
+      {
+        "type": "phrase",
+        "value": "come/go into effect",
+        "trans": "（法律等）开始实施，开始生效"
+      },
+      {
+        "type": "phrase",
+        "value": "in effect",
+        "trans": "（法律等）在实施中的，有效的"
+      },
+      {
+        "type": "phrase",
+        "value": "take effect",
+        "trans": "生效；奏效"
+      },
+      {
+        "type": "phrase",
+        "value": "side effects",
+        "trans": "（药物等的）副作用"
+      },
+      {
+        "type": "phrase",
+        "value": "cause and effect",
+        "trans": "因果（关系）"
+      },
+      {
+        "type": "word",
+        "word": "effective",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有效的；生效的"
+          }
+        ],
+        "id": "b184b6a3-085e-4e0d-951b-b87c28b7ce58"
+      },
+      {
+        "type": "word",
+        "word": "effectiveness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "有效（性）"
+          }
+        ],
+        "id": "fadb575c-178d-4829-a8f7-70ec9e29d791"
+      },
+      {
+        "type": "word",
+        "word": "ineffective",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无效的"
+          }
+        ],
+        "id": "8b20851d-4078-495c-8735-7cc2f2722dcd"
+      },
+      {
+        "type": "word",
+        "word": "cost-effective",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有成本效益的，划算的"
+          }
+        ],
+        "id": "f6aae494-6d4c-419c-a672-b046fec8abce"
+      }
+    ]
+  },
+  {
+    "id": "9f1d698c-7b14-44ee-a8e5-d0f14bd10307",
+    "word": "efficient",
+    "sense": 1,
+    "page": 107,
+    "phonetic": "ɪˈfɪʃənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "效率高的；有能力的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "efficiency",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "效率；能力"
+          }
+        ],
+        "id": "b6d079c2-5b82-4f6d-a75c-6e03a87e4048"
+      },
+      {
+        "type": "phrase",
+        "value": "improve learning/working efficiency",
+        "trans": "提高学习/工作效率"
+      },
+      {
+        "type": "word",
+        "word": "inefficient",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "效率低的；能力差的"
+          }
+        ],
+        "id": "56990c71-b780-499b-bb95-e5222a6aa225"
+      }
+    ]
+  },
+  {
+    "id": "9fda02e6-6908-41b1-b00b-5503ec65d84d",
+    "word": "effort",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "ˈefət",
+    "trans": [
+      {
+        "type": "n",
+        "des": "努力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make an effort / efforts to do sth.",
+        "trans": "努力做某事",
+        "example": [
+          {
+            "value": "To keep pace with the times, the experts are making an effort to improve the textbooks.",
+            "trans": "为了与时俱进，专家们正努力改进教科书。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make every effort to do sth. = spare no effort to do sth.",
+        "trans": "不遗余力做某事"
+      },
+      {
+        "type": "phrase",
+        "value": "with the efforts of",
+        "trans": "在……的努力下",
+        "example": [
+          {
+            "value": "I hope that with the joint efforts of all the staff, we can promote the continuous development of our company.",
+            "trans": "我希望在全体员工的共同努力下，我们能推动公司持续发展。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "without effort",
+        "trans": "不费力；不努力"
+      },
+      {
+        "type": "word",
+        "word": "effortless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不费力的；不努力的"
+          }
+        ],
+        "id": "09a660bf-817f-4f22-bf2f-12857fcf2f68"
+      }
+    ]
+  },
+  {
+    "id": "4ac9fd63-89ed-4fd0-81fe-2262c4b081c1",
+    "word": "egg",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "eg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蛋，鸡蛋；卵"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "28146b14-6ed1-457b-9b7f-f789cf26f337",
+    "word": "either",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "ˈaɪðə(r), ˈiːðə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（两者之中）任何一个"
+      },
+      {
+        "type": "pron",
+        "des": "（两者之中）任何一个"
+      },
+      {
+        "type": "adv",
+        "des": "也（用于否定句句末）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "either ... or ...",
+        "trans": "要么……要么……",
+        "example": [
+          {
+            "value": "The beginning of your essay doesn’t agree with the ending; either rewrite the ending or delete it.",
+            "trans": "你的文章首尾不呼应，结尾要么重写，要么删掉。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b0d14509-060b-4f95-ad02-2c987421c997",
+    "word": "elder",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "ˈeldə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "年龄较大的；资格较老的"
+      },
+      {
+        "type": "n",
+        "des": "（常用复数）（年）长者；长辈"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "eldest",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "年龄最大的"
+          }
+        ],
+        "id": "b5d968ea-e6b9-47f1-9c8c-ae18ccd1bcfa"
+      }
+    ]
+  },
+  {
+    "id": "614cce29-d605-45a9-821d-de1291a1dcce",
+    "word": "elderly",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "ˈeldəlɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "年长的，近老年的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "70cc8f9f-daef-45c3-9a76-8c1a0156f77a",
+    "word": "election",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "ɪˈlekʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "选举"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "elect",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "选举"
+          }
+        ],
+        "id": "4d53904d-25ed-4c24-9268-81353c6ec702"
+      },
+      {
+        "type": "phrase",
+        "value": "elect sb. (as) ...",
+        "trans": "推选某人为……",
+        "example": [
+          {
+            "value": "A black man was elected president of the US, which created a new record in the American politics.",
+            "trans": "黑人当选总统，开创了美国政治的先河。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "633bd913-54c8-4859-9b40-e3ed9637cbf4",
+    "word": "electricity",
+    "sense": 1,
+    "page": 108,
+    "phonetic": "ɪˌlekˈtrɪsətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "electric",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "电的；电动的"
+          }
+        ],
+        "id": "f05d7bd4-1738-40d1-9a41-56d408c7089f"
+      },
+      {
+        "type": "word",
+        "word": "electrical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "电的，与电有关的；用电的"
+          }
+        ],
+        "id": "1986d263-44ec-4c92-a020-673e5825272d"
+      },
+      {
+        "type": "word",
+        "word": "electrician",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "电气专家；电气技术员；电工"
+          }
+        ],
+        "id": "87a6b09a-e8fc-4c4c-8450-c828f2167103"
+      }
+    ]
+  },
+  {
+    "id": "54c4a9a3-17bc-4b78-8c09-a0e22d8c3f49",
+    "word": "electronic",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ɪˌlekˈtrɒnɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "电子的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "electronics",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "电子学，电子技术；电子设备",
+            "form": "[pl.]"
+          }
+        ],
+        "id": "2d1132aa-e077-4506-a362-33ad2246e15a"
+      },
+      {
+        "type": "word",
+        "word": "electron",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "电子"
+          }
+        ],
+        "id": "6ba64f8b-e1e7-4372-8b63-06f825eb1188"
+      }
+    ]
+  },
+  {
+    "id": "c1893b48-4271-471c-a4bc-e6694df46d98",
+    "word": "elegant",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˈelɪgənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "优雅的；典雅的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "elegance",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "优雅；典雅"
+          }
+        ],
+        "id": "e4b2d131-7f62-472b-9e3a-edc243ee2167"
+      }
+    ]
+  },
+  {
+    "id": "27c359c8-efd0-44e3-81d7-6f5ca4d9deed",
+    "word": "element",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˈelɪmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "元素；要素"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "elementary",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "初级的；基本的"
+          }
+        ],
+        "id": "ef6b22c2-9a4c-4a99-b272-91e57194669d"
+      },
+      {
+        "type": "phrase",
+        "value": "elementary/primary school",
+        "trans": "小学"
+      }
+    ]
+  },
+  {
+    "id": "ffb03723-b3e0-4017-bdc3-d7e065397c61",
+    "word": "elephant",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˈelɪfənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "象"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a98a2e0c-deb6-4705-9cca-4d45645bc616",
+    "word": "else",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "els",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "其他的，别的"
+      },
+      {
+        "type": "adv",
+        "des": "其他，另外"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7a05bf59-8acb-4b1e-aaad-b40c88502e59",
+    "word": "elsewhere",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˌelsˈweə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "在（到）别处"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5bc4c4de-086c-4682-b0e7-84c0c3dcf8f2",
+    "word": "email, e-mail",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˈiːˌmeɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电子邮件"
+      },
+      {
+        "type": "vt",
+        "des": "给……发电子邮件"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5cff97b7-2c59-4c30-bfdb-ccb342ab921c",
+    "word": "embarrassed",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ɪmˈbærəst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "感到尴尬的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "embarrassing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人尴尬的"
+          }
+        ],
+        "id": "58d9f3f8-c294-4e91-a3cc-ebd854b4f85f"
+      },
+      {
+        "type": "word",
+        "word": "embarrass",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使尴尬，使窘迫，使局促不安"
+          }
+        ],
+        "id": "98859718-7e77-4ba9-8fdb-a0c477891674"
+      },
+      {
+        "type": "word",
+        "word": "embarrassment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "尴尬"
+          }
+        ],
+        "id": "fd724476-ac50-44ac-b34f-4629d9e1d589"
+      }
+    ]
+  },
+  {
+    "id": "a7f4bd99-6048-4446-b102-0558a23d533a",
+    "word": "emerge",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ɪˈmɜːdʒ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "出现；（问题等）显露"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "emergence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "出现"
+          }
+        ],
+        "id": "9f9e70c2-a90f-4421-9048-68c862b330c0"
+      },
+      {
+        "type": "word",
+        "word": "emerging",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "新兴的"
+          }
+        ],
+        "id": "20ee5343-bec1-462e-85c6-6704f744776b"
+      }
+    ]
+  },
+  {
+    "id": "a1ca807c-0478-4ed3-80fb-732d13a6b45e",
+    "word": "emergency",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ɪˈmɜːdʒənsɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "紧急情况；急诊（病人）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "emergency room/ward",
+        "trans": "急诊室"
+      }
+    ]
+  },
+  {
+    "id": "98bda9cd-fd30-49e4-9d9e-c4cfb9795bf0",
+    "word": "emotion",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ɪˈməʊʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "情感，情绪；激动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "emotional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "感情的，情绪的；易动感情的，情绪激动的"
+          }
+        ],
+        "id": "e4d6a031-92c2-424a-a274-e68f768de45a"
+      }
+    ]
+  },
+  {
+    "id": "7d3c5900-1a3a-4a01-bac1-cf6919128009",
+    "word": "emperor",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˈempərə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "皇帝，君主"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "empress",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "皇后；女皇"
+          }
+        ],
+        "id": "611846bb-d462-4ac0-a9b9-3e530c979713"
+      },
+      {
+        "type": "word",
+        "word": "empire",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "帝国"
+          }
+        ],
+        "id": "de3aa904-d053-4365-8c5d-7b64773ebe8f"
+      }
+    ]
+  },
+  {
+    "id": "570650ed-a1db-40fd-963e-03790fc0d690",
+    "word": "emphasis",
+    "sense": 1,
+    "page": 109,
+    "phonetic": "ˈemfəsɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "强调，着重；重点",
+        "form": "[pl.] emphases /ˈemfəsiːz/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "lay/place/put emphasis on",
+        "trans": "强调……，重视……",
+        "example": [
+          {
+            "value": "As society puts too much emphasis on appearance, many young people have changed their original eating habits.",
+            "trans": "因为社会过分注重外表，不少年轻人改变了他们原有的饮食习惯。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "emphasize, emphasise",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "强调，着重"
+          }
+        ],
+        "id": "b1aace77-a5eb-4828-8222-fce15deea3dd"
+      },
+      {
+        "type": "phrase",
+        "value": "cannot emphasize the importance of ... too much",
+        "trans": "再怎么强调……的重要性也不为过",
+        "example": [
+          {
+            "value": "The importance of reducing students’ learning burden can’t be emphasized too much.",
+            "trans": "再怎么强调减轻学生学习负担的重要性也不为过。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "84ddfba6-4fcc-4bfc-979b-27d72a237be5",
+    "word": "employ",
+    "sense": 1,
+    "page": 110,
+    "phonetic": "ɪmˈplɔɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "雇用，聘请；使用"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "employment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雇用，受雇；职业，工作；使用"
+          }
+        ],
+        "id": "d2ea79d3-d8d8-4356-8b33-db9c8b2ff877"
+      },
+      {
+        "type": "phrase",
+        "value": "out of employment",
+        "trans": "失业"
+      },
+      {
+        "type": "word",
+        "word": "unemployment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "失业"
+          }
+        ],
+        "id": "18856055-45d6-4407-83a0-ef49aa7bbe1e"
+      },
+      {
+        "type": "word",
+        "word": "unemployed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "失业的"
+          }
+        ],
+        "id": "a1c10fcd-2ef4-42e1-ba4a-14d13304d7e5"
+      },
+      {
+        "type": "word",
+        "word": "employable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "适宜雇用的"
+          }
+        ],
+        "id": "67302e6d-8046-4554-a4ab-a59b78d0c3f6"
+      },
+      {
+        "type": "word",
+        "word": "employee",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雇员"
+          }
+        ],
+        "id": "32a20184-68be-42b3-8170-614fa1f75fe6"
+      },
+      {
+        "type": "word",
+        "word": "employer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雇主"
+          }
+        ],
+        "id": "11366f19-4661-4c43-a520-70237fd486ed"
+      },
+      {
+        "type": "word",
+        "word": "self-employed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "自雇的；个体经营的"
+          }
+        ],
+        "id": "012c7aef-2dc8-4e02-a3ca-af3f9ff91f03"
+      }
+    ]
+  },
+  {
+    "id": "3587acf1-b189-4279-8595-1cb7990454ad",
+    "word": "empty",
+    "sense": 1,
+    "page": 110,
+    "phonetic": "ˈemptɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "空的"
+      },
+      {
+        "type": "v",
+        "des": "倒空，清空；变空；流入，涌进"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4b5ba84a-4e36-4e12-b2e4-e5ce0d7028ba",
+    "word": "enable",
+    "sense": 1,
+    "page": 110,
+    "phonetic": "ɪˈneɪbl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使能够"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "enable sb. to do sth.",
+        "trans": "使某人能够做某事",
+        "example": [
+          {
+            "value": "Working with gardeners enables us to obtain a lot of knowledge of flowers.",
+            "trans": "和园丁们一起工作让我们学到许多关于花卉的知识。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "17679cc5-cd22-42bd-9a72-aa3cc0307557",
+    "word": "enclose",
+    "sense": 1,
+    "page": 110,
+    "phonetic": "ɪnˈkləʊz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "围住，包住；把……附在（信、包裹等）之中"
+      }
+    ],
+    "ext": [],
+    "example": [
+      {
+        "value": "Please return the completed form, enclosing a recent photograph.",
+        "trans": "请将填好的表格寄回，并附上近照一张。"
+      }
+    ]
+  },
+  {
+    "id": "5c9f9dc7-81bc-4f18-8b17-51bf082eac1b",
+    "word": "encounter",
+    "sense": 1,
+    "page": 110,
+    "phonetic": "ɪnˈkaʊntə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "遭遇（困难、危险等）；邂逅，偶然遇见"
+      },
+      {
+        "type": "n",
+        "des": "遭遇（困难、危险等）；邂逅，偶然遇见"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "380e91b6-4be7-4ab6-97dd-deff9bd87ba9",
+    "word": "encourage",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "ɪnˈkʌrɪdʒ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "鼓励"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "encourage sb. to do sth.",
+        "trans": "鼓励某人做某事",
+        "example": [
+          {
+            "value": "Young people should be encouraged to choose their careers according to their own strong points.",
+            "trans": "应鼓励年轻人按照自己的特长选择职业。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "encouraging",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "鼓舞人心的"
+          }
+        ],
+        "id": "94ffd414-d742-4fba-82f0-78843c0149ba"
+      },
+      {
+        "type": "word",
+        "word": "encouragement",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "鼓励"
+          }
+        ],
+        "id": "ec4993bb-b479-4f87-adc4-ba737aac64e2"
+      }
+    ]
+  },
+  {
+    "id": "1c94adab-c5d6-476d-b61f-0d182043cbb3",
+    "word": "end",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "end",
+    "trans": [
+      {
+        "type": "n",
+        "des": "末端，尽头；结束，末尾"
+      },
+      {
+        "type": "v",
+        "des": "结束，终止"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the end of",
+        "trans": "在……的最后；在……结束时"
+      },
+      {
+        "type": "phrase",
+        "value": "by the end of",
+        "trans": "到……的最后；到……结束时（常与完成时连用）"
+      },
+      {
+        "type": "phrase",
+        "value": "come to an end",
+        "trans": "结束"
+      },
+      {
+        "type": "phrase",
+        "value": "bring ... to an end = put an end to ...",
+        "trans": "结束……"
+      },
+      {
+        "type": "phrase",
+        "value": "make (both) ends meet",
+        "trans": "使收支相抵，量入为出；勉强维持生计"
+      },
+      {
+        "type": "phrase",
+        "value": "end in failure",
+        "trans": "以失败告终"
+      },
+      {
+        "type": "word",
+        "word": "ending",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（电影等的）结局，结尾"
+          }
+        ],
+        "id": "92190ed5-f4e6-4dc2-86ae-39ef0214cfcf"
+      },
+      {
+        "type": "word",
+        "word": "endless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无穷无尽的"
+          }
+        ],
+        "id": "927eac95-af2f-4a64-8dc5-dfdc3a70af00"
+      }
+    ]
+  },
+  {
+    "id": "a86f34d2-6f43-4c35-a8a9-1118d2d15655",
+    "word": "endurance",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "ɪnˈdjʊərəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "忍耐（力）；持久（力），耐久（性）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "endure",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "忍受，忍耐；持久，持续"
+          }
+        ],
+        "id": "d37755a1-4786-4685-8b11-032576a53e7f"
+      },
+      {
+        "type": "word",
+        "word": "enduring",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "持久的，不朽的，永恒的"
+          }
+        ],
+        "id": "49b48a14-57a5-4c18-a184-5f27d4514964"
+      }
+    ]
+  },
+  {
+    "id": "f9f3547e-19ee-49ae-a2ae-4a32bfda7df1",
+    "word": "enemy",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "ˈenəmɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "敌人"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8dbdeed6-706d-4dbc-ae1d-3e43815393db",
+    "word": "energetic",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "ˌenəˈdʒetɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "精力充沛的；充满活力的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7ab1ed2f-7302-4701-a5c7-66d10eff6eb7",
+    "word": "energy",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "ˈenədʒɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "能量；精力，活力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "energize, energise",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "供给……能量；使有活力"
+          }
+        ],
+        "id": "d649cc9b-09ca-46ac-a399-d0d3eed6931e"
+      }
+    ]
+  },
+  {
+    "id": "53bc2129-9b14-4398-8da7-a02fd60b7047",
+    "word": "engage",
+    "sense": 1,
+    "page": 111,
+    "phonetic": "ɪnˈgeɪdʒ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）从事，（使）参与；使忙于；使订婚；吸引"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be engaged in",
+        "trans": "从事，参与；忙于……",
+        "example": [
+          {
+            "value": "Recently, he has been engaged in a research on the effects of taking notes on study.",
+            "trans": "近来，他在从事关于做笔记对学习的效果的研究。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "engage in",
+        "trans": "从事；参与"
+      },
+      {
+        "type": "phrase",
+        "value": "be engaged to",
+        "trans": "与……订婚"
+      },
+      {
+        "type": "phrase",
+        "value": "engage with",
+        "trans": "与……建立密切关系；尽力理解"
+      },
+      {
+        "type": "word",
+        "word": "engaging",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "吸引人的"
+          }
+        ],
+        "id": "35541c91-74bc-4963-942c-36446447cc46"
+      },
+      {
+        "type": "word",
+        "word": "engagement",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "订婚；密切关系，了解"
+          }
+        ],
+        "id": "5241c613-d3e3-4361-8947-fa7476835ad8"
+      }
+    ]
+  },
+  {
+    "id": "c6affb27-4d3a-4cf0-bbc0-224b7dc6a3fe",
+    "word": "engine",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ˈendʒɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "引擎，发动机"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fire engine/truck",
+        "trans": "消防车"
+      },
+      {
+        "type": "phrase",
+        "value": "search engine",
+        "trans": "【计】搜索引擎"
+      }
+    ]
+  },
+  {
+    "id": "88f2c270-13a2-4889-b2d7-8ce5ddb1e3b4",
+    "word": "engineer",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ˌendʒɪˈnɪə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工程师"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "engineering",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "工程（学）"
+          }
+        ],
+        "id": "ad034917-9225-488b-bbdb-c7957c5c3fd6"
+      }
+    ]
+  },
+  {
+    "id": "e18b097c-d16d-4cc0-bac4-63b1d6ee2e26",
+    "word": "English",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ˈɪŋglɪʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "英语；（总称，用定冠词）英国人"
+      },
+      {
+        "type": "adj",
+        "des": "英语的；英国（人）的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "spoken (oral) / written English",
+        "trans": "英语口语/书面英语"
+      },
+      {
+        "type": "word",
+        "word": "Englishman",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "英国人",
+            "form": "[pl.] -men"
+          }
+        ],
+        "id": "51cdc119-2a7c-4d75-beeb-54c7f41f1925"
+      },
+      {
+        "type": "word",
+        "word": "English-speaking",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "说英语的"
+          }
+        ],
+        "id": "d711310d-4e8e-4fb0-b516-c7d9446caeac"
+      }
+    ]
+  },
+  {
+    "id": "f478f33e-47b4-4034-9beb-a6e1215c2105",
+    "word": "enhance",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ɪnˈhɑːns",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "增加，提高"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5c131623-3919-4087-a918-05bdb6d32aa5",
+    "word": "enjoy",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ɪnˈdʒɔɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "喜爱；享受（……的乐趣）；欣赏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "enjoyment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "愉快；乐趣，乐事；享有"
+          }
+        ],
+        "id": "3a184511-6598-474f-af4f-83aa1e696611"
+      },
+      {
+        "type": "word",
+        "word": "enjoyable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人愉快的；有乐趣的"
+          }
+        ],
+        "id": "9b6b5081-4e8d-44b7-a66c-a2aebc60731d"
+      }
+    ]
+  },
+  {
+    "id": "849a40b1-6f3e-4058-a77a-42700b827502",
+    "word": "enormous",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ɪˈnɔːməs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "巨大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9812adb9-5a61-4657-b11e-5e03efdc1111",
+    "word": "enough",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ɪˈnʌf",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "足够的（地）（修饰形容词、副词时置于其后）"
+      },
+      {
+        "type": "adv",
+        "des": "足够的（地）（修饰形容词、副词时置于其后）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "enough (for sb.) to do",
+        "trans": "足够（某人）做",
+        "example": [
+          {
+            "value": "The house is big enough for us three to live in, and it is convenient to the subway station.",
+            "trans": "这房子给我们三个人住够大的了，而且离地铁站近便。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "far from enough",
+        "trans": "远远不够"
+      },
+      {
+        "type": "phrase",
+        "value": "more than enough",
+        "trans": "绰绰有余，足够，太多"
+      },
+      {
+        "type": "phrase",
+        "value": "strangely enough",
+        "trans": "说来奇怪"
+      }
+    ]
+  },
+  {
+    "id": "da83af55-7910-4e0f-b97f-e16185007fa4",
+    "word": "ensure",
+    "sense": 1,
+    "page": 112,
+    "phonetic": "ɪnˈʃʊə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "确保，保证"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "ensure sth. /that",
+        "trans": "确保……，保证……",
+        "example": [
+          {
+            "value": "All possible measures must be taken to ensure that the Olympic Games will go on well.",
+            "trans": "必须采取一切可能的措施以确保奥运会顺利进行。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "ensure sb. sth.",
+        "trans": "保证某人获得……",
+        "example": [
+          {
+            "value": "A good sleep will ensure you a quicker recovery.",
+            "trans": "好的睡眠会确保你更快康复。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c94e4b57-0f1a-438e-930f-30e0f62bf0f7",
+    "word": "enter",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ˈentə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "进入（其后不加介词，直接接某场所）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "enter university",
+        "trans": "进入大学"
+      },
+      {
+        "type": "phrase",
+        "value": "enter for",
+        "trans": "报名参加",
+        "example": [
+          {
+            "value": "She wanted to enter for the model competition, which was strongly opposed by her parents.",
+            "trans": "她想报名参加模特大赛，却遭到了父母的强烈反对。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6aab7760-f47a-4e65-9759-f2057c10ed64",
+    "word": "enterprise",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ˈentəpraɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "企业，公司"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f8e6cec6-6c46-4cf9-ac40-d2c41ed59692",
+    "word": "entertainment",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ˌentəˈteɪnmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "娱乐（活动、节目、表演等）；招待"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "entertain",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "娱乐；招待"
+          }
+        ],
+        "id": "6fe71695-8671-4ed3-a371-86441c33d4e3"
+      },
+      {
+        "type": "word",
+        "word": "entertaining",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "引起乐趣的"
+          }
+        ],
+        "id": "447ea5a5-127b-4b48-a77b-8c79eb66c5d2"
+      },
+      {
+        "type": "word",
+        "word": "entertainer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（娱乐节目）表演者；款待者"
+          }
+        ],
+        "id": "c632ff8d-db62-4ef4-bca2-b14d8ffaeab3"
+      }
+    ]
+  },
+  {
+    "id": "189e2060-c05d-41cc-9e68-2e5de4c5e9b9",
+    "word": "enthusiastic",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ɪnˌθjuːzɪˈæstɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "满腔热情的，热心的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "enthusiasm",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "热情，热心"
+          }
+        ],
+        "id": "90e6e5a3-378b-483e-b6cf-2b814a0ce9cf"
+      },
+      {
+        "type": "word",
+        "word": "enthusiast",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "热衷者，爱好者"
+          }
+        ],
+        "id": "c6979077-ac8b-4443-81d9-8ecca3aa8821"
+      }
+    ]
+  },
+  {
+    "id": "d02a3881-0b40-43ed-9caa-17167187ad58",
+    "word": "entirely",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ɪnˈtaɪəlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "完全地；完整地，全部地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4ea13cbc-f01c-4795-b139-0dd0e87d918e",
+    "word": "entitle",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ɪnˈtaɪtl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "给……权利（或资格）；给……命名（或题名）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "entitle sb. to sth. / to do sth.",
+        "trans": "给予某人……的权利或资格",
+        "example": [
+          {
+            "value": "Her talent and experience entitled her to the respect of her colleagues.",
+            "trans": "她的才华与经验赢得了同事们的尊敬。"
+          },
+          {
+            "value": "The audience present are entitled to vote for their favorite singer.",
+            "trans": "在场的观众有权利为他们喜欢的歌星投票。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b27f3182-29f1-4a40-9658-b268e6019290",
+    "word": "entrance",
+    "sense": 1,
+    "page": 113,
+    "phonetic": "ˈentrəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "进入；入口；入学（或入会、入场等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the entrance to",
+        "trans": "……的入口"
+      },
+      {
+        "type": "phrase",
+        "value": "the college entrance examination",
+        "trans": "大学入学考试，高考"
+      }
+    ]
+  },
+  {
+    "id": "1f67ca66-2673-4aac-8265-74c414fe06c8",
+    "word": "entry",
+    "sense": 1,
+    "page": 114,
+    "phonetic": "ˈentri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "进入（许可）；入口；登录；参赛（作品）；（词典的）词条"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8877fde2-302c-4d15-a7a2-f7367afa59f8",
+    "word": "envelope",
+    "sense": 1,
+    "page": 114,
+    "phonetic": "ˈenvələʊp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "信封；封套"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7d2a6942-f8c0-4a52-b0e7-f7524ddff5ca",
+    "word": "environment",
+    "sense": 1,
+    "page": 114,
+    "phonetic": "ɪnˈvaɪrənmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "环境（表示“自然环境”时常用定冠词）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "family (home) / working / learning / living environment",
+        "trans": "家庭/工作/学习/生活环境"
+      },
+      {
+        "type": "word",
+        "word": "environmental",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "环境的"
+          }
+        ],
+        "id": "02d74f53-c8ca-47ba-a24b-f69b3e8ed79d"
+      },
+      {
+        "type": "phrase",
+        "value": "environmental protection/pollution",
+        "trans": "环境保护/污染"
+      },
+      {
+        "type": "word",
+        "word": "environmentalist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "环保主义者"
+          }
+        ],
+        "id": "dc30966f-6137-4452-b04e-5b6b8b758d64"
+      },
+      {
+        "type": "word",
+        "word": "environment-friendly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "环境友好的，环保的"
+          }
+        ],
+        "id": "0df76f2b-0c72-424e-81e4-6fe518899598"
+      }
+    ]
+  },
+  {
+    "id": "132a2aee-64aa-495d-931a-1294a764f3f4",
+    "word": "envy",
+    "sense": 1,
+    "page": 114,
+    "phonetic": "ˈenvɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "羡慕；妒忌"
+      },
+      {
+        "type": "n",
+        "des": "羡慕（的目标）；妒忌（的对象）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "envious",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "羡慕的；妒忌的"
+          }
+        ],
+        "id": "a9765563-002a-460f-ab64-8a680aa1aec1"
+      }
+    ]
+  },
+  {
+    "id": "a984f8c9-599d-4b98-9dca-b58d65481c26",
+    "word": "episode",
+    "sense": 1,
+    "page": 114,
+    "phonetic": "ˈepɪsəʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（小说等的）插曲，片段；事件，经历；（电视剧等的）一集"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a7872665-2126-490a-872e-5d36ac708064",
+    "word": "equal",
+    "sense": 1,
+    "page": 114,
+    "phonetic": "ˈiːkwəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "相等的；平等的"
+      },
+      {
+        "type": "n",
+        "des": "同等的人；可相比拟的东西"
+      },
+      {
+        "type": "v",
+        "des": "等于；比得上，与……匹敌",
+        "form": "-ll-, -l-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be equal to ... (in ...)",
+        "trans": "（在……方面）与……同等",
+        "example": [
+          {
+            "value": "He is equal to me in skill and experience, so either of us is likely to win the championship.",
+            "trans": "他在技巧和经验上都与我旗鼓相当，谁都有可能夺冠。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "equal ... in ...",
+        "trans": "在……上与……匹敌",
+        "example": [
+          {
+            "value": "Few cars can equal this brand of cars in speed and comfort.",
+            "trans": "很少有轿车能够在速度和舒适程度上与这个品牌的轿车相比。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "equality",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "相等；平等"
+          }
+        ],
+        "id": "72857409-0be2-4756-83d9-b3d3caec294f"
+      },
+      {
+        "type": "word",
+        "word": "inequality",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不平等"
+          }
+        ],
+        "id": "682b1b47-e399-425d-ac74-93fb81cba68c"
+      },
+      {
+        "type": "word",
+        "word": "unequal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不相等的；不平等的"
+          }
+        ],
+        "id": "e6b432f3-a299-4bd9-ba47-99a4ec85e149"
+      },
+      {
+        "type": "word",
+        "word": "unequal(l)ed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无与伦比的"
+          }
+        ],
+        "id": "6128fe0b-80a5-445e-bc9d-4ca9063c6894"
+      }
+    ]
+  },
+  {
+    "id": "0adafbc5-8c56-4791-8b37-6f12a7aa6303",
+    "word": "equator",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ɪˈkweɪtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（用定冠词）赤道"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a384475a-5840-497c-b55f-602965484002",
+    "word": "equipment",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ɪˈkwɪpmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "装备，设备"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "equip",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "装备，配备；使有准备；使具备（知识、技能等）",
+            "form": "-pp-"
+          }
+        ],
+        "id": "46cb0384-d0c1-4569-b8eb-7654897803dd"
+      },
+      {
+        "type": "phrase",
+        "value": "equip sp. /sb. with sth.",
+        "trans": "用……装备……；使……具备……",
+        "example": [
+          {
+            "value": "We must equip ourselves with knowledge so as to serve the people in the future.",
+            "trans": "我们必须用知识武装头脑，以便将来为人民服务。"
+          },
+          {
+            "value": "So far, the country resort has not been equipped with Wi-Fi, which brings much inconvenience to tourists.",
+            "trans": "这个乡间度假村至今还没有配备无线网络，这给游客带来诸多不便。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be equipped for sth.",
+        "trans": "为……做好准备",
+        "example": [
+          {
+            "value": "She was fully equipped for the climb.",
+            "trans": "她装备齐全，准备登山。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e0befd97-fef6-485c-b39b-fb294c141788",
+    "word": "equivalent",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ɪˈkwɪvələnt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "相等的"
+      },
+      {
+        "type": "n",
+        "des": "同等物；对应词"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be equivalent to = be the equivalent of",
+        "trans": "相当于……",
+        "example": [
+          {
+            "value": "According to the ad, having a biscuit of this kind is equivalent to having two glasses of milk.",
+            "trans": "广告上说，吃一块这种饼干相当于喝两杯牛奶。"
+          },
+          {
+            "value": "According to the ad, having a biscuit of this kind is the equivalent of having two glasses of milk.",
+            "trans": "广告上说，吃一块这种饼干相当于喝两杯牛奶。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e4850ee9-1f22-40cc-aebb-68f5d8460ee1",
+    "word": "era",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ˈɪərə",
+    "trans": [
+      {
+        "type": "n",
+        "des": "时代"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "67b99e42-f91e-4dcd-9d1f-f615913e0238",
+    "word": "eraser",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ɪˈreɪzə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "擦除器（如橡皮、黑板擦、涂改液、刮字刀等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "erase",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "擦掉，抹去；【计】清除"
+          }
+        ],
+        "id": "7380589b-cae9-4c9d-95ef-c79cceee239b"
+      }
+    ]
+  },
+  {
+    "id": "40d8aa6d-7ca0-4109-bb23-53a414ce0d3d",
+    "word": "error",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ˈerə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "错误"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b6637452-9196-49ef-923a-3eb5384182e6",
+    "word": "erupt",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ɪˈrʌpt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（火山）喷发；爆发"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "eruption",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "喷发；爆发"
+          }
+        ],
+        "id": "4ac5698f-6708-4852-967e-911c687f4ed0"
+      }
+    ]
+  },
+  {
+    "id": "d7d6dcb4-b6a1-4c25-9d6e-a70fa48bbda5",
+    "word": "escape",
+    "sense": 1,
+    "page": 115,
+    "phonetic": "ɪˈskeɪp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "逃跑，逃脱；（液体或气体）泄漏"
+      },
+      {
+        "type": "n",
+        "des": "逃跑，逃脱；（液体或气体）泄漏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "escape sth. /doing",
+        "trans": "逃脱……",
+        "example": [
+          {
+            "value": "It isn't clear yet how he narrowly escaped death / being killed in the car accident.",
+            "trans": "他是如何在那起车祸中死里逃生的还不清楚。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "escape from",
+        "trans": "从……逃离"
+      },
+      {
+        "type": "phrase",
+        "value": "escape from reality",
+        "trans": "逃避现实"
+      },
+      {
+        "type": "phrase",
+        "value": "escape sb.",
+        "trans": "被某人遗忘"
+      },
+      {
+        "type": "phrase",
+        "value": "escape one's notice/attention",
+        "trans": "没被某人注意"
+      }
+    ]
+  },
+  {
+    "id": "3dbbb497-8e5f-402d-b7c0-70f47042d946",
+    "word": "especially",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ɪˈspeʃəlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "尤其；特别"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "968362af-dd18-404b-a153-c5a96066fa3c",
+    "word": "essay",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ˈeseɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "论说文；散文，随笔，小品文"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "262c19b1-5909-47e1-ad94-403df0688b0c",
+    "word": "essential",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ɪˈsenʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "必不可少的，绝对必要的；本质的"
+      },
+      {
+        "type": "n",
+        "des": "（常用复数）必需品；要素"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "essence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "本质"
+          }
+        ],
+        "id": "e22dd643-b520-4d24-b9a1-e9eb2c2dffab"
+      },
+      {
+        "type": "phrase",
+        "value": "in essence",
+        "trans": "本质上"
+      }
+    ]
+  },
+  {
+    "id": "f544e1f8-7600-4b96-8751-fd3842f7de89",
+    "word": "establish",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ɪˈstæblɪʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "建立；确立；使立足；证实"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "establish oneself as",
+        "trans": "确立自己……的地位",
+        "example": [
+          {
+            "value": "He didn't establish himself as a well-known musician until the late 20th century.",
+            "trans": "直到20世纪晚期他才奠定了自己作为知名音乐人的地位。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "establishment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "建立；确立；设施"
+          }
+        ],
+        "id": "d1dd88b0-dfed-49a7-bc44-3e5deb243dc5"
+      }
+    ]
+  },
+  {
+    "id": "6e254607-0f53-44db-8979-7e7e46137c75",
+    "word": "estate",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ɪˈsteɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "庄园；住宅区，工业区；遗产"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "real estate",
+        "trans": "房地产；不动产"
+      }
+    ]
+  },
+  {
+    "id": "e538b4cb-ef99-4310-94a1-0115f035aef7",
+    "word": "estimate",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ˈestɪmeɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "估计"
+      },
+      {
+        "type": "n",
+        "des": "估计"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is estimated that ...",
+        "trans": "据估计……",
+        "example": [
+          {
+            "value": "It is estimated that more than 50 million people have been infected with this disease.",
+            "trans": "据估计大约有超过5000万人曾感染过这种病。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "at a rough estimate",
+        "trans": "粗略估计"
+      },
+      {
+        "type": "word",
+        "word": "overestimate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "高估"
+          },
+          {
+            "type": "n",
+            "des": "高估"
+          }
+        ],
+        "id": "5867b74f-566a-40a7-a1c2-9050fcf4aa8d"
+      },
+      {
+        "type": "word",
+        "word": "underestimate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "低估"
+          },
+          {
+            "type": "n",
+            "des": "低估"
+          }
+        ],
+        "id": "c0eb686b-9ca0-4453-bf7d-ac7edf5ddd9c"
+      }
+    ]
+  },
+  {
+    "id": "8ca99aad-9fbc-46e0-a2fc-0bf4ae7924dd",
+    "word": "evaluate",
+    "sense": 1,
+    "page": 116,
+    "phonetic": "ɪˈvæljueɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "评价，评估；估价；鉴定"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "evaluation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "评价，评估；估价；鉴定"
+          }
+        ],
+        "id": "951c4c44-8ddd-412b-a474-ad09a56256ed"
+      }
+    ]
+  },
+  {
+    "id": "ac87cc67-9a49-47c6-9011-b2d298b367c4",
+    "word": "eve",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "iːv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（节日等的）前夜，前夕"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on the eve of",
+        "trans": "在……的前夕"
+      }
+    ]
+  },
+  {
+    "id": "dab990b3-c903-4f41-ba60-4326084e5391",
+    "word": "even",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈiːvn",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "甚至，即使"
+      },
+      {
+        "type": "adj",
+        "des": "平均的；均匀的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "even if",
+        "trans": "（连）即使",
+        "example": [
+          {
+            "value": "Even if you don’t have breakfast, you won’t lose weight.",
+            "trans": "你不吃早餐也无助于减肥。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "even though",
+        "trans": "（连）尽管",
+        "example": [
+          {
+            "value": "Even though he only had simple tools, he managed to repair the car.",
+            "trans": "尽管只有简单的工具，他还是设法修好了汽车。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0ea2d1d6-55d0-4839-bb71-e8683082bf64",
+    "word": "evening",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈiːvnɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "傍晚，晚上"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1d51966a-edd3-4bca-b5d9-0cb5ea561958",
+    "word": "event",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ɪˈvent",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大事件；（社会）活动；比赛项目"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "track and field events/sports",
+        "trans": "田径比赛/运动"
+      }
+    ]
+  },
+  {
+    "id": "40ebd2ca-c868-4b23-9e79-a6718003bc64",
+    "word": "eventually",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ɪˈventʃuəli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "最终"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "38a0432d-9959-4e53-86b3-2a7789bb69b3",
+    "word": "ever",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "在任何时候，从来；以往任何时候，曾经；不断地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hardly ever",
+        "trans": "几乎从不"
+      },
+      {
+        "type": "phrase",
+        "value": "than ever (before)",
+        "trans": "比以往任何时候更……"
+      }
+    ]
+  },
+  {
+    "id": "7ddcbf72-fa29-4549-8326-44bdc099c247",
+    "word": "every",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevri",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（三者以上）每一，每个"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "every other day",
+        "trans": "每隔一天，每两天"
+      }
+    ]
+  },
+  {
+    "id": "7d9c76f9-698c-49d6-8e80-191772f75267",
+    "word": "everybody",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevribɒdi",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "每人，人人"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "637f5eeb-8289-4780-85e5-72851a5c2590",
+    "word": "everyday",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevrideɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "每天的；日常的；普普通通的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b97f84bb-5237-4311-b2eb-687e1486008e",
+    "word": "everyone",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevriwʌn",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "每人，人人"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "707fc448-1d95-4c47-bf28-82867342d484",
+    "word": "everything",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevriθɪŋ",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "每样事物；每件事"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5cf38dcd-94c3-46a3-b972-3140d629c51c",
+    "word": "everywhere",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevriweə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "到处"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e8eb49bb-95ab-4ba5-9932-8033c6057271",
+    "word": "evidence",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ˈevɪdəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "证据"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "There is evidence that/of ...",
+        "trans": "有证据表明……",
+        "example": [
+          {
+            "value": "There is no evidence that he is guilty.",
+            "trans": "并无证据证明他有罪。"
+          },
+          {
+            "value": "There is no evidence of his being guilty.",
+            "trans": "并无证据证明他有罪。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "evident",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "明显的"
+          }
+        ],
+        "id": "66640730-bd33-42c8-b8c8-f58762becf4b"
+      },
+      {
+        "type": "phrase",
+        "value": "It is self-evident that ...",
+        "trans": "不言而喻"
+      }
+    ]
+  },
+  {
+    "id": "dedad1fb-4047-4d49-8f42-7ed8a30c9fdd",
+    "word": "evolve",
+    "sense": 1,
+    "page": 117,
+    "phonetic": "ɪˈvɒlv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）进化；（缓慢地）发展；（使）演化"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "evolution",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（生物的）进化；（缓慢的）发展；演变"
+          }
+        ],
+        "id": "7f046b18-ab1e-481d-abbc-bfc23cc6c169"
+      },
+      {
+        "type": "word",
+        "word": "evolutionary",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "进化的；发展的；演变的"
+          }
+        ],
+        "id": "ba113808-6ab1-4ab6-a3dd-d61f0ebcd317"
+      }
+    ]
+  },
+  {
+    "id": "a3bfd417-8908-4cb1-bd4c-26c0b34ac0fa",
+    "word": "exactly",
+    "sense": 1,
+    "page": 118,
+    "phonetic": "ɪgˈzæktli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "精确地；确切地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "exactly the same/opposite",
+        "trans": "完全一样/相反"
+      },
+      {
+        "type": "phrase",
+        "value": "to be exact",
+        "trans": "确切地说"
+      },
+      {
+        "type": "word",
+        "word": "inexact",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不精确的，不准确的"
+          }
+        ],
+        "id": "93455b83-843b-4625-9eb2-40c5c2e221cc"
+      }
+    ]
+  },
+  {
+    "id": "f0cecc66-22bf-4be4-b1cd-4a86f04deb12",
+    "word": "exam",
+    "sense": 1,
+    "page": 118,
+    "phonetic": "ɪgˈzæm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "考试"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "oral/written exam in English",
+        "trans": "英语口试/笔试"
+      },
+      {
+        "type": "phrase",
+        "value": "take an exam",
+        "trans": "参加考试"
+      }
+    ]
+  },
+  {
+    "id": "a3603d52-384c-4167-820a-63aaac3b8f23",
+    "word": "examine",
+    "sense": 1,
+    "page": 118,
+    "phonetic": "ɪgˈzæmɪn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "检查；考查"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "examination",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "检查；考试"
+          }
+        ],
+        "id": "bc9a569f-222a-4abc-8256-ece889c89d9d"
+      },
+      {
+        "type": "phrase",
+        "value": "have a physical/medical examination",
+        "trans": "做体检"
+      }
+    ]
+  },
+  {
+    "id": "0b0ff1a1-74e2-4379-91bd-2b297eb5f55a",
+    "word": "example",
+    "sense": 1,
+    "page": 118,
+    "phonetic": "ɪgˈzɑːmpl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "例子；榜样"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "for example",
+        "trans": "例如"
+      },
+      {
+        "type": "phrase",
+        "value": "take ... as an example = take ... for example",
+        "trans": "举……为例"
+      },
+      {
+        "type": "phrase",
+        "value": "follow one’s example",
+        "trans": "学某人的样子"
+      },
+      {
+        "type": "phrase",
+        "value": "set an example to/for sb.",
+        "trans": "给某人树立榜样"
+      }
+    ]
+  },
+  {
+    "id": "ee497b03-dd2b-4f67-b20a-4a4d40f403f6",
+    "word": "excellent",
+    "sense": 1,
+    "page": 118,
+    "phonetic": "ˈeksələnt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "优秀的，杰出的，极好的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "excellence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "优秀"
+          }
+        ],
+        "id": "d1e76c73-07f5-4123-8a1c-c9dc0e92ecc7"
+      },
+      {
+        "type": "word",
+        "word": "excel",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "擅长；突出（与介词连用）",
+            "form": "-ll-"
+          }
+        ],
+        "id": "787e51bc-ecb6-4ba4-8ed5-cd892bdbafce"
+      }
+    ]
+  },
+  {
+    "id": "4d9361d1-8841-44bb-a425-3b0ad1c2ed37",
+    "word": "except",
+    "sense": 1,
+    "page": 118,
+    "phonetic": "ɪkˈsept",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "除……外（排除同类事物）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "except for",
+        "trans": "除……外（排除非同类事物）",
+        "example": [
+          {
+            "value": "The classroom is almost empty except for a chair or two.",
+            "trans": "教室里除了一两把椅子外，几乎空了。"
+          },
+          {
+            "value": "There is almost nothing in the classroom except a chair or two.",
+            "trans": "教室里除了一两把椅子外，几乎空了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "except that",
+        "trans": "（连）除了",
+        "example": [
+          {
+            "value": "I know nothing about him except that he is a German.",
+            "trans": "我对他一无所知，只知道他是个德国人。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "exception",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "例外"
+          }
+        ],
+        "id": "cad44cf9-cde7-4ec8-a021-2c05bc82463e"
+      },
+      {
+        "type": "phrase",
+        "value": "without exception",
+        "trans": "毫无例外地"
+      }
+    ]
+  },
+  {
+    "id": "7074b507-b4f6-4cd4-af01-37228a943c8e",
+    "word": "exceptional",
+    "sense": 1,
+    "page": 119,
+    "phonetic": "ɪkˈsepʃənl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "例外的，异常的；非凡的，极优秀的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4021897d-77e2-40e9-9875-e0d81895b8d7",
+    "word": "exchange",
+    "sense": 1,
+    "page": 119,
+    "phonetic": "ɪksˈtʃeɪndʒ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "交换；交流；兑换"
+      },
+      {
+        "type": "n",
+        "des": "交换；交流；兑换"
+      },
+      {
+        "type": "n",
+        "des": "交易所"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "exchange ... with sb.",
+        "trans": "与某人交换、交流……",
+        "example": [
+          {
+            "value": "I’ve found it very refreshing to exchange ideas with your father.",
+            "trans": "我发现和你父亲交流看法很令人耳目一新。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "exchange A for B",
+        "trans": "用 A 交换 B；把 A 兑换成 B",
+        "example": [
+          {
+            "value": "You can exchange your old household appliances for new ones in any of our chain stores.",
+            "trans": "您的旧家电在我们任何一家连锁店都能以旧换新。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in exchange (for ...)",
+        "trans": "作为（对……的）交换"
+      },
+      {
+        "type": "phrase",
+        "value": "exchange student",
+        "trans": "交换生"
+      },
+      {
+        "type": "phrase",
+        "value": "stock exchange",
+        "trans": "证券交易所"
+      }
+    ]
+  },
+  {
+    "id": "4376306c-5676-4f64-9f30-e129af1e76a2",
+    "word": "excited",
+    "sense": 1,
+    "page": 119,
+    "phonetic": "ɪkˈsaɪtɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "感到激动的，感到兴奋的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be excited about",
+        "trans": "因……而激动"
+      },
+      {
+        "type": "word",
+        "word": "excite",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使激动，使兴奋；刺激；引起（兴趣、好奇心等）"
+          }
+        ],
+        "id": "c31bf057-63f2-428f-af26-da07268cab51"
+      },
+      {
+        "type": "word",
+        "word": "excitement",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "激动，兴奋"
+          }
+        ],
+        "id": "736a39c5-e5ab-4d62-8a42-3a0c5c5239b6"
+      }
+    ]
+  },
+  {
+    "id": "f3ec8e8c-b7da-44e7-b582-3be6ff0aca1f",
+    "word": "exciting",
+    "sense": 1,
+    "page": 119,
+    "phonetic": "ɪkˈsaɪtɪŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "令人激动的，令人兴奋的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2eb85d6a-8d67-454f-bbd9-026cabb5a13b",
+    "word": "excuse",
+    "sense": 1,
+    "page": 119,
+    "phonetic": "ɪkˈskjuːz, ɪkˈskjuːs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "原谅",
+        "form": "动词读音 /ɪkˈskjuːz/"
+      },
+      {
+        "type": "n",
+        "des": "借口；理由",
+        "form": "名词读音 /ɪkˈskjuːs/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "excuse sb. for",
+        "trans": "原谅某人……",
+        "example": [
+          {
+            "value": "The general manager won’t excuse you for neglecting your duties.",
+            "trans": "总经理不会原谅你玩忽职守的行为的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "find an excuse",
+        "trans": "找借口"
+      }
+    ]
+  },
+  {
+    "id": "ce812844-93b6-4d7e-af08-79bee9785c87",
+    "word": "exercise",
+    "sense": 1,
+    "page": 119,
+    "phonetic": "ˈeksəsaɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "行使，运用；锻炼；……操；练习，习题"
+      },
+      {
+        "type": "v",
+        "des": "行使，运用；锻炼；练习"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do/take (physical) exercise",
+        "trans": "参加（体育）锻炼",
+        "example": [
+          {
+            "value": "If you do/take more physical exercise, you will not catch a cold so easily.",
+            "trans": "参加些体育锻炼，你就不那么容易感冒了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "eye/morning exercises",
+        "trans": "眼保健操/早操"
+      }
+    ]
+  },
+  {
+    "id": "5971c1a9-2e0a-4f6a-b979-42dcef20f372",
+    "word": "exhaust",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ɪgˈzɔːst",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使筋疲力尽；耗尽；排放（气体、蒸汽）"
+      },
+      {
+        "type": "n",
+        "des": "废气，尾气"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "exhausted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "筋疲力尽的；耗尽的，枯竭的"
+          }
+        ],
+        "id": "ffe1a8a8-d408-4436-a943-22a4e6eb42c2"
+      },
+      {
+        "type": "word",
+        "word": "exhausting",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人筋疲力尽的"
+          }
+        ],
+        "id": "1afa2ec2-da31-412d-9c67-1e6bc68d96df"
+      },
+      {
+        "type": "word",
+        "word": "exhaustion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "筋疲力尽；耗尽，枯竭"
+          }
+        ],
+        "id": "7f94d34c-893a-4417-b6c7-6f3bd839a928"
+      }
+    ]
+  },
+  {
+    "id": "18e2b6d2-abd3-4535-9c21-e4a8f06a5449",
+    "word": "exhibition",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ˌeksɪˈbɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "展览（会）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the exhibition",
+        "trans": "在展览会上"
+      },
+      {
+        "type": "word",
+        "word": "exhibit",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "展览品"
+          },
+          {
+            "type": "vt",
+            "des": "展出，展览；显示"
+          }
+        ],
+        "id": "e8630c5c-6425-4375-a2b7-01061c9bd604"
+      }
+    ]
+  },
+  {
+    "id": "72b86536-0f50-4cd3-a897-2bfb6806d20d",
+    "word": "exist",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ɪgˈzɪst",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "存在"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "existing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "现存的；现行的"
+          }
+        ],
+        "id": "7dec1dcc-b83f-49e0-b7b0-66079ea5c818"
+      },
+      {
+        "type": "word",
+        "word": "existence",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "存在"
+          }
+        ],
+        "id": "bb3a03e4-440c-4263-9b6c-633b1d47624e"
+      },
+      {
+        "type": "phrase",
+        "value": "come into existence",
+        "trans": "产生；成立"
+      },
+      {
+        "type": "word",
+        "word": "existent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "存在的，现存的；现行的"
+          }
+        ],
+        "id": "ca0d72a5-d7a7-4a5f-9a41-f20f69e24ec9"
+      },
+      {
+        "type": "word",
+        "word": "coexist",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vi",
+            "des": "共存"
+          }
+        ],
+        "id": "e59f5ad1-5483-4765-b01d-4466aeab23b4"
+      }
+    ]
+  },
+  {
+    "id": "4f94705b-591b-450e-ba82-bd48c7b02058",
+    "word": "exit",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ˈeksɪt, ˈegzɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "出口；退场"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the exit from",
+        "trans": "……的出口"
+      }
+    ]
+  },
+  {
+    "id": "3de41a2c-8522-49c9-b558-71aab3c88e8d",
+    "word": "expand",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ɪkˈspænd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "扩大；（使）膨胀"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "21eecec9-7258-4211-a1b8-a29ec5a15e95",
+    "word": "expansion",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ɪkˈspænʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "扩大；膨胀"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cae4255d-2760-41b5-ae0b-a5e32efebaa3",
+    "word": "expect",
+    "sense": 1,
+    "page": 120,
+    "phonetic": "ɪkˈspekt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "期待；预料；等待"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "expect to do",
+        "trans": "期望做"
+      },
+      {
+        "type": "phrase",
+        "value": "expect ... to do",
+        "trans": "期望……做……；预料……会……",
+        "example": [
+          {
+            "value": "You can’t expect customers to buy your products regardless of the quality.",
+            "trans": "你不要指望顾客不顾质量买你们的产品。"
+          },
+          {
+            "value": "None of us expected the headmaster to show up at the evening party.",
+            "trans": "我们都没料到校长会出现在晚会上。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "expect sth. of sb.",
+        "trans": "对某人期望某物",
+        "example": [
+          {
+            "value": "Don’t expect too much of him, otherwise you will be disappointed.",
+            "trans": "别对他期望太高，不然你会失望的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "as expected",
+        "trans": "正如预料的那样"
+      },
+      {
+        "type": "phrase",
+        "value": "than expected",
+        "trans": "比预料的更……"
+      },
+      {
+        "type": "phrase",
+        "value": "be expecting a baby/child",
+        "trans": "怀孕"
+      },
+      {
+        "type": "word",
+        "word": "unexpected",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "出乎意料的（置于名词前）"
+          }
+        ],
+        "id": "4572f77f-f5dd-4c65-8aec-dc6040cdf975"
+      },
+      {
+        "type": "word",
+        "word": "expectancy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "期待；预期"
+          }
+        ],
+        "id": "87fb613e-d6a7-49ce-9ccc-4bf450dac9cd"
+      },
+      {
+        "type": "phrase",
+        "value": "life expectancy",
+        "trans": "预期寿命"
+      }
+    ]
+  },
+  {
+    "id": "8b8cc970-3257-4d4a-8a5e-5d3ac070669f",
+    "word": "expectation",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ˌekspekˈteɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "期待；预料"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "beyond (one’s) expectation",
+        "trans": "出乎意料"
+      }
+    ]
+  },
+  {
+    "id": "bb12dd25-a761-403d-9048-6dd363302681",
+    "word": "expense",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ɪkˈspens",
+    "trans": [
+      {
+        "type": "n",
+        "des": "花费，费用；代价"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "living/traveling/school expenses",
+        "trans": "生活费/旅费/学费"
+      },
+      {
+        "type": "phrase",
+        "value": "at the expense of",
+        "trans": "以……为代价",
+        "example": [
+          {
+            "value": "The orchestra has more discipline now, but at the expense of spirit.",
+            "trans": "该管弦乐队现在更有纪律了，但却牺牲了士气。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f64187e8-71a3-4c4d-a012-a1655b64e1d0",
+    "word": "expensive",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ɪkˈspensɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "昂贵的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "inexpensive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不贵的，便宜的"
+          }
+        ],
+        "id": "fb31ac4e-5b1f-4a5c-91e7-9d7e1afd8303"
+      }
+    ]
+  },
+  {
+    "id": "80913794-92d5-4a92-b499-72eda1afa730",
+    "word": "experience",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ɪkˈspɪərɪəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "经验；经历"
+      },
+      {
+        "type": "vt",
+        "des": "体验；经历"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "learning/working experience",
+        "trans": "学习/工作经验"
+      },
+      {
+        "type": "phrase",
+        "value": "gather experience",
+        "trans": "积累经验"
+      },
+      {
+        "type": "word",
+        "word": "experienced",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "经验丰富的"
+          }
+        ],
+        "id": "1874bc24-75a5-4a08-8607-f5b0063c72f2"
+      },
+      {
+        "type": "word",
+        "word": "inexperienced",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "缺乏经验的"
+          }
+        ],
+        "id": "f7f0e5a9-166f-4472-8fc8-ae18e465aa84"
+      }
+    ]
+  },
+  {
+    "id": "31d20f8b-ae64-4aee-95c1-7fa2e40cec30",
+    "word": "experiment",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ɪkˈsperɪmənt, ɪkˈsperɪment",
+    "trans": [
+      {
+        "type": "n",
+        "des": "实验；试验",
+        "form": "名词读音 /ɪkˈsperɪmənt/"
+      },
+      {
+        "type": "vi",
+        "des": "进行实验（或试验）",
+        "form": "动词读音 /ɪkˈsperɪment/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do / make / perform / conduct / carry out an experiment",
+        "trans": "做实验"
+      },
+      {
+        "type": "phrase",
+        "value": "experiment on",
+        "trans": "用……做实验",
+        "example": [
+          {
+            "value": "Some people feel that experimenting on animals is wrong.",
+            "trans": "有人觉得利用动物做实验是错误的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "experimental",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "实验（性）的；试验（性）的"
+          }
+        ],
+        "id": "3fb325d3-e1b8-4f90-bc84-68cc2f41e8fa"
+      }
+    ]
+  },
+  {
+    "id": "8b5697c8-ba67-415a-9d24-67ca9982d325",
+    "word": "expert",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ˈekspɜːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "专家；高手"
+      },
+      {
+        "type": "adj",
+        "des": "熟练的；内行的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be expert at",
+        "trans": "擅长……"
+      },
+      {
+        "type": "word",
+        "word": "expertise",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "专业知识；专业技能"
+          }
+        ],
+        "id": "9011a9f6-1952-4786-b81e-bd9c2abf8741"
+      }
+    ]
+  },
+  {
+    "id": "84629d91-cb4e-4180-964a-6e87a01403d3",
+    "word": "explain",
+    "sense": 1,
+    "page": 121,
+    "phonetic": "ɪkˈspleɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "解释，说明；讲解"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "explain sth. to sb.",
+        "trans": "向某人解释某事物",
+        "example": [
+          {
+            "value": "To avoid misunderstanding, you had better explain the problem to her clearly.",
+            "trans": "为避免误会，你最好向她解释清楚这个问题。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "explain to sb. wh-/that",
+        "trans": "向某人解释……",
+        "example": [
+          {
+            "value": "The shop assistant explained to me why the necklace was worth the price.",
+            "trans": "营业员向我解释为什么这条项链物有所值。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "explanation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "解释，说明"
+          }
+        ],
+        "id": "d9bcd474-d7ed-4ba1-a044-04e81dfc4c5a"
+      }
+    ]
+  },
+  {
+    "id": "4109b335-7786-4bfa-9b94-abfab9fc58d6",
+    "word": "explode",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ɪkˈspləʊd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）爆炸；爆发；激增，暴涨"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "explosion",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "爆炸；爆发；激增，暴涨"
+          }
+        ],
+        "id": "3cb41a8c-3ba9-469c-88c8-4d01d500cf2e"
+      },
+      {
+        "type": "word",
+        "word": "explosive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "爆炸（性）的；爆发（性）的"
+          },
+          {
+            "type": "n",
+            "des": "炸药，爆炸物"
+          }
+        ],
+        "id": "918b875c-5d3c-4978-97d7-cf507748087b"
+      }
+    ]
+  },
+  {
+    "id": "df2ade8d-3530-4dff-aa5a-ed3285eb4aa2",
+    "word": "exploitation",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ˌeksplɔɪˈteɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "开发；利用；剥削"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "exploit",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "开发；利用；剥削"
+          }
+        ],
+        "id": "15115119-aea5-45f2-ba47-6edbd1437c40"
+      }
+    ]
+  },
+  {
+    "id": "ff7be0d6-abc9-45ac-b767-86913f5ec7db",
+    "word": "explore",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ɪkˈsplɔː(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "探索；探险；勘探"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "exploration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "探索；探险；勘探"
+          }
+        ],
+        "id": "da39c189-9f52-4b3c-83f1-3b44750a64fe"
+      },
+      {
+        "type": "word",
+        "word": "explorer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "探险家"
+          }
+        ],
+        "id": "17fa520b-8ef9-4d3f-b5a5-edb4c17c4ec2"
+      }
+    ]
+  },
+  {
+    "id": "64c7cbdc-a71d-4447-bb49-da32cddf2d3d",
+    "word": "export",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ˈekspɔːt, ɪkˈspɔːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "出口，输出；（常用复数）出口品，输出品",
+        "form": "名词读音 /ˈekspɔːt/"
+      },
+      {
+        "type": "v",
+        "des": "出口；输出",
+        "form": "动词读音 /ɪkˈspɔːt/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5f2c5a9f-d95d-4567-84ba-cc6de7741d85",
+    "word": "expose",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ɪkˈspəʊz",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使接触；使暴露"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "expose ... to",
+        "trans": "使……接触；使……暴露于",
+        "example": [
+          {
+            "value": "It is harmful to expose one’s skin to strong sunlight for long.",
+            "trans": "让皮肤长时间暴晒于阳光下是有害的。"
+          },
+          {
+            "value": "Being much exposed to books is helpful to our growth.",
+            "trans": "大量阅读书籍有助于我们的成长。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "49226b78-85ff-4001-aa50-9e780f821e25",
+    "word": "exposure",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ɪkˈspəʊʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "接触；暴露"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "exposure to",
+        "trans": "接触……；暴露于……"
+      }
+    ]
+  },
+  {
+    "id": "cc6935f9-6e80-4e23-9edb-178e5d416ea6",
+    "word": "express",
+    "sense": 1,
+    "page": 122,
+    "phonetic": "ɪkˈspres",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "表达；表示"
+      },
+      {
+        "type": "n",
+        "des": "快车；快递"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "express oneself",
+        "trans": "表达自己的意思"
+      },
+      {
+        "type": "word",
+        "word": "expression",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "表达；表示；表情；词语，措辞"
+          }
+        ],
+        "id": "4daa94e7-b609-4a07-a911-b8730b13cd43"
+      },
+      {
+        "type": "phrase",
+        "value": "one’s facial expression(s) = the expression(s) on one’s face",
+        "trans": "某人的脸部表情"
+      },
+      {
+        "type": "word",
+        "word": "expressive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "富于表情的；有表现力的"
+          }
+        ],
+        "id": "9b8d1710-1eb3-4f86-b20e-b676f4b7dd75"
+      }
+    ]
+  },
+  {
+    "id": "1705f847-413b-4916-b0f1-778c13267965",
+    "word": "extend",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstend",
+    "trans": [
+      {
+        "type": "v",
+        "des": "伸展，伸出；（使）延伸；延长；扩展；给予"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d2b4258a-0bf4-41ba-a38c-6baf149bc635",
+    "word": "extension",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstenʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "延伸（部分）；延长（部分）；扩展（部分）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "extensive",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "广泛的"
+          }
+        ],
+        "id": "2834febd-6f84-4798-937c-f94dc7af8d88"
+      }
+    ]
+  },
+  {
+    "id": "e1d3d539-e8bb-4a5a-95f6-1eeb8280dd15",
+    "word": "extent",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstent",
+    "trans": [
+      {
+        "type": "n",
+        "des": "程度"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to some / a certain extent",
+        "trans": "在某种程度上"
+      },
+      {
+        "type": "phrase",
+        "value": "to a great/large extent",
+        "trans": "在很大程度上"
+      },
+      {
+        "type": "phrase",
+        "value": "to the / such an extent that ...",
+        "trans": "到……程度，如此……以至于……"
+      }
+    ]
+  },
+  {
+    "id": "d44f2880-36a3-4cdb-a223-13deec9b1750",
+    "word": "external",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstɜːnl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "外部的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c7709d10-8216-4bc6-9518-cbf4fb5008fc",
+    "word": "extinction",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstɪŋkʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "灭绝"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "extinct",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "灭绝的"
+          }
+        ],
+        "id": "8d4aa357-34d5-4770-a589-437ce60baaeb"
+      }
+    ]
+  },
+  {
+    "id": "1939087c-bab9-44f8-a0a6-47737ab6b432",
+    "word": "extra",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ˈekstrə",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "额外的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "work extra hours",
+        "trans": "加班"
+      },
+      {
+        "type": "phrase",
+        "value": "take extra classes",
+        "trans": "补课"
+      }
+    ]
+  },
+  {
+    "id": "8da3faf3-4bf3-4886-8eb5-4339bb2e7d47",
+    "word": "extraordinary",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstrɔːdənəri",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "非同寻常的，特别的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "af20dacb-6831-4bd7-a6be-37d6f0f82a72",
+    "word": "extremely",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "ɪkˈstriːmli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "极其，非常"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "extreme",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "极端（的）"
+          },
+          {
+            "type": "n",
+            "des": "极端（的）"
+          }
+        ],
+        "id": "2feff352-b086-4d94-b94b-701a250a98cd"
+      },
+      {
+        "type": "phrase",
+        "value": "go to extremes / take sth. to extremes",
+        "trans": "走极端"
+      }
+    ]
+  },
+  {
+    "id": "fdb10774-a514-414b-bf9f-9634a4e597ae",
+    "word": "eye",
+    "sense": 1,
+    "page": 123,
+    "phonetic": "aɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "眼睛；目光；注意；孔，眼状物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "catch one’s eye",
+        "trans": "引起某人的注意"
+      },
+      {
+        "type": "phrase",
+        "value": "turn a blind eye to",
+        "trans": "对……熟视无睹"
+      },
+      {
+        "type": "phrase",
+        "value": "in one’s eyes",
+        "trans": "在某人看来"
+      },
+      {
+        "type": "phrase",
+        "value": "have a good eye for",
+        "trans": "对……很有鉴赏眼光"
+      },
+      {
+        "type": "word",
+        "word": "eye-catching",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "引人注目的"
+          }
+        ],
+        "id": "6b7064fe-4683-4e1b-806c-2c5d95b41b82"
+      }
+    ]
+  }
+]

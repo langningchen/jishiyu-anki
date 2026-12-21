@@ -1,0 +1,64 @@
+[
+ {
+  "id": "89de4d20-0a22-4ccd-ad42-8a5e28d28d4e",
+  "word": "zero",
+  "sense": 1,
+  "page": 366,
+  "phonetic": "ˈzɪərəʊ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "零；零点，零度；没有",
+    "form": "[pl.] ~(e)s"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "9246a2a0-37f9-4ad2-80f7-651fee9f7aad",
+  "word": "zone",
+  "sense": 1,
+  "page": 366,
+  "phonetic": "zəʊn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（划分出来的）区域"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "time zone",
+    "trans": "时区"
+   }
+  ]
+ },
+ {
+  "id": "b9b75c3f-8148-41f0-a1b2-f0be1517c330",
+  "word": "zoo",
+  "sense": 1,
+  "page": 366,
+  "phonetic": "zuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "动物园"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "9fd9a693-05a1-45ad-8f92-06d35204d25a",
+    "word": "zoology",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "动物学"
+     }
+    ]
+   }
+  ]
+ }
+]

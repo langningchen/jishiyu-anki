@@ -1,0 +1,372 @@
+[
+ {
+  "id": "3b5991d5-e936-4b84-9e84-873316c1f2af",
+  "word": "qualification",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "ˌkwɒlɪfɪˈkeɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "资格（证明）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c369c9b5-a3c3-44d8-8559-dad756f880b3",
+  "word": "qualify",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "ˈkwɒlɪfaɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "使有资格；使胜任"
+   },
+   {
+    "type": "vi",
+    "des": "取得资格"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "qualify sb. for sth. / to do / as",
+    "trans": "使某人有资格做……；使某人胜任……",
+    "example": [
+     {
+      "value": "Knowledge alone doesn't qualify you to teach / as a teacher.",
+      "trans": "你仅凭知识并非就有资格教书。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "qualify as",
+    "trans": "取得……的资格；符合，可称得上，可算作"
+   },
+   {
+    "type": "word",
+    "id": "c22a33d1-d92a-492c-8cb3-22399f6c716b",
+    "word": "disqualify",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "使不合格，使不胜任；取消（某人）的资格"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "5d15dfbb-60bf-4543-affd-b762e137d9a1",
+    "word": "qualified",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有资格的；合格的；胜任的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be qualified for sth. / to do / as",
+    "trans": "有资格做……；胜任……",
+    "example": [
+     {
+      "value": "The job is so demanding that few people are qualified for it.",
+      "trans": "这份工作要求太高，没几个人能胜任。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "67dcef03-1789-4dc4-8b3d-96a7102d26f9",
+    "word": "unqualified",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "无资格的；不合格的；不胜任的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6b4614be-afe1-4a5d-b252-33f1f3c36fc9",
+  "word": "quality",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "ˈkwɒləti",
+  "trans": [
+   {
+    "type": "n",
+    "des": "质量；品质；素质；特性"
+   },
+   {
+    "type": "adj",
+    "des": "优质的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be of good/poor quality",
+    "trans": "质量好/差"
+   }
+  ]
+ },
+ {
+  "id": "b16a9d3e-502d-4284-88a9-a5ff4dacf0df",
+  "word": "quantity",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "ˈkwɒntəti",
+  "trans": [
+   {
+    "type": "n",
+    "des": "数量"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a large/small quantity of = large/small quantities of",
+    "trans": "大量的/少量的"
+   },
+   {
+    "type": "word",
+    "id": "418ccf99-63be-4b17-8b92-2c7aa8f068ad",
+    "word": "quantify",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "量化"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ca71029a-50cd-499d-aff5-fe7750aa45ef",
+  "word": "quarter",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "ˈkwɔːtə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "四分之一；一刻钟；25分硬币；一季度，三个月；地区"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "9b899f76-cd04-495b-9e6c-86834d86adc3",
+    "word": "headquarters",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "总部"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "be4e8b90-03d8-4195-92f6-cad6e6c01377",
+  "word": "queen",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "kwiːn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "女王；王后"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "802c3257-520f-4ccb-a1d0-54adf3ea8fd6",
+  "word": "question",
+  "sense": 1,
+  "page": 259,
+  "phonetic": "ˈkwestʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "问题；疑问"
+   },
+   {
+    "type": "vt",
+    "des": "询问，审问；怀疑，对……提出质疑"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in question",
+    "trans": "被提及的，讨论中的；有疑问的，成问题的"
+   },
+   {
+    "type": "phrase",
+    "value": "out of question",
+    "trans": "毫无疑问；不成问题"
+   },
+   {
+    "type": "phrase",
+    "value": "out of the question",
+    "trans": "不可能"
+   },
+   {
+    "type": "phrase",
+    "value": "call ... into question",
+    "trans": "怀疑，质疑"
+   },
+   {
+    "type": "word",
+    "id": "c6a0767a-8d79-4ef6-946e-8db27444fe2f",
+    "word": "questionnaire",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "调查问卷"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6663d566-e905-4735-996d-f81d6154bf57",
+  "word": "quick",
+  "sense": 1,
+  "page": 260,
+  "phonetic": "kwɪk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "快速的；聪敏的，脑子反应快的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "7ea4ade1-ac25-4ffa-9898-d14835e7ca0e",
+    "word": "quicken",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "变快；加快"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "20c344ab-d864-4f6d-a6e2-995d2f2125aa",
+  "word": "quiet",
+  "sense": 1,
+  "page": 260,
+  "phonetic": "ˈkwaɪət",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "安静的；平静的；文静的"
+   },
+   {
+    "type": "n",
+    "des": "安静；平静"
+   },
+   {
+    "type": "v",
+    "des": "（使）安静；（使）平静"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e19060a5-6413-47d0-9413-d7245bd02c63",
+  "word": "quit",
+  "sense": 1,
+  "page": 260,
+  "phonetic": "kwɪt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "停止；放弃；离开",
+    "form": "-tt-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "quit doing",
+    "trans": "停止做；放弃做",
+    "example": [
+     {
+      "value": "He decided to quit smoking when he realized that his health was going from bad to worse.",
+      "trans": "当他意识到自己的健康每况愈下时，他决定戒烟。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "quit/leave one's job",
+    "trans": "辞职"
+   }
+  ]
+ },
+ {
+  "id": "b3a518b0-4814-47a0-a965-9d4a805edac0",
+  "word": "quite",
+  "sense": 1,
+  "page": 260,
+  "phonetic": "kwaɪt",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "相当"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d1fe45cc-1a28-40ae-9b74-2c6e6bb8bcb5",
+  "word": "quote",
+  "sense": 1,
+  "page": 260,
+  "phonetic": "kwəʊt",
+  "trans": [
+   {
+    "type": "v",
+    "des": "引用"
+   },
+   {
+    "type": "n",
+    "des": "引语，引文"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "b50db290-3741-4df8-9d6c-c308bf7ee924",
+    "word": "quotation",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "引用；引语，引文"
+     }
+    ]
+   }
+  ]
+ }
+]

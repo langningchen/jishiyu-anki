@@ -1,0 +1,968 @@
+[
+ {
+  "id": "fb2983fd-5915-4848-87d0-cec89d7fcf7f",
+  "word": "ugly",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈʌɡli",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "难看的，丑陋的；丑恶的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ee92eb5f-22ed-4781-a5d8-efcc42d522c6",
+  "word": "UK, U.K.",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˌjuː ˈkeɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "英国"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6a4a0c24-961b-4128-8c91-8af2660adf95",
+  "word": "ultimately",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈʌltɪmətli",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "最终；根本上"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "ultimate goal/aim/objective/target",
+    "trans": "最终目标"
+   }
+  ]
+ },
+ {
+  "id": "a87ac3cb-2f54-4c1f-939f-10aa278eaf4c",
+  "word": "umbrella",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ʌmˈbrelə",
+  "trans": [
+   {
+    "type": "n",
+    "des": "伞"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "166d8b9b-e7a0-4a8e-ab82-71451166678f",
+  "word": "uncle",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈʌŋkl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "叔叔；舅舅；伯父"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "711a2b1c-9fd4-4f24-a089-2355a05eb51a",
+  "word": "under",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈʌndə(r)",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "在……下面"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0cd9ba80-e8a5-4af3-9a18-cd3b41e15370",
+  "word": "undergo",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˌʌndəˈɡəʊ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "经历；遭受"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c539ccbc-1f8c-4429-a292-c4fa3f0313ff",
+  "word": "underground",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈʌndəɡraʊnd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "地下的"
+   },
+   {
+    "type": "adv",
+    "des": "在地下"
+   },
+   {
+    "type": "n",
+    "des": "（总称，常与定冠词连用）地铁"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "addee0cd-1687-402d-986c-f936073c849f",
+  "word": "underlie",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˌʌndəˈlaɪ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "位于……的下面；构成……的基础（或起因）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "9095a98b-c9e1-4a61-b88f-e1e7c97cde6d",
+    "word": "underlying",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "在下面的；根本的；潜在的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f5f2b386-39d5-405a-a135-d75db579f696",
+  "word": "understand",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˌʌndəˈstænd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "理解；懂"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "c0f6a01f-34bf-478e-b672-2fda174ba211",
+    "word": "understanding",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "理解（力）；谅解"
+     },
+     {
+      "type": "adj",
+      "des": "有理解力的；能谅解的，通情达理的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "have a ... understanding of",
+    "trans": "对……有……的理解、了解"
+   },
+   {
+    "type": "word",
+    "id": "75a10335-7e94-42fb-b2c8-412487dcda3e",
+    "word": "misunderstand",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "误解，误会"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "7523caed-1b7b-4047-b7d5-7a27f8c77fa5",
+    "word": "misunderstanding",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "误解，误会"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "d0b364b9-0149-409a-9e74-1bfdbe515ce5",
+  "word": "uniform",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈjuːnɪfɔːm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "制服"
+   },
+   {
+    "type": "adj",
+    "des": "一致的；统一的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4a5e7da2-bf13-4472-a62e-c61e0f64d251",
+  "word": "unique",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "juːˈniːk",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "独特的，独一无二的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a7d8aa0d-858c-468b-ac53-bf9a9a93f10a",
+  "word": "unit",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈjuːnɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "单元；单位；一件（商品）；装置，组件"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "707060a2-b6fa-46ed-81a6-8d5e9a37609f",
+  "word": "universe",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˈjuːnɪvɜːs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（用定冠词）宇宙；全世界"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "72d93e05-2f7a-43d2-be9b-5967cce8e5a7",
+    "word": "universal",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "普遍的；全世界的；宇宙的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "3b5e4386-9aee-437f-a0bc-76b915d9e937",
+  "word": "university",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ˌjuːnɪˈvɜːsəti",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（综合性）大学"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "4e7a8af7-9fe4-420d-a74a-160714b2a35b",
+  "word": "unless",
+  "sense": 1,
+  "page": 341,
+  "phonetic": "ənˈles",
+  "trans": [
+   {
+    "type": "conj",
+    "des": "除非，若不"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "161e9a9a-30ba-476f-8fd6-7f706c3f5dcf",
+  "word": "until",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ənˈtɪl",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "直到……为止"
+   },
+   {
+    "type": "conj",
+    "des": "直到……为止"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "not ... until",
+    "trans": "直到……才……",
+    "example": [
+     {
+      "value": "I didn't know anything about his life abroad until he told me by means of e-mail.",
+      "trans": "直到他给我发来了电子邮件，我才知道他在国外的生活情况。"
+     },
+     {
+      "value": "Not until he told me by means of e-mail did I know about his life abroad.",
+      "trans": "直到他给我发来了电子邮件，我才知道他在国外的生活情况。（倒装句）"
+     },
+     {
+      "value": "It was not until he told me by means of e-mail that I knew about his life abroad.",
+      "trans": "直到他给我发来了电子邮件，我才知道他在国外的生活情况。（强调句）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c50021a0-9755-457d-bb41-125aaaf0d31a",
+  "word": "unusual",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ʌnˈjuːʒuəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "不寻常的；与众不同的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "559704e3-acb8-4035-ba19-b22756bd06e9",
+  "word": "up",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ʌp",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "向上"
+   },
+   {
+    "type": "prep",
+    "des": "向上"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "up and down",
+    "trans": "上上下下；来来回回"
+   },
+   {
+    "type": "phrase",
+    "value": "ups and downs",
+    "trans": "起伏；浮沉"
+   },
+   {
+    "type": "phrase",
+    "value": "up to",
+    "trans": "多达"
+   },
+   {
+    "type": "phrase",
+    "value": "It's up to sb. to do / wh-",
+    "trans": "……是某人的责任；……取决于某人",
+    "example": [
+     {
+      "value": "It's up to you to decide whether to follow the fashion or dress in your own style.",
+      "trans": "究竟是追求时尚还是穿出自己的风格由你自己决定。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "What's up?",
+    "trans": "发生什么事了？怎么了？"
+   },
+   {
+    "type": "word",
+    "id": "84fe59d8-e5cc-4a74-82fe-0e0298457853",
+    "word": "upward",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "向上的"
+     },
+     {
+      "type": "adv",
+      "des": "向上"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "9974587d-ce45-4527-ac81-ec8e76e325eb",
+    "word": "upright",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "挺直的；竖立的；正直的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6daa4a5e-62ab-483d-9987-efe4c1b343a0",
+  "word": "update",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ˌʌpˈdeɪt",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "更新"
+   },
+   {
+    "type": "n",
+    "des": "更新"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "ffd122f5-3b59-414b-a0d5-9b2cd774a290",
+  "word": "upon",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "əˈpɒn",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "在……上"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c56a9b4a-002d-4b99-8e91-36bbb3937917",
+  "word": "upper",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ˈʌpə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "上面的；上层的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "3159a54d-8268-426e-afbc-62f21149c5ec",
+  "word": "upset",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ʌpˈset, ˈʌpset",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "打翻；扰乱（平衡等）；使心烦意乱；使（肠胃）不适",
+    "form": "-tt-"
+   },
+   {
+    "type": "adj",
+    "des": "打翻的；心烦的，苦恼的；难过的；（肠胃）不适的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "7fae0f30-2c19-4092-92f7-38d6b34045f6",
+    "word": "upsetting",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "令人心烦意乱的，令人苦恼的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "084a55c5-b605-4c4f-a728-a93d559889ed",
+  "word": "urban",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ˈɜːbən",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（居住在）城市的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "598df9ab-4331-4bd3-98c5-68790f7c1418",
+  "word": "urge",
+  "sense": 1,
+  "page": 342,
+  "phonetic": "ɜːdʒ",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "敦促；催促；力劝"
+   },
+   {
+    "type": "n",
+    "des": "强烈欲望，冲动"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "urge sb. to do",
+    "trans": "敦促（或催促、力劝）某人做",
+    "example": [
+     {
+      "value": "The police urged drivers not to use this highway temporarily.",
+      "trans": "警方劝告开车的人暂时不要使用这条公路。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "an/the urge to do",
+    "trans": "做……的强烈欲望、冲动",
+    "example": [
+     {
+      "value": "He had an urge to open a shop of his own.",
+      "trans": "他很想自己开一家店。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "79de559e-cfcc-4a06-97ba-07d8d8f673b2",
+  "word": "urgent",
+  "sense": 1,
+  "page": 343,
+  "phonetic": "ˈɜːdʒənt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "紧急的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "420a15b3-69bb-4681-aa6c-784b0ff47610",
+    "word": "urgency",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "紧急"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0d22760b-ad94-4986-b81d-982ce2feee74",
+  "word": "US, U.S.",
+  "sense": 1,
+  "page": 343,
+  "phonetic": "ˌjuː ˈes",
+  "trans": [
+   {
+    "type": "n",
+    "des": "美国"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "e8b73dfd-afde-4ea1-89a7-3366b846cb08",
+  "word": "us",
+  "sense": 1,
+  "page": 343,
+  "phonetic": "ʌs, əs",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "[宾格]我们"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "270fd907-fe14-4f7b-8b0c-fdf29193c980",
+  "word": "use",
+  "sense": 1,
+  "page": 343,
+  "phonetic": "juːz, juːs",
+  "trans": [
+   {
+    "type": "vt",
+    "des": "使用",
+    "form": "动词读音 /juːz/"
+   },
+   {
+    "type": "n",
+    "des": "使用；用途",
+    "form": "名词读音 /juːs/"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be used to do",
+    "trans": "被用来做"
+   },
+   {
+    "type": "phrase",
+    "value": "use ... as",
+    "trans": "把……用作……",
+    "example": [
+     {
+      "value": "Let's learn to use the problem we are facing as a stepping stone to future success.",
+      "trans": "让我们学会用我们面临的问题作为通往未来成功的垫脚石。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "use up",
+    "trans": "用完，耗尽"
+   },
+   {
+    "type": "phrase",
+    "value": "in / out of use",
+    "trans": "在使用/不再使用"
+   },
+   {
+    "type": "phrase",
+    "value": "make (full/good) use of",
+    "trans": "（充分）利用……",
+    "example": [
+     {
+      "value": "Making full use of time doesn't mean keeping reading books from morning till night.",
+      "trans": "充分利用时间并不意味着从早到晚不停地看书。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "put ... into use",
+    "trans": "把……投入使用",
+    "example": [
+     {
+      "value": "As a large number of fitness trails have been put into use, more and more Shanghai citizens are starting regular outdoor exercise.",
+      "trans": "大量健身步道投入使用，越来越多的上海市民开始定期户外锻炼。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "put ... to good use",
+    "trans": "有效使用（或利用）"
+   },
+   {
+    "type": "phrase",
+    "value": "It's no use / no good doing sth.",
+    "trans": "做某事没有用处/没有好处",
+    "example": [
+     {
+      "value": "It's no use pretending you don't know.",
+      "trans": "你装糊涂是无济于事的。"
+     },
+     {
+      "value": "It's no good doing your homework as you are listening to music.",
+      "trans": "边听音乐边做功课是没有好处的。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "8d1c6b96-748f-42dd-ae54-5dc5405d0cfe",
+    "word": "usage",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "使用；用法"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "22aac27f-128f-40d9-8cf9-dee151bd36aa",
+    "word": "user",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "使用者，用户"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "af069c40-1579-4785-abbf-1a02cba26213",
+    "word": "usable",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可使用的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "4f631221-4fde-4241-9661-864d0dc8dedd",
+    "word": "misuse",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "误用；滥用"
+     },
+     {
+      "type": "n",
+      "des": "误用；滥用"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "587bb531-0a1c-4f06-a8ed-7af6a3db6f99",
+    "word": "overuse",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "过度使用，滥用"
+     },
+     {
+      "type": "n",
+      "des": "过度使用，滥用"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "id": "275ead68-311c-4604-bf14-9229f85f3d8c",
+    "word": "reuse",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "再利用，重复使用"
+     },
+     {
+      "type": "n",
+      "des": "再利用，重复使用"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9cbadbde-e14a-41c7-86a6-4faa628fc143",
+  "word": "used",
+  "sense": 1,
+  "page": 344,
+  "phonetic": "juːzd",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "用过的，旧的；二手的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "6e5b41ab-b159-4c48-ab9b-edd5a8050ee8",
+    "word": "unused",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "未用过的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e1811a20-2e2d-45df-89ba-0f6771a6d48b",
+  "word": "used",
+  "sense": 2,
+  "page": 344,
+  "phonetic": "juːst",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "过去常常（助动词为过去式或原形）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "used to do",
+    "trans": "过去常常做",
+    "example": [
+     {
+      "value": "I used to go to the cinema, but I never get the time now.",
+      "trans": "我过去常去看电影，可现在总是抽不出时间来。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "used to be",
+    "trans": "过去是",
+    "example": [
+     {
+      "value": "Through physical exercise, he is more energetic than he used to be.",
+      "trans": "通过体育锻炼，他比以前更充满活力。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "There used to be ...",
+    "trans": "过去有……"
+   }
+  ]
+ },
+ {
+  "id": "1a5eecab-cae9-4ce8-961c-ebcf1ad727b6",
+  "word": "used",
+  "sense": 3,
+  "page": 344,
+  "phonetic": "juːst",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "习惯于……的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "be/get used to",
+    "trans": "习惯于……",
+    "example": [
+     {
+      "value": "I'm used to listening to some light music before sleep.",
+      "trans": "我习惯睡前听点轻音乐。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "59f24525-96be-4dda-bffe-00dcdaf380b8",
+  "word": "useful",
+  "sense": 1,
+  "page": 344,
+  "phonetic": "ˈjuːsfəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "有用的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "id": "8053ab56-203c-417d-9e5b-3e7a6d05b35a",
+    "word": "useless",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "无用的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bfea0d1a-fc20-4cd5-8f94-9b896ca2304d",
+  "word": "usual",
+  "sense": 1,
+  "page": 344,
+  "phonetic": "ˈjuːʒuəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "通常的；往常的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "as usual",
+    "trans": "像往常一样，照常"
+   },
+   {
+    "type": "phrase",
+    "value": "than usual",
+    "trans": "比往常更……"
+   }
+  ]
+ },
+ {
+  "id": "20c73834-fd84-47ca-9a84-98ebc93131eb",
+  "word": "usually",
+  "sense": 1,
+  "page": 344,
+  "phonetic": "ˈjuːʒuəli",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "通常"
+   }
+  ],
+  "ext": []
+ }
+]

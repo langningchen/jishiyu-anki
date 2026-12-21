@@ -1,0 +1,1911 @@
+[
+ {
+  "id": "f0983453-3a2b-4f8c-8c65-4b9dfade2e2f",
+  "word": "nail",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "neɪl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "钉子；指甲"
+   },
+   {
+    "type": "vt",
+    "des": "钉，钉牢"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "67c235f7-c4e3-41be-9d3a-d01ef3241392",
+  "word": "name",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "neɪm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "姓名；名义；名声"
+   },
+   {
+    "type": "vt",
+    "des": "给……取名、命名；叫出（或说出）……的名字（或名称）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "in the name of",
+    "trans": "以……的名义"
+   },
+   {
+    "type": "phrase",
+    "value": "be named after",
+    "trans": "被以……的名字命名",
+    "example": [
+     {
+      "value": "The new album is named after the singer’s mother.",
+      "trans": "这张新专辑是以歌手母亲的名字命名的。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "namely",
+    "id": "d659c221-f23d-4894-b665-3446d58f075f",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "即，也就是"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "surname",
+    "id": "4e8114f8-4f10-49aa-ba7b-ce6e754777ac",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "姓"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "0e65432a-9a3b-424d-aeff-cacead467e6c",
+  "word": "nap",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "næp",
+  "trans": [
+   {
+    "type": "n",
+    "des": "小睡，打盹"
+   },
+   {
+    "type": "vi",
+    "des": "小睡，打盹",
+    "form": "-pp-"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "take/have a nap",
+    "trans": "小睡一会儿；打个盹"
+   }
+  ]
+ },
+ {
+  "id": "baed1ae0-84ed-4b38-87cb-488f59512038",
+  "word": "narrow",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˈnærəʊ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "狭窄的；狭隘的；勉强的"
+   },
+   {
+    "type": "v",
+    "des": "（使）变狭窄；使变狭隘；缩小"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "narrow-minded",
+    "id": "2a90c861-ab04-42d1-8264-c000c6c7b4ff",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "心胸狭窄的；思想狭隘的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "619ee285-8bc1-4471-97ca-901c21e0b637",
+  "word": "nasty",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˈnɑːstɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（气味等）难闻的；令人厌恶的；恶意的；龌龊的，下流的；棘手的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b91dde75-586b-45bd-b1d4-ddaecebb710c",
+  "word": "nation",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˈneɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "国家；民族"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "nationwide",
+    "id": "243c2cea-1ce9-4c16-9960-1f40c4a5f211",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "全国性的"
+     },
+     {
+      "type": "adv",
+      "des": "在全国"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "46755f71-de6e-42b6-83c7-7bf69a7e36e1",
+  "word": "national",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˈnæʃnəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "国家的；民族的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "multinational",
+    "id": "4f3a3768-d5d0-4034-86db-06ee087cfc97",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "跨国的；多国的；多民族的"
+     },
+     {
+      "type": "n",
+      "des": "跨国公司"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "c983aff9-f3b6-43fa-943f-7d4551fcd302",
+  "word": "nationality",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˌnæʃəˈnælətɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "国籍；民族"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "38b0d356-56b0-4b4e-a973-cd4b32a6f5f9",
+  "word": "native",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˈneɪtɪv",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "土生土长的；本地的，本国的"
+   },
+   {
+    "type": "n",
+    "des": "本地人；本国人"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "native language",
+    "trans": "本国语或本民族语"
+   },
+   {
+    "type": "phrase",
+    "value": "native speaker",
+    "trans": "说本国语或本民族语的人"
+   },
+   {
+    "type": "phrase",
+    "value": "go native",
+    "trans": "入乡随俗"
+   }
+  ]
+ },
+ {
+  "id": "eecc3092-68fa-44bc-9c33-9157b71923a6",
+  "word": "natural",
+  "sense": 1,
+  "page": 215,
+  "phonetic": "ˈnætʃrəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "自然的；天然的；天生的；当然的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "naturalist",
+    "id": "53117aea-02a0-4d60-9082-e4206158087e",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "博物学家"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b5b5407e-b39c-4b78-8a14-14ff5c21d379",
+  "word": "nature",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "ˈneɪtʃə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "大自然，自然界；性质，本质；本性，天性"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "unnatural",
+    "id": "8228b2ce-e3fe-4f82-92fb-b5955972799d",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不自然的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "supernatural",
+    "id": "7b5d6622-8f97-4a7d-bffc-8b897df0d2b6",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "超自然的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "human nature",
+    "trans": "人性"
+   },
+   {
+    "type": "phrase",
+    "value": "by nature",
+    "trans": "生来"
+   },
+   {
+    "type": "phrase",
+    "value": "in nature",
+    "trans": "本质上"
+   }
+  ]
+ },
+ {
+  "id": "d37df91a-93f0-4e40-b837-11d27addd469",
+  "word": "navy",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "ˈneɪvɪ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "海军"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "naval",
+    "id": "5b8d3705-5f7b-46b6-a53d-6c82a269f851",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "海军的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "11f1381a-bd20-4521-8bcb-27880c2f5f37",
+  "word": "near",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "nɪə(r)",
+  "trans": [
+   {
+    "type": "prep",
+    "des": "在……附近；接近"
+   },
+   {
+    "type": "adj",
+    "des": "近的"
+   },
+   {
+    "type": "adv",
+    "des": "近；接近"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "dee45537-e937-471e-ad11-934611478904",
+  "word": "nearby",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "ˈnɪəbaɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "在附近"
+   },
+   {
+    "type": "adj",
+    "des": "附近的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "0427e1bf-284c-4ffb-ac06-34bdf8ab7f04",
+  "word": "nearly",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "ˈnɪəlɪ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "几乎（一般不与否定词连用，只可出现在该词的否定结构中）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "not nearly = nowhere near",
+    "trans": "远非"
+   }
+  ]
+ },
+ {
+  "id": "12caed8d-8323-4705-b799-078af8026c99",
+  "word": "neat",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "niːt",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "整洁的；简洁的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "33647cfe-b39c-4bf7-af83-a3483881e4ca",
+  "word": "necessary",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "ˈnesəsərɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "必要的，必需的；必然的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "if (it is) necessary",
+    "trans": "如有必要"
+   },
+   {
+    "type": "phrase",
+    "value": "not necessarily",
+    "trans": "未必",
+    "example": [
+     {
+      "value": "Good-looking shoes do not necessarily last long.",
+      "trans": "中看的鞋子不一定耐穿。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "necessity",
+    "id": "fd62387f-0b71-416e-9a3d-ac9db6a36474",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "需要，必要性；必需品"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "unnecessary",
+    "id": "ea30d582-2d13-46fc-9676-299e1afc86bf",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不必要的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "17ffcf94-5840-4ccf-ba43-c04c981fb02c",
+  "word": "neck",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "nek",
+  "trans": [
+   {
+    "type": "n",
+    "des": "颈，脖子"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "1a123883-7ade-4761-beae-308a1e1c0cd6",
+  "word": "need",
+  "sense": 1,
+  "page": 216,
+  "phonetic": "niːd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "需要（作情态动词时不用于肯定句）",
+    "form": "v. aux."
+   },
+   {
+    "type": "vt",
+    "des": "需要",
+    "form": "v. aux."
+   },
+   {
+    "type": "n",
+    "des": "需要",
+    "form": "v. aux."
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "meet/fill/satisfy/fulfill one’s needs for sth./to do",
+    "trans": "满足某人……的需求",
+    "example": [
+     {
+      "value": "If we don’t meet our bodies’ needs for vitamins, we will lack enough nutrition.",
+      "trans": "如果不满足身体对维生素的需求，我们就会缺乏足够的营养。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "There is no need (for sb.) to do sth.",
+    "trans": "（某人）没有必要做某事",
+    "example": [
+     {
+      "value": "There is no need for you to waste time complaining about your past failure.",
+      "trans": "你把时间浪费在抱怨过去的失败上是没有必要的。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "be badly in need of sth. = badly need sth.",
+    "trans": "迫切需要某物",
+    "example": [
+     {
+      "value": "The spare classroom is badly in need of a thorough clean.",
+      "trans": "这间闲置的教室急需要个大扫除。"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "needless",
+    "id": "92baad36-b7a6-4e42-8fed-33c5f40d52e2",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "不必要的"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "needless to say",
+    "trans": "不用说"
+   }
+  ]
+ },
+ {
+  "id": "64cd70af-a9be-432f-9d22-3fcf59a2b890",
+  "word": "needle",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈniːdl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "针；缝衣针"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8707ea3c-14f0-4fa1-859e-6b1d45fbf9d7",
+  "word": "negative",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈnegətɪv",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "否定的；消极的，负面的；【医】阴性的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "05d5797c-8db1-4f1e-af95-6ca1fb07a552",
+  "word": "negotiate",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "nɪˈgəʊʃɪeɪt",
+  "trans": [
+   {
+    "type": "vi",
+    "des": "谈判；洽谈；协商"
+   },
+   {
+    "type": "vt",
+    "des": "通过谈判达成（或解决）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "negotiation",
+    "id": "a44ea3b3-e22e-445f-b8c3-6575ada7ae06",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "谈判；洽谈；协商"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b2d36c2f-68e0-4159-b9ef-6ae8e9b18b58",
+  "word": "neighbo(u)r",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈneɪbə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "邻居"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "neighbo(u)ring",
+    "id": "93efc8cd-85f4-4fb0-987e-33801586969e",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "邻近的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b893a098-bda0-43f7-b228-786304bdc475",
+  "word": "neighbo(u)rhood",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈneɪbəhʊd",
+  "trans": [
+   {
+    "type": "n",
+    "des": "街坊；住宅区；邻近地区"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "2c9aba4a-6e76-430e-ac9e-dde0808c45b3",
+  "word": "neither",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈnaɪðə(r), ˈniːðə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "两者都不"
+   },
+   {
+    "type": "pron",
+    "des": "两者都不"
+   },
+   {
+    "type": "adv",
+    "des": "也不"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "neither ... nor ...",
+    "trans": "既不……也不……",
+    "example": [
+     {
+      "value": "Peter is neither as young nor as strong as the other members of the team.",
+      "trans": "彼得与队里的其他队员相比，既不够年轻也不够健壮。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "30921682-fcd9-49be-85cb-bf50a93ba52f",
+  "word": "nephew",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈnefjuː",
+  "trans": [
+   {
+    "type": "n",
+    "des": "侄子；外甥"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "493870a5-79fe-4ee8-a31f-f54c71329aee",
+  "word": "nervous",
+  "sense": 1,
+  "page": 217,
+  "phonetic": "ˈnɜːvəs",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "（神经）紧张的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "nerve",
+    "id": "5f0ab4ce-ca46-4009-b49f-ca6cf0ad6c0e",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "神经；（用复数）神经紧张；勇气，胆量"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "nervousness",
+    "id": "54b91338-ba6e-4c08-a0d6-3d8a6b831b0a",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "（神经）紧张"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "73a5d288-12e6-4def-9274-a6ec9b464a52",
+  "word": "nest",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "nest",
+  "trans": [
+   {
+    "type": "n",
+    "des": "巢（穴）"
+   },
+   {
+    "type": "vi",
+    "des": "筑巢"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "the empty nest",
+    "trans": "空巢（子女长大离家后家长独守家中）"
+   }
+  ]
+ },
+ {
+  "id": "902cf716-0f35-4ce8-9611-e40f0ecb55b6",
+  "word": "net",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "net",
+  "trans": [
+   {
+    "type": "n",
+    "des": "网；网状物；（常用大写首字母）互联网"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "netizen",
+    "id": "179958cc-4a36-4e36-8873-b4fb9c2efc78",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "【计】网民"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "712a9b12-9e86-4fca-8e5f-e9a03001197d",
+  "word": "network",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "ˈnetwɜːk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "网状系统，网络；关系网，人际网"
+   },
+   {
+    "type": "v",
+    "des": "使网络化；【计】使联网；建立关系网"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "f1174c50-c3af-4303-96cb-d14c0fcda47a",
+  "word": "neutral",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "ˈnjuːtrəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "中立的；不确定的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "6067fae7-849a-4922-8773-b864bc3f3e82",
+  "word": "never",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "ˈnevə(r)",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "永不；从不；绝不"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "Negation + partial inversion: Never / Never before / Seldom / Rarely / Little / Hardly / Nowhere / No longer",
+    "trans": "否定词置于句首时的部分倒装",
+    "example": [
+     {
+      "value": "Never will I lose confidence however difficult it is.",
+      "trans": "不管有多困难，我绝不丧失信心。"
+     },
+     {
+      "value": "Never before has our country been so powerful as it is today.",
+      "trans": "我们的祖国从来没有像今天这样强大。"
+     },
+     {
+      "value": "Seldom/Rarely does he realize the importance of communicating with others.",
+      "trans": "他很少意识到与别人交流的重要性。"
+     },
+     {
+      "value": "Little did I dream of winning the first prize in this chemistry contest.",
+      "trans": "我做梦也想不到会在这次化学竞赛中获一等奖。"
+     },
+     {
+      "value": "Nowhere else can we find more charming scenery than in Switzerland.",
+      "trans": "在任何地方都找不到比瑞士更迷人的景色。"
+     },
+     {
+      "value": "No longer has she kept in touch with us since she went abroad for further education.",
+      "trans": "自从出国留学后，她就不再和我们保持联系了。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "02ba46d8-6156-47c4-9e47-cc0b8c608cb9",
+  "word": "nevertheless",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "ˌnevəðəˈles",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "然而"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "d740b816-8c0a-433a-943d-2e61b3cca969",
+  "word": "new",
+  "sense": 1,
+  "page": 218,
+  "phonetic": "njuː",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "新的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "New Year’s Day",
+    "trans": "元旦"
+   },
+   {
+    "type": "phrase",
+    "value": "New Year’s Eve",
+    "trans": "除夕"
+   },
+   {
+    "type": "word",
+    "word": "renew",
+    "id": "0b130529-2de4-4fb9-8e04-7f679d315ef5",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "更新；重新开始；续签，续订，续借"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "renewable",
+    "id": "e04016b1-2ceb-4a87-8d18-7c90682ebf76",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "可更新的；可再生的；可延期的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5340960c-cd73-4e76-82b2-2bc7aecf9b52",
+  "word": "news",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "njuːz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "新闻；消息"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c616c0f8-e54b-45ed-bc5f-6b262c19aa9f",
+  "word": "newspaper",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnjuːspeɪpə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "报纸；报社"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "afb1f6b2-184c-43ac-abd4-6671666c7a04",
+  "word": "next",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nekst",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "下一个；紧邻的"
+   },
+   {
+    "type": "adv",
+    "des": "接下来；其次"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "next to",
+    "trans": "与……相邻；仅次于"
+   }
+  ]
+ },
+ {
+  "id": "8f79b30a-378d-428d-9066-8b00f4461597",
+  "word": "nice",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "naɪs",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "好的；使人高兴的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "bf00794e-dea1-4ce8-aa9e-fb163630b90c",
+  "word": "nickname",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnɪkneɪm",
+  "trans": [
+   {
+    "type": "n",
+    "des": "绰号，外号"
+   },
+   {
+    "type": "vt",
+    "des": "给……起绰号"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "96df175c-89db-4743-8c82-89d6710dbcae",
+  "word": "niece",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "niːs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "侄女；外甥女"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "fe0bc845-8cf8-4993-a11b-2c677c7d97a5",
+  "word": "night",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "naɪt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "夜晚"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "late at night",
+    "trans": "在深夜"
+   },
+   {
+    "type": "word",
+    "word": "overnight",
+    "id": "ca38dc6f-2e11-4230-8b57-3ad89470d6cb",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "整夜，通宵；一夜间"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2fd54fac-aa1c-4fcd-890a-b8f5c40049d0",
+  "word": "no",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nəʊ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "不"
+   },
+   {
+    "type": "adj",
+    "des": "没有，不是；（用于公告、标语等中）禁止"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "There is no doing ...",
+    "trans": "不可能，无法",
+    "example": [
+     {
+      "value": "There is no telling when the digital lending service in the library will be put into use.",
+      "trans": "图书馆数字化借阅服务何时投入使用无从得知。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "826834be-629c-47e3-b969-3971a04dff78",
+  "word": "noble",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnəʊbl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "高贵的；高尚的，崇高的；宏伟的"
+   },
+   {
+    "type": "n",
+    "des": "贵族"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a2b18c5b-3c1b-47fd-a5d6-64342a9d5d25",
+  "word": "nobody",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnəʊbədɪ",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "没有人",
+    "form": "= no one"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "196e8c5c-6dcc-43d7-8503-119491e66d45",
+  "word": "nod",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nɒd",
+  "trans": [
+   {
+    "type": "v",
+    "des": "点头；打瞌睡，打盹",
+    "form": "-dd-"
+   },
+   {
+    "type": "n",
+    "des": "点头；打瞌睡，打盹",
+    "form": "-dd-"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "09a48526-aa6b-474c-8588-c3cbef527129",
+  "word": "noise",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nɔɪz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "噪音；噪声；吵闹声"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c11ddd93-da71-47e8-ab20-d2475768dd4d",
+  "word": "noisy",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnɔɪzɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "嘈杂的；喧闹的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8b6e10b3-9ce1-4ca5-bcce-8b5c99acada9",
+  "word": "none",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nʌn",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "（三者以上或不可数名词）没有任何人（或物）"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "35d785f5-59c4-490c-9458-863e88fe066e",
+  "word": "nonsense",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnɒnsəns",
+  "trans": [
+   {
+    "type": "n",
+    "des": "胡说，废话；无意义的话；愚蠢的行为，胡闹"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a0234c45-bd5e-4be4-b48a-3febc53f4889",
+  "word": "noodle",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "ˈnuːdl",
+  "trans": [
+   {
+    "type": "n",
+    "des": "（常用复数）面条"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "c9aefd01-9dca-44b0-bc2e-870b08799536",
+  "word": "noon",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nuːn",
+  "trans": [
+   {
+    "type": "n",
+    "des": "中午；正午",
+    "form": "= midday"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b5ebfce3-df62-407d-9725-7e0a2b24e6f0",
+  "word": "nor",
+  "sense": 1,
+  "page": 219,
+  "phonetic": "nɔː(r)",
+  "trans": [
+   {
+    "type": "conj",
+    "des": "也不"
+   },
+   {
+    "type": "adv",
+    "des": "也不"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "nor + partial inversion",
+    "trans": "……也不（置于句首时用倒装）",
+    "example": [
+     {
+      "value": "He was disabled from birth, but he never felt frustrated, nor did he ever give in to any difficulty.",
+      "trans": "他生来就有残疾，但从不沮丧，也从未屈服于任何困难。（倒装句）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1d247b08-021f-497f-ba80-a5e1892f2c1b",
+  "word": "normal",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnɔːməl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "正常（的）"
+   },
+   {
+    "type": "n",
+    "des": "正常（的）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "normally",
+    "id": "2b4b7a7d-6394-44e4-8001-c275257504c8",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adv",
+      "des": "通常；正常地"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "normalize",
+    "id": "1c120b90-9219-4a3d-9118-f6b63f54a211",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "v",
+      "des": "（使）正常化"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f0fddadc-cfd8-4c2d-88d6-3f6bf98c19cb",
+  "word": "north",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "nɔːθ",
+  "trans": [
+   {
+    "type": "n",
+    "des": "北方（的）"
+   },
+   {
+    "type": "adj",
+    "des": "北方（的）"
+   },
+   {
+    "type": "adv",
+    "des": "向北"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "northeast",
+    "id": "5b7c81d9-fbaa-43bc-9700-3cb8ca44c26b",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "东北（的）"
+     },
+     {
+      "type": "adj",
+      "des": "东北（的）"
+     },
+     {
+      "type": "adv",
+      "des": "向东北"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "northwest",
+    "id": "196eba16-2fd6-4d22-a0b4-0904561d6bde",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "西北（的）"
+     },
+     {
+      "type": "adj",
+      "des": "西北（的）"
+     },
+     {
+      "type": "adv",
+      "des": "向西北"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "86d0404e-9788-4f9b-ac75-d86862eec155",
+  "word": "northern",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnɔːðən",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "北方的；北部的"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "5bf0eca6-a93a-4a48-8211-9f0c16ecb4a4",
+  "word": "nose",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "nəʊz",
+  "trans": [
+   {
+    "type": "n",
+    "des": "鼻子"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "8ac37067-9210-4241-aaba-20859f686f56",
+  "word": "not",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "nɒt",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "不，没；不是"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "70c61bdc-2d58-4e48-ad6b-f84678c9be5a",
+  "word": "note",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "nəʊt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "笔记；注释；便条，短笺；纸币；音符"
+   },
+   {
+    "type": "vt",
+    "des": "记录；注意（到）；指出"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "notable",
+    "id": "2e74202d-86d4-4a4c-89de-47288e577e5f",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "值得注意的；显著的；著名的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "noted",
+    "id": "1838f184-1761-4bd5-87a5-7cac3daf39be",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "著名的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "notify",
+    "id": "f23ddbb5-a1f7-489d-bcbd-ca029dfd0c9d",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "通知"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "notification",
+    "id": "3c2bf45b-85a7-4db3-aac1-16fd45add578",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "通知"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "176f9699-d968-4710-968d-63ddd8ac6e03",
+  "word": "notebook",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnəʊtbʊk",
+  "trans": [
+   {
+    "type": "n",
+    "des": "笔记本；笔记本电脑"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "b6dd0803-4c22-4e11-8d9e-039c3d81bab4",
+  "word": "nothing",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnʌθɪŋ",
+  "trans": [
+   {
+    "type": "pron",
+    "des": "没有东西；没有事情"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "for nothing",
+    "trans": "徒然地，白白；免费"
+   }
+  ]
+ },
+ {
+  "id": "c8c40ec9-2b91-42f6-aebe-0a171a45cb48",
+  "word": "notice",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnəʊtɪs",
+  "trans": [
+   {
+    "type": "v",
+    "des": "注意（到）"
+   },
+   {
+    "type": "n",
+    "des": "注意；通知，布告，启事"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "take no/little notice of",
+    "trans": "不理会……",
+    "example": [
+     {
+      "value": "We can’t take no notice of what he has done.",
+      "trans": "我们不能对他的所作所为熟视无睹。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "at short notice",
+    "trans": "一通知到就……"
+   },
+   {
+    "type": "phrase",
+    "value": "without notice",
+    "trans": "没有事先通知"
+   },
+   {
+    "type": "word",
+    "word": "unnoticed",
+    "id": "f6eee534-7019-4c4a-8c9d-b74a04f0ad25",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "未被注意的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "noticeable",
+    "id": "56a40496-1335-450f-b4bf-c4c811b2c9e5",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "值得注意的；显著的；引人注目的"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "beed4561-dd62-4c2c-a5cf-2e54e1319573",
+  "word": "novel",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnɒvəl",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "新的，新颖的；新奇的"
+   },
+   {
+    "type": "n",
+    "des": "（长篇）小说"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "novelty",
+    "id": "81509864-63bb-4a95-bba9-99851c3b5b28",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "新颖；新奇（的事物）"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "4cf2f38b-d15f-49f9-88b8-2b53aca1eb24",
+  "word": "novelist",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "ˈnɒvəlɪst",
+  "trans": [
+   {
+    "type": "n",
+    "des": "小说家"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "a869c5bb-f34f-4b99-80e9-488b61097d5b",
+  "word": "now",
+  "sense": 1,
+  "page": 220,
+  "phonetic": "naʊ",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "现在"
+   },
+   {
+    "type": "n",
+    "des": "现在"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "now that",
+    "trans": "既然",
+    "example": [
+     {
+      "value": "Now that you have made such a serious mistake, it’s no use finding excuses.",
+      "trans": "犯了这么严重的错误，你再狡辩也无济于事。"
+     }
+    ]
+   },
+   {
+    "type": "phrase",
+    "value": "until/till/by/up to now",
+    "trans": "迄今，到现在为止（与现在完成时连用）"
+   },
+   {
+    "type": "phrase",
+    "value": "from now on",
+    "trans": "从今往后（与一般将来时连用）"
+   },
+   {
+    "type": "phrase",
+    "value": "now and then = now and again",
+    "trans": "不时地"
+   }
+  ]
+ },
+ {
+  "id": "3522b58e-970c-4c52-b6c5-eaa84fd6dae0",
+  "word": "nowadays",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "ˈnaʊədeɪz",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "现今"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "714e9013-635a-4a3b-a2aa-3ac5675abce0",
+  "word": "nowhere",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "ˈnəʊweə",
+  "trans": [
+   {
+    "type": "adv",
+    "des": "任何地方都不"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "get (sb.) nowhere",
+    "trans": "（让某人）毫无进展；一事无成"
+   }
+  ]
+ },
+ {
+  "id": "d2cdffd6-f863-4c02-8749-1a3c3ecebe3d",
+  "word": "nuclear",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "ˈnjuːklɪə(r)",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "核的；核能的"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "nuclear energy/power",
+    "trans": "核能"
+   }
+  ]
+ },
+ {
+  "id": "33aa0170-603e-4a61-9a13-982a161a99b0",
+  "word": "number",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "ˈnʌmbə(r)",
+  "trans": [
+   {
+    "type": "n",
+    "des": "数字；号码（与阿拉伯数字连用时也可用缩写形式）"
+   },
+   {
+    "type": "vt",
+    "des": "给……编号"
+   }
+  ],
+  "ext": [
+   {
+    "type": "phrase",
+    "value": "a large/great/good/small number of",
+    "trans": "许多/少数（修饰可数名词复数）"
+   },
+   {
+    "type": "phrase",
+    "value": "in large numbers",
+    "trans": "大量地"
+   },
+   {
+    "type": "word",
+    "word": "numerous",
+    "id": "16468080-0a29-4976-b565-55d67bbcb0cd",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "许多的（修饰可数名词复数）"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "outnumber",
+    "id": "b047c867-0898-42e5-b650-3142bc7036ed",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "vt",
+      "des": "数量比……多"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ecf43d92-8adc-48c4-8371-9e1ac8a6e949",
+  "word": "nurse",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "nɜːs",
+  "trans": [
+   {
+    "type": "n",
+    "des": "护士；保育员"
+   },
+   {
+    "type": "v",
+    "des": "护理；照料"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "nursing",
+    "id": "0aefc216-2049-4027-b192-67f1279590bb",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "护理（专业）"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "nursery",
+    "id": "e423634f-bb91-4e26-9f3e-5617fe4d7f2a",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "托儿所；苗圃"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2e4dea33-e15d-4d8b-878c-23da07e76c68",
+  "word": "nut",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "nʌt",
+  "trans": [
+   {
+    "type": "n",
+    "des": "坚果"
+   }
+  ],
+  "ext": []
+ },
+ {
+  "id": "65bd2d88-20cf-4fb3-8b7b-b45e252a4be2",
+  "word": "nutrition",
+  "sense": 1,
+  "page": 221,
+  "phonetic": "njuːˈtrɪʃən",
+  "trans": [
+   {
+    "type": "n",
+    "des": "营养（物）"
+   }
+  ],
+  "ext": [
+   {
+    "type": "word",
+    "word": "nutrient",
+    "id": "5edee933-544d-468c-9691-5ff877f5220b",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "n",
+      "des": "营养物（可数）"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "nutritious",
+    "id": "e180c521-8bcf-4111-9518-21d65acecbb1",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "有营养的"
+     }
+    ]
+   },
+   {
+    "type": "word",
+    "word": "nutritional",
+    "id": "29060865-2f80-4fe4-80ac-ec76fcbf5251",
+    "sense": 1,
+    "trans": [
+     {
+      "type": "adj",
+      "des": "营养的"
+     }
+    ]
+   }
+  ]
+ }
+]

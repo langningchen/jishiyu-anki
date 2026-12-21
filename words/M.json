@@ -1,0 +1,4153 @@
+[
+  {
+    "id": "746f7a00-34ad-4ac1-bd43-5752961c96dd",
+    "word": "machine",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "məˈʃiːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "机器"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "machinery",
+        "id": "f02c86ba-088e-48e9-8fa2-e44dc4608c16",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "机械；（总称）机器"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0207c65f-9f25-4e01-baff-37125ef8ffd4",
+    "word": "mad",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "mæd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "发疯的；狂热的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7202606b-87b5-4f15-92dc-6f90cecd2c9c",
+    "word": "madam",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "ˈmædəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "夫人，太太；女士"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1a6e5749-1968-4009-b3f6-f5048866f89a",
+    "word": "magazine",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "ˌmægəˈziːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "杂志；期刊"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cdd2ddd3-a5e5-4ed8-b6f2-cd4cb8f3c1de",
+    "word": "magic",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "ˈmædʒɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "魔法，巫术；魔术；魔力"
+      },
+      {
+        "type": "adj",
+        "des": "魔法的；魔术的；有魔力的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "magical",
+        "id": "4aa4590b-1c0f-41cb-82e2-7b73d268f602",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "魔法（似）的；有魔力的，神奇的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "magician",
+        "id": "f76a59e5-0ce7-43d9-bc80-0133c8a759d6",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "魔术师"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "595bc7f7-6346-4de2-b217-4b4154a22159",
+    "word": "mail",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "meɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "邮件；邮政"
+      },
+      {
+        "type": "vt",
+        "des": "邮寄"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "airmail",
+        "id": "6dbb4c8f-2941-4ab8-affe-66611b5ef9cd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "航空邮件"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2c99f101-c85c-4271-a007-610829a1f39a",
+    "word": "main",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "meɪn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "主要的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "17111531-ed81-49a9-bb14-a561356e5395",
+    "word": "maintain",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "meɪnˈteɪn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "维持；维修；维护，保养；主张，断言"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "maintenance",
+        "id": "0bcd17eb-e467-4456-b645-67e59ae57e8c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "维持；维修；维护"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5ce666bf-0ca6-4130-8ec9-deb05a47682a",
+    "word": "major",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "ˈmeɪdʒə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "主要的；重大的；主修的"
+      },
+      {
+        "type": "vi",
+        "des": "主修"
+      },
+      {
+        "type": "n",
+        "des": "主修科目；主修学生"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "major in",
+        "trans": "主修……",
+        "example": [
+          {
+            "value": "As a student who majors in fashion design, he desires to visit Paris some day.",
+            "trans": "作为一名服装设计专业的学生，他渴望有一天能去巴黎。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9c546844-a5d9-45f2-abd3-3dba23c99de9",
+    "word": "majority",
+    "sense": 1,
+    "page": 199,
+    "phonetic": "məˈdʒɒrətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大多数；过半数"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the/a majority of",
+        "trans": "大多数……（后接可数名词复数）",
+        "example": [
+          {
+            "value": "The majority of doctors believe that there is no substitute for mother’s milk.",
+            "trans": "大多数医生认为没有什么可以代替母乳。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "the vast majority of",
+        "trans": "绝大多数……"
+      },
+      {
+        "type": "phrase",
+        "value": "be in the/a majority",
+        "trans": "占多数"
+      }
+    ]
+  },
+  {
+    "id": "3ecfffc9-883a-4fbf-bc3a-a56909176ef7",
+    "word": "make",
+    "sense": 1,
+    "page": 200,
+    "phonetic": "meɪk",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "做；使"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make ... do/done",
+        "trans": "使……做/被做",
+        "example": [
+          {
+            "value": "The accident made us realize that safety can’t be ignored.",
+            "trans": "这个事故让我们意识到安全问题不容忽视。"
+          },
+          {
+            "value": "I had to raise my voice in order to make myself heard.",
+            "trans": "为了让大家听见，我不得不提高了嗓门。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make for sth./sb.",
+        "trans": "走向；有助于；造就",
+        "example": [
+          {
+            "value": "I saw him put on the hiking shoes and make for the lawn.",
+            "trans": "我看见他换上徒步鞋向草坪走去了。"
+          },
+          {
+            "value": "Constant arguing doesn’t make for a happy marriage.",
+            "trans": "经常争吵不利于维系和美的婚姻。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be made of",
+        "trans": "由……制成（看得见原材料）",
+        "example": [
+          {
+            "value": "The watch which is made of steel is of good quality.",
+            "trans": "这种钢制手表质量很好。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be made from",
+        "trans": "由……制成（看不见原材料）",
+        "example": [
+          {
+            "value": "As we all know, wine is made from grapes.",
+            "trans": "众所周知，葡萄酒是用葡萄酿成的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make A into B = make B out of A",
+        "trans": "把 A 制成 B",
+        "example": [
+          {
+            "value": "Plastics can be made into various kinds of useful articles.",
+            "trans": "塑料可以制成各种有用的物品。"
+          },
+          {
+            "value": "Various kinds of useful articles can be made out of plastics.",
+            "trans": "塑料可以制成各种有用的物品。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make it",
+        "trans": "做成，成功"
+      },
+      {
+        "type": "phrase",
+        "value": "make off",
+        "trans": "匆忙离开"
+      },
+      {
+        "type": "phrase",
+        "value": "make out",
+        "trans": "辨认出；理解；填写",
+        "example": [
+          {
+            "value": "You made so many changes in your composition that I could hardly make it out.",
+            "trans": "你的作文改动很多，我很难辨认。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "make up",
+        "trans": "组成；化妆；编造（故事等）",
+        "example": [
+          {
+            "value": "He has potential for writing novels because he is good at making up stories.",
+            "trans": "他有写小说的潜质，因为他擅长编故事。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e752eff6-ebf3-401a-9f8c-876b5c3aabaa",
+    "word": "male",
+    "sense": 1,
+    "page": 201,
+    "phonetic": "meɪl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "男性（的）；雄性（的）"
+      },
+      {
+        "type": "n",
+        "des": "男性（的）；雄性（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "75a9f6b2-6887-4fff-abd0-2bfceaeeeeef",
+    "word": "man",
+    "sense": 1,
+    "page": 201,
+    "phonetic": "mæn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "男人；人；（不用冠词）人类",
+        "form": "[pl.] men /men/"
+      },
+      {
+        "type": "vt",
+        "des": "给……配备人员",
+        "form": "-nn-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "manly",
+        "id": "cfda9ecf-c42c-4b7b-bc0a-8a9e5e025130",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "具有男子气概的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "superman",
+        "id": "5550b2db-f753-4b2a-9007-3791bfbc465d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "超人",
+            "form": "[pl.] -men"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "manned",
+        "id": "9077c402-7621-4ae1-8402-265f215b40d0",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（宇宙飞船等）载人的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unmanned",
+        "id": "768de189-ff5d-4be6-a35d-d4c4bca170b4",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（宇宙飞船等）无人驾驶的，无人的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "man-made",
+        "id": "0693f4c6-206a-47a6-97f3-6e3892d7a5a0",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "人造的；人为的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7b2d1d15-8531-48f2-8ee7-27e728acb7db",
+    "word": "manage",
+    "sense": 1,
+    "page": 201,
+    "phonetic": "ˈmænɪdʒ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "设法做到，设法对付；管理，经营"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "manage to do",
+        "trans": "设法做到",
+        "example": [
+          {
+            "value": "In spite of the heavy traffic, he managed to send the tourists to the airport in time.",
+            "trans": "虽然交通拥挤，他还是设法把游客及时送到了机场。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "management",
+        "id": "2e04edb4-33c4-4a2e-844c-d300b551ab9f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "管理，经营；管理层"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "manageable",
+        "id": "d1b07d28-6a75-4f87-b4e7-b4cd3beb6633",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "易处理的；易管理的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "217a8d38-a5fc-4d7e-9d71-d71c7b3df50b",
+    "word": "manager",
+    "sense": 1,
+    "page": 201,
+    "phonetic": "ˈmænɪdʒə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "经理"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "general/sales manager",
+        "trans": "总经理/销售经理"
+      }
+    ]
+  },
+  {
+    "id": "36695437-0744-45af-a20f-9ca7c2ca0197",
+    "word": "mankind",
+    "sense": 1,
+    "page": 201,
+    "phonetic": "mænˈkaɪnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "人类"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a1d6b3bc-0d1c-4617-8e99-adee5ceb0e79",
+    "word": "manner",
+    "sense": 1,
+    "page": 201,
+    "phonetic": "ˈmænə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "方式；举止；（常用复数）礼貌，礼仪"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It is good/bad manners to do sth.",
+        "trans": "做某事有/没礼貌",
+        "example": [
+          {
+            "value": "It is good manners to say thanks to those who have done you a favor.",
+            "trans": "对帮助你的人说谢谢是一种礼貌。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "edb8ee95-eec3-4edc-9a8c-ecee9de006c0",
+    "word": "manual",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmænjuəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "手（工）的；体力的"
+      },
+      {
+        "type": "n",
+        "des": "手册；指南"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a77369e9-9618-49e7-9649-444948ccd20a",
+    "word": "many",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmenɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "许多",
+        "form": "more, most"
+      },
+      {
+        "type": "pron",
+        "des": "许多",
+        "form": "more, most"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "as many as",
+        "trans": "多达"
+      }
+    ]
+  },
+  {
+    "id": "a25746ab-36ca-42ad-ac24-dfb1231db692",
+    "word": "map",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "mæp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地图"
+      },
+      {
+        "type": "vt",
+        "des": "绘制……的地图；了解信息，提供信息",
+        "form": "-pp-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "map out",
+        "trans": "规划；设计"
+      }
+    ]
+  },
+  {
+    "id": "2898c7a3-51e4-49d4-8c3b-dad7fcba1b15",
+    "word": "marathon",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmærəθən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "马拉松赛跑"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "37d34afb-53f8-4941-8ad8-81d6456fca4c",
+    "word": "march",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "mɑːtʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）行军；（使）行进"
+      },
+      {
+        "type": "n",
+        "des": "行军；行进；进行曲"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4b26d1cf-9cc1-433d-85ba-f6d3c22ce49d",
+    "word": "marine",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "məˈriːn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "海洋的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "69202550-6eba-4a31-862a-8243c4c37c53",
+    "word": "mark",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "mɑːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "分数；记号；痕迹"
+      },
+      {
+        "type": "vt",
+        "des": "给……打分；作记号于，标记；标志"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "marked",
+        "id": "21395ab8-caf7-4eb6-9997-91809ff48355",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "明显的，显著的；有记号的，有标志的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "landmark",
+        "id": "a83f20e0-a9c3-4882-9319-df3c3c96b27e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "陆标，地标；里程碑，人生转折点"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "880b16a5-7ce6-4227-8f4c-1204e8b25cf4",
+    "word": "market",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmɑːkɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "市场"
+      },
+      {
+        "type": "vt",
+        "des": "推销；进行市场推广"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "marketing",
+        "id": "d2b28efe-f6f7-4353-af41-77726f80458e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "市场营销"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a4fbd61f-b699-4d44-a066-b6ec0a81e5f2",
+    "word": "marriage",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmærɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "结婚；婚姻"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f69422ef-6013-424e-9971-d87d957567f6",
+    "word": "marry",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmærɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "娶；嫁；结婚"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "married",
+        "id": "ab41713b-0adc-4e94-ab00-d7ceb8991a96",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "已婚的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be/get married to sb.",
+        "trans": "与某人结婚"
+      },
+      {
+        "type": "word",
+        "word": "unmarried",
+        "id": "a1dff0b7-69a6-4fd6-a668-b31e3199c2cc",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "未婚的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c5becbb3-10dd-4303-a418-3961b8ca35f3",
+    "word": "marvel",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmɑːvəl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "惊叹",
+        "form": "-ll-, -l-"
+      },
+      {
+        "type": "n",
+        "des": "奇迹"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "marvel at sth.",
+        "trans": "惊叹于……",
+        "example": [
+          {
+            "value": "The scientists marvel at the plants’ quick adaptation to the city environment.",
+            "trans": "科学家们惊叹于这些植物对城市环境的快速适应。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "marvel(l)ous",
+        "id": "bc36e646-9765-4339-a9f8-0088e16704b8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人惊叹的；奇迹般的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "63719f6c-33e6-46cf-a30a-e0fdcf634a6a",
+    "word": "mask",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "mɑːsk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "面具；口罩"
+      },
+      {
+        "type": "vt",
+        "des": "用面具遮住；掩盖，掩饰"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a5c8c5f2-8baa-44a0-8b7d-da6cafec462d",
+    "word": "mass",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "mæs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大量；团，块；（用复数指）群众，民众"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a mass of / masses of",
+        "trans": "许多"
+      }
+    ]
+  },
+  {
+    "id": "579df258-e1c2-4fbe-9a55-01c825312737",
+    "word": "massive",
+    "sense": 1,
+    "page": 202,
+    "phonetic": "ˈmæsɪv",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "巨大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fa1585f9-48d0-4064-a2c6-3853974b32ba",
+    "word": "master",
+    "sense": 1,
+    "page": 203,
+    "phonetic": "ˈmɑːstə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "精通，掌握"
+      },
+      {
+        "type": "n",
+        "des": "主人；大师；硕士"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mastery",
+        "id": "346bc0fb-3628-43c0-a6e9-e6a75d80cc5d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "精通，掌握"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "headmaster",
+        "id": "dbd81e31-2614-477c-a281-1de0ceed7840",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（中小学的）男校长"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "schoolmaster",
+        "id": "46ab7839-2f7f-4038-8937-e75f00c56e3a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "男校长；男教师"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4d2d6150-6a9f-4a92-969d-c201b3f4f368",
+    "word": "masterpiece",
+    "sense": 1,
+    "page": 203,
+    "phonetic": "ˈmɑːstəpiːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "杰作；代表作"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ee86f6c-1506-47e6-8c3b-5d9f90f19853",
+    "word": "match",
+    "sense": 1,
+    "page": 203,
+    "phonetic": "mætʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）相配；相匹敌"
+      },
+      {
+        "type": "n",
+        "des": "相配的人（或物）；对手；比赛；火柴"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "A match (with) B",
+        "trans": "A 与 B 相配",
+        "example": [
+          {
+            "value": "It’s hard to find words that match this music.",
+            "trans": "很难找出与这首曲子相配的歌词。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "match A with B",
+        "trans": "使 A 与 B 相配",
+        "example": [
+          {
+            "value": "Be sure to match the sewing thread with the cloth.",
+            "trans": "一定要确保缝纫用的线同布料相配。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "match ... in ...",
+        "trans": "在……上与……匹敌",
+        "example": [
+          {
+            "value": "No one can match John in the knowledge of classical music.",
+            "trans": "在古典音乐知识方面没人能和约翰相匹敌。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unmatched",
+        "id": "63319f24-f10f-4486-9d5c-ad9001ea5217",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无可匹敌的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mismatch",
+        "id": "898e00c3-64fc-444a-9976-c7b682b00df8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使错配"
+          },
+          {
+            "type": "n",
+            "des": "错配"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9f8cfaa6-f3b9-4426-bd88-8884b30b43cf",
+    "word": "material",
+    "sense": 1,
+    "page": 203,
+    "phonetic": "məˈtɪərɪəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "材料；素材"
+      },
+      {
+        "type": "adj",
+        "des": "物质的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "material/spiritual wealth",
+        "trans": "物质/精神财富"
+      },
+      {
+        "type": "word",
+        "word": "materialism",
+        "id": "5256cba4-5a70-46c0-9bff-c3fe824e4258",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "物质主义"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "45bc4c16-5cab-42b2-a235-113b4c0c868c",
+    "word": "math(s)",
+    "sense": 1,
+    "page": 203,
+    "phonetic": "mæθ(s)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "数学"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mathematical",
+        "id": "99aa0b72-3ce8-4bc7-8a85-a931218c7d37",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "数学的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mathematician",
+        "id": "612d0248-4aaf-40b5-b97d-ba74c98823c1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "数学家"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0685c3e6-82e4-413e-a0f1-9f814834b26f",
+    "word": "matter",
+    "sense": 1,
+    "page": 203,
+    "phonetic": "ˈmætə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "事情；问题；物质"
+      },
+      {
+        "type": "vi",
+        "des": "要紧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "What matters is ...",
+        "trans": "重要的是……",
+        "example": [
+          {
+            "value": "What matters to us is not to win but to take part.",
+            "trans": "对于我们来说，重要的不是输赢，而是参与。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "no matter how/when/where/what/who",
+        "trans": "无论怎样/何时/何地/什么/谁（引导状语从句）",
+        "example": [
+          {
+            "value": "No country in the world, no matter how rich it is (= however rich it is), can afford the waste of talents.",
+            "trans": "世界上没有哪个国家，无论其多么富有，能承担得起浪费人才的后果。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a matter of",
+        "trans": "……的问题",
+        "example": [
+          {
+            "value": "It’s only a matter of time before the problem becomes a thing of the past.",
+            "trans": "这个问题成为过去式只是个时间问题。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5834f7f5-2149-4437-90d2-feee2f46eb22",
+    "word": "mature",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "məˈtʃʊə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "成熟的"
+      },
+      {
+        "type": "v",
+        "des": "（使）成熟"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "maturity",
+        "id": "2f5bcd71-6b35-4c3f-8730-5923271afc2f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "成熟"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "immature",
+        "id": "fede31da-e7ee-4c9f-bd30-637425e0a2ba",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不成熟的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "premature",
+        "id": "c93e5d4b-2ba4-490e-9cbc-4575592b5fbe",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "过早的；（婴儿）早产的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d51e330d-411a-4593-b7f2-7bcf3d456c3f",
+    "word": "maximum",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "ˈmæksɪməm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "最大值（的）；最大量（的）；最大限度（的）",
+        "form": "[pl.] ~s 或 maxima /ˈmæksɪmə/"
+      },
+      {
+        "type": "adj",
+        "des": "最大值（的）；最大量（的）；最大限度（的）",
+        "form": "[pl.] ~s 或 maxima /ˈmæksɪmə/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "maximize",
+        "id": "0b40efea-f729-4894-a713-4399699c3144",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使最大化"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "maximal",
+        "id": "9ca32fad-0f6c-44a0-a1ac-532765c3d443",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "最大的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "81a49370-5332-4fc6-92a4-5ddb1c84eaec",
+    "word": "may",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "meɪ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "可以；可能",
+        "form": "v. aux."
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "may/might well",
+        "trans": "很可能"
+      },
+      {
+        "type": "phrase",
+        "value": "may/might as well",
+        "trans": "最好"
+      }
+    ]
+  },
+  {
+    "id": "c780acff-b80d-43ff-82fe-d4c4cac82260",
+    "word": "maybe",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "ˈmeɪbiː",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "大概，或许"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6862680e-4e81-4af8-bc06-48ca20a52392",
+    "word": "mayor",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "meə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "市长；区长；镇长"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b7969329-670d-4bf0-b52a-cb138b2fe3e5",
+    "word": "me",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "miː",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "[宾格] 我"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "95078e84-92e2-4cf9-8e23-a1f7f400d41f",
+    "word": "meal",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "miːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一餐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f03d5af1-9e8a-4576-a612-f69c7abeef54",
+    "word": "mean",
+    "sense": 1,
+    "page": 204,
+    "phonetic": "miːn",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "意思是；意味着；意欲，打算"
+      },
+      {
+        "type": "adj",
+        "des": "吝啬的；刻薄的；平庸的；平均的；中间的；中庸的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "mean doing",
+        "trans": "意味着做",
+        "example": [
+          {
+            "value": "Doing a worthless job means wasting our precious time.",
+            "trans": "做一件毫无价值的工作就意味着浪费我们宝贵的时间。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "mean to do",
+        "trans": "打算做",
+        "example": [
+          {
+            "value": "He meant to please the audience and draw their attention, but failed.",
+            "trans": "他想取悦听众，吸引他们的注意力，但没有成功。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be meant for / to do",
+        "trans": "旨在……",
+        "example": [
+          {
+            "value": "The magazine is meant for young girls who like fashion.",
+            "trans": "那本杂志是编给喜欢时尚的年轻女孩看的。"
+          },
+          {
+            "value": "The newly-released film is meant to arouse people’s concern about poor children.",
+            "trans": "这部最近出品的电影旨在唤起人们对贫困儿童的关注。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3cacd838-9e15-4acc-b5f2-ed7c0d48a0d0",
+    "word": "meaning",
+    "sense": 1,
+    "page": 205,
+    "phonetic": "ˈmiːnɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "意思；意义"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "meaningful",
+        "id": "f18f73b2-16bf-41fa-ac0a-76c81f552adb",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有意义的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "meaningless",
+        "id": "27ead3b6-1eb1-4243-b41a-30209ee9861e",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无意义的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a5ac22d5-093b-42d5-9b0c-66306b43117c",
+    "word": "means",
+    "sense": 1,
+    "page": 205,
+    "phonetic": "miːnz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "方法，手段；（视为复数）财富",
+        "form": "[pl.] ~"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "means of sth./doing",
+        "trans": "……的方法、手段"
+      },
+      {
+        "type": "phrase",
+        "value": "by means of",
+        "trans": "凭借……",
+        "example": [
+          {
+            "value": "She can’t speak, but she can communicate with others by means of gesture.",
+            "trans": "她不会说话，但能凭借手势与人交流。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "by no means",
+        "trans": "绝不",
+        "example": [
+          {
+            "value": "By no means can parents force their kids to do what is beyond their ability.",
+            "trans": "任何情况下父母都不能强迫孩子去做超出他们能力范围的事情。（倒装句）"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "by all means",
+        "trans": "无论如何，务必"
+      },
+      {
+        "type": "phrase",
+        "value": "beyond/within one’s means",
+        "trans": "入不敷出/量入为出"
+      }
+    ]
+  },
+  {
+    "id": "de4927f9-00d4-4fa9-8d4c-c9fef6e7c6a3",
+    "word": "meanwhile",
+    "sense": 1,
+    "page": 205,
+    "phonetic": "ˈmiːnwaɪl",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "在此期间；同时"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "meantime",
+        "id": "c0097178-efdb-48ea-af7b-9882cbc00b41",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "其间"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in the meantime",
+        "trans": "在此期间；同时"
+      }
+    ]
+  },
+  {
+    "id": "f763f272-5a48-4554-9710-3fbc4c3d3791",
+    "word": "measure",
+    "sense": 1,
+    "page": 205,
+    "phonetic": "ˈmeʒə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "测量；有……尺寸；衡量"
+      },
+      {
+        "type": "n",
+        "des": "措施；衡量（标准）；量度，测量；尺寸"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take measures/steps",
+        "trans": "采取措施",
+        "example": [
+          {
+            "value": "Effective measures must be taken to prevent the spread of the virus.",
+            "trans": "必须采取有效措施以防止病毒扩散。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "take one’s measure",
+        "trans": "量某人的衣服尺寸"
+      }
+    ]
+  },
+  {
+    "id": "633b31c1-1d27-4778-80a7-697dec4d870a",
+    "word": "meat",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "miːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "肉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6deecea4-8959-4854-b86e-89c576b5d7b5",
+    "word": "mechanic",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "mɪˈkænɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "机械师"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mechanical",
+        "id": "e460cc84-f9c7-4b0e-9b6e-60860a2276b1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "机械（学）的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mechanics",
+        "id": "3b948dc0-ba95-4ff0-bc61-7c4cb6425a6f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "机械学"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mechanism",
+        "id": "e073414b-36ef-44b3-a672-352b1cb582b5",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "机制"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "27eb3a66-c744-46bc-8077-61b76b7452f3",
+    "word": "medal",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmedəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "奖牌；纪念章"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "gold/silver medal",
+        "trans": "金牌/银牌"
+      }
+    ]
+  },
+  {
+    "id": "2b2a2b7c-d26f-4e94-b811-363f28431726",
+    "word": "medical",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmedɪkəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "医学的；医疗的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "medical care",
+        "trans": "医疗"
+      }
+    ]
+  },
+  {
+    "id": "20cb2b6d-b71c-4944-8393-5983f8979539",
+    "word": "medicine",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmedɪsɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "医学；药"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take medicine/pills",
+        "trans": "吃药"
+      }
+    ]
+  },
+  {
+    "id": "c9a08f91-63f6-49af-85f0-a7404cc54f39",
+    "word": "medium",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmiːdɪəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "媒介物；新闻媒体，传媒",
+        "form": "[pl.] ~s 或 media /ˈmiːdɪə/"
+      },
+      {
+        "type": "adj",
+        "des": "中间的；中等的；适中的；（牛排）中等熟度的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the mass media",
+        "trans": "大众传媒"
+      },
+      {
+        "type": "word",
+        "word": "multimedia",
+        "id": "dc74f8e0-f993-4d96-bb44-540f448844e8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "多媒体（的）"
+          },
+          {
+            "type": "adj",
+            "des": "多媒体（的）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "64742ca3-9c1d-4fda-bbed-747c0fc65c76",
+    "word": "meet",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "miːt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "遇见，相遇；会面，会见；迎接；满足（需要等）"
+      },
+      {
+        "type": "n",
+        "des": "集会；运动会"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e7ae67b1-b918-4281-bee5-2c79be8dafd9",
+    "word": "meeting",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmiːtɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "会议；聚集，会合；运动会"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the meeting",
+        "trans": "在会上"
+      },
+      {
+        "type": "phrase",
+        "value": "hold/attend a meeting",
+        "trans": "举行/参加会议"
+      },
+      {
+        "type": "phrase",
+        "value": "sports meeting/meet",
+        "trans": "运动会"
+      }
+    ]
+  },
+  {
+    "id": "56e5875e-a696-49bb-9fe4-b91cc679a170",
+    "word": "melt",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "melt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）熔化；（使）融化"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "melting pot",
+        "trans": "（种族、文化等的）熔炉"
+      }
+    ]
+  },
+  {
+    "id": "74efe0d8-03a7-45e1-8fc4-54716c4a0233",
+    "word": "member",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmembə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "成员；会员"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7bf6f022-3038-455f-b016-2eb41ef281e9",
+    "word": "membership",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmembəʃɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "会员资格"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b26d005f-5509-4dbe-bfef-1b1215f0b017",
+    "word": "memorial",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "mɪˈmɔːrɪəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "纪念的；悼念的"
+      },
+      {
+        "type": "n",
+        "des": "纪念碑；纪念物；纪念馆"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "04c9ddff-5600-42dd-97c2-e0bad230d1a9",
+    "word": "memory",
+    "sense": 1,
+    "page": 206,
+    "phonetic": "ˈmemərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "记忆（力）；回忆；纪念；【计】存储器"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "36184612-cbc7-462a-8d08-554b65c84df3",
+    "word": "mental",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmentl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "心理的；精神的；脑力的；智力的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mentality",
+        "id": "5ff67381-752c-4574-ac57-7f3c6db51d16",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "心态；思维方式；智力"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "848f8631-51cf-4445-816a-d1d122b58bae",
+    "word": "mention",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmenʃən",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "提及"
+      },
+      {
+        "type": "n",
+        "des": "提及"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "As (is) mentioned above, ...",
+        "trans": "如上所述"
+      },
+      {
+        "type": "phrase",
+        "value": "not to mention = to say nothing of",
+        "trans": "更别提，更不用说"
+      }
+    ]
+  },
+  {
+    "id": "af09907b-3aa5-48bf-82e6-69929f014c56",
+    "word": "menu",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmenjuː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "菜单"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on the menu",
+        "trans": "在菜单上"
+      }
+    ]
+  },
+  {
+    "id": "6140a2f8-ceac-4afa-805c-62316a371f0a",
+    "word": "mercy",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmɜːsɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "仁慈；宽容"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at the mercy of",
+        "trans": "任由……摆布"
+      },
+      {
+        "type": "word",
+        "word": "merciful",
+        "id": "f0326913-be0a-461c-a821-e6b235fcdba0",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "仁慈的；宽容的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "merciless",
+        "id": "ab7a0831-db97-4775-9edb-67daa3a1f2e8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "残忍的；无情的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "20e41292-0623-4d6e-9b7c-9966d4b778c5",
+    "word": "merely",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmɪəlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "仅仅"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0f5ecfa8-cb6d-48f1-a308-50bd21eebeb1",
+    "word": "merry",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmerɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "欢乐的；轻快的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4a4c2de2-b988-450b-bc3d-24c954aec081",
+    "word": "mess",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "mes",
+    "trans": [
+      {
+        "type": "n",
+        "des": "混乱；困境"
+      },
+      {
+        "type": "vt",
+        "des": "弄乱；弄糟"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be in a mess",
+        "trans": "一团糟；陷入困境"
+      },
+      {
+        "type": "phrase",
+        "value": "mess up",
+        "trans": "弄乱；弄糟"
+      },
+      {
+        "type": "word",
+        "word": "messy",
+        "id": "85351ea7-6931-4013-96fc-543de70a5207",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "混乱的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "89445ceb-cf49-458a-af0b-18aa6fe28574",
+    "word": "message",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmesɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（口头、书面或用信号传达的）信息"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "messenger",
+        "id": "827aca27-40a1-476b-98cf-dc6fcb4c9efd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "送信人；通讯员"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1f1fe2b3-6bef-4974-a3f2-0b430f7925f2",
+    "word": "metal",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmetl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "金属"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0a014cf7-2239-4079-b158-5b4c1c7909bb",
+    "word": "method",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmeθəd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "方法"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "method of sth./doing",
+        "trans": "……的方法"
+      },
+      {
+        "type": "phrase",
+        "value": "teaching/learning methods",
+        "trans": "教学/学习方法"
+      }
+    ]
+  },
+  {
+    "id": "86f6d629-8855-4615-8bb1-0e7aeb80d515",
+    "word": "metre, meter",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmiːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "米；表，计量器"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6bcd81ee-095f-47a1-9612-1021a7bc444a",
+    "word": "microscope",
+    "sense": 1,
+    "page": 207,
+    "phonetic": "ˈmaɪkrəskəʊp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "显微镜"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c7da595e-ba9a-43e0-8ac4-43e50cda5df5",
+    "word": "middle",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "ˈmɪdl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "中间；中部；腰部"
+      },
+      {
+        "type": "adj",
+        "des": "中间的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be in the middle of",
+        "trans": "正忙于……"
+      }
+    ]
+  },
+  {
+    "id": "23016aa6-acee-4b21-9b2d-cac9f14787ea",
+    "word": "midnight",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "ˈmɪdnaɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "半夜，午夜"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at midnight",
+        "trans": "在午夜"
+      }
+    ]
+  },
+  {
+    "id": "ec987291-80b6-4775-ab30-b242a7b96265",
+    "word": "might",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "maɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "可以；可能",
+        "form": "v. aux."
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ccd4f0ab-851e-4fa4-b88b-70c38af21bfd",
+    "word": "mild",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "maɪld",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "温和的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "54c1b5eb-a568-4097-8ca3-0fb22365ee19",
+    "word": "mile",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "maɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "英里"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "milestone",
+        "id": "73027d92-6a2a-459c-b833-b8dbd8d63fcb",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "里程碑"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "31a6e4cf-cdb2-4053-9ffa-667ba704ca71",
+    "word": "military",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "ˈmɪlətərɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "军事的；军队的"
+      },
+      {
+        "type": "n",
+        "des": "军队"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6b474d09-64f2-4587-9e76-91f72a17246e",
+    "word": "milk",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "mɪlk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "奶；牛奶"
+      },
+      {
+        "type": "vt",
+        "des": "挤……的奶"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "57c593eb-fe4e-4037-add3-751d35f006c9",
+    "word": "millimetre, millimeter",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "ˈmɪlɪmiːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "毫米"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cc835c93-e401-44e1-92f9-52fb0312680f",
+    "word": "million",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "ˈmɪljən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "百万；（用复数）许多，无数"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "millionaire",
+        "id": "fabac1a7-426b-488d-9545-68d9ddb3de8b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "百万富翁，富豪"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8f04ff85-bec0-40b0-912c-97c5b23396b5",
+    "word": "mind",
+    "sense": 1,
+    "page": 208,
+    "phonetic": "maɪnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "头脑；想法"
+      },
+      {
+        "type": "v",
+        "des": "介意；注意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "change one’s mind",
+        "trans": "改变主意"
+      },
+      {
+        "type": "phrase",
+        "value": "make up one’s mind (to do)",
+        "trans": "下定决心（做……）（表动作）",
+        "example": [
+          {
+            "value": "We’ve made up our minds to finish the task assigned by our headmaster as planned.",
+            "trans": "我们决心按计划完成校长交给的任务。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "come across / come into / cross / enter one’s mind",
+        "trans": "（想法等）浮现于某人脑海"
+      },
+      {
+        "type": "phrase",
+        "value": "slip one’s mind",
+        "trans": "被遗忘"
+      },
+      {
+        "type": "phrase",
+        "value": "mind (sb./sb.’s) doing",
+        "trans": "介意（某人）做（常用于否定或疑问句）",
+        "example": [
+          {
+            "value": "Do/Would you mind me turning on the air-conditioner?",
+            "trans": "你是否介意我把空调打开？"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mindful",
+        "id": "c12d3509-f069-4e85-938e-5c95c060f356",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "留意的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mindless",
+        "id": "65c17f8d-6a36-4aba-bc24-be385d9b30c1",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "盲目的；没头脑的；不用动脑的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mindset",
+        "id": "31b345f6-ac41-463a-9b36-60035097823c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "思维模式"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "like-minded",
+        "id": "cd5b2048-9997-4c22-9de1-7a490305c85f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "想法相同的；志趣相投的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "f770f628-221d-47ec-9d70-c9ee8d2f8242",
+    "word": "mine",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "maɪn",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "我的（所有物）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "df6d40af-38b2-46fb-896c-ad7fd845a661",
+    "word": "mine",
+    "sense": 2,
+    "page": 209,
+    "phonetic": "maɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "矿"
+      },
+      {
+        "type": "v",
+        "des": "采矿"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "miner",
+        "id": "547c579c-4f21-449c-83b7-5087fa23ad55",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "矿工"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "95d34d34-da16-4e97-806d-86cdad13c948",
+    "word": "mineral",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪnərəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "矿物（的）"
+      },
+      {
+        "type": "adj",
+        "des": "矿物（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e12c500a-f7af-4209-b479-514453c7f1e1",
+    "word": "minimum",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪnɪməm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "最小值（的）；最小量（的）；最低限度（的）",
+        "form": "[pl.] ~s 或 minima /ˈmɪnɪmə/"
+      },
+      {
+        "type": "adj",
+        "des": "最小值（的）；最小量（的）；最低限度（的）",
+        "form": "[pl.] ~s 或 minima /ˈmɪnɪmə/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "minimize",
+        "id": "fc363124-b316-4235-b153-7cf6d6417b2b",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使最小化"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "minimal",
+        "id": "4b45120b-3037-4555-aac0-ee032b5f71f3",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "最小的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3d9c35ab-03e9-4eeb-b739-0211048dab68",
+    "word": "minister",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪnɪstə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "部长；牧师"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "ministry",
+        "id": "056e8fa6-00ae-4818-ac21-8af87c8ae411",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（政府的）部；全体牧师"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "9a3bad37-ea43-459b-9cc2-a3ef341535be",
+    "word": "minor",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmaɪnə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "较小的；次要的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ae7635b-da42-4c0f-ba88-2b1ffa9b9d80",
+    "word": "minority",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "maɪˈnɒrətɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "少数；少数民族"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a minority of",
+        "trans": "少数……（后接可数名词复数）"
+      }
+    ]
+  },
+  {
+    "id": "4a617e26-3260-482f-906b-d5bb87060b70",
+    "word": "minute",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪnɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "分钟；片刻"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "99b6a240-18ce-4819-82df-61b92ccae20b",
+    "word": "mirror",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪrə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "镜子；写照"
+      },
+      {
+        "type": "vt",
+        "des": "反射；反映；映照"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "look in the mirror",
+        "trans": "照镜子"
+      }
+    ]
+  },
+  {
+    "id": "bbf23c99-b8c0-4250-8f69-56c2fc5afc4b",
+    "word": "miserable",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪzərəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "痛苦的；悲惨的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "misery",
+        "id": "348e9716-7038-491e-ac2c-6e8bc02e6043",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "痛苦；悲惨（的境遇）"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a3601d5a-f11d-44b7-94ba-a5eb37e3e2e0",
+    "word": "Miss",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "mɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小姐（用于对未婚女子的称呼）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e827f3c2-48c8-4e57-8cf3-2af0422a6885",
+    "word": "miss",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "mɪs",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "错过；未击中；未抓住；未赶上；缺（课等）；躲过；想念"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "miss doing",
+        "trans": "错过做；躲过做"
+      }
+    ]
+  },
+  {
+    "id": "3964b42a-8ba3-4779-8385-c0a2f27f5dbb",
+    "word": "missile",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪsaɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "导弹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9da180c3-27a9-46e0-a858-f08f7b3c17e3",
+    "word": "missing",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪsɪŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "失踪的；缺掉的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1f4d6142-e4b7-48b0-9988-31741cc56312",
+    "word": "mission",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "ˈmɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（外交）使团；使命，任务"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "13cbde2d-5922-4172-b697-41605e223083",
+    "word": "mist",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "mɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "薄雾；朦胧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "misty",
+        "id": "5bdf1ec6-bc84-49bb-9b22-074ecb4a60ac",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有雾的；模糊的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "74d1e58c-c2bd-4c2f-93cc-74020f080f75",
+    "word": "mistake",
+    "sense": 1,
+    "page": 209,
+    "phonetic": "mɪˈsteɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "错误"
+      },
+      {
+        "type": "vt",
+        "des": "误解；弄错；误认"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make/correct a mistake",
+        "trans": "犯错误/改正错误"
+      },
+      {
+        "type": "phrase",
+        "value": "by mistake",
+        "trans": "弄错",
+        "example": [
+          {
+            "value": "Someone must have taken my umbrella by mistake.",
+            "trans": "肯定有人误拿了我的伞。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a0b8b2da-902d-4a71-8e49-2f591fbb8118",
+    "word": "mix",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "mɪks",
+    "trans": [
+      {
+        "type": "v",
+        "des": "混合；混淆；交往；（常用于否定句）相协调"
+      },
+      {
+        "type": "n",
+        "des": "混合（物）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mixed",
+        "id": "f289e8c5-2c66-4eb7-906e-7e9c898369a8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "混合的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "365f779d-cbdd-43f9-943c-cbf49567f5dd",
+    "word": "mixture",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈmɪkstʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "混合（物）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7bbcb2a8-0f0b-4411-9d93-0125e3c04764",
+    "word": "mobile phone",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈməʊbaɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "移动电话，手机"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mobile",
+        "id": "f52bfa33-7bda-4758-a6a7-c5a9970b705c",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "移动（式）的；流动的"
+          },
+          {
+            "type": "n",
+            "des": "汽车；手机"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mobility",
+        "id": "c2a4553e-8e19-4f80-b779-69acdbf021cc",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "流动（性）；移动性；机动性"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mobilize",
+        "id": "2315b8ca-1850-48bf-b890-19ebc2bc0815",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "动员（起来）"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "automobile",
+        "id": "5de3779e-5774-4937-a1ef-7d0727483c63",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "汽车"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c94c9356-1e41-4f2e-b589-9a0cf994e6db",
+    "word": "mode",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "məʊd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "方式，方法；模式，状态；（服饰等的）式样；风尚"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "892493b3-d1c9-409e-a79d-946d81fb39f2",
+    "word": "model",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈmɒdəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "模型；模特；模范；型号，款式"
+      },
+      {
+        "type": "vt",
+        "des": "模拟；塑造；模仿"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "role model",
+        "trans": "行为榜样，楷模"
+      }
+    ]
+  },
+  {
+    "id": "bd0daa00-ea46-4099-b59d-9e56e91dc0e9",
+    "word": "moderate",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈmɒdərət",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "适度的；中等的；温和的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "moderation",
+        "id": "16071f93-c4c7-4b15-935d-5a07bb7c7b69",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "适度"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0bc4a46f-2d90-4a8b-93c8-7e676bd6f14e",
+    "word": "modern",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈmɒdən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "现代的；现代化的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "modernize, modernise",
+        "id": "1eea1228-4399-4a25-98ca-8d3c7a340f12",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）现代化"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "modernization",
+        "id": "ffcf88f7-859a-4e49-993b-8d1d34d661e6",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "现代化"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1a5d1b7f-96cf-446b-9f95-d4792faaaf2e",
+    "word": "modest",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈmɒdɪst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "谦虚的；适度的；朴素的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "modesty",
+        "id": "16937503-6fa4-4600-bd69-3049242a162f",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "谦虚；适度；朴素"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "4dfb9757-fbfd-42e2-9854-3f247ed30792",
+    "word": "moment",
+    "sense": 1,
+    "page": 210,
+    "phonetic": "ˈməʊmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "片刻，瞬间；某一时刻"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the moment/instant（连）",
+        "trans": "一……就",
+        "example": [
+          {
+            "value": "The moment/The instant he stepped on the foreign land, Li Hua realized that it was important to follow the local customs.",
+            "trans": "从踏上陌生国土的那一刻起，李华就意识到入乡随俗至关重要。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b5f5e2be-c8ec-4078-ad40-4afc6641aab6",
+    "word": "money",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "ˈmʌnɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "钱；货币"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "raise/manage money",
+        "trans": "筹款/理财"
+      },
+      {
+        "type": "word",
+        "word": "monetary",
+        "id": "0d3cd9c7-880b-4c4a-97d7-39995a54a6d8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "货币的；金钱的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "978792ad-a680-494b-a574-355389b39297",
+    "word": "monitor",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "ˈmɒnɪtə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "监控；监视；监听；监测"
+      },
+      {
+        "type": "n",
+        "des": "班长；监视器"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "833693ae-9989-4eb4-a24e-b36e295adfbe",
+    "word": "monkey",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "ˈmʌŋkɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "猴子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ee053762-fbf6-4e49-9f5c-89b1d893211a",
+    "word": "month",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "mʌnθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "月"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0d5fc203-4f42-43e1-8134-7c35938bdae7",
+    "word": "monthly",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "ˈmʌnθlɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "每月（的）"
+      },
+      {
+        "type": "adv",
+        "des": "每月（的）"
+      },
+      {
+        "type": "n",
+        "des": "月刊"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c8734d31-5ca0-42ca-8ee7-56cba8f836a0",
+    "word": "monument",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "ˈmɒnjʊmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "纪念碑（或馆等）；历史遗迹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "49655fed-3c1c-4e69-8957-b48fc857adf7",
+    "word": "mood",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "muːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "心情，情绪"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in a good/bad mood",
+        "trans": "心情好/不好",
+        "example": [
+          {
+            "value": "The manager is in a bad mood today, and just now I was scolded by him for no reason.",
+            "trans": "经理今天情绪不好，我刚才被他平白无故骂了一顿。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be in the/no mood for / to do",
+        "trans": "有/没心情……"
+      }
+    ]
+  },
+  {
+    "id": "93742b52-948d-45ff-94d3-fa8d78a644b7",
+    "word": "moon",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "muːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "月球；月亮；月光"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the moon/moonlight",
+        "trans": "在月光下"
+      },
+      {
+        "type": "word",
+        "word": "moonlight",
+        "id": "09219ded-5e6c-4fa7-8066-8032fb018641",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "月光"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2bc25f3e-1853-4f75-8ac3-633736b5bbe9",
+    "word": "moral",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "ˈmɒrəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "道德（上）的；有道德的"
+      },
+      {
+        "type": "n",
+        "des": "寓意；（常用复数）道德；（常用复数）品行"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "morality",
+        "id": "de15d793-59a3-4029-b0be-c1ce83f05228",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "道德；伦理"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "immoral",
+        "id": "754d790c-7769-45af-9850-eda36aca6f67",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不道德的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7c803e0b-c717-4275-b8ce-6c9e4594cdf9",
+    "word": "more",
+    "sense": 1,
+    "page": 211,
+    "phonetic": "mɔː(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "更多"
+      },
+      {
+        "type": "adv",
+        "des": "更多；更"
+      },
+      {
+        "type": "pron",
+        "des": "更多"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "more than",
+        "trans": "超过；不仅仅；非常"
+      },
+      {
+        "type": "phrase",
+        "value": "more A than B",
+        "trans": "与其说 B 不如说 A",
+        "example": [
+          {
+            "value": "The boy who failed the exam is more careless than stupid.",
+            "trans": "那个考试不及格的男孩与其说他笨不如说他马虎。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "The more ..., the more ...",
+        "trans": "越……，越……",
+        "example": [
+          {
+            "value": "The calmer you are in the exam, the fewer mistakes you will make.",
+            "trans": "在考试中越是冷静，就越少出错。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c516fb51-6754-46af-9fef-ed2fae9776a6",
+    "word": "moreover",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "mɔːˈrəʊvə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "而且，此外"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "458b4a3e-7c18-4d19-bdb1-62efcb385f14",
+    "word": "morning",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈmɔːnɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "早晨，上午"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "from morning till night",
+        "trans": "从早到晚"
+      }
+    ]
+  },
+  {
+    "id": "2777d32f-a875-4430-ba1e-bdbe0f62e3e7",
+    "word": "mosquito",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "məˈskiːtəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蚊子",
+        "form": "[pl.] ~(e)s"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "25455d64-278d-4123-b6fd-099e158c3dc2",
+    "word": "most",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "məʊst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "最多（的）；大多数（的）"
+      },
+      {
+        "type": "pron",
+        "des": "最多（的）；大多数（的）"
+      },
+      {
+        "type": "adv",
+        "des": "最多地；最；非常"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at most",
+        "trans": "至多"
+      },
+      {
+        "type": "word",
+        "word": "foremost",
+        "id": "768469f1-cc4e-4655-9a9c-58f4b903fc56",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "最重要的"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "first and foremost",
+        "trans": "首要的是，首先"
+      }
+    ]
+  },
+  {
+    "id": "f4b15bf1-bdc6-4828-ae18-07d4d7816e9b",
+    "word": "mostly",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈməʊstlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "主要地；多半"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "76f459d0-6e50-4619-b9de-36728e22111b",
+    "word": "mother",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈmʌðə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "母亲"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mother-to-be",
+        "id": "f17e4b18-47ff-47a5-a9df-54a8c1067fc4",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "将做母亲的人，孕妇"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3445633a-325d-4cb0-a4e0-82c8b12db6d6",
+    "word": "motion",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈməʊʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（物体的）运动；动作；动议"
+      },
+      {
+        "type": "v",
+        "des": "示意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "motionless",
+        "id": "9f3abeed-4461-482b-ae5e-b512866e966d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不动的，静止的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a26ef6df-4897-477b-ad5c-6bf71ab4f30a",
+    "word": "motivate",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈməʊtɪveɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使产生动机；激起（行动）；激发……的积极性"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "motivate sb. to do sth.",
+        "trans": "使某人产生做某事的动机；激发某人做某事的积极性",
+        "example": [
+          {
+            "value": "What was it that motivated Xiao Wang to learn electronic engineering?",
+            "trans": "究竟是什么激发小王学习电子工程的积极性？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "stay motivated (to do ...)",
+        "trans": "保持（……的）动力或积极性"
+      },
+      {
+        "type": "word",
+        "word": "motivation",
+        "id": "b58d6f27-1171-4b52-a072-c509cc06d376",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "动机；动力"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aad766a3-d725-4798-8e9c-c9fc08119f43",
+    "word": "motive",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈməʊtɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "动机"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d1e6a0c3-3205-4696-9799-ede2a37930e6",
+    "word": "motor",
+    "sense": 1,
+    "page": 212,
+    "phonetic": "ˈməʊtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "马达，发动机；汽车"
+      },
+      {
+        "type": "adj",
+        "des": "机动的；肌肉运动的，运动神经的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "motor skills",
+        "trans": "运动技能"
+      },
+      {
+        "type": "word",
+        "word": "motorist",
+        "id": "6c482cdc-c161-4009-afe1-7712608d08dd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "驾驶汽车的人"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "81050cf7-0541-413c-bb29-e5317818f9a5",
+    "word": "mount",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "maʊnt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "增加，上升；登上"
+      },
+      {
+        "type": "n",
+        "des": "山（冠于山名前）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f535dfc7-e0ee-4a33-b8d9-9bbca3dd739f",
+    "word": "mountain",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmaʊntɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "山"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mountainous",
+        "id": "b33940f6-101c-40a9-9b71-125cb0c3ff21",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "多山的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "mountaineer",
+        "id": "75cb0859-c943-4633-b3df-db840cefb123",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "登山者"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "863d26f1-eb87-48bf-9fc4-88fb64671797",
+    "word": "mouse",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "maʊs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "老鼠；【计】鼠标",
+        "form": "[pl.] mice /maɪs/"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "32434cb3-83c8-4a21-b154-676efd1bdd9b",
+    "word": "mouth",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "maʊθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "口，嘴；口腔"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ec55519f-7cb8-42d4-971e-8a66c7c891bd",
+    "word": "move",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "muːv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "移动；搬家，迁移；行动"
+      },
+      {
+        "type": "n",
+        "des": "移动；搬家，迁移；行动"
+      },
+      {
+        "type": "vt",
+        "des": "使感动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be deeply moved to tears",
+        "trans": "被深深感动得流泪",
+        "example": [
+          {
+            "value": "She was deeply moved to tears by the film.",
+            "trans": "她被那部电影深深感动了，禁不住流下了泪水。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "moving",
+        "id": "95f5778e-b979-4756-ada9-577ea2646a93",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人感动的，动人的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2379284c-2cdb-46fd-9f38-a99cceb2e577",
+    "word": "movement",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmuːvmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（政治性、社会性的）运动；活动；移动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5e74ab64-3b43-4beb-85d5-ca820380a7d9",
+    "word": "movie",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmuːvɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电影"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "10efa352-faeb-4c39-a33d-94d9d944dd18",
+    "word": "Mr, Mr.",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmɪstə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "先生"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5b51e24c-07a5-4824-8913-7c88850c6885",
+    "word": "Mrs, Mrs.",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmɪsɪz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "夫人"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a7416991-3b6d-4014-b742-be16fb22a253",
+    "word": "Ms, Ms.",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "mɪz, məz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "女士（用于对婚姻状况不明的女子的称呼）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8d7ab26b-6317-49ed-90ce-808ff2b0664c",
+    "word": "much",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "mʌtʃ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "许多",
+        "form": "more, most"
+      },
+      {
+        "type": "pron",
+        "des": "许多",
+        "form": "more, most"
+      },
+      {
+        "type": "adv",
+        "des": "许多；非常（常修饰动词或由过去分词构成的形容词）",
+        "form": "more, most"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "as much as",
+        "trans": "多达；如……那种程度"
+      }
+    ]
+  },
+  {
+    "id": "ccf0c1e2-0fbd-4f51-b870-d4d8e4295f12",
+    "word": "mud",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "mʌd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "泥，泥浆"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "muddy",
+        "id": "5f0042f5-2141-43a9-a5a9-908faae600bd",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "泥泞的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "49fda8e4-e3e1-441d-bc1a-d014ece7f3ae",
+    "word": "multiple",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmʌltɪpl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "多个（或多种、多重等）的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "multiply",
+        "id": "8825cf7a-1a1f-46ba-ab7e-cdfaab6c726d",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "乘，使相乘；做乘法；（使）大大增加；（使）繁殖"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d170a14a-758b-4593-9ab9-bf0d183d9322",
+    "word": "murder",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmɜːdə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "谋杀"
+      },
+      {
+        "type": "n",
+        "des": "谋杀"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "81476ebf-5d0c-4392-a53e-2a6d0de0c189",
+    "word": "muscle",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmʌsl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "肌肉；体力"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "muscular",
+        "id": "b4dbacf0-82b6-4d72-af57-3101d04a30b8",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "肌肉的；肌肉发达的，强壮的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1fba2e5c-8065-4084-b349-1d60337e38d3",
+    "word": "museum",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "mjuːˈzɪəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "博物馆"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dd3c5272-468d-4b4c-8ada-42e4c8d6115d",
+    "word": "mushroom",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmʌʃruːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蘑菇"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ba73b1f7-d659-4ab5-81b6-2cf5cea7d0d5",
+    "word": "music",
+    "sense": 1,
+    "page": 213,
+    "phonetic": "ˈmjuːzɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "音乐"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "musical",
+        "id": "bae8a95d-a811-48ad-b297-21028243c4d0",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "音乐的"
+          },
+          {
+            "type": "n",
+            "des": "音乐剧"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8132f1c4-d470-4cb2-826c-2b0b73cfad45",
+    "word": "musician",
+    "sense": 1,
+    "page": 214,
+    "phonetic": "mjuːˈzɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "音乐家"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ae49843-86ef-42cf-a9fd-444180d6609e",
+    "word": "must",
+    "sense": 1,
+    "page": 214,
+    "phonetic": "mʌst",
+    "trans": [
+      {
+        "type": "v",
+        "des": "必须；肯定",
+        "form": "v. aux."
+      },
+      {
+        "type": "n",
+        "des": "必需的事物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "It’s a must for sb. to do",
+        "trans": "某人必须做……",
+        "example": [
+          {
+            "value": "It’s a must for you to analyze its feasibility before conducting a research.",
+            "trans": "开展研究之前，你必须进行可行性分析。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c7024d78-2dcd-4e28-b12e-21108f874cc8",
+    "word": "mutual",
+    "sense": 1,
+    "page": 214,
+    "phonetic": "ˈmjuːtʃʊəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "相互的，彼此的；共有的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9c49144f-da69-44a9-837f-6563964c93bb",
+    "word": "my",
+    "sense": 1,
+    "page": 214,
+    "phonetic": "maɪ",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "我的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4e12ebb2-272d-4c8e-96b1-1d94adf38353",
+    "word": "myself",
+    "sense": 1,
+    "page": 214,
+    "phonetic": "maɪˈself",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "我自己"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "selfish",
+        "id": "4c1de3cc-5e73-4331-a84e-3ef456b61669",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "自私的"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "unselfish",
+        "id": "3f5b57df-6391-43d9-b7cb-cb439eac58f5",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无私的"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "75b69ef1-47ff-4945-936a-fe2ad38d8242",
+    "word": "mysterious",
+    "sense": 1,
+    "page": 214,
+    "phonetic": "mɪˈstɪərɪəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "神秘的；难以理解的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "mystery",
+        "id": "b5a13762-681b-4cfa-ba68-f132c2fca43a",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "神秘；神秘的事物，奥秘，谜；难以理解的事物"
+          }
+        ]
+      }
+    ]
+  }
+]

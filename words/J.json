@@ -1,0 +1,539 @@
+[
+  {
+    "id": "a25f1cf0-c60f-431f-931e-c65edcb89632",
+    "word": "jacket",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "ˈdʒækɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "短上衣；夹克（衫）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "life jacket",
+        "trans": "救生衣"
+      }
+    ]
+  },
+  {
+    "id": "0b88022e-c4e3-4ab2-a3ac-55ddf842f153",
+    "word": "jam",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒæm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "堵塞；果酱"
+      },
+      {
+        "type": "v",
+        "des": "塞进；挤满；堵塞",
+        "form": "-mm-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a traffic jam",
+        "trans": "交通堵塞"
+      }
+    ]
+  },
+  {
+    "id": "4b6a2d70-b4f0-460d-a8cf-a3e2eeeba01e",
+    "word": "jaw",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒɔː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "颌；（用复数）口部，嘴"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3a13978a-6f7c-4744-8904-f5201edd6d37",
+    "word": "jazz",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒæz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "爵士乐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f1535979-5bf7-43c7-81a4-d47afa207352",
+    "word": "jeans",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒiːnz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "牛仔裤；紧身工作裤",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c542cca5-673a-4fd5-a7c3-d5dc0cc56424",
+    "word": "jewel(le)ry",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "ˈdʒuːəlri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "宝石；珠宝，首饰",
+        "form": "[U]"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "jewel",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "宝石；（常用复数）珠宝，首饰",
+            "form": "[C]"
+          }
+        ],
+        "id": "31c83720-14bd-4b4f-a28d-c41f07c16410"
+      },
+      {
+        "type": "word",
+        "word": "jewel(l)er",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "珠宝商；宝石匠"
+          }
+        ],
+        "id": "54f43d8e-a439-43bc-a1b1-08be7365c2d3"
+      }
+    ]
+  },
+  {
+    "id": "a844a467-26ab-4a47-94dc-f1c9b8ce7c4b",
+    "word": "job",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒɒb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工作",
+        "form": "[C]"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a job as a secretary",
+        "trans": "一份秘书工作"
+      },
+      {
+        "type": "phrase",
+        "value": "part-time/full-time job",
+        "trans": "兼职/全职（专职）"
+      },
+      {
+        "type": "phrase",
+        "value": "lose one’s job",
+        "trans": "失业"
+      },
+      {
+        "type": "word",
+        "word": "jobless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "没有工作的，失业的"
+          }
+        ],
+        "id": "2da8e335-c272-492e-948c-727558108171"
+      }
+    ]
+  },
+  {
+    "id": "b6c4f22b-0a7a-4dab-b886-acecfbd54c30",
+    "word": "jog",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒɒg",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "慢跑",
+        "form": "-gg-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "205f55b0-41d4-4b26-9d6d-9d1feb7f332d",
+    "word": "join",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒɔɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "连接；参加"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "join in (vi. /vt.)",
+        "trans": "参加"
+      },
+      {
+        "type": "phrase",
+        "value": "join sb. in sth. /doing",
+        "trans": "加入某人一起……",
+        "example": [
+          {
+            "value": "Since you are free this weekend, why not join us in going skiing?",
+            "trans": "你这个周末有空，为什么不和我们一起去滑雪呢？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "join the army/club/organization",
+        "trans": "参军/参加俱乐部/加入组织"
+      }
+    ]
+  },
+  {
+    "id": "3924c4a3-235b-4dde-834f-323249dd7bff",
+    "word": "joint",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒɔɪnt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "接合处；关节"
+      },
+      {
+        "type": "adj",
+        "des": "共同的；联合的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e1dbc37e-de59-4257-aeb0-77e2d841c146",
+    "word": "joke",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "dʒəʊk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "笑话；玩笑"
+      },
+      {
+        "type": "vi",
+        "des": "说笑话；开玩笑"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "28b22654-6a97-4af7-9c2a-22662112f536",
+    "word": "journal",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "ˈdʒɜːnəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "日志；杂志，期刊"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "journalism",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "新闻业；新闻学"
+          }
+        ],
+        "id": "33dd4600-ea4e-459a-977a-27b99546c2d3"
+      }
+    ]
+  },
+  {
+    "id": "157ec844-b9f7-441c-8046-9f80e3a347cc",
+    "word": "journalist",
+    "sense": 1,
+    "page": 178,
+    "phonetic": "ˈdʒɜːnəlɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "新闻记者（工作者）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ebbd029-8c13-4ee6-ab93-0c2804a95a65",
+    "word": "journey",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "ˈdʒɜːni",
+    "trans": [
+      {
+        "type": "n",
+        "des": "旅行；行程"
+      },
+      {
+        "type": "vi",
+        "des": "旅行"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3e2af52f-4b99-49f4-b033-93b5da688d32",
+    "word": "joy",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "dʒɔɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "喜悦，高兴；乐事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to one’s (great) joy",
+        "trans": "令某人（大为）高兴的是",
+        "example": [
+          {
+            "value": "To his family’s great joy, he was admitted into a key high school.",
+            "trans": "令家人大为高兴的是，他被一所重点高中录取了。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "joyful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（令人）快乐的，（令人）高兴的"
+          }
+        ],
+        "id": "a0fdacee-9716-4d54-9f69-3884de902081"
+      }
+    ]
+  },
+  {
+    "id": "69a907be-1339-444c-b0f6-197f4c51a914",
+    "word": "judge",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "dʒʌdʒ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "判断；审判；评判"
+      },
+      {
+        "type": "n",
+        "des": "法官，审判员；裁判员；鉴定人"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "judging from",
+        "trans": "从……判断（作状语）",
+        "example": [
+          {
+            "value": "Judging from your school report, all your teachers are quite satisfied with you.",
+            "trans": "从你的成绩单来看，所有老师都对你相当满意。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "judge ... by ...",
+        "trans": "根据……判断……",
+        "example": [
+          {
+            "value": "We can judge a person’s character by his handwriting.",
+            "trans": "我们可以从一个人的字迹判断他的个性。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "judg(e)ment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "判断；判决"
+          }
+        ],
+        "id": "373b36cb-fe22-4120-bc54-d721b8037cb5"
+      }
+    ]
+  },
+  {
+    "id": "eb62855d-c252-475e-8b69-7a39309a9a93",
+    "word": "juice",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "dʒuːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（水果、蔬菜等的）汁，液"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5d4f11df-9271-4c86-8446-e544943ed720",
+    "word": "jump",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "dʒʌmp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "跳"
+      },
+      {
+        "type": "n",
+        "des": "跳"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b5fab8f1-e2a5-4360-ae46-412921b7518e",
+    "word": "jungle",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "ˈdʒʌŋgl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（热带）丛林"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "27e411fb-08ee-4322-98a7-8a63390ddee5",
+    "word": "junior",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "ˈdʒuːnjə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "较年幼的；地位（或等级）较低的"
+      },
+      {
+        "type": "n",
+        "des": "较年幼者；下级，年资较浅者，晚辈；（大学或中学）三年级学生"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2c692b2a-f674-4d43-8fed-0485af0a3fe0",
+    "word": "just",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "dʒʌst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "正义的；正直的；公正的"
+      },
+      {
+        "type": "adv",
+        "des": "正好；仅仅；刚才"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "96fc3d08-1afa-44d7-8360-c42e3f5eaa1b",
+    "word": "justice",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "ˈdʒʌstɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公正；公平；正义"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "bring sb. to justice",
+        "trans": "将某人绳之以法"
+      },
+      {
+        "type": "word",
+        "word": "injustice",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不公正；不公平"
+          }
+        ],
+        "id": "70973815-fc3d-4200-9a09-79df978a334b"
+      }
+    ]
+  },
+  {
+    "id": "ffc16254-4a38-4f49-b248-6db629647654",
+    "word": "justify",
+    "sense": 1,
+    "page": 179,
+    "phonetic": "ˈdʒʌstɪfaɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "证明……正当（或有理、正确、无罪等）；为……辩护"
+      }
+    ],
+    "ext": []
+  }
+]

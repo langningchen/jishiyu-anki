@@ -1,0 +1,20 @@
+[
+ {
+  "id": "81c54285-9b10-40e9-86ff-20a76b906fe3",
+  "word": "X-ray",
+  "sense": 1,
+  "page": 364,
+  "phonetic": "ˈeksˌreɪ",
+  "trans": [
+   {
+    "type": "adj",
+    "des": "Ｘ光的，Ｘ射线的"
+   },
+   {
+    "type": "vt",
+    "des": "用Ｘ光检查"
+   }
+  ],
+  "ext": []
+ }
+]

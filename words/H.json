@@ -1,0 +1,3294 @@
+[
+  {
+    "id": "7b1d7706-2698-4535-82c1-328a9d142a16",
+    "word": "habit",
+    "sense": 1,
+    "page": 150,
+    "phonetic": "ˈhæbɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "习惯；（动植物的）习性"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "learning/reading/living/eating/spending habits",
+        "trans": "学习/阅读/生活/饮食/消费习惯"
+      },
+      {
+        "type": "phrase",
+        "value": "form/develop a good/bad habit",
+        "trans": "养成好/坏习惯"
+      },
+      {
+        "type": "phrase",
+        "value": "form the habit of doing",
+        "trans": "养成做……的习惯（表动作）",
+        "example": [
+          {
+            "value": "I have formed the habit of jogging every early morning.",
+            "trans": "我已经养成了每天清晨慢跑的习惯。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have the habit of doing = be in the habit of doing",
+        "trans": "有做……的习惯（表状态）",
+        "example": [
+          {
+            "value": "In order to keep fit, he has had the habit of swimming every day in summer for years.",
+            "trans": "为了保持健康，他多年来养成夏季每天游泳的习惯。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "get out of the bad habit",
+        "trans": "改掉坏习惯"
+      },
+      {
+        "type": "word",
+        "word": "habitual",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "习惯（性）的"
+          }
+        ],
+        "id": "2bbca9d9-5268-4030-ac06-dd7615a6c525"
+      },
+      {
+        "type": "word",
+        "word": "inhabit",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "居住于"
+          }
+        ],
+        "id": "ca25d10b-5d1f-4e5a-ad7b-1a861ef66561"
+      },
+      {
+        "type": "word",
+        "word": "inhabitant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "居民"
+          }
+        ],
+        "id": "99a4d525-0f4f-40c0-ba1d-859968cb4904"
+      }
+    ]
+  },
+  {
+    "id": "35060158-4bee-420d-8f1a-13dcffaae803",
+    "word": "habitat",
+    "sense": 1,
+    "page": 150,
+    "phonetic": "ˈhæbɪtæt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（动植物的）生活环境，栖息地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b610e73a-4c54-4e29-b55f-3dcb2c4a8fdd",
+    "word": "hair",
+    "sense": 1,
+    "page": 150,
+    "phonetic": "heə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "头发；毛发"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/get one’s hair cut",
+        "trans": "理发"
+      },
+      {
+        "type": "word",
+        "word": "haircut",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "理发；发型"
+          }
+        ],
+        "id": "e97f5734-a413-47c5-a55e-9ff24db9f756"
+      },
+      {
+        "type": "word",
+        "word": "hairdresser",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "美发师"
+          }
+        ],
+        "id": "71d0d4cb-974a-4c5b-a8b1-f0938718b7df"
+      },
+      {
+        "type": "phrase",
+        "value": "a/the hairdresser’s",
+        "trans": "美发店"
+      },
+      {
+        "type": "word",
+        "word": "hairdressing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "美发"
+          }
+        ],
+        "id": "e6315997-51ae-4fbe-8155-9fea59050dd6"
+      },
+      {
+        "type": "word",
+        "word": "grey-haired",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "头发灰白的"
+          }
+        ],
+        "id": "11f8bbc3-9f85-4a03-aead-23c214504476"
+      }
+    ]
+  },
+  {
+    "id": "6e25cd1d-5749-4aba-81c9-964bc725047a",
+    "word": "half",
+    "sense": 1,
+    "page": 150,
+    "phonetic": "hɑːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一半",
+        "form": "[pl.] halves"
+      },
+      {
+        "type": "adj",
+        "des": "一半"
+      },
+      {
+        "type": "adv",
+        "des": "一半"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in half = into halves",
+        "trans": "对半地",
+        "example": [
+          {
+            "value": "In China, it is unlucky to cut a pear in half.",
+            "trans": "在中国，把梨切成两半是不吉利的。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "a year and a half = one and a half years",
+        "trans": "一年半"
+      }
+    ]
+  },
+  {
+    "id": "bab8ef8d-c771-467e-afaa-179ceae41001",
+    "word": "hall",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "hɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大厅；礼堂"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "lecture hall",
+        "trans": "礼堂，报告厅"
+      }
+    ]
+  },
+  {
+    "id": "8b96481b-d526-43d2-8c9f-198c33b3a0f5",
+    "word": "ham",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "hæm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "火腿"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "11495540-4a7e-436c-89ec-a7abae41db6d",
+    "word": "hamburger",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhæmbɜːgə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "汉堡包"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f1725b7e-c703-451b-a2fd-b85c160905f6",
+    "word": "hand",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "hænd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "手；（钟表的）指针；人手"
+      },
+      {
+        "type": "vt",
+        "des": "递给"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at hand",
+        "trans": "在手边；即将到来"
+      },
+      {
+        "type": "phrase",
+        "value": "hand in hand",
+        "trans": "手拉手；携手，共同地"
+      },
+      {
+        "type": "phrase",
+        "value": "give/lend/offer sb. a helping hand",
+        "trans": "向某人伸出援助之手"
+      },
+      {
+        "type": "phrase",
+        "value": "green/old hand",
+        "trans": "新手/老手"
+      },
+      {
+        "type": "phrase",
+        "value": "on one hand / on the other hand",
+        "trans": "一方面/另一方面"
+      },
+      {
+        "type": "phrase",
+        "value": "hand in",
+        "trans": "上交"
+      },
+      {
+        "type": "word",
+        "word": "handy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "手边的；便利的；手巧的"
+          }
+        ],
+        "id": "9d54a4e1-6900-443d-9b06-39289fff4ce6"
+      },
+      {
+        "type": "phrase",
+        "value": "come in handy",
+        "trans": "有用处，派上用场"
+      },
+      {
+        "type": "word",
+        "word": "handful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "一把；少数（直接用）"
+          }
+        ],
+        "id": "0e54e1e3-21cb-44d2-a538-27e9efd829a4"
+      },
+      {
+        "type": "word",
+        "word": "handmade",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "手工制的，手工做的"
+          }
+        ],
+        "id": "d66a399b-bff1-4e04-96d5-5b1c500a6447"
+      },
+      {
+        "type": "word",
+        "word": "secondhand",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "二手的"
+          }
+        ],
+        "id": "739e4972-b662-4649-bf62-98e209830c35"
+      }
+    ]
+  },
+  {
+    "id": "67f48498-7e3a-4675-ab68-19db15730337",
+    "word": "handbag",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhændbæg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "手提包"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f8ed2361-a93d-4137-b4c4-6f1599a7b118",
+    "word": "handkerchief",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhæŋkətʃɪf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "手帕",
+        "form": "[pl.] ~s 或 handkerchieves"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "128061eb-ff76-4758-9084-6b1827508ac4",
+    "word": "handle",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhændl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "处理；应付"
+      },
+      {
+        "type": "n",
+        "des": "柄，把手"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "deb79124-67c4-479e-9e7a-0d27be5aeaca",
+    "word": "handsome",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhænsəm",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "英俊的；可观的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "af882f4a-ac96-481b-b9a9-70c65ce067b0",
+    "word": "handwriting",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhændˌraɪtɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "书写，手写；笔迹"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "351ce556-1f38-4714-b9aa-fbee0766e9ea",
+    "word": "hang",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "hæŋ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "悬挂",
+        "form": "hung, hung"
+      },
+      {
+        "type": "v",
+        "des": "（被）吊死，（被）绞死",
+        "form": "hanged, hanged"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hang around/about",
+        "trans": "闲荡，徘徊，逗留"
+      },
+      {
+        "type": "phrase",
+        "value": "hang out",
+        "trans": "闲逛"
+      },
+      {
+        "type": "phrase",
+        "value": "hang up",
+        "trans": "挂断电话"
+      }
+    ]
+  },
+  {
+    "id": "2b217d84-6042-415d-970e-9b927cc0cf12",
+    "word": "happen",
+    "sense": 1,
+    "page": 151,
+    "phonetic": "ˈhæpən",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "（偶然）发生；碰巧"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "sth. happen to sb.",
+        "trans": "某事发生在某人身上",
+        "example": [
+          {
+            "value": "It seems that something unexpected has happened to their family.",
+            "trans": "看来他们家发生了出人意料的事情。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It (so) happens that ... = sth. /sb. happen to do",
+        "trans": "碰巧……",
+        "example": [
+          {
+            "value": "It happened that they were out when we called.",
+            "trans": "我们去电话时，碰巧他们出去了。"
+          },
+          {
+            "value": "They happened to be out when we called.",
+            "trans": "我们去电话时，碰巧他们出去了。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "There happen(s) to be ...",
+        "trans": "碰巧有……"
+      },
+      {
+        "type": "word",
+        "word": "happening",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（常用复数）发生的事情"
+          }
+        ],
+        "id": "9c3d59f4-367f-491f-9a69-3fdc3f2fa7a3"
+      }
+    ]
+  },
+  {
+    "id": "86ffbd85-7e27-42bd-8a13-c06b7d9f28fe",
+    "word": "happy",
+    "sense": 1,
+    "page": 152,
+    "phonetic": "ˈhæpɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "愉快的；幸福的；乐意的；满意的",
+        "form": "happier, happiest"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "happiness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "愉快；幸福"
+          }
+        ],
+        "id": "2ea0b4ce-1244-4817-8b3e-f31e56968d29"
+      },
+      {
+        "type": "word",
+        "word": "unhappy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不愉快的；不幸福的"
+          }
+        ],
+        "id": "db43e76b-4c81-4da0-a976-cf3db9a41357"
+      }
+    ]
+  },
+  {
+    "id": "f25865bf-7d1b-4645-a380-145b348f8bd8",
+    "word": "hard",
+    "sense": 1,
+    "page": 152,
+    "phonetic": "hɑːd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "坚硬的；困难的；艰难的；辛苦的；努力的；严厉的"
+      },
+      {
+        "type": "adv",
+        "des": "努力地；用力地，猛烈地；艰难地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hard work",
+        "trans": "努力，勤奋"
+      },
+      {
+        "type": "phrase",
+        "value": "work hard",
+        "trans": "努力工作（或学习）"
+      },
+      {
+        "type": "phrase",
+        "value": "be hard on sb.",
+        "trans": "严厉对待某人"
+      },
+      {
+        "type": "word",
+        "word": "hardship",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "艰难困苦"
+          }
+        ],
+        "id": "11001c5e-bd0f-44b8-917c-f8458a69c436"
+      },
+      {
+        "type": "word",
+        "word": "hardworking",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "努力工作的，勤勉的"
+          }
+        ],
+        "id": "93ed7a5a-a8ae-4212-99d6-5d1f79352dd6"
+      }
+    ]
+  },
+  {
+    "id": "e90b7b5e-b552-4053-8702-97780a8b3822",
+    "word": "hardly",
+    "sense": 1,
+    "page": 152,
+    "phonetic": "ˈhɑːdlɪ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "几乎不"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hardly ... when ... = no sooner ... than ...",
+        "trans": "一……就……（主句用过去完成时，从句用一般过去时）",
+        "example": [
+          {
+            "value": "He had hardly arrived home when his wife started complaining.",
+            "trans": "他刚到家，他的太太就开始发牢骚。"
+          },
+          {
+            "value": "Hardly had he arrived home when his wife started complaining.",
+            "trans": "他刚到家，他的太太就开始发牢骚。（倒装句）"
+          },
+          {
+            "value": "I had no sooner met Mary than I showed her that article.",
+            "trans": "我一见到玛丽就给她看了那篇文章。"
+          },
+          {
+            "value": "No sooner had I met Mary than I showed her that article.",
+            "trans": "我一见到玛丽就给她看了那篇文章。（倒装句）"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "hardly any ... / anyone / anything",
+        "trans": "几乎没有……"
+      }
+    ]
+  },
+  {
+    "id": "77ab83c7-e3ba-4876-9948-1163357f71f5",
+    "word": "hardware",
+    "sense": 1,
+    "page": 152,
+    "phonetic": "ˈhɑːdweə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（总称）（电脑）硬件"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0725293b-36aa-474c-bb33-0457e2dd16ab",
+    "word": "harm",
+    "sense": 1,
+    "page": 152,
+    "phonetic": "hɑːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "伤害；损害；危害"
+      },
+      {
+        "type": "vt",
+        "des": "伤害；损害；危害"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do harm to = be harmful to",
+        "trans": "对……有害",
+        "example": [
+          {
+            "value": "Reading in the sun does harm to one’s eyes.",
+            "trans": "在太阳底下看书对眼睛有害。"
+          },
+          {
+            "value": "Eating sweets occasionally does no harm to children’s health.",
+            "trans": "偶尔吃点糖果对儿童的健康并没有什么害处。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do sb. harm = do harm to sb.",
+        "trans": "对某人有害；伤害某人"
+      },
+      {
+        "type": "phrase",
+        "value": "mean no harm",
+        "trans": "没有恶意"
+      }
+    ]
+  },
+  {
+    "id": "c74b47e9-be9c-44d0-9169-d8a5fec2baad",
+    "word": "harmful",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "ˈhɑːmfʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有害的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "harmless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无害的；无恶意的"
+          }
+        ],
+        "id": "bc68c1be-0cbf-4daa-bc21-e5742e148e48"
+      }
+    ]
+  },
+  {
+    "id": "892ebf31-104e-435f-8f00-3479d6bddcfa",
+    "word": "harmonious",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "hɑːˈməʊnɪəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "和谐的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bbe68cd5-3f46-4900-85f7-70d334420cc7",
+    "word": "harmony",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "ˈhɑːmənɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "和谐"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "live in harmony (with ...)",
+        "trans": "（与……）和谐相处",
+        "example": [
+          {
+            "value": "Man should live in harmony with nature rather than dominate it.",
+            "trans": "人类应当与自然和谐相处而非支配自然。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "308b74cb-a64a-4ed0-8b3f-608e43b35238",
+    "word": "harsh",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "hɑːʃ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（气候或环境）恶劣的；残酷的；严厉的；刺耳（目、鼻）的；粗糙的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4cd3b936-f9b0-4930-919b-449022c364b1",
+    "word": "harvest",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "ˈhɑːvɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "收割；收获"
+      },
+      {
+        "type": "vt",
+        "des": "收割；收获"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a good/bad harvest",
+        "trans": "丰收/歉收"
+      }
+    ]
+  },
+  {
+    "id": "ac179c2b-bce5-4de3-8223-3bc6ce66b7be",
+    "word": "hat",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "hæt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "帽子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "abb5f5a1-6248-4d6c-9c84-33023e97f6a0",
+    "word": "hatch",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "hætʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "孵化；孵出"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d5566fa6-c0bf-4089-8390-c892600d1b4b",
+    "word": "hate",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "heɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "憎恨，厌恶；不喜欢，讨厌"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "hatred",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "憎恨"
+          }
+        ],
+        "id": "3ba3cbfc-de76-466c-b817-0147cc647e9b"
+      }
+    ]
+  },
+  {
+    "id": "e4e8d7a8-473e-45f7-931e-7b18cacc6e1e",
+    "word": "have",
+    "sense": 1,
+    "page": 153,
+    "phonetic": "hæv, həv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "有；吃，喝；使"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/take ... off",
+        "trans": "休假（与时间连用）",
+        "example": [
+          {
+            "value": "He had two weeks off in August, looking after his sick mother.",
+            "trans": "他在 8 月份休息了两个星期，照顾他生病的母亲。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have something/nothing/much/little to do with",
+        "trans": "与……有关/无关/有很大关系/几乎没有关系",
+        "example": [
+          {
+            "value": "Nobody expected that the incident had anything to do with the man of few words.",
+            "trans": "没人料到这件事与那个沉默寡言的人有关。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "have to do with",
+        "trans": "与……有关"
+      }
+    ]
+  },
+  {
+    "id": "4d887612-fee1-4d82-8ff3-380c34f2c55c",
+    "word": "have to",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "hæv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "不得不，必须",
+        "form": "v. aux."
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "don't have to do",
+        "trans": "不必做"
+      }
+    ]
+  },
+  {
+    "id": "7d154b16-11c1-4da0-90d2-32580bfa876c",
+    "word": "hazardous",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "ˈhæzədəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "危险的；有害的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "hazard",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "危险；危害"
+          }
+        ],
+        "id": "3a2f1257-56b0-4234-946e-512e2906b023"
+      }
+    ]
+  },
+  {
+    "id": "ea702dfd-f545-4558-b466-a3aa5e5d2691",
+    "word": "he",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "hiː",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "[主格]他"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "562dd048-14d4-4061-bf5e-7e111f921a50",
+    "word": "head",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "hed",
+    "trans": [
+      {
+        "type": "n",
+        "des": "头（部）；首领"
+      },
+      {
+        "type": "v",
+        "des": "为……的首脑；率领（代表团等）；（使）（朝某处）行进"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "head for",
+        "trans": "朝……行进",
+        "example": [
+          {
+            "value": "No doubt nothing can prevent them heading for victory.",
+            "trans": "毫无疑问，没有什么能阻止他们走向胜利。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "overhead",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "在头顶上的；上面的；高架的"
+          },
+          {
+            "type": "adv",
+            "des": "在头顶；在上面"
+          }
+        ],
+        "id": "7bfb6c42-37b1-4061-b13d-216a741ab84c"
+      },
+      {
+        "type": "word",
+        "word": "heading",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "标题"
+          }
+        ],
+        "id": "31e7937a-607b-42ce-a15a-0aff66429491"
+      },
+      {
+        "type": "word",
+        "word": "headline",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（报纸等的）标题；（用复数）头条新闻；新闻提要"
+          }
+        ],
+        "id": "120054da-deb0-424a-9388-7bf735a2a99d"
+      },
+      {
+        "type": "phrase",
+        "value": "hit/make/grab the headlines",
+        "trans": "成为头条新闻"
+      }
+    ]
+  },
+  {
+    "id": "52878f92-95be-4dd2-b340-84ec1332d1dd",
+    "word": "headache",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "ˈhedeɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "头痛；令人头痛的事，麻烦事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a bad/slight headache",
+        "trans": "头非常/有点痛"
+      },
+      {
+        "type": "phrase",
+        "value": "a headache for sb.",
+        "trans": "令某人头疼的问题",
+        "example": [
+          {
+            "value": "The aging population problem is so severe that it becomes a big headache for the governments worldwide.",
+            "trans": "人口的老龄化问题十分严峻，成了全球各国政府都头疼不已的问题。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "86a40641-b8a4-4593-ad3e-4fa21977fa78",
+    "word": "health",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "helθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "健康；卫生"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be in good/poor health",
+        "trans": "身体健康/不健康"
+      },
+      {
+        "type": "phrase",
+        "value": "physical and mental health",
+        "trans": "身心健康"
+      },
+      {
+        "type": "phrase",
+        "value": "health care",
+        "trans": "医疗保健"
+      },
+      {
+        "type": "phrase",
+        "value": "public health",
+        "trans": "公共卫生"
+      }
+    ]
+  },
+  {
+    "id": "a0f85b41-5ae4-45ae-98e2-0912e1aa227a",
+    "word": "healthy",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "ˈhelθɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "健康的",
+        "form": "healthier, healthiest"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep/remain/stay healthy = maintain health",
+        "trans": "保持健康"
+      },
+      {
+        "type": "word",
+        "word": "unhealthy",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不健康的"
+          }
+        ],
+        "id": "1bc22ef2-2929-4ac5-aa13-fc8eddbe9ca1"
+      }
+    ]
+  },
+  {
+    "id": "683f0d20-7a93-40f2-8279-367491b95bf9",
+    "word": "hear",
+    "sense": 1,
+    "page": 154,
+    "phonetic": "hɪə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "听见；听说"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hear about/of",
+        "trans": "听说……",
+        "example": [
+          {
+            "value": "When the father heard about his daughter’s excellent performance in university, his face lit up.",
+            "trans": "当父亲听说女儿在大学中的优异表现时，他满面春风、容光焕发。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "hear from sb.",
+        "trans": "收到某人的来信（或电话等）；得到某人的消息",
+        "example": [
+          {
+            "value": "I haven’t heard from her since she left, so I’m getting extremely anxious.",
+            "trans": "她走后杳无音信，叫人牵肠挂肚的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "hearing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "听觉"
+          }
+        ],
+        "id": "f9c49ea1-3730-45ab-9628-1da440c9f7f2"
+      }
+    ]
+  },
+  {
+    "id": "a3602bec-fff8-4fe6-af76-664245cdb052",
+    "word": "heart",
+    "sense": 1,
+    "page": 155,
+    "phonetic": "hɑːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "心；心脏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "lose heart",
+        "trans": "丧失信心",
+        "example": [
+          {
+            "value": "My father loves life and no matter what difficulty he is in, he never loses heart.",
+            "trans": "我的爸爸热爱生活，无论身处何种困境，他从不灰心丧气。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "put one’s heart into",
+        "trans": "热衷于……"
+      },
+      {
+        "type": "phrase",
+        "value": "heart to heart",
+        "trans": "贴心地，诚恳地（作定语时用连字符形式）"
+      },
+      {
+        "type": "phrase",
+        "value": "heart disease/trouble",
+        "trans": "心脏病"
+      },
+      {
+        "type": "phrase",
+        "value": "heart attack",
+        "trans": "心脏病发作"
+      },
+      {
+        "type": "phrase",
+        "value": "heart rate",
+        "trans": "心率"
+      },
+      {
+        "type": "word",
+        "word": "heartbreak",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "心碎；伤心事"
+          }
+        ],
+        "id": "c03631c7-3d54-44b7-b250-94b05bc33cf3"
+      },
+      {
+        "type": "word",
+        "word": "heartbreaking",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人心碎的，令人悲痛的"
+          }
+        ],
+        "id": "5a6bf13c-b752-4cd4-8ede-7eb2efb44bc8"
+      },
+      {
+        "type": "word",
+        "word": "light-hearted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "轻松愉快的；无忧无虑的"
+          }
+        ],
+        "id": "e021356e-d94a-48f8-ba0f-7298d62e52b6"
+      },
+      {
+        "type": "word",
+        "word": "warm-hearted",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "热心的；富于同情心的"
+          }
+        ],
+        "id": "533ee139-909f-4fff-8bd1-75034ddd3d8a"
+      }
+    ]
+  },
+  {
+    "id": "c08e844b-a745-49a9-a014-8cc7b0c8f24e",
+    "word": "heat",
+    "sense": 1,
+    "page": 155,
+    "phonetic": "hiːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "热，热度；热烈"
+      },
+      {
+        "type": "vt",
+        "des": "加热"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a heated discussion/argument",
+        "trans": "热烈的讨论/激烈的辩论"
+      },
+      {
+        "type": "word",
+        "word": "heater",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "取暖器；加热装置"
+          }
+        ],
+        "id": "71672d5a-61f2-4e0d-b31d-4ae2a3ca715e"
+      }
+    ]
+  },
+  {
+    "id": "3ce0b0d8-66b6-45dd-be03-202290da92a7",
+    "word": "heavy",
+    "sense": 1,
+    "page": 155,
+    "phonetic": "ˈhevɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "重的；猛烈的，厉害的；浓密的",
+        "form": "heavier, heaviest"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5e6900b0-9011-46c0-89ff-93c930fc5e73",
+    "word": "height",
+    "sense": 1,
+    "page": 155,
+    "phonetic": "haɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "高度；身高"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "heighten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）变高"
+          }
+        ],
+        "id": "b705c121-d918-4ef9-98ad-1afe30b2ed39"
+      }
+    ]
+  },
+  {
+    "id": "06235690-eb41-4ef7-9406-eed079f43fcf",
+    "word": "hello",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "həˈləʊ",
+    "trans": [
+      {
+        "type": "interj",
+        "des": "喂；你（们）好"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "19aa5f52-d1ff-44ec-94cf-f08b6b26a06d",
+    "word": "help",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "help",
+    "trans": [
+      {
+        "type": "v",
+        "des": "帮助；有助于"
+      },
+      {
+        "type": "n",
+        "des": "帮助；帮手"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "help (sb.) (to) do sth.",
+        "trans": "帮助（某人）做某事；有助于（某人）做某事",
+        "example": [
+          {
+            "value": "It is said that drinking a cup of hot milk helps to sleep well.",
+            "trans": "据说，临睡前喝一杯热牛奶有助睡眠。"
+          },
+          {
+            "value": "Relaxing yourself properly helps you to improve your learning efficiency.",
+            "trans": "适当地放松一下自己有助于你提高学习效率。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "help sb. with sth.",
+        "trans": "在……上帮助某人"
+      },
+      {
+        "type": "phrase",
+        "value": "help (sb.) out",
+        "trans": "帮助（某人）摆脱困难（或解决问题）",
+        "example": [
+          {
+            "value": "When I bought the house, my sister helped me out with a loan.",
+            "trans": "我买这所房子时，我姐姐借给了我一笔钱解了急。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "can’t help doing = can’t help but do = can’t but do",
+        "trans": "禁不住……",
+        "example": [
+          {
+            "value": "Seeing the cartoon drawn by Jack, his mother couldn’t help laughing.",
+            "trans": "看了杰克画的卡通画，他的母亲忍俊不禁。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "help oneself (to ...)",
+        "trans": "自行取用（食物等）"
+      },
+      {
+        "type": "phrase",
+        "value": "ask sb. for help = turn to sb. (for help)",
+        "trans": "向某人求助"
+      },
+      {
+        "type": "phrase",
+        "value": "with the help of",
+        "trans": "在……的帮助下",
+        "example": [
+          {
+            "value": "With the help of his uncle, Tom succeeded in writing a touching poem.",
+            "trans": "在叔叔的帮助下，汤姆写成了一首动人的诗。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "07ec9013-41fe-4d54-9c11-fb4e5c0d4615",
+    "word": "helpful",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "ˈhelpfʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有帮助的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "helpless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无助的；无益的"
+          }
+        ],
+        "id": "241b2e06-9a55-47c6-b451-d6697b219188"
+      }
+    ]
+  },
+  {
+    "id": "de9f59a5-4a3c-4129-a6b2-ace02148836f",
+    "word": "hen",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "hen",
+    "trans": [
+      {
+        "type": "n",
+        "des": "母鸡"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b02537be-4d9a-4955-9beb-50b6fb0aa008",
+    "word": "hence",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "hens",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "因此"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c75a3058-ef44-4b58-982e-935a1f3a88c8",
+    "word": "her",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "hɜː(r), hə(r)",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "她[宾格]；她的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8e3dc80f-dd70-4db4-95b5-3109387697f6",
+    "word": "herb",
+    "sense": 1,
+    "page": 156,
+    "phonetic": "hɜːb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "药草，香草；草本植物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "herbal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "药草的；香草的"
+          }
+        ],
+        "id": "05357f19-0b99-480b-aa1d-66df9e34fba5"
+      },
+      {
+        "type": "phrase",
+        "value": "herbal medicine",
+        "trans": "草药"
+      }
+    ]
+  },
+  {
+    "id": "2f99f6e4-8c8a-40ab-a8ad-fd398fa9f041",
+    "word": "here",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "hɪə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "在（向）这里"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7460d6bc-8bd3-41a0-a908-91d5a78fbc14",
+    "word": "hero",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "ˈhɪərəʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "英雄；男主角，男主人公",
+        "form": "[pl.] ~es"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "heroine",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "女英雄；女主角，女主人公"
+          }
+        ],
+        "id": "4d2538eb-d7b2-4fbe-8feb-57b1ead0cbf1"
+      },
+      {
+        "type": "word",
+        "word": "heroic",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "英雄的；英勇的"
+          }
+        ],
+        "id": "23104f6d-7572-4059-973a-e29f82bec0d4"
+      },
+      {
+        "type": "word",
+        "word": "superhero",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "超级英雄",
+            "form": "[pl.] ~es"
+          }
+        ],
+        "id": "37c3e6f0-08d3-475f-b9a8-1d37f241bad1"
+      }
+    ]
+  },
+  {
+    "id": "5c151cfc-fa4c-4d7d-b707-41e122a3b21b",
+    "word": "hers",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "hɜːz",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "她的（所有物）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "562435c0-4d00-497a-bb4b-92d45903605e",
+    "word": "herself",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "hɜːˈself",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "她自己"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fa5b29c6-22a0-4d36-9327-f6ca4b3cc0ea",
+    "word": "hesitate",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "ˈhezɪteɪt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "犹豫，踌躇，迟疑不决"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hesitate to do",
+        "trans": "犹豫做……",
+        "example": [
+          {
+            "value": "Don’t hesitate to ask your teachers for help if you can’t understand anything.",
+            "trans": "有不懂的地方就求教于老师，不要犹豫。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "hesitation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "犹豫"
+          }
+        ],
+        "id": "111f4cbe-1c1b-4cb6-9d0e-e4ab9480760a"
+      },
+      {
+        "type": "phrase",
+        "value": "without hesitation",
+        "trans": "毫不犹豫地",
+        "example": [
+          {
+            "value": "The great majority of players would, of course, sign the contract without hesitation.",
+            "trans": "绝大多数球员当然会毫不犹豫地签合同。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "hesitant",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "犹豫的"
+          }
+        ],
+        "id": "ff88f914-d98d-44c4-b39a-918eff6a32cb"
+      }
+    ]
+  },
+  {
+    "id": "a61b30f2-8044-4f59-9fb2-f0672ad71dca",
+    "word": "hi",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "haɪ",
+    "trans": [
+      {
+        "type": "interj",
+        "des": "（表示问候）嗨，你好"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9fb86dba-4fc3-408c-91d6-8bd45beed80c",
+    "word": "hide",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "haɪd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "隐藏；遮掩；隐瞒"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hide sth. from sb.",
+        "trans": "对某人隐瞒某事",
+        "example": [
+          {
+            "value": "He did so badly in this exam that he decided to hide the score from his parents.",
+            "trans": "这次考试考得太差，他决定不将成绩告诉父母。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "hidden",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "隐藏的；隐秘的"
+          }
+        ],
+        "id": "1c103bad-5541-4dd2-bb8e-ec6dbb3b3882"
+      },
+      {
+        "type": "word",
+        "word": "hide-and-seek",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "捉迷藏游戏"
+          }
+        ],
+        "id": "67143101-82ca-4006-8281-1b52cf0abd62"
+      }
+    ]
+  },
+  {
+    "id": "8c255830-198f-4efe-b239-6bf773b30eb6",
+    "word": "high",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "haɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "高"
+      },
+      {
+        "type": "adv",
+        "des": "高"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "highly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "高度地；很，非常"
+          }
+        ],
+        "id": "088f41fb-d6a8-46bb-9ed9-fd71421ff547"
+      }
+    ]
+  },
+  {
+    "id": "d9a5a3d4-1166-4f43-9487-2e54549bd317",
+    "word": "highlight",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "ˈhaɪlaɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "最突出（或最重要、最精彩）的部分"
+      },
+      {
+        "type": "vt",
+        "des": "突出；强调"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2381d791-080a-4595-8e72-e2940d27a1de",
+    "word": "highway",
+    "sense": 1,
+    "page": 157,
+    "phonetic": "ˈhaɪweɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公路；交通干线"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9f50b8a5-0dc9-4b89-81bb-dcf4a83dc8ff",
+    "word": "hike",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "haɪk",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "徒步旅行，远足"
+      },
+      {
+        "type": "n",
+        "des": "徒步旅行，远足"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "go hiking = go on a hike",
+        "trans": "去远足"
+      },
+      {
+        "type": "word",
+        "word": "hiker",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "徒步旅行者"
+          }
+        ],
+        "id": "94496eda-78bd-4728-ac94-0b1cc1c0660d"
+      }
+    ]
+  },
+  {
+    "id": "68832cb3-1199-49b1-b304-f4f333c6c0e6",
+    "word": "hill",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小山；山丘，丘陵"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3833da41-66fe-4a6b-84f5-d1a71b244c49",
+    "word": "him",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪm",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "[宾格]他"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9b2c4df4-7da3-4715-a04a-712d28a2368e",
+    "word": "himself",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪmˈself",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "他自己"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7e72180e-7510-4ef0-b287-248c63c09821",
+    "word": "hint",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪnt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "暗示"
+      },
+      {
+        "type": "v",
+        "des": "暗示"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c0f1a218-49d0-46a9-b594-eccbd2aea112",
+    "word": "hire",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "ˈhaɪə(r)",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "租用；雇用"
+      },
+      {
+        "type": "n",
+        "des": "租用；雇用"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "690656be-248f-43cd-bae9-998a3b217ea9",
+    "word": "his",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪz",
+    "trans": [
+      {
+        "type": "pron",
+        "des": "他的；他的（所有物）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8e10e24a-c2e3-4b53-92ce-86c87232e7e4",
+    "word": "historic",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪˈstɒrɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "具有历史意义的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e9a453dc-a0b5-46e7-9b6b-3950325670cb",
+    "word": "history",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "ˈhɪstərɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "历史"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in history",
+        "trans": "在历史上"
+      },
+      {
+        "type": "word",
+        "word": "historical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "历史的"
+          }
+        ],
+        "id": "37f40896-6996-47d9-acfb-53175253e7c7"
+      },
+      {
+        "type": "word",
+        "word": "historian",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "历史学家"
+          }
+        ],
+        "id": "3e343245-68f3-4caf-9310-86dd348013c9"
+      },
+      {
+        "type": "word",
+        "word": "prehistoric",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "史前的"
+          }
+        ],
+        "id": "8285c80e-a7fe-4215-a393-e3d6d12ff433"
+      }
+    ]
+  },
+  {
+    "id": "c2b11abf-c66d-484d-a7d0-7308e11f4d81",
+    "word": "hit",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "hɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打击；碰撞；侵袭",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "打击；碰撞；侵袭",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "成功而轰动一时的人或事物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a box-office hit",
+        "trans": "票房大卖，卖座电影"
+      }
+    ]
+  },
+  {
+    "id": "ec5bcd84-8c30-45b4-8bed-04dfc4457a3b",
+    "word": "hobby",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "ˈhɒbɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "业余爱好；癖好"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "take up / develop / form a hobby",
+        "trans": "培养爱好",
+        "example": [
+          {
+            "value": "Developing a hobby does good to physical and mental health.",
+            "trans": "培养一种爱好有利于身心健康。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7c3343be-7fc9-4405-ad83-f6cbe5395b4c",
+    "word": "hold",
+    "sense": 1,
+    "page": 158,
+    "phonetic": "həʊld",
+    "trans": [
+      {
+        "type": "v",
+        "des": "抓住；可容纳；能支撑；担任（职位）；举行；持有（观点等）；认为"
+      },
+      {
+        "type": "n",
+        "des": "抓住"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hold back",
+        "trans": "阻止；抑制"
+      },
+      {
+        "type": "phrase",
+        "value": "hold on",
+        "trans": "别挂断；抓牢（与介词连用）；坚持"
+      },
+      {
+        "type": "phrase",
+        "value": "hold out",
+        "trans": "伸出（手等）；提供；坚持"
+      },
+      {
+        "type": "phrase",
+        "value": "hold up",
+        "trans": "举起；支撑住；阻碍，使延迟",
+        "example": [
+          {
+            "value": "Thanks to the doctor, the patient’s operation was not held up.",
+            "trans": "幸亏这位医生，病人的手术才没有被耽搁。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "hold (the view) that ...",
+        "trans": "持有……观点"
+      },
+      {
+        "type": "phrase",
+        "value": "catch/get/seize/take hold of",
+        "trans": "抓住"
+      }
+    ]
+  },
+  {
+    "id": "204116e2-1873-4b06-8fb9-43d26f230a7c",
+    "word": "hole",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "həʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "洞"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a8623212-d489-4641-a5fb-d1b69c9b6a26",
+    "word": "holiday",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "ˈhɒlədi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "假日；假期"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be/go on holiday/vacation",
+        "trans": "休假；（去）度假"
+      }
+    ]
+  },
+  {
+    "id": "7450f386-940c-4610-a934-87cbe72709b0",
+    "word": "home",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "həʊm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家"
+      },
+      {
+        "type": "adv",
+        "des": "在（回）家"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "at/from home and abroad",
+        "trans": "在/来自国内外"
+      },
+      {
+        "type": "word",
+        "word": "homeless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无家可归的"
+          }
+        ],
+        "id": "edc7f9b5-0b50-4d03-b689-023ed3fb9956"
+      },
+      {
+        "type": "word",
+        "word": "homeland",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "祖国；故乡"
+          }
+        ],
+        "id": "7fc33d8d-1574-48f9-b0fd-1e3cb10356e0"
+      },
+      {
+        "type": "word",
+        "word": "homemade",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "自制的，家里做的；国产的"
+          }
+        ],
+        "id": "c2c1bb46-20e8-4f23-9484-6e114669ae8e"
+      },
+      {
+        "type": "word",
+        "word": "homesick",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "想家的；思乡的"
+          }
+        ],
+        "id": "cdb37872-7016-4b73-bddf-0992f3a856b5"
+      }
+    ]
+  },
+  {
+    "id": "d2832ced-8f2b-46a9-a3ef-51a8f3ba878e",
+    "word": "hometown",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "ˈhəʊmtaʊn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家乡"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e2ef5309-b7da-4f53-8815-896ffe36e8bb",
+    "word": "homework",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "ˈhəʊmwɜːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家庭作业"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e1466eae-0f3f-4f85-bad9-a0325264f794",
+    "word": "honest",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "ˈɒnɪst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "诚实的；正直的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to be honest",
+        "trans": "老实说，坦白说"
+      },
+      {
+        "type": "word",
+        "word": "honesty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "诚实；正直"
+          }
+        ],
+        "id": "00c3b43f-5589-46a6-b261-f61ef05eccf5"
+      },
+      {
+        "type": "word",
+        "word": "dishonest",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不诚实的；不正直的"
+          }
+        ],
+        "id": "a24cdd93-5a3d-46dd-b532-d3511e98b01c"
+      }
+    ]
+  },
+  {
+    "id": "6e8b9e32-3d2b-4621-a775-744bd8199015",
+    "word": "honey",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "ˈhʌni",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蜂蜜；（用作称呼）亲爱的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "honeymoon",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "蜜月，新婚之月"
+          }
+        ],
+        "id": "4edafac4-fb63-4231-b0c2-c8e23514a29a"
+      }
+    ]
+  },
+  {
+    "id": "87fb20e9-3319-4269-9d07-e13a0ba4dd9b",
+    "word": "hono(u)r",
+    "sense": 1,
+    "page": 159,
+    "phonetic": "ˈɒnə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "荣誉；光荣；敬意"
+      },
+      {
+        "type": "vt",
+        "des": "给……以荣誉；尊敬，向……表示敬意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in honor of",
+        "trans": "为纪念；为祝贺；为向……表示敬意",
+        "example": [
+          {
+            "value": "Next week we will hold a farewell party in honor of the retired workers.",
+            "trans": "下星期我们要为退休工人举行一次欢送会。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "It is a great honor for sb. to do sth.",
+        "trans": "做某事是某人极大的荣耀",
+        "example": [
+          {
+            "value": "It’s a great honor for me to undertake the special task.",
+            "trans": "承担这项特殊任务对我来说荣幸之至。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be honored for",
+        "trans": "因……受到表彰、嘉奖",
+        "example": [
+          {
+            "value": "The young soldier was honored for helping a disabled old man.",
+            "trans": "这位年轻的战士因帮助一位残疾老人而受到嘉奖。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "hono(u)rable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可敬的；光荣的"
+          }
+        ],
+        "id": "605dade6-1b44-425d-84b4-8741cc7d64f2"
+      },
+      {
+        "type": "word",
+        "word": "time-hono(u)red",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "历史悠久的；由来已久的"
+          }
+        ],
+        "id": "f177ce57-cab2-4491-b642-8d40c6764ca4"
+      }
+    ]
+  },
+  {
+    "id": "776fcb96-2e8d-4539-a7cb-6cae2797664f",
+    "word": "hook",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "hʊk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "钩；挂钩"
+      },
+      {
+        "type": "vt",
+        "des": "（使）钩住；吸引，迷住"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be/get hooked on sth.",
+        "trans": "对……着迷；对……上瘾",
+        "example": [
+          {
+            "value": "I was required to read the book in college and was hooked on the author’s optimism from that moment on.",
+            "trans": "我在大学里被要求读这本书，从那一刻起，我就对作者的乐观精神着迷。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "0c227e2d-02ff-4d1f-bf24-9d580ad736f0",
+    "word": "hop",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "hɒp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "单脚跳；跳（过）；跳上（交通工具）",
+        "form": "-pp-"
+      },
+      {
+        "type": "n",
+        "des": "单脚跳；一段旅程"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "job hopping/hopper",
+        "trans": "频繁跳槽/频繁跳槽的人"
+      }
+    ]
+  },
+  {
+    "id": "4ff5ff62-2108-4ccc-a743-100ff2c96df8",
+    "word": "hope",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "həʊp",
+    "trans": [
+      {
+        "type": "v",
+        "des": "希望"
+      },
+      {
+        "type": "n",
+        "des": "希望"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hope for sth. / to do / that",
+        "trans": "希望……",
+        "example": [
+          {
+            "value": "Many old people who live alone hope that their kids will visit them often.",
+            "trans": "不少独居老人都希望自己的子女常回家看看。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in the hope of/that",
+        "trans": "怀着……的希望"
+      },
+      {
+        "type": "phrase",
+        "value": "have high hopes of doing / for sb. / that",
+        "trans": "对……寄予厚望"
+      },
+      {
+        "type": "word",
+        "word": "hopeful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "充满希望的"
+          }
+        ],
+        "id": "de0e6040-3043-4765-b46d-aa6fc6a9b2e2"
+      },
+      {
+        "type": "word",
+        "word": "hopeless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "绝望的；没有希望的"
+          }
+        ],
+        "id": "5794a54d-32d8-46cb-b8d7-3b1b45f54a3c"
+      }
+    ]
+  },
+  {
+    "id": "aeea3b18-29f0-4298-8892-ef60b692cfca",
+    "word": "horizon",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "həˈraɪzn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常与定冠词连用）地平线；（常用复数）视野，眼界"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "on the horizon",
+        "trans": "在地平线上；即将来临"
+      },
+      {
+        "type": "phrase",
+        "value": "broaden one’s horizons/view/mind/outlook",
+        "trans": "拓宽视野，开阔眼界"
+      }
+    ]
+  },
+  {
+    "id": "4a6384c6-ef30-4737-906b-7e276e748b14",
+    "word": "horn",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "hɔːn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（牛、羊等的）角；号角；喇叭"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bc878cbc-4ea7-46ad-a7c9-26716a7a7029",
+    "word": "horrible",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "ˈhɒrəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "可怕的，恐怖的；糟透的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "horribly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "可怕地；非常"
+          }
+        ],
+        "id": "2318f186-b5c0-4a1b-bd6d-d45412d3cfd3"
+      },
+      {
+        "type": "word",
+        "word": "horror",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "恐怖；恐惧"
+          }
+        ],
+        "id": "b0020f9a-5a1b-4133-9a1f-aea79db6bab1"
+      },
+      {
+        "type": "phrase",
+        "value": "horror story/film",
+        "trans": "恐怖故事/恐怖片"
+      },
+      {
+        "type": "word",
+        "word": "horrify",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使恐惧"
+          }
+        ],
+        "id": "36e5d3b8-699c-4377-a67a-0d0a1e2b3ff7"
+      },
+      {
+        "type": "word",
+        "word": "horrific",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可怕的"
+          }
+        ],
+        "id": "789edaad-12a6-4395-b929-2656a72b96e1"
+      }
+    ]
+  },
+  {
+    "id": "e6e32995-ed51-426a-b535-9b04987d3da2",
+    "word": "horse",
+    "sense": 1,
+    "page": 160,
+    "phonetic": "hɔːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "马"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8db9e304-ae80-4db1-b13f-e1bf6d6057de",
+    "word": "hospital",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "ˈhɒspɪtl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "医院"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in hospital",
+        "trans": "住院"
+      }
+    ]
+  },
+  {
+    "id": "5d25d958-7e95-46f7-b5ec-a0890b10773c",
+    "word": "host",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "həʊst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "主人；东道主；主持人"
+      },
+      {
+        "type": "vt",
+        "des": "（作为主人）招待；做……的东道主，主办；做……的主持人，主持"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "host country/city",
+        "trans": "主办国/城市"
+      },
+      {
+        "type": "phrase",
+        "value": "a host of/hosts of",
+        "trans": "许多，大量（修饰可数名词复数）"
+      },
+      {
+        "type": "word",
+        "word": "hostess",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "女主人；女服务员，女乘务员；女主持人"
+          }
+        ],
+        "id": "c76b30ec-612e-4dc9-910c-de7e8810c5fc"
+      },
+      {
+        "type": "phrase",
+        "value": "air hostess",
+        "trans": "客机女乘务员，空中小姐"
+      }
+    ]
+  },
+  {
+    "id": "144de59b-528b-439a-9592-54d9765631af",
+    "word": "hot",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "hɒt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "热的；辣的",
+        "form": "hotter, hottest"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hot issue/topic",
+        "trans": "热点问题/热门话题"
+      }
+    ]
+  },
+  {
+    "id": "b379861d-3fe0-4ad9-84ec-45df1b955092",
+    "word": "hotel",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "həʊˈtel",
+    "trans": [
+      {
+        "type": "n",
+        "des": "旅馆，宾馆"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "stay in a hotel",
+        "trans": "住宾馆"
+      },
+      {
+        "type": "word",
+        "word": "motel",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "汽车旅馆"
+          }
+        ],
+        "id": "37cfe6a6-550f-40cc-ba26-4e930a2385ed"
+      }
+    ]
+  },
+  {
+    "id": "d68f152f-d71d-4a49-b5fe-ba0c255bfd4e",
+    "word": "hour",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "ˈaʊə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "小时；时间；时刻"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "hourly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "每小时（的）"
+          },
+          {
+            "type": "adv",
+            "des": "每小时（的）"
+          }
+        ],
+        "id": "e968d473-6847-42aa-9a71-df85edddff2a"
+      }
+    ]
+  },
+  {
+    "id": "274025da-811b-4bfe-a011-b76a28c7da32",
+    "word": "house",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "haʊs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "房屋"
+      },
+      {
+        "type": "vt",
+        "des": "给……提供住房（或场地）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "housekeeper",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "女管家；主妇"
+          }
+        ],
+        "id": "04ceabaa-6f1e-49e7-8a32-ac911c29e4ae"
+      }
+    ]
+  },
+  {
+    "id": "2d554ab4-ff93-4266-a530-e54737b43840",
+    "word": "household",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "ˈhaʊshəʊld",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家庭；户"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f5ac81bf-1c76-482f-a77e-f024eb6901f3",
+    "word": "housework",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "ˈhaʊswɜːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家务活"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "34f4770d-637b-425c-b6cc-1643cbe7770a",
+    "word": "housing",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "ˈhaʊzɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "住房"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a45e31cf-1987-4828-98b6-f97deacb129e",
+    "word": "how",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "haʊ",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "怎样；怎么；多么"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "How come (...)?",
+        "trans": "为什么；怎么会",
+        "example": [
+          {
+            "value": "The badminton hall is empty, but how come the lights are still on?",
+            "trans": "羽毛球馆空无一人，灯怎么还亮着？"
+          }
+        ]
+      }
+    ],
+    "example": [
+      {
+        "value": "How different the soldier is, compared with what he was like back in school!",
+        "trans": "与他学生时代相比，那位士兵简直判若两人！（感叹句）"
+      },
+      {
+        "value": "I know how it would hurt Mary to say such a thing.",
+        "trans": "我知道说那种话会给玛丽带来多大的伤害。（感叹句）"
+      }
+    ]
+  },
+  {
+    "id": "224aaafa-a0f0-4912-9db4-000e44509a43",
+    "word": "however",
+    "sense": 1,
+    "page": 161,
+    "phonetic": "haʊˈevə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "然而"
+      },
+      {
+        "type": "conj",
+        "des": "不管多么；不管怎样"
+      }
+    ],
+    "ext": [],
+    "example": [
+      {
+        "value": "However hard we work (= No matter how hard we work), we cannot solve so many problems within two weeks.",
+        "trans": "无论如何努力，我们不能在两周之内解决如此多的难题。"
+      }
+    ]
+  },
+  {
+    "id": "cb458617-4d58-4c8a-bc39-f7b47a9e0c0d",
+    "word": "hug",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "hʌg",
+    "trans": [
+      {
+        "type": "v",
+        "des": "拥抱",
+        "form": "-gg-"
+      },
+      {
+        "type": "n",
+        "des": "拥抱",
+        "form": "-gg-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e4587e61-428f-413e-9005-460befd421c9",
+    "word": "huge",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "hjuːdʒ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "巨大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e26292bd-334a-422a-b63c-65b453b91382",
+    "word": "human",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhjuːmən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "人的；人类的"
+      },
+      {
+        "type": "n",
+        "des": "人"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "humanity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "人类；人性，人道；（用定冠词）人文学科"
+          }
+        ],
+        "id": "3587e610-7070-448e-ba42-14644e063334"
+      }
+    ]
+  },
+  {
+    "id": "e4c90fea-fbb6-4b89-8fb2-eeb4850e60ea",
+    "word": "humble",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhʌmbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（地位等）低下的，卑贱的；谦恭的"
+      },
+      {
+        "type": "vt",
+        "des": "贬低，使感到卑微（或惭愧）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f986dcf0-1f3d-40a1-9fb7-118f348f2954",
+    "word": "humorous",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhjuːmərəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "幽默的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "humo(u)r",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "幽默"
+          }
+        ],
+        "id": "f686f6fd-72c7-4a50-bfac-ea6a2aceea70"
+      }
+    ]
+  },
+  {
+    "id": "1e15503b-705d-4e76-8d8b-7739800822ed",
+    "word": "hungry",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhʌŋgri",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "饿的；渴望的（与介词连用）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "hunger",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "饥饿；渴望"
+          },
+          {
+            "type": "vi",
+            "des": "渴望（与介词连用）"
+          }
+        ],
+        "id": "cc8d6228-7778-4770-8d1d-de52f36d9bc1"
+      }
+    ]
+  },
+  {
+    "id": "270f1b9a-7288-4405-ab4e-3c695d6797d8",
+    "word": "hunt",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "hʌnt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打猎；追捕，寻找"
+      },
+      {
+        "type": "n",
+        "des": "打猎；追捕，寻找"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hunt for",
+        "trans": "寻找"
+      },
+      {
+        "type": "phrase",
+        "value": "job hunting/hunter",
+        "trans": "找工作/求职者"
+      },
+      {
+        "type": "word",
+        "word": "hunter",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "猎人，狩猎者；追逐者；搜寻者"
+          }
+        ],
+        "id": "61d2c34b-3489-4713-887e-ec409725830e"
+      }
+    ]
+  },
+  {
+    "id": "c82e80a8-3099-4e72-9f2b-0e665e0cf4fe",
+    "word": "hurricane",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhʌrɪkən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "飓风"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f3e408dd-7e58-4801-94aa-b1cf37649a3d",
+    "word": "hurry",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhʌri",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）赶快"
+      },
+      {
+        "type": "n",
+        "des": "匆忙"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hurry/rush to sp.",
+        "trans": "匆忙赶往某地"
+      },
+      {
+        "type": "phrase",
+        "value": "in a hurry",
+        "trans": "匆忙地",
+        "example": [
+          {
+            "value": "It is unwise to make a decision in a hurry before getting a clear idea of the facts.",
+            "trans": "没弄清事实就匆忙做出决定是不明智的。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "hurried",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "匆忙的"
+          }
+        ],
+        "id": "8cbce150-8f83-4ddf-a123-370d8dcc0cd4"
+      }
+    ]
+  },
+  {
+    "id": "e978af9c-6e7b-4c19-8d1c-89f840d7efdb",
+    "word": "hurt",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "hɜːt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "伤害；（使）疼痛"
+      },
+      {
+        "type": "n",
+        "des": "伤痛"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "hurtful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "伤感情的；伤自尊的"
+          }
+        ],
+        "id": "e8df0d40-4e1b-44ca-83df-32556317fa38"
+      }
+    ]
+  },
+  {
+    "id": "920dbd24-3eb7-4860-85d0-6b6603740395",
+    "word": "husband",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhʌzbənd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "丈夫"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cb07e6fe-4abe-43d9-94ab-b8b4fc6bd547",
+    "word": "hydrogen",
+    "sense": 1,
+    "page": 162,
+    "phonetic": "ˈhaɪdrədʒən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "氢；氢气"
+      }
+    ],
+    "ext": []
+  }
+]

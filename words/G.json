@@ -1,0 +1,2365 @@
+[
+  {
+    "id": "590d7273-7f7a-406c-b809-7380fda4e550",
+    "word": "gain",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "geɪn",
+    "trans": [
+      {
+        "type": "v",
+        "des": "获得；受益；增加（速度、重量等）；（钟、表）走快"
+      },
+      {
+        "type": "n",
+        "des": "收益（常用复数）；增加"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "regain",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "重新获得；恢复"
+          }
+        ],
+        "id": "6181d05c-191a-4a66-a4e6-7ad980bc1dbd"
+      }
+    ]
+  },
+  {
+    "id": "4a49c951-2ae1-4d44-9328-f6c76f8f39c3",
+    "word": "gallery",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈgæləri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "画廊；（艺术品）陈列馆（或室）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f1ee3127-03f7-483e-aecd-626469553744",
+    "word": "game",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "geɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "游戏；运动；比赛；（总称）猎物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "video/board game",
+        "trans": "电子/棋盘游戏"
+      }
+    ]
+  },
+  {
+    "id": "721d8241-4b6b-45fd-aa8f-f58879a24f45",
+    "word": "gap",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "gæp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "裂缝，缺口；间隔；隔阂，差距；空白，缺漏"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "generation gap",
+        "trans": "代沟"
+      },
+      {
+        "type": "phrase",
+        "value": "narrow the gap",
+        "trans": "缩小差距"
+      },
+      {
+        "type": "phrase",
+        "value": "bridge the gap",
+        "trans": "弥合分歧；消除隔阂；弥合差距"
+      },
+      {
+        "type": "phrase",
+        "value": "fill the gap",
+        "trans": "填补空白"
+      },
+      {
+        "type": "phrase",
+        "value": "gap year",
+        "trans": "空档年，间隔年（常指中学毕业后上大学前所休的一年假期，用于实习或旅游）"
+      }
+    ]
+  },
+  {
+    "id": "debe6c7f-9f1c-4002-9a71-0d3486ce6b19",
+    "word": "garbage",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈgɑːbɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "垃圾"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "365ce13d-93c8-47cb-9aff-af4574edbfad",
+    "word": "garden",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈgɑːdən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "花园；菜园，果园"
+      },
+      {
+        "type": "vi",
+        "des": "种植花草，从事园艺活动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "gardening",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "园艺"
+          }
+        ],
+        "id": "8fca9c88-e63b-4da8-9f19-404657dff809"
+      },
+      {
+        "type": "word",
+        "word": "gardener",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "园丁"
+          }
+        ],
+        "id": "f624473e-4b7f-42c9-a760-a7266c6f7f89"
+      }
+    ]
+  },
+  {
+    "id": "934cae65-b2ba-43ff-8ae7-ebeb0a9879ca",
+    "word": "garlic",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈgɑːlɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大蒜；大蒜头"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "adaab01d-01cd-48e5-9ecf-b0b8a663e077",
+    "word": "gas",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "gæs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "气体；煤气，天然气；汽油"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "gas/petrol station",
+        "trans": "加油站"
+      }
+    ]
+  },
+  {
+    "id": "ae6bd984-3b90-4c1b-87cc-a2d3399860dc",
+    "word": "gate",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "geɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "大门"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "ddc36c79-4737-4ba2-8691-f00976e16699",
+    "word": "gather",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈgæðə(r)",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）集合，（使）聚集；收集，搜集"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "gathering",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "聚会；集会"
+          }
+        ],
+        "id": "6956a3fd-6cc0-409e-b449-f7d79069fc36"
+      }
+    ]
+  },
+  {
+    "id": "a2c3f461-e6d7-41e4-a83c-c395cdc654b8",
+    "word": "gender",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈdʒendə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "性别"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "460af3a7-fed7-4e49-9ba7-2ecd5a21755f",
+    "word": "general",
+    "sense": 1,
+    "page": 141,
+    "phonetic": "ˈdʒenərəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "普遍的；一般的；总的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in general = generally speaking",
+        "trans": "一般说来，总的说来"
+      },
+      {
+        "type": "word",
+        "word": "generalize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "概括，归纳；推广，普及；使一般化；使普遍化"
+          }
+        ],
+        "id": "26a07ef9-6c8a-4227-8eba-958964a3561c"
+      }
+    ]
+  },
+  {
+    "id": "ae3be309-82b4-4312-9abf-46d6da37a269",
+    "word": "generate",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒenəreɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "产生；引起"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "generate electricity/power",
+        "trans": "发电"
+      },
+      {
+        "type": "word",
+        "word": "generator",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "发电机"
+          }
+        ],
+        "id": "e9376fc2-c39d-4d00-8800-51f448f96d0b"
+      }
+    ]
+  },
+  {
+    "id": "c548b59f-4d29-4321-b1af-4b894877c2ad",
+    "word": "generation",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˌdʒenəˈreɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "一代（人）；产生"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "34ed67ac-4c9c-4302-bb0f-90405b7a0951",
+    "word": "generous",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒenərəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "慷慨的，大方的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "generosity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "慷慨，大方"
+          }
+        ],
+        "id": "0c9411ba-8bc8-44dd-9616-f470424614c6"
+      }
+    ]
+  },
+  {
+    "id": "49d82edc-4ea6-4c59-80f1-f3157631cf26",
+    "word": "genius",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒiːnjəs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "天才"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "eb91602a-6df3-4d00-8efa-dcbd7bc169fc",
+    "word": "gentle",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒentl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "温柔的；温和的；柔和的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "gently",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "温柔地；温和地；轻柔地"
+          }
+        ],
+        "id": "0cd88bc9-5ecc-4572-a1e1-44b2f1d903de"
+      }
+    ]
+  },
+  {
+    "id": "863f8ad3-29c3-41da-b769-83249cf6fa6b",
+    "word": "gentleman",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒentlmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "有教养的人；绅士；先生",
+        "form": "[pl.] -men"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c0b41fda-8da5-4922-a71c-a2b9b7829254",
+    "word": "genuine",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒenjuɪn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "真的；非伪造的；真诚的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cb6db629-19c4-408e-a480-d394f95bf704",
+    "word": "geography",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "dʒiˈɒgrəfi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地理（学）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "geographic(al)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "地理（学）的"
+          }
+        ],
+        "id": "eacb748e-965f-4190-8e92-b736e91bf02d"
+      },
+      {
+        "type": "word",
+        "word": "geographer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "地理学家"
+          }
+        ],
+        "id": "38db2381-37c0-4bfe-ad16-d1badc9b95f8"
+      }
+    ]
+  },
+  {
+    "id": "a8444529-9a97-49b6-8c49-6ba2480c0526",
+    "word": "geometry",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "dʒiˈɒmətri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "几何（学）；几何形状（或图形、结构）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "geometric(al)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "几何（学）的；几何图形的"
+          }
+        ],
+        "id": "eec33df5-fe88-47fd-bf7e-500e18355ca3"
+      }
+    ]
+  },
+  {
+    "id": "9372d33b-c951-496f-a9da-da80ca181a8a",
+    "word": "gesture",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "ˈdʒestʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "手势，示意动作；姿势；姿态，表示"
+      },
+      {
+        "type": "v",
+        "des": "做手势；用动作示意"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make a gesture",
+        "trans": "做手势"
+      }
+    ]
+  },
+  {
+    "id": "41ba8225-9e4f-4b59-95ae-2239c25e45d4",
+    "word": "get",
+    "sense": 1,
+    "page": 142,
+    "phonetic": "get",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "得到",
+        "form": "-tt-"
+      },
+      {
+        "type": "vi",
+        "des": "到达；变得",
+        "form": "-tt-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "get (...) across",
+        "trans": "（使）越过，（使）渡过；（使）被理解"
+      },
+      {
+        "type": "phrase",
+        "value": "get along/on",
+        "trans": "和睦相处；进展；过活，对付过去",
+        "example": [
+          {
+            "value": "During my stay in America, I got along well with the Greens.",
+            "trans": "在美国逗留期间，我与格林一家相处和睦。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "get down to",
+        "trans": "静下心来处理……"
+      },
+      {
+        "type": "phrase",
+        "value": "get on/off",
+        "trans": "上/下车（马、自行车、公共汽车、火车、飞机等）"
+      },
+      {
+        "type": "phrase",
+        "value": "get over",
+        "trans": "克服（困难等）；自（疾病等）恢复"
+      },
+      {
+        "type": "phrase",
+        "value": "get through",
+        "trans": "通过；完成"
+      },
+      {
+        "type": "phrase",
+        "value": "get together",
+        "trans": "使集合；聚会"
+      }
+    ]
+  },
+  {
+    "id": "d167dd7c-5c85-45b0-b2d4-9f46dd638a22",
+    "word": "giant",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "ˈdʒaɪənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "巨大的"
+      },
+      {
+        "type": "n",
+        "des": "巨人；伟人；大公司"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4156746f-199e-4c75-b429-389541fb6681",
+    "word": "gift",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "gɪft",
+    "trans": [
+      {
+        "type": "n",
+        "des": "礼物；天赋"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a gift/talent/genius for",
+        "trans": "有……的天赋",
+        "example": [
+          {
+            "value": "Do you think this child has a gift for learning languages?",
+            "trans": "你认为这个小孩有学语言的天赋吗？"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "534eb287-7c96-44a4-9de6-47d34b3650ff",
+    "word": "gifted",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "ˈgɪftɪd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有天赋的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "223edcea-52f7-44c0-93dc-f02810238ee3",
+    "word": "giraffe",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "dʒəˈrɑːf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "长颈鹿",
+        "form": "[pl.] ~(s)"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2cd8188f-1ec9-4f7f-8d65-d3941d19c939",
+    "word": "girl",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "gɜːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "女孩"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "df629b89-4f30-4fd2-a81f-e720142ce46c",
+    "word": "give",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "gɪv",
+    "trans": [
+      {
+        "type": "v",
+        "des": "给；赠送"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "give away",
+        "trans": "泄露（秘密等）；赠送"
+      },
+      {
+        "type": "phrase",
+        "value": "give in (to ...)",
+        "trans": "屈服（于……）"
+      },
+      {
+        "type": "phrase",
+        "value": "give off",
+        "trans": "放出（光、烟、气味等）"
+      },
+      {
+        "type": "phrase",
+        "value": "give sth. out",
+        "trans": "分发某物"
+      },
+      {
+        "type": "phrase",
+        "value": "sth. /sb. give out",
+        "trans": "某物用尽；某人筋疲力尽"
+      },
+      {
+        "type": "phrase",
+        "value": "give up",
+        "trans": "放弃；献出（生命、时间等）",
+        "example": [
+          {
+            "value": "For lack of money, they had to give up developing the new software.",
+            "trans": "因为缺乏资金，他们只好放弃开发那个新软件。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "given sth. /that",
+        "trans": "考虑到；如果有（作状语）",
+        "example": [
+          {
+            "value": "Usually, I am sensible with money, as I have to be, given that I don’t earn that much.",
+            "trans": "考虑到自己挣得不多，我用钱通常比较精打细算，这也是迫不得已。"
+          },
+          {
+            "value": "Write down the sort of thing you would like to do, given the opportunity.",
+            "trans": "写下有机会的话你想做的事情。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "given",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "规定的；特定的"
+          }
+        ],
+        "id": "01f9977c-3b2b-4bb0-a0e2-331138e189a6"
+      },
+      {
+        "type": "word",
+        "word": "caregiver",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "照料者，看护者"
+          }
+        ],
+        "id": "8fbcd6c3-10a1-439b-aca2-c526cf2fef5f"
+      }
+    ]
+  },
+  {
+    "id": "2266d321-0c18-4b06-bf9c-03757329af2b",
+    "word": "glad",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "glæd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "高兴的；乐意的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dc530396-da13-4eb6-822d-6846a1635908",
+    "word": "glance",
+    "sense": 1,
+    "page": 143,
+    "phonetic": "glɑːns",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "瞥，看一眼；扫视"
+      },
+      {
+        "type": "n",
+        "des": "瞥，看一眼；扫视"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "glance at = cast a glance at",
+        "trans": "瞥了……一眼"
+      },
+      {
+        "type": "phrase",
+        "value": "at first glance",
+        "trans": "乍一看"
+      }
+    ]
+  },
+  {
+    "id": "d37c93af-b879-42e5-92c5-ee64602ab79e",
+    "word": "glass",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "glɑːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "玻璃；玻璃杯"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "glasses",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "眼镜"
+          }
+        ],
+        "id": "96718cbd-5e04-42c0-b25e-126c37edb328"
+      },
+      {
+        "type": "word",
+        "word": "sunglasses",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "太阳镜，墨镜"
+          }
+        ],
+        "id": "ff997d7d-bdcb-4370-9ba3-218c24c42d92"
+      }
+    ]
+  },
+  {
+    "id": "7b189043-9161-4cbc-8a75-0191c66b662b",
+    "word": "global",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "ˈgləʊbəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "全球的，全世界的；总体的，全面的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "global warming",
+        "trans": "全球变暖"
+      },
+      {
+        "type": "word",
+        "word": "globalize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）全球化"
+          }
+        ],
+        "id": "32fd0895-2ffc-4831-b75f-a6e7d2f3744f"
+      },
+      {
+        "type": "word",
+        "word": "globalization",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "全球化"
+          }
+        ],
+        "id": "3ca5e0b0-86f6-4f73-b6de-14f9e88eb9f3"
+      }
+    ]
+  },
+  {
+    "id": "7beeb305-43a4-412f-bbdb-eec2499cdded",
+    "word": "globe",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "gləʊb",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地球，世界（直接用）；地球仪"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5ac7e4e1-4438-4d54-a7c7-94473a995481",
+    "word": "glove",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "glʌv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "手套"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dc2b1387-186f-4ae8-8168-21612d1c7c50",
+    "word": "glue",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "gluː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "胶，胶水"
+      },
+      {
+        "type": "vt",
+        "des": "用胶粘"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "db5c9328-a722-484f-bc73-472068d4e782",
+    "word": "go",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "gəʊ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "去；走"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "go/be after",
+        "trans": "追赶；追求"
+      },
+      {
+        "type": "phrase",
+        "value": "go around/round",
+        "trans": "参观，访问；顺便走访；足够分配；（疾病）传播"
+      },
+      {
+        "type": "phrase",
+        "value": "go bad",
+        "trans": "（食物）变质"
+      },
+      {
+        "type": "phrase",
+        "value": "go down/up",
+        "trans": "（价格等）下降/上升"
+      },
+      {
+        "type": "phrase",
+        "value": "go in for",
+        "trans": "参加；爱好"
+      },
+      {
+        "type": "phrase",
+        "value": "go on",
+        "trans": "继续；发生，进行"
+      },
+      {
+        "type": "phrase",
+        "value": "go out",
+        "trans": "（火、灯）熄灭"
+      },
+      {
+        "type": "phrase",
+        "value": "go over",
+        "trans": "复习；仔细检查",
+        "example": [
+          {
+            "value": "He sets aside some time every day to go over his lessons.",
+            "trans": "他每天抽出一些时间复习功课。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "go through",
+        "trans": "通过；经历；仔细检查",
+        "example": [
+          {
+            "value": "Only those who have gone through hardships understand the true meaning of life.",
+            "trans": "只有经历艰难困苦的人才明白人生的真谛。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "go through with",
+        "trans": "完成"
+      },
+      {
+        "type": "phrase",
+        "value": "go/come up to",
+        "trans": "走到……跟前"
+      },
+      {
+        "type": "phrase",
+        "value": "go with",
+        "trans": "与……相配；伴随"
+      },
+      {
+        "type": "phrase",
+        "value": "go without",
+        "trans": "没有……而将就"
+      },
+      {
+        "type": "word",
+        "word": "gone",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "消失的"
+          }
+        ],
+        "id": "72af5fd1-3155-4777-bf18-3500c6804af0"
+      },
+      {
+        "type": "word",
+        "word": "ongoing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "进行中的；持续的"
+          }
+        ],
+        "id": "c12e3d5b-d54e-4bea-a85b-51ca336fca53"
+      }
+    ]
+  },
+  {
+    "id": "05dbcec1-1fab-41ec-99c4-8d57284d56c4",
+    "word": "goal",
+    "sense": 1,
+    "page": 144,
+    "phonetic": "gəʊl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "目标；球门；进球"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "set a goal",
+        "trans": "设定目标"
+      },
+      {
+        "type": "phrase",
+        "value": "achieve/reach one’s goal",
+        "trans": "达到、实现目标",
+        "example": [
+          {
+            "value": "We are determined to achieve our common goal.",
+            "trans": "我们下定决心要实现我们共同的目标。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "15ddfaba-45a9-48a5-9d10-ae0ff80ed810",
+    "word": "goat",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "gəʊt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "山羊"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "49dfa2ce-b950-4bb5-9ef5-a4e144ee5aff",
+    "word": "gold",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "gəʊld",
+    "trans": [
+      {
+        "type": "n",
+        "des": "金，黄金；金色"
+      },
+      {
+        "type": "adj",
+        "des": "金（制）的；金色的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "golden",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "金（制）的；金色的；黄金般的，绝好的"
+          }
+        ],
+        "id": "ec060d67-8fca-4258-b229-c6b99bde81ad"
+      }
+    ]
+  },
+  {
+    "id": "61a503ad-d3e5-4302-8182-269efcaaed27",
+    "word": "golf",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "gɒlf",
+    "trans": [
+      {
+        "type": "n",
+        "des": "高尔夫球运动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "00b7b3f4-5da0-405e-9ce4-6d34514b1d13",
+    "word": "good",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "gʊd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "好的",
+        "form": "better, best"
+      },
+      {
+        "type": "n",
+        "des": "好处；用处；利益；善；好事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be good/poor at",
+        "trans": "擅长/不擅长",
+        "example": [
+          {
+            "value": "Men are generally not good at bargaining with shopkeepers when shopping.",
+            "trans": "男士一般不擅长购物时和店主讨价还价。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do good to = be good for",
+        "trans": "对……有好处",
+        "example": [
+          {
+            "value": "Early to bed and early to rise does good to your health.",
+            "trans": "早睡早起有益健康。"
+          },
+          {
+            "value": "Watching too much TV does no good to children.",
+            "trans": "看太多的电视对孩子们没好处。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do sb. good = do good to sb.",
+        "trans": "对某人有好处",
+        "example": [
+          {
+            "value": "The more books you read, the more good they will do you.",
+            "trans": "书读得越多，对你越有好处。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "do more good than harm / do more harm than good",
+        "trans": "利大于弊/弊大于利"
+      },
+      {
+        "type": "phrase",
+        "value": "for good",
+        "trans": "永远"
+      },
+      {
+        "type": "word",
+        "word": "goodness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "美德；善良；仁慈"
+          },
+          {
+            "type": "interj",
+            "des": "（表示惊讶等）天哪，啊呀"
+          }
+        ],
+        "example": [
+          {
+            "value": "Thank goodness!",
+            "trans": "谢天谢地！"
+          }
+        ],
+        "id": "edd16eeb-da41-4ccb-ab6c-765bb9cf0693"
+      }
+    ]
+  },
+  {
+    "id": "eecb3e0f-9077-4df3-82ed-753befacdedc",
+    "word": "goodby(e)",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "ˌgʊdˈbaɪ",
+    "trans": [
+      {
+        "type": "interj",
+        "des": "再见"
+      },
+      {
+        "type": "n",
+        "des": "告别"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b278d9af-064f-4e80-bb82-e9b213d3106b",
+    "word": "goods",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "gʊdz",
+    "trans": [
+      {
+        "type": "n",
+        "des": "货物，商品（不可用数词等修饰）",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "416ea2e2-6f81-4ae7-aa15-cfc2ac4104ec",
+    "word": "gossip",
+    "sense": 1,
+    "page": 145,
+    "phonetic": "ˈgɒsɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "流言蜚语；闲聊"
+      },
+      {
+        "type": "vi",
+        "des": "散布流言蜚语；说长道短"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0d61883a-3b26-486e-bca4-7b8617926bc8",
+    "word": "government",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "ˈgʌvənmənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "政府"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "governmental",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "政府的"
+          }
+        ],
+        "id": "a29db8be-04fc-4a96-b499-2cdea94024d7"
+      },
+      {
+        "type": "word",
+        "word": "govern",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "统治，治理；管理"
+          }
+        ],
+        "id": "75baf33a-003f-46d9-9b2f-accbdbf836ca"
+      },
+      {
+        "type": "word",
+        "word": "governor",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "州长，总督；管理者"
+          }
+        ],
+        "id": "ee94bcca-869b-4cce-8a6e-0387050d945e"
+      }
+    ]
+  },
+  {
+    "id": "67145d7b-48d0-477e-abb6-1b005d958983",
+    "word": "grab",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "græb",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "抓住；夺取",
+        "form": "-bb-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b11dc428-316b-4bf9-8df8-f773b5617700",
+    "word": "graceful",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "ˈgreɪsfʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "优雅的，优美的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "grace",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "优雅，优美"
+          }
+        ],
+        "id": "b31bb2c5-a316-449a-b3b8-b4b69a263457"
+      }
+    ]
+  },
+  {
+    "id": "017ca4eb-5a89-4730-aef2-8475e76a15a5",
+    "word": "grade",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "greɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "年级；等级；成绩"
+      },
+      {
+        "type": "vt",
+        "des": "将……分等级；给……评分"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "upgrade",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "升级"
+          },
+          {
+            "type": "n",
+            "des": "升级"
+          }
+        ],
+        "id": "9b47cc3c-7870-4fac-8b4c-a5786d30e5a3"
+      }
+    ]
+  },
+  {
+    "id": "6422b178-318d-42e6-943a-be1b7d039a9f",
+    "word": "gradually",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "ˈgrædʒuəli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "逐渐地；逐步地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2de31f8e-0ac5-420f-8eda-6607cc0fbd2f",
+    "word": "graduate",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "ˈgrædʒuət, ˈgrædʒueɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "毕业生；研究生",
+        "form": "名词读音 /ˈgrædʒuət/"
+      },
+      {
+        "type": "vi",
+        "des": "毕业",
+        "form": "动词读音 /ˈgrædʒueɪt/"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "graduate from",
+        "trans": "从……毕业",
+        "example": [
+          {
+            "value": "He has been devoted to the cause of environmental protection since he graduated from university.",
+            "trans": "大学毕业至今，他一直致力于环保事业。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "graduate student/school",
+        "trans": "研究生/研究生院"
+      },
+      {
+        "type": "word",
+        "word": "graduation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "毕业"
+          }
+        ],
+        "id": "e2f4fa10-9dfb-439a-8052-6b608daca999"
+      },
+      {
+        "type": "phrase",
+        "value": "graduation from",
+        "trans": "从……毕业",
+        "example": [
+          {
+            "value": "After graduation from high school, he was sent to the countryside to experience the life there.",
+            "trans": "高中毕业后，他被送去农村体验生活。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "undergraduate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "大学在校生，本科生"
+          }
+        ],
+        "id": "8c2e0c8a-54c2-4ddf-bc5d-074daf52a59e"
+      },
+      {
+        "type": "word",
+        "word": "postgraduate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "研究生"
+          }
+        ],
+        "id": "1b2916b7-b0c2-49a4-b052-cf739dc3f5e2"
+      }
+    ]
+  },
+  {
+    "id": "591973b1-7fd0-419b-8a63-241c61f455fc",
+    "word": "grain",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "greɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "谷物，粮食；谷粒，（沙、盐等的）粒"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1928a766-3baf-4b3a-8b68-abe1b84c5dd4",
+    "word": "grammar",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "ˈgræmə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "语法"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "grammatical",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "语法的"
+          }
+        ],
+        "id": "9c9793e9-6559-4d1d-ba8e-93b50218e862"
+      }
+    ]
+  },
+  {
+    "id": "b64fa330-b98d-445f-8f49-902f8ab9166b",
+    "word": "gram(me)",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "græm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "克"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "milligram(me)",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "毫克"
+          }
+        ],
+        "id": "f5a2f788-9636-4fa1-bb5d-c43533f480e4"
+      }
+    ]
+  },
+  {
+    "id": "34dfcabe-977f-4e11-88bd-c9445884b66d",
+    "word": "grand",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "grænd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "宏伟的；庄重的；重大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "56487774-740a-4c69-ada5-1da8c68b7e82",
+    "word": "granddaughter",
+    "sense": 1,
+    "page": 146,
+    "phonetic": "ˈgrænˌdɔːtə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（外）孙女"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c60b2e43-0a09-4ab4-968c-326fd94bb318",
+    "word": "grandfather",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrænˌfɑːðə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（外）祖父"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "361bf2eb-d398-44bf-891e-00a303b8ed33",
+    "word": "grandmother",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrænˌmʌðə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（外）祖母"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "915e85cc-c572-4b86-9634-abac8f4bbd52",
+    "word": "grandparent",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrænˌpeərənt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（外）祖父（母）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "great-grandparent",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（外）曾祖父（母）"
+          }
+        ],
+        "id": "4af6761b-df6e-4815-9004-7aa4a06f1ba7"
+      },
+      {
+        "type": "word",
+        "word": "grandchild",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（外）孙子（女）",
+            "form": "[pl.] grandchildren"
+          }
+        ],
+        "id": "1d0c9e7e-e5aa-41a8-a3be-15c53dd19a90"
+      },
+      {
+        "type": "word",
+        "word": "great-grandchild",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "曾（外）孙（女）"
+          }
+        ],
+        "id": "bdd53f4e-dc5e-4b13-b123-6d677a55d33b"
+      }
+    ]
+  },
+  {
+    "id": "2ad131c3-5214-4374-8efa-5b0494515cc8",
+    "word": "grandson",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrænsʌn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（外）孙子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bd7718b7-f0c2-4f23-88de-10e3438c8b09",
+    "word": "grape",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "greɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "葡萄（树）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0407112a-3f1e-4a1b-aeeb-665b72d6e042",
+    "word": "grasp",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "grɑːsp",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "抓住；理解，领会"
+      },
+      {
+        "type": "n",
+        "des": "抓住；理解，领会"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "65b1c84c-8e88-4c4b-b60f-e3208acc8d35",
+    "word": "grass",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "grɑːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "草；草地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "grassland",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "草原；牧场"
+          }
+        ],
+        "id": "567410c9-437a-478f-9173-51a339574540"
+      }
+    ]
+  },
+  {
+    "id": "6c32dd26-b3cb-4f24-9e80-743b08c41651",
+    "word": "grateful",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgreɪtfʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（表示）感激的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be grateful to sb. for",
+        "trans": "因……对某人表示感激",
+        "example": [
+          {
+            "value": "We are very grateful to the school library for providing us with many good books.",
+            "trans": "我们非常感谢校图书馆为我们提供许多好书。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dc36eff5-2252-487e-b240-dd7bd648b482",
+    "word": "gratitude",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrætɪtjuːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "感激（之情）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "72715a02-cb2a-46c0-ad46-47dd517edd3b",
+    "word": "grave",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "greɪv",
+    "trans": [
+      {
+        "type": "n",
+        "des": "墓（穴）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "34f712b1-2f7b-40e9-b575-a067beeced6e",
+    "word": "grave",
+    "sense": 2,
+    "page": 147,
+    "phonetic": "grev",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "严肃的；庄严的；严重的；重大的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4f49aef4-b031-4a7e-bcda-c93e1491657d",
+    "word": "gravity",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrævəti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "重力，引力；严肃；严重"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "da48037d-15c1-44e0-b65e-09b73409862b",
+    "word": "great",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "greɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "伟大的；巨大的；崇高的；（口）美妙的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "cbaa9923-681d-4fae-9120-c95e589fb258",
+    "word": "greedy",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgriːdi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "贪婪的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "greed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "贪婪"
+          }
+        ],
+        "id": "b24b4d79-a0db-42a1-9803-fdd31c8c0f71"
+      }
+    ]
+  },
+  {
+    "id": "feb2458c-2dc4-453e-8331-5c9045835420",
+    "word": "green",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "griːn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "绿色的；环保的"
+      },
+      {
+        "type": "n",
+        "des": "绿色；（城市）公共草地"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "85e80ef7-4bb4-40cb-8779-127feb5befd9",
+    "word": "greenhouse",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgriːnhaʊs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "温室"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "greenhouse gas/effect",
+        "trans": "温室气体/效应"
+      }
+    ]
+  },
+  {
+    "id": "c0dc1c84-d2a2-40f7-9dce-21090049d123",
+    "word": "greet",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "griːt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "问候；招呼"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "greeting",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "问候；招呼"
+          }
+        ],
+        "id": "394e2c0b-74fe-4655-8851-4bec52ad91ac"
+      }
+    ]
+  },
+  {
+    "id": "03cd535e-9e67-468c-88a5-3c9b932fd278",
+    "word": "grey, gray",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "greɪ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "灰色的；（头发）灰白的"
+      },
+      {
+        "type": "n",
+        "des": "灰色"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c6b7f316-07c0-44be-981f-fdae795c9353",
+    "word": "grocery",
+    "sense": 1,
+    "page": 147,
+    "phonetic": "ˈgrəʊsəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "食品杂货店；（用复数）食品杂货"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b147c07a-7c69-4b36-8ac6-2e0244a7b41b",
+    "word": "ground",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "graʊnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常与定冠词连用）地面；场地；（常用复数）根据，理由；立场，观点"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "hold one’s ground",
+        "trans": "坚持立场"
+      }
+    ]
+  },
+  {
+    "id": "33f18433-13d3-496b-9d03-8bf3ba396c0a",
+    "word": "group",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "gruːp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "组，群；团体"
+      },
+      {
+        "type": "v",
+        "des": "把……分组（或归类）；（使）聚集"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f7823188-ed24-4bf1-a88b-11156278d765",
+    "word": "grow",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "grəʊ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "种植"
+      },
+      {
+        "type": "vi",
+        "des": "生长，成长；增长；发展；变得"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "grow up",
+        "trans": "长大成人",
+        "example": [
+          {
+            "value": "Though he has grown up in the city, he doesn’t like fashion at all.",
+            "trans": "尽管在城市里长大，他却一点也不喜欢时髦。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "growing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不断增长的"
+          }
+        ],
+        "id": "e16d0f26-21aa-4add-90d1-ca03810f043b"
+      },
+      {
+        "type": "word",
+        "word": "growth",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "生长，成长；增长；发展"
+          }
+        ],
+        "id": "a5260bd0-3b2a-40ae-8907-0739071b8db3"
+      },
+      {
+        "type": "phrase",
+        "value": "with the growth of",
+        "trans": "随着……的增长、发展",
+        "example": [
+          {
+            "value": "With the growth of the population, many new problems have appeared in modern society.",
+            "trans": "随着人口的增长，现代社会已出现了许多新问题。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "grown-up",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "成年人"
+          }
+        ],
+        "id": "32b11821-0a5e-493f-a641-bdce49c95721"
+      }
+    ]
+  },
+  {
+    "id": "438cdfc6-b47a-43de-9cdb-46caa4c6c480",
+    "word": "guarantee",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "ˌgærənˈtiː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "保证；担保"
+      },
+      {
+        "type": "vt",
+        "des": "保证；担保"
+      },
+      {
+        "type": "n",
+        "des": "（产品的）保证书"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1ea25b44-1a23-48fd-b311-0def33598733",
+    "word": "guard",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "gɑːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "守卫"
+      },
+      {
+        "type": "v",
+        "des": "守卫"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5ccc68b0-a436-4958-afb3-b1a9355e2126",
+    "word": "guess",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "ges",
+    "trans": [
+      {
+        "type": "v",
+        "des": "猜测；推测"
+      },
+      {
+        "type": "n",
+        "des": "猜测；推测"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "937e1dde-a9f2-484f-bcdd-4ae5caa0c16f",
+    "word": "guest",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "gest",
+    "trans": [
+      {
+        "type": "n",
+        "des": "客人，宾客"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "guesthouse",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "宾馆，小型家庭旅馆"
+          }
+        ],
+        "id": "c9624394-92ed-49c1-9388-cce253f56f89"
+      }
+    ]
+  },
+  {
+    "id": "7e07e2b4-53e7-4742-a105-340a12f09acf",
+    "word": "guidance",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "ˈgaɪdəns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "指导；引导"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b3b06cd2-b2f9-4b24-adc6-92c9e1a9ad21",
+    "word": "guide",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "gaɪd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "指导；引导"
+      },
+      {
+        "type": "n",
+        "des": "指南；向导，导游"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "tour/tourist guide",
+        "trans": "导游"
+      },
+      {
+        "type": "word",
+        "word": "misguided",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "被误导的"
+          }
+        ],
+        "id": "8c0bf9e4-0178-4d8f-8bc8-daa2e67244eb"
+      },
+      {
+        "type": "word",
+        "word": "guidebook",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "（尤指旅行用的）指南"
+          }
+        ],
+        "id": "ca35dc4f-32d1-4118-a130-b4f603845d93"
+      }
+    ]
+  },
+  {
+    "id": "52a26338-21a7-410d-84c1-13d49624b7de",
+    "word": "guideline",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "ˈgaɪdlaɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（常用复数）指导方针"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5855c7f1-fbdf-45d3-8bee-f254ef2122bf",
+    "word": "guilty",
+    "sense": 1,
+    "page": 148,
+    "phonetic": "ˈgɪlti",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有罪的，有过失的；内疚的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be guilty of",
+        "trans": "犯……罪；有……过失",
+        "example": [
+          {
+            "value": "In court, they insisted that they were not guilty of robbery.",
+            "trans": "在法庭上，他们坚称自己没犯抢劫罪。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "feel guilty about",
+        "trans": "对……感到内疚",
+        "example": [
+          {
+            "value": "Don’t be always feeling guilty about it, for it is not your fault.",
+            "trans": "不要老是为那件事感到内疚，那不是你的错。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "guilt",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "罪行，过失；内疚"
+          }
+        ],
+        "id": "aeaa7eb3-6601-4a9f-b352-0218a94c6c70"
+      }
+    ]
+  },
+  {
+    "id": "c6f68a43-1796-4d45-9b5c-7e1042b27bdd",
+    "word": "guitar",
+    "sense": 1,
+    "page": 149,
+    "phonetic": "gɪˈtɑː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "吉他"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a1e063c2-c859-4132-b857-6dbda4c862ef",
+    "word": "gun",
+    "sense": 1,
+    "page": 149,
+    "phonetic": "gʌn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "枪；炮"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "17974a31-a9c3-492e-b0e2-64158852858a",
+    "word": "guy",
+    "sense": 1,
+    "page": 149,
+    "phonetic": "gaɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家伙；小伙子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f1f66b8a-c41c-4a22-815c-21ce06f1c115",
+    "word": "gym",
+    "sense": 1,
+    "page": 149,
+    "phonetic": "dʒɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "体育馆，健身房；体育，体操"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "189f6243-d743-42d5-99ae-04ac27b7b3b2",
+    "word": "gymnastics",
+    "sense": 1,
+    "page": 149,
+    "phonetic": "dʒɪmˈnæstɪks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "体操"
+      }
+    ],
+    "ext": []
+  }
+]

@@ -1,0 +1,4580 @@
+[
+  {
+    "id": "010f7942-f478-4c31-b89e-fd8264c06b9b",
+    "word": "fabric",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "ˈfæbrɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "织物；布料"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "57f51b1b-8c07-47ba-b048-ab2123b9d205",
+    "word": "face",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "feɪs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "脸，面孔；表面，正面"
+      },
+      {
+        "type": "v",
+        "des": "面向；面临；（使）面对"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in face of",
+        "trans": "面对",
+        "example": [
+          {
+            "value": "In face of danger, one must keep calm.",
+            "trans": "面对危险时必须保持冷静。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "to one’s face",
+        "trans": "当着某人的面"
+      },
+      {
+        "type": "phrase",
+        "value": "face to face (with ...)",
+        "trans": "（与……）面对面（作定语时用连字符形式）"
+      },
+      {
+        "type": "phrase",
+        "value": "face danger/difficulties",
+        "trans": "面对危险/困难"
+      },
+      {
+        "type": "phrase",
+        "value": "face up to",
+        "trans": "勇敢面对……"
+      },
+      {
+        "type": "phrase",
+        "value": "be faced with",
+        "trans": "面临……",
+        "example": [
+          {
+            "value": "After a rainstorm, they found themselves faced with a serious flood.",
+            "trans": "一场暴风雨后，他们发现自己面临着严重的水灾。"
+          },
+          {
+            "value": "After a rainstorm, they found a serious flood facing them.",
+            "trans": "一场暴风雨后，他们发现自己面临着严重的水灾。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "facial",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "脸部的"
+          }
+        ],
+        "id": "b6dd384e-8991-4bac-b66a-a9ab46c9adc3"
+      }
+    ]
+  },
+  {
+    "id": "ff861b37-c89c-4b6b-a903-caba72d7321e",
+    "word": "facilitate",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "fəˈsɪlɪteɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "促进；使便利"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9b14fc5f-f743-4938-aeea-efc0335e0edc",
+    "word": "facility",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "fəˈsɪləti",
+    "trans": [
+      {
+        "type": "n",
+        "des": "便利；（常用复数）设施，设备"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f53438fa-b900-42e9-911e-8e5ff8a7c367",
+    "word": "fact",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "fækt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "事实"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in fact = as a matter of fact",
+        "trans": "事实上；其实"
+      },
+      {
+        "type": "word",
+        "word": "factual",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "事实的；真实的"
+          }
+        ],
+        "id": "c3475708-4f4d-46bf-be14-9d81201607d1"
+      }
+    ]
+  },
+  {
+    "id": "57f4ce49-1d93-465e-82e5-3588869eb47c",
+    "word": "factor",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "ˈfæktə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "因素"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1a4bde76-b173-43a9-8b40-5ac8eea600c8",
+    "word": "factory",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "ˈfæktəri",
+    "trans": [
+      {
+        "type": "n",
+        "des": "工厂"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "11b6b9bd-426f-4c3d-87ee-e1d131dc9fe7",
+    "word": "fade",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "feɪd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）褪色；凋谢；衰退；（常与副词连用）逐渐消失"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "46e76c63-f951-481c-acfa-f5bec62b66fb",
+    "word": "fail",
+    "sense": 1,
+    "page": 124,
+    "phonetic": "feɪl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "失败；未能；（使）不及格；未通过（考试等）；衰退；使失望，有负于"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fail in",
+        "trans": "在……上失败",
+        "example": [
+          {
+            "value": "He has failed in his experiments many times, but he believes that failure is the mother of success.",
+            "trans": "他在实验中多次失败，但他相信失败是成功之母。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "fail to do",
+        "trans": "未能做",
+        "example": [
+          {
+            "value": "In the physics class, he failed to understand what Professor Wang was talking about.",
+            "trans": "物理课上，他没听懂王教授所讲的内容。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e877b761-9d5a-40ac-9d18-060166276578",
+    "word": "failure",
+    "sense": 1,
+    "page": 125,
+    "phonetic": "ˈfeɪljə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "失败（者）；未能；不及格；故障；衰竭"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "failure in",
+        "trans": "在……上的失败"
+      },
+      {
+        "type": "phrase",
+        "value": "(one’s) failure to do",
+        "trans": "（某人）未能做",
+        "example": [
+          {
+            "value": "Failure to think in English has made him make little progress in English.",
+            "trans": "没能用英语思考使他英语上的进步微乎其微。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "de3f1588-dc32-4f54-9e2a-5b5f540e4491",
+    "word": "faint",
+    "sense": 1,
+    "page": 125,
+    "phonetic": "feɪnt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "微弱的；暗淡的"
+      },
+      {
+        "type": "vi",
+        "des": "昏厥"
+      },
+      {
+        "type": "n",
+        "des": "昏厥"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c50f0725-8df4-4c0c-b4e5-77c4aa8b486c",
+    "word": "fair",
+    "sense": 1,
+    "page": 125,
+    "phonetic": "feə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "公平的，公正的；相当大（或多、好）的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fairness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "公平；公正"
+          }
+        ],
+        "id": "66f965c4-df7d-4248-8d2d-2db4fe237cdd"
+      },
+      {
+        "type": "word",
+        "word": "unfair",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不公平的；不公正的"
+          }
+        ],
+        "id": "0b7921d9-c92b-409c-b986-daf5c62be2e7"
+      }
+    ]
+  },
+  {
+    "id": "b5ff4883-9a23-4869-b4f1-bf3edcba4574",
+    "word": "fair",
+    "sense": 2,
+    "page": 125,
+    "phonetic": "feə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "定期集市；商品展览（或交易）会；义卖会"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f8c2fa50-1c22-470b-9cf0-090084fcb234",
+    "word": "faith",
+    "sense": 1,
+    "page": 125,
+    "phonetic": "feɪθ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "信任；信心；信念；（宗教）信仰；忠诚"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have/lose faith in",
+        "trans": "对……有/失去信心"
+      },
+      {
+        "type": "word",
+        "word": "faithful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "忠实的；忠诚的"
+          }
+        ],
+        "id": "d810a570-368c-4d2f-accf-471c9890bb92"
+      }
+    ]
+  },
+  {
+    "id": "e6899c29-838c-457b-b03f-6f79fca53b75",
+    "word": "fake",
+    "sense": 1,
+    "page": 125,
+    "phonetic": "feɪk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "假货，赝品"
+      },
+      {
+        "type": "adj",
+        "des": "假冒的；伪造的"
+      },
+      {
+        "type": "vt",
+        "des": "伪造；假装"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "86f7a78c-113a-4d5e-b789-f1a1e32b786c",
+    "word": "fall",
+    "sense": 1,
+    "page": 125,
+    "phonetic": "fɔːl",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "倒下；落下；下降"
+      },
+      {
+        "type": "n",
+        "des": "倒下；落下；下降"
+      },
+      {
+        "type": "vi",
+        "des": "变得"
+      },
+      {
+        "type": "n",
+        "des": "秋天，秋季"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fall apart = fall to pieces",
+        "trans": "破碎；破裂；解体；崩溃"
+      },
+      {
+        "type": "phrase",
+        "value": "fall off",
+        "trans": "跌落；减少，下降；衰退"
+      },
+      {
+        "type": "phrase",
+        "value": "fall on",
+        "trans": "落在（某一天）；（责任等）落在（某人）身上",
+        "example": [
+          {
+            "value": "My birthday falls on a Saturday this year.",
+            "trans": "我的生日今年正逢星期六。"
+          },
+          {
+            "value": "It will fall on the headmaster to make the decision.",
+            "trans": "决定将由校长来做。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "fall asleep/ill",
+        "trans": "入睡/生病",
+        "example": [
+          {
+            "value": "The children had fallen asleep before the performance ended.",
+            "trans": "演出还没有结束，孩子们就睡着了。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a48011f1-9347-4f35-b370-4ecd5a4bb70e",
+    "word": "false",
+    "sense": 1,
+    "page": 126,
+    "phonetic": "fɔːls",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "错误的；假的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f24fede5-6635-4004-ad3b-bc3dcc79abab",
+    "word": "familiar",
+    "sense": 1,
+    "page": 126,
+    "phonetic": "fəˈmɪljə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "熟悉的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "sb. be familiar with sth. = sth. be familiar to sb.",
+        "trans": "某人熟悉某物",
+        "example": [
+          {
+            "value": "The show started with a piece of music familiar to people in their fifties.",
+            "trans": "演出以一段五十多岁的人耳熟能详的经典音乐开始。"
+          },
+          {
+            "value": "The show started with a piece of music that people in their fifties are familiar with.",
+            "trans": "演出以一段五十多岁的人耳熟能详的经典音乐开始。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "familiarity",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "熟悉"
+          }
+        ],
+        "id": "90ad7a6b-1b11-4e79-94f9-f48c3f0da366"
+      },
+      {
+        "type": "word",
+        "word": "unfamiliar",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不熟悉的"
+          }
+        ],
+        "id": "5e7d5c82-0fd6-4594-a82d-0b62b429efb2"
+      }
+    ]
+  },
+  {
+    "id": "6a00d226-e3a3-4e4a-9b63-24b2f5b30db9",
+    "word": "family",
+    "sense": 1,
+    "page": 126,
+    "phonetic": "ˈfæməli",
+    "trans": [
+      {
+        "type": "n",
+        "des": "家庭"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "support/keep/raise a family",
+        "trans": "养家"
+      },
+      {
+        "type": "phrase",
+        "value": "extended/nuclear family",
+        "trans": "大/小家庭"
+      }
+    ]
+  },
+  {
+    "id": "e578b70e-bb31-463f-90e2-22d1de12bce1",
+    "word": "famous",
+    "sense": 1,
+    "page": 126,
+    "phonetic": "ˈfeɪməs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "著名的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be famous / well known for",
+        "trans": "因……而闻名",
+        "example": [
+          {
+            "value": "This area is famous for its beautiful scenery in the world.",
+            "trans": "该地区以其风光优美而闻名于世。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "be famous / well known as",
+        "trans": "作为……而闻名",
+        "example": [
+          {
+            "value": "He is famous as an outstanding scientist, but he isn’t interested in fame and wealth.",
+            "trans": "他作为一个杰出的科学家而闻名，但他却淡泊名利。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "world-famous",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "举世闻名的"
+          }
+        ],
+        "id": "25cfcde5-1c8b-403f-863b-3995036db177"
+      },
+      {
+        "type": "word",
+        "word": "fame",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "名声；名望"
+          }
+        ],
+        "id": "b0d33069-4f2c-4bd4-b7b3-2a0fef924733"
+      },
+      {
+        "type": "phrase",
+        "value": "have good/ill fame",
+        "trans": "名声好/坏"
+      }
+    ]
+  },
+  {
+    "id": "63260c6b-c727-4c11-9b50-86e3d550d1ea",
+    "word": "fan",
+    "sense": 1,
+    "page": 126,
+    "phonetic": "fæn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "风扇；扇子"
+      },
+      {
+        "type": "vt",
+        "des": "扇；激起",
+        "form": "-nn-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "220a4959-6120-4c2f-bed5-6c62180d1bdd",
+    "word": "fan",
+    "sense": 2,
+    "page": 126,
+    "phonetic": "fæn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（电影、体育等的）迷，狂热爱好者"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "481a4493-c807-4916-a320-223f79b6da2a",
+    "word": "fancy",
+    "sense": 1,
+    "page": 126,
+    "phonetic": "ˈfænsi",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "喜欢，想要；想象（力）"
+      },
+      {
+        "type": "n",
+        "des": "喜欢，想要；想象（力）"
+      },
+      {
+        "type": "adj",
+        "des": "精致的，花哨的；昂贵的，豪华的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d6b5ed72-a903-4966-becd-17869483c29e",
+    "word": "fantastic",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "fænˈtæstɪk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "幻想的；奇异的；极好的，了不起的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6d847b25-ce5c-4602-a066-69f492fdcc5c",
+    "word": "fantasy",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "ˈfæntəsi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "幻想"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "11a904fa-0ca2-4a9f-9381-31af9c6b983b",
+    "word": "far",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "fɑː(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "远的（地）",
+        "form": "farther, farthest 表“距离、时间”；further, furthest 表“程度”或“距离、时间”"
+      },
+      {
+        "type": "adv",
+        "des": "远的（地）",
+        "form": "farther, farthest 表“距离、时间”；further, furthest 表“程度”或“距离、时间”"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "far from + n./adj.",
+        "trans": "远非……",
+        "example": [
+          {
+            "value": "Animals are usually believed to be stupid and simple, but it is far from the truth.",
+            "trans": "动物通常被认为是愚昧和简单的，但事实远非如此。"
+          },
+          {
+            "value": "Despite the fact that the disease is spreading fast, treatment is still far from satisfactory.",
+            "trans": "尽管疾病肆虐，治疗却远不尽如人意。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "as far as",
+        "trans": "（连）到……程度，就……而言"
+      },
+      {
+        "type": "phrase",
+        "value": "as far as I know",
+        "trans": "据我所知",
+        "example": [
+          {
+            "value": "As far as I know, it is convenient to do shopping in that small city.",
+            "trans": "据我所知，在那座小城市里购物很方便。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "as far as I (can) remember",
+        "trans": "就我记忆所及"
+      },
+      {
+        "type": "phrase",
+        "value": "as far as I can see",
+        "trans": "就我看来"
+      },
+      {
+        "type": "phrase",
+        "value": "as far as",
+        "trans": "远达；与……一样远"
+      },
+      {
+        "type": "phrase",
+        "value": "so far",
+        "trans": "到目前为止（与现在完成时连用）"
+      },
+      {
+        "type": "phrase",
+        "value": "by far",
+        "trans": "远为（加强比较级、最高级）"
+      },
+      {
+        "type": "phrase",
+        "value": "carry ... too far",
+        "trans": "使……太过分"
+      },
+      {
+        "type": "word",
+        "word": "faraway",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "遥远的（置于名词前）"
+          }
+        ],
+        "id": "9e859da8-6d5f-43a9-9004-77a1b46f2edc"
+      },
+      {
+        "type": "word",
+        "word": "far-reaching",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（影响等）深远的，广泛的"
+          }
+        ],
+        "id": "f6a6f25d-7b57-4d9a-b50f-1d02b3c57c4c"
+      }
+    ]
+  },
+  {
+    "id": "4bc25a29-8119-4331-a626-949f91f775b5",
+    "word": "fare",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "feə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "车费；船费；飞机票价"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "118f1bd7-d08e-451e-a49d-e15788097ccd",
+    "word": "farewell",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "ˌfeəˈwel",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "告别（的）"
+      },
+      {
+        "type": "n",
+        "des": "告别（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fa8940e9-afe7-4217-969d-c46d432766f2",
+    "word": "farm",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "fɑːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "农场"
+      },
+      {
+        "type": "vi",
+        "des": "种田；务农"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "farming",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "农业"
+          }
+        ],
+        "id": "ac386ecb-203b-416c-96a4-a066b58234ab"
+      }
+    ]
+  },
+  {
+    "id": "67df5992-e452-41da-9ecf-0ea4a1d28c83",
+    "word": "farmer",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "ˈfɑːmə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "农民；农场主"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c143c3f9-7050-4fdd-b1f2-c52868ed68b6",
+    "word": "fascinating",
+    "sense": 1,
+    "page": 127,
+    "phonetic": "ˈfæsɪneɪtɪŋ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "迷人的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fascinate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "迷住，强烈地吸引"
+          }
+        ],
+        "id": "2454447e-7405-4177-a3d1-5031c364a965"
+      },
+      {
+        "type": "phrase",
+        "value": "be fascinated by/with",
+        "trans": "为……所迷",
+        "example": [
+          {
+            "value": "I was so fascinated by the sight that I could not take my eyes off it.",
+            "trans": "我完全被那景象迷住了，无法移开视线。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "fascination",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "吸引力；入迷；迷人的事物"
+          }
+        ],
+        "id": "55d1c609-365b-4896-95e3-a36c99e70cc3"
+      }
+    ]
+  },
+  {
+    "id": "9de080ce-7022-4306-9399-5bec6686a851",
+    "word": "fashion",
+    "sense": 1,
+    "page": 128,
+    "phonetic": "ˈfæʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "时尚；时装；方式"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in / out of fashion",
+        "trans": "流行/过时",
+        "example": [
+          {
+            "value": "This hairstyle is in fashion now while that one is out of fashion, and fashion is changing constantly like this.",
+            "trans": "这款发型正在流行，而那一款已不再时兴，时尚的潮流总是这样日新月异。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "follow (the) fashion",
+        "trans": "赶时髦，追求时尚"
+      },
+      {
+        "type": "phrase",
+        "value": "in (a) ... fashion",
+        "trans": "以……方式"
+      },
+      {
+        "type": "word",
+        "word": "fashionable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "流行的；时尚的；（赶）时髦的"
+          }
+        ],
+        "id": "721af9d9-d49d-412c-8fdb-0bfe0a8d2451"
+      },
+      {
+        "type": "word",
+        "word": "old-fashioned",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "老式的，过时的；守旧的"
+          }
+        ],
+        "id": "3b4c48dc-9486-4001-ab9c-82b0f21f0fb0"
+      }
+    ]
+  },
+  {
+    "id": "6f90dd53-7c9f-42d6-9534-cb4d2c16723a",
+    "word": "fast",
+    "sense": 1,
+    "page": 128,
+    "phonetic": "fɑːst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "快的（地）；牢固的（地）"
+      },
+      {
+        "type": "adv",
+        "des": "快的（地）；牢固的（地）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fasten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "系，系牢"
+          }
+        ],
+        "id": "2d2cee7d-a421-4c2b-823f-4ecb28b03fe7"
+      }
+    ]
+  },
+  {
+    "id": "8dc4976d-fc05-4265-8638-1921315ae34f",
+    "word": "fat",
+    "sense": 1,
+    "page": 128,
+    "phonetic": "fæt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "肥胖的；多脂肪的",
+        "form": "-tt-"
+      },
+      {
+        "type": "n",
+        "des": "脂肪；肥肉"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fatty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "多脂肪的"
+          }
+        ],
+        "id": "23f3c067-fde8-477e-b69e-39a467224861"
+      }
+    ]
+  },
+  {
+    "id": "978b9047-82a2-482e-9791-f8ea8f59feb6",
+    "word": "father",
+    "sense": 1,
+    "page": 128,
+    "phonetic": "ˈfɑːðə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "父亲（口语）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d8c8b5be-2639-4dc4-ae7f-2e84c0a51105",
+    "word": "fault",
+    "sense": 1,
+    "page": 128,
+    "phonetic": "fɔːlt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "过失，过错；缺点，缺陷"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "find fault with",
+        "trans": "找……的茬，挑……的毛病，对……吹毛求疵",
+        "example": [
+          {
+            "value": "He is always finding fault with the way I do things.",
+            "trans": "他总是对我的做法百般挑剔。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "faulty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有过失的；有毛病的"
+          }
+        ],
+        "id": "73cfa653-1ff9-42c4-b3f3-3eec2eec8962"
+      }
+    ]
+  },
+  {
+    "id": "766e426b-3d07-42bb-8063-84ce4157e799",
+    "word": "favo(u)r",
+    "sense": 1,
+    "page": 128,
+    "phonetic": "ˈfeɪvə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "恩惠；支持，赞同；偏爱"
+      },
+      {
+        "type": "vt",
+        "des": "支持，赞同；偏爱；有利于"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "do sb. a favor",
+        "trans": "帮某人一个忙",
+        "example": [
+          {
+            "value": "Since you’ll stay for another few days, do you mind doing me a favor again?",
+            "trans": "既然你要多待几天，你介意再帮我一个忙吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "ask a favor of sb.",
+        "trans": "请求某人的帮忙"
+      },
+      {
+        "type": "phrase",
+        "value": "in favor of",
+        "trans": "支持，赞同；有利于",
+        "example": [
+          {
+            "value": "Most students are in favor of the suggestion he put forward.",
+            "trans": "大多数学生都支持他提出的建议。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in one’s favor",
+        "trans": "对某人有利"
+      },
+      {
+        "type": "word",
+        "word": "favo(u)rable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "有利的"
+          }
+        ],
+        "id": "14b29ee6-5ac0-4dbe-b2d6-1b01b5e5a5c2"
+      },
+      {
+        "type": "word",
+        "word": "unfavo(u)rable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不利的"
+          }
+        ],
+        "id": "ba548daa-2f2d-4a5b-ac00-73c20d7ad964"
+      }
+    ]
+  },
+  {
+    "id": "0b3d4f6e-cb40-452d-bbf2-b217b167dbd9",
+    "word": "favo(u)rite",
+    "sense": 1,
+    "page": 129,
+    "phonetic": "ˈfeɪvərɪt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "最喜爱的"
+      },
+      {
+        "type": "n",
+        "des": "最喜爱的人（或物）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f9513da3-3d16-4bf5-84c8-dc699a87ec63",
+    "word": "fear",
+    "sense": 1,
+    "page": 129,
+    "phonetic": "fɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "害怕，恐惧；担心"
+      },
+      {
+        "type": "v",
+        "des": "害怕，恐惧；担心"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "for fear of/that",
+        "trans": "唯恐，以免",
+        "example": [
+          {
+            "value": "He went into the room on tiptoe for fear of waking up the sleeping child.",
+            "trans": "他蹑手蹑脚地走进房间，唯恐吵醒睡着的孩子。"
+          },
+          {
+            "value": "He went into the room on tiptoe for fear that he would wake up the sleeping child.",
+            "trans": "他蹑手蹑脚地走进房间，唯恐吵醒睡着的孩子。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "in fear of",
+        "trans": "在对……的担心中；在对……的恐惧中"
+      },
+      {
+        "type": "word",
+        "word": "fearful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可怕的；害怕的；担心的"
+          }
+        ],
+        "id": "f368b89a-35ad-462f-a90a-2023b21ed6d3"
+      },
+      {
+        "type": "word",
+        "word": "fearless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无畏的，勇敢的；不怕的"
+          }
+        ],
+        "id": "37251415-2f77-41cc-88f4-53a8a8d79676"
+      }
+    ]
+  },
+  {
+    "id": "1bf3ac2d-0ef5-4b4c-b60b-3aab9fa60283",
+    "word": "feature",
+    "sense": 1,
+    "page": 129,
+    "phonetic": "ˈfiːtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "特征；特写"
+      },
+      {
+        "type": "vt",
+        "des": "以……为特色；是……的特色"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a7b02dac-54b8-4d80-b06b-44b6cf643039",
+    "word": "fee",
+    "sense": 1,
+    "page": 129,
+    "phonetic": "fiː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（会费、入场费等）费；酬金；小费"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "bbdc3066-b62d-44a4-95d7-abbcf5b20992",
+    "word": "feed",
+    "sense": 1,
+    "page": 129,
+    "phonetic": "fiːd",
+    "trans": [
+      {
+        "type": "v",
+        "des": "喂（养）；进食；提供；将（信息）输入计算机；满足"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be fed up with",
+        "trans": "厌烦……",
+        "example": [
+          {
+            "value": "In the end, I just got fed up with his constant complaining.",
+            "trans": "他不停地发牢骚，终于使我厌烦了。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "feedback",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "反馈"
+          }
+        ],
+        "id": "c05a9154-7cee-4034-806d-360a0c423a85"
+      }
+    ]
+  },
+  {
+    "id": "672b6c18-c9d7-4dde-9e03-568b892b9903",
+    "word": "feel",
+    "sense": 1,
+    "page": 129,
+    "phonetic": "fiːl",
+    "trans": [
+      {
+        "type": "v",
+        "des": "感觉；觉得；摸索"
+      },
+      {
+        "type": "n",
+        "des": "感觉"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "feel like doing sth.",
+        "trans": "想要做某事",
+        "example": [
+          {
+            "value": "As it is sunny today, I feel like going for a picnic.",
+            "trans": "今天阳光明媚，我想去野餐。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "feel as if ...",
+        "trans": "感觉好像……"
+      },
+      {
+        "type": "phrase",
+        "value": "not feel oneself",
+        "trans": "感到身体不舒服"
+      }
+    ]
+  },
+  {
+    "id": "b59e2964-afde-4b64-8a2f-4bda9dc2c8b2",
+    "word": "feeling",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfiːlɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "感觉；（用复数）感情"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "447d3224-3fcb-454c-9971-8593df6c1c01",
+    "word": "fellow",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfeləʊ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "同伴，同事；家伙，小伙子"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ecab8b2-e173-4d3d-a303-2bd87a2d6ec4",
+    "word": "female",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfiːmeɪl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "女性（的）；雌性（的）"
+      },
+      {
+        "type": "n",
+        "des": "女性（的）；雌性（的）"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "79bfb39a-96bc-41a7-9cee-3a198c3a4784",
+    "word": "fence",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "fens",
+    "trans": [
+      {
+        "type": "n",
+        "des": "栅栏，围栏，篱笆；击剑术"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "439606e3-b0ab-4fd7-8bdb-f1de0554e224",
+    "word": "fertilizer",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfɜːtəlaɪzə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "肥料"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fertilize",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "为……施肥"
+          }
+        ],
+        "id": "70996e6b-c86e-4693-95b6-302f0c49c5e2"
+      },
+      {
+        "type": "word",
+        "word": "fertile",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "肥沃的；丰富的"
+          }
+        ],
+        "id": "39bb3690-be00-40a7-b0a3-2d9bbbe62f53"
+      }
+    ]
+  },
+  {
+    "id": "d783891d-996f-4c92-8fee-636960a69d98",
+    "word": "festival",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfestɪvəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "节日；（音乐、戏剧、电影等）节"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "the Dragon Boat Festival",
+        "trans": "端午节"
+      },
+      {
+        "type": "phrase",
+        "value": "the Mid-Autumn Festival",
+        "trans": "中秋节"
+      }
+    ]
+  },
+  {
+    "id": "def8a29d-6bbf-4219-b135-108d394f4192",
+    "word": "fetch",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "fetʃ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "去拿来（物）；去带来（人）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fetch sb. sth. = fetch sth. for sb.",
+        "trans": "去拿某物给某人"
+      }
+    ]
+  },
+  {
+    "id": "dec95a7c-9415-44a3-8147-1a0bd87bf567",
+    "word": "fever",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfiːvə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "发烧；狂热，兴奋"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have a (high) fever",
+        "trans": "发（高）烧"
+      }
+    ]
+  },
+  {
+    "id": "89f95a3a-bc62-4280-8393-ebdfb86881f7",
+    "word": "few",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "fjuː",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "（直接用）少数，一些，几个；（无冠词）很少，几乎没有"
+      },
+      {
+        "type": "pron",
+        "des": "（直接用）少数，一些，几个；（无冠词）很少，几乎没有"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "only a few",
+        "trans": "仅少数，只有几个"
+      },
+      {
+        "type": "phrase",
+        "value": "quite a few",
+        "trans": "相当多，不少"
+      }
+    ]
+  },
+  {
+    "id": "59fb5dd9-f430-4884-a440-2ad97b35f2bd",
+    "word": "fibre, fiber",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfaɪbə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "纤维；纤维制品；（食物的）纤维素"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "01bfa87c-6807-461f-867e-0a0b18c48f4f",
+    "word": "fiction",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "ˈfɪkʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（总称）小说；虚构（的事）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "science fiction",
+        "trans": "科幻小说"
+      },
+      {
+        "type": "word",
+        "word": "fictional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "虚构的；小说的"
+          }
+        ],
+        "id": "756b03d7-c237-4520-a8f7-2328133dca13"
+      },
+      {
+        "type": "word",
+        "word": "nonfiction",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "非小说类（写实）文学作品"
+          }
+        ],
+        "id": "b074718e-0987-4114-ba39-9649dfb7f02c"
+      }
+    ]
+  },
+  {
+    "id": "b2c80ee5-b0fc-46c7-8c4e-db179a497e25",
+    "word": "field",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "fiːld",
+    "trans": [
+      {
+        "type": "n",
+        "des": "旷野；（一块）田；场地；实地，野外；领域"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the field/area of",
+        "trans": "在……领域"
+      }
+    ]
+  },
+  {
+    "id": "4441b040-de0c-48eb-a6db-033a4be480fd",
+    "word": "fierce",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "fɪəs",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "凶猛的；猛烈的，激烈的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9d4d9f88-4201-4b95-a4cd-9439ab130dd9",
+    "word": "fight",
+    "sense": 1,
+    "page": 130,
+    "phonetic": "faɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "打架；战斗；斗争"
+      },
+      {
+        "type": "n",
+        "des": "打架；战斗；斗争"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fight (v. /n.) against",
+        "trans": "与……作斗争",
+        "example": [
+          {
+            "value": "He has been fighting against the disease for years.",
+            "trans": "好几年来，他一直在同疾病作斗争。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "fight off",
+        "trans": "击退，战胜"
+      }
+    ]
+  },
+  {
+    "id": "3c850762-56e7-495d-835b-005947bf2d2c",
+    "word": "figure",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "ˈfɪgə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "数字，数据；人影；体形；大人物"
+      },
+      {
+        "type": "vt",
+        "des": "认为；计算"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "public/historical figure",
+        "trans": "公众/历史人物"
+      },
+      {
+        "type": "phrase",
+        "value": "figure out",
+        "trans": "理解，弄清，想出；算出",
+        "example": [
+          {
+            "value": "Only by your own experience can you figure out how important volunteer work is!",
+            "trans": "只有通过亲身体验，你才能理解志愿服务有多么重要！"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "7c83de25-b752-4aa2-9954-528b593d07dd",
+    "word": "file",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "faɪl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "文件夹；档案"
+      },
+      {
+        "type": "vt",
+        "des": "把（文件等）归档"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "fa1809bb-5df8-4dc3-8d54-7b9c9ccbac93",
+    "word": "fill",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "fɪl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使充满；填补；满足（需要等）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fill ... with",
+        "trans": "使……充满……",
+        "example": [
+          {
+            "value": "It is no use just filling your mind with knowledge.",
+            "trans": "仅仅往大脑中蓄满知识是无用的。"
+          },
+          {
+            "value": "While you are watching the sun rising slowly, you will be filled with hope.",
+            "trans": "当你看着太阳冉冉升起的时候，心中就会充满希望。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "fill in/out",
+        "trans": "填写（表格等）"
+      }
+    ]
+  },
+  {
+    "id": "770b3963-13d1-447b-bc4b-bc659a1519f8",
+    "word": "film",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "fɪlm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "电影；胶片"
+      },
+      {
+        "type": "v",
+        "des": "拍摄（电影）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "make a film",
+        "trans": "拍电影"
+      }
+    ]
+  },
+  {
+    "id": "a8879935-4fa3-41ab-84c9-159b51d7df0c",
+    "word": "finally",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "ˈfaɪnəli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "最后"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "final",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "最后的"
+          },
+          {
+            "type": "n",
+            "des": "决赛"
+          }
+        ],
+        "id": "1759e046-24f6-4676-be71-d6b66858a845"
+      },
+      {
+        "type": "word",
+        "word": "semi-final",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "半决赛"
+          }
+        ],
+        "id": "5cae16c0-60a2-4639-a300-2d515a51cbfd"
+      }
+    ]
+  },
+  {
+    "id": "3644d618-f18a-4cea-a03d-19f0e01f1d1f",
+    "word": "finance",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "faɪˈnæns, fɪˈnæns",
+    "trans": [
+      {
+        "type": "n",
+        "des": "财政；金融；资金"
+      },
+      {
+        "type": "vt",
+        "des": "提供资金给……"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f3d93581-4760-4ff2-b4a2-25317547309e",
+    "word": "financial",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "faɪˈnænʃəl, fɪˈnænʃəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "财政的；金融的；经济的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a44d7a1d-e5a5-4155-99b3-d63c406a797d",
+    "word": "find",
+    "sense": 1,
+    "page": 131,
+    "phonetic": "faɪnd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "找到；发现"
+      },
+      {
+        "type": "n",
+        "des": "发现"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "find ... doing/done/adj.",
+        "trans": "发现……处于某种状态",
+        "example": [
+          {
+            "value": "Every time the mother came back home, she found him watching short videos on his cellphone.",
+            "trans": "每次母亲回到家里，都发现他在手机上刷短视频。"
+          },
+          {
+            "value": "He enjoyed laughing at others, only to find himself laughed at.",
+            "trans": "他喜欢嘲笑别人，结果发现自己被人嘲笑。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "find out",
+        "trans": "发现，找出，查明",
+        "example": [
+          {
+            "value": "Only through careful observation and analysis can we find out what the problem is.",
+            "trans": "只有通过仔细的观察和分析我们才能发现问题的所在。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "8d2987db-eac0-4608-95df-e16de641fc80",
+    "word": "finding",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "ˈfaɪndɪŋ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "发现"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b980865a-0d92-4de3-b692-84f444448c18",
+    "word": "fine",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "faɪn",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "好的；晴朗的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4c749f4c-a653-4387-93cf-2af419013a4e",
+    "word": "fine",
+    "sense": 2,
+    "page": 132,
+    "phonetic": "faɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "罚款"
+      },
+      {
+        "type": "vt",
+        "des": "罚款"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fine sb. some money for",
+        "trans": "因……对某人处以……的罚款",
+        "example": [
+          {
+            "value": "He was fined 200 yuan for parking against the traffic rules.",
+            "trans": "他因违章停车而被罚款200元。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eb87bcdf-15b6-4ffb-9d50-976eb70e0282",
+    "word": "finger",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "ˈfɪŋgə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "手指"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "7179b2bc-4eb1-410b-a270-e01b695da1cc",
+    "word": "finish",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "ˈfɪnɪʃ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "完成；结束"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "finish off",
+        "trans": "完成；结束；完全吃光"
+      },
+      {
+        "type": "word",
+        "word": "unfinished",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "未完成的"
+          }
+        ],
+        "id": "70667563-5a2f-42b0-bf3c-dde85ece71b5"
+      }
+    ]
+  },
+  {
+    "id": "127c0e5b-a6b6-4883-8127-a11d5276debb",
+    "word": "fire",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "ˈfaɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "火；炉火；火灾"
+      },
+      {
+        "type": "v",
+        "des": "（使）燃烧；开枪（炮）；解雇"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "catch fire",
+        "trans": "着火（表动作）"
+      },
+      {
+        "type": "phrase",
+        "value": "on fire",
+        "trans": "着火（表状态）"
+      },
+      {
+        "type": "word",
+        "word": "firefighter",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "消防员"
+          }
+        ],
+        "id": "950e84c6-a6ec-4fcc-9bc7-cfa2723c049b"
+      },
+      {
+        "type": "word",
+        "word": "fireworks",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "烟火，礼花",
+            "form": "[pl.]"
+          }
+        ],
+        "id": "ccf098a8-f26e-46d4-a9ee-ef65d1a94c44"
+      },
+      {
+        "type": "phrase",
+        "value": "let/set off fireworks",
+        "trans": "放烟花"
+      }
+    ]
+  },
+  {
+    "id": "ed2570ec-5b44-4065-9050-53da47e6d86d",
+    "word": "firm",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "fɜːm",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "坚定的；坚固的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "firmly believe that ... = hold a firm belief that ...",
+        "trans": "坚信……",
+        "example": [
+          {
+            "value": "We firmly believe that this hi-tech product will be accepted one day.",
+            "trans": "我们坚信这个高科技产品总有一天会被接受。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b142078b-0829-4465-815c-613d734d25c3",
+    "word": "firm",
+    "sense": 2,
+    "page": 132,
+    "phonetic": "fɜːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公司"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3ccd9396-8ade-4d26-bc54-ccc7a59c3cd2",
+    "word": "first",
+    "sense": 1,
+    "page": 132,
+    "phonetic": "fɜːst",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "第一"
+      },
+      {
+        "type": "adv",
+        "des": "第一"
+      },
+      {
+        "type": "n",
+        "des": "第一"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "first of all = to begin with = in the first place",
+        "trans": "首先，第一（用于列举理由）"
+      },
+      {
+        "type": "phrase",
+        "value": "at first",
+        "trans": "起先，最初"
+      },
+      {
+        "type": "phrase",
+        "value": "the first/last to do sth.",
+        "trans": "第一个/最后一个做某事",
+        "example": [
+          {
+            "value": "Film companies are racing to be the first to put his life story on the screen.",
+            "trans": "几家电影公司争着将他的生平抢先搬上荧幕。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1e1f32a3-6361-4d43-99c3-20c5fe596399",
+    "word": "fish",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "fɪʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "鱼；鱼肉",
+        "form": "[pl.] ~(es)"
+      },
+      {
+        "type": "v",
+        "des": "钓鱼；捕鱼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "b6268143-c4d6-4635-93fe-ec56780057f4",
+    "word": "fisherman",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "ˈfɪʃəmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "渔夫，渔民",
+        "form": "[pl.] -men"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "307f6e03-6776-4afa-a4bf-d6d600ebd8e6",
+    "word": "fist",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "fɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "拳头"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "67c8fac9-362d-48a3-b15d-8894ee09de49",
+    "word": "fit",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "fɪt",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）适合；（衣服）合身；适应；安装",
+        "form": "-tt-"
+      },
+      {
+        "type": "adj",
+        "des": "适合的；健康的",
+        "form": "fitter, fittest"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be fit for / to do",
+        "trans": "适合……",
+        "example": [
+          {
+            "value": "Not everyone is fit for the position as a salesman.",
+            "trans": "并非任何人都适合做推销员。"
+          },
+          {
+            "value": "Not everyone is fit to be a salesman.",
+            "trans": "并非任何人都适合做推销员。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "fitness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "健康；适合"
+          }
+        ],
+        "id": "5eac8f3d-44b2-44ff-a557-64af225a9bd2"
+      }
+    ]
+  },
+  {
+    "id": "5a6cc8e0-9516-4dc4-9b9c-1201e75cc653",
+    "word": "fix",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "fɪks",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使固定；安装；修理；解决"
+      },
+      {
+        "type": "n",
+        "des": "解决办法"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "keep/with one’s eyes fixed on",
+        "trans": "目不转睛地看着……",
+        "example": [
+          {
+            "value": "With/Keeping his eyes fixed on the photo album, he recalled much fun in his childhood.",
+            "trans": "他目不转睛地看着相册，想起了许多童年趣事。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "fixed",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "固定的"
+          }
+        ],
+        "id": "d6020eb0-af25-43a3-a3db-2ea896c0092e"
+      }
+    ]
+  },
+  {
+    "id": "414db553-ef9b-4163-8031-ba6de720e58e",
+    "word": "flag",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "flæg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "旗"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "8e2efe54-1fae-4322-8758-43daf4f3f2fe",
+    "word": "flame",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "fleɪm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "火焰"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "d1728b96-9309-4188-bcb3-0315a5f0e6f5",
+    "word": "flash",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "flæʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（使）闪光；（使）闪现"
+      },
+      {
+        "type": "v",
+        "des": "（使）闪光；（使）闪现"
+      },
+      {
+        "type": "n",
+        "des": "刹那，瞬间"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in a flash",
+        "trans": "转瞬间，转眼间"
+      }
+    ]
+  },
+  {
+    "id": "4ad166af-7224-476f-bad0-1d50a5637a69",
+    "word": "flat",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "flæt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "平的；平坦的",
+        "form": "flatter, flattest"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "flatten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "（使）变平"
+          }
+        ],
+        "id": "0f0243de-b7be-46e7-8d51-f9b9ca98415c"
+      }
+    ]
+  },
+  {
+    "id": "9f29605b-b891-428c-b53b-82dab1529f71",
+    "word": "flat",
+    "sense": 2,
+    "page": 133,
+    "phonetic": "flæt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "公寓"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9d0ee85f-2397-423b-885c-9ca5b39b2697",
+    "word": "flavo(u)r",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "ˈfleɪvə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "味道；风味；调味品"
+      },
+      {
+        "type": "vt",
+        "des": "给……调味"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6ad94694-97d6-4eb8-adc4-9140cae0237c",
+    "word": "flesh",
+    "sense": 1,
+    "page": 133,
+    "phonetic": "fleʃ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（人、动物的）肉；果肉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "35c01aed-db6e-49bb-a8d6-b4c460cfd250",
+    "word": "flexible",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "ˈfleksəbl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "易弯曲的，柔韧的；有弹性的，灵活的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a flexible schedule",
+        "trans": "灵活的日程安排"
+      },
+      {
+        "type": "word",
+        "word": "flexibility",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "柔韧性；灵活性"
+          }
+        ],
+        "id": "6554be8d-20e0-4a75-8389-ac0e56af29be"
+      }
+    ]
+  },
+  {
+    "id": "262fc03f-d129-4b7b-a3dd-9c74da9cde19",
+    "word": "flight",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "flaɪt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "航班；飞行"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f4454f97-ad5b-45be-ac31-6a7e4d9822ca",
+    "word": "float",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "fləʊt",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "漂浮；飘动"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a79b3069-452a-478c-b672-cffc4b452403",
+    "word": "flood",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "flʌd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "洪水"
+      },
+      {
+        "type": "v",
+        "des": "泛滥，淹没；涌入"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "a flood of",
+        "trans": "（如潮水般涌至）大量的"
+      }
+    ]
+  },
+  {
+    "id": "1e71bd97-4c43-44c8-bb01-1bfe34db43bd",
+    "word": "floor",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "flɔː(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "地板，地面；楼层"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5ef94d78-476e-49c3-ba3e-f4d28ea789b4",
+    "word": "flour",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "ˈflaʊə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "面粉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "03346fdb-e2d5-4044-bd4c-d5b39133a29f",
+    "word": "flow",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "fləʊ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "流动"
+      },
+      {
+        "type": "n",
+        "des": "流动"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "overflow",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "泛滥；溢出；充满"
+          },
+          {
+            "type": "n",
+            "des": "泛滥；溢出（物）"
+          }
+        ],
+        "id": "bc3a9db7-0c21-441b-bfd1-cb3372382a3c"
+      }
+    ]
+  },
+  {
+    "id": "8f5348b0-fe2a-405d-bf8b-64cc94527d2c",
+    "word": "flower",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "ˈflaʊə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "花"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3a8b634a-aa66-4273-bcf0-7e41289df41c",
+    "word": "flu",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "fluː",
+    "trans": [
+      {
+        "type": "n",
+        "des": "流感"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "have (the) flu",
+        "trans": "得了流感"
+      }
+    ]
+  },
+  {
+    "id": "6b29a62c-7dc6-455c-a2ae-d155eaa0efa4",
+    "word": "fluent",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "ˈfluːənt",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "流利的；流畅的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fluency",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "流利；流畅"
+          }
+        ],
+        "id": "fcd56fca-3a63-4507-a23f-a16c68a86f44"
+      }
+    ]
+  },
+  {
+    "id": "43f75670-dfda-4e01-b55c-c4166edc09e1",
+    "word": "fly",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "flaɪ",
+    "trans": [
+      {
+        "type": "vi",
+        "des": "飞，飞行；乘（或驾驶）飞机等"
+      },
+      {
+        "type": "vt",
+        "des": "使飞；驾驶（飞机等）；乘……的飞机"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a646686a-d319-4df1-99dc-23caf419e05f",
+    "word": "fly",
+    "sense": 2,
+    "page": 134,
+    "phonetic": "flaɪ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "苍蝇"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "87862e97-8e86-4d25-a74b-1944f78d4110",
+    "word": "focus",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "ˈfəʊkəs",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）聚焦；集中"
+      },
+      {
+        "type": "n",
+        "des": "焦点；焦距"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "focus on",
+        "trans": "集中注意力于……",
+        "example": [
+          {
+            "value": "Schools should focus on cultivating students’ love for science.",
+            "trans": "学校应该注重培养学生对科学的热爱。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "focus ... on",
+        "trans": "集中（注意力、精力等）于……"
+      }
+    ]
+  },
+  {
+    "id": "6c15c942-61c9-4aad-b654-f31103ce117b",
+    "word": "foggy",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "ˈfɒgi",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "有雾的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fog",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "雾"
+          }
+        ],
+        "id": "687a76e1-f348-41ff-bedf-8b363b2510ac"
+      },
+      {
+        "type": "phrase",
+        "value": "a heavy/thick fog",
+        "trans": "大雾，浓雾"
+      }
+    ]
+  },
+  {
+    "id": "dd8b0ba6-09c6-4518-86d5-fa1f85093d7b",
+    "word": "fold",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "fəʊld",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "折叠"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "unfold",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "（把折叠物）展开"
+          }
+        ],
+        "id": "2d175bcb-47c9-43a4-9c7e-09e24c74dc4d"
+      }
+    ]
+  },
+  {
+    "id": "b345fcdf-e54f-4a02-a004-e79297792b0a",
+    "word": "folk",
+    "sense": 1,
+    "page": 134,
+    "phonetic": "fəʊk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "民间的"
+      },
+      {
+        "type": "n",
+        "des": "人们",
+        "form": "[pl.]"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "folk music/song/culture",
+        "trans": "民乐/民歌/民俗文化"
+      }
+    ]
+  },
+  {
+    "id": "7fb7b79c-a700-4f9f-8be1-f01a111d71de",
+    "word": "follow",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "ˈfɒləʊ",
+    "trans": [
+      {
+        "type": "v",
+        "des": "跟随；遵照"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "as follows",
+        "trans": "如下所示",
+        "example": [
+          {
+            "value": "The reasons are (listed/demonstrated) as follows.",
+            "trans": "原因如下所示。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "following",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "下列的；接着的"
+          }
+        ],
+        "id": "1a46a8d7-9cc5-47f8-8c9d-fbe890bb44fb"
+      },
+      {
+        "type": "phrase",
+        "value": "in the following years",
+        "trans": "在接下来的几年内"
+      },
+      {
+        "type": "word",
+        "word": "follower",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "追随者"
+          }
+        ],
+        "id": "5a64d087-ccf5-43d3-bdf7-9d1bdaa4acd7"
+      }
+    ]
+  },
+  {
+    "id": "30ab4809-1d38-47cc-b7f0-7e42757caf54",
+    "word": "fond",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "fɒnd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "喜爱的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be fond of",
+        "trans": "喜欢，爱好",
+        "example": [
+          {
+            "value": "He is fond of chatting on the Internet in his spare time.",
+            "trans": "他在业余时间喜欢上网与人聊天。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2eff1ba9-079d-4031-bfe2-54a71ca164d4",
+    "word": "food",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "fuːd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "食物"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "seafood",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "海产食品，海味，海鲜"
+          }
+        ],
+        "id": "b8187687-2ef3-4500-9222-443fc732c9a6"
+      }
+    ]
+  },
+  {
+    "id": "0ef69ad6-dea7-4fe2-b4b3-1a0587ca83b1",
+    "word": "foolish",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "ˈfuːlɪʃ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "愚蠢的；荒谬的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fool",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "蠢人"
+          },
+          {
+            "type": "vt",
+            "des": "欺骗，愚弄"
+          }
+        ],
+        "id": "cac0674f-8c83-4398-85e0-aa2c35aebe62"
+      },
+      {
+        "type": "phrase",
+        "value": "make a fool of",
+        "trans": "愚弄，嘲笑"
+      },
+      {
+        "type": "phrase",
+        "value": "April Fools’ Day",
+        "trans": "愚人节"
+      }
+    ]
+  },
+  {
+    "id": "d61b856f-36b2-4864-8446-8d2b0ec3269e",
+    "word": "foot",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "fʊt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "脚",
+        "form": "[pl.] feet /fiːt/"
+      },
+      {
+        "type": "n",
+        "des": "英尺",
+        "form": "[pl.] feet 或 foot"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "16a787b0-0a43-4efd-b8b9-20153761b725",
+    "word": "football",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "ˈfʊtbɔːl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "足球（运动）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "footballer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "足球运动员"
+          }
+        ],
+        "id": "b56fbe5a-4151-46f9-a705-cb2d1b7090d3"
+      }
+    ]
+  },
+  {
+    "id": "17f427da-d6aa-49cc-8d45-d0cc8b1ae48b",
+    "word": "for",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "fɔː(r), fə(r)",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "为了；（用于固定词组）因为；赞成"
+      },
+      {
+        "type": "conj",
+        "des": "因为"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be for",
+        "trans": "赞成，支持",
+        "example": [
+          {
+            "value": "Most of the people who attended the meeting were not for the plan.",
+            "trans": "大多数与会人员不赞成此项计划。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da27d501-8ecd-4e45-8d9a-dbd10d94dbf5",
+    "word": "force",
+    "sense": 1,
+    "page": 135,
+    "phonetic": "fɔːs",
+    "trans": [
+      {
+        "type": "n",
+        "des": "力（量）；武力；军队"
+      },
+      {
+        "type": "vt",
+        "des": "强迫，迫使"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "force sb. to do sth.",
+        "trans": "强迫某人做某事",
+        "example": [
+          {
+            "value": "He was forced to quit school because his family was poor.",
+            "trans": "他因家境贫寒而不得不退学。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "force sth. on sb.",
+        "trans": "把某物强加于某人"
+      },
+      {
+        "type": "phrase",
+        "value": "the air force",
+        "trans": "空军"
+      },
+      {
+        "type": "word",
+        "word": "forceful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "强有力的；有说服力的"
+          }
+        ],
+        "id": "3223fa74-f4ec-475d-96aa-5ca2600b3cd4"
+      },
+      {
+        "type": "word",
+        "word": "enforce",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "实施，执行"
+          }
+        ],
+        "id": "3d82f2ae-04b0-4441-b8be-1364c23899b1"
+      },
+      {
+        "type": "word",
+        "word": "workforce",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "劳动力"
+          }
+        ],
+        "id": "1a397dc8-9e6c-4476-a83c-7e2c27608fe0"
+      }
+    ]
+  },
+  {
+    "id": "5b25c2c5-248c-47fb-a035-46444a8cd44b",
+    "word": "forecast",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "ˈfɔːkɑːst",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "预报；预测"
+      },
+      {
+        "type": "n",
+        "des": "预报；预测"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "weather forecast/report",
+        "trans": "天气预报"
+      }
+    ]
+  },
+  {
+    "id": "b2510ac2-1fe9-4219-ba2a-dae5d97363e9",
+    "word": "forehead",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "ˈfɒrɪd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "额，前额"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "58415cb2-979f-4a45-bb79-ca9c359ae8ac",
+    "word": "foreign",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "ˈfɒrən",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "外国的；对外的，外交的；外来的；陌生的；不相关的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "foreigner",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "外国人"
+          }
+        ],
+        "id": "0a616deb-f202-487c-9cf0-184fe7ceef0f"
+      }
+    ]
+  },
+  {
+    "id": "2e2e9e51-951d-441d-a6a6-41d784dc93d1",
+    "word": "forest",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "ˈfɒrɪst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "森林"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "rain forest",
+        "trans": "热带雨林"
+      }
+    ]
+  },
+  {
+    "id": "fcce4da6-4d24-46c9-afcc-6db7164b43ef",
+    "word": "forever",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "fəˈrevə(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "永远"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "3da7582f-fab1-415e-b8a5-ac7f8a58657e",
+    "word": "forget",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "fəˈget",
+    "trans": [
+      {
+        "type": "v",
+        "des": "忘记",
+        "form": "-tt-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "forget doing",
+        "trans": "忘记做过",
+        "example": [
+          {
+            "value": "Mum forgets buying cucumbers for the neighbor two days ago.",
+            "trans": "妈妈忘了两天前刚给邻居买过黄瓜。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "forget to do",
+        "trans": "忘记去做",
+        "example": [
+          {
+            "value": "I forgot to remind him of the time for the interview.",
+            "trans": "我忘了提醒他面试的时间。"
+          }
+        ]
+      },
+      {
+        "type": "word",
+        "word": "forgetful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "健忘的"
+          }
+        ],
+        "id": "6c59c3a4-8580-4162-9465-6b1ca280bef4"
+      },
+      {
+        "type": "word",
+        "word": "unforgettable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "难忘的"
+          }
+        ],
+        "id": "5d7b9540-2f78-4027-a247-b806a737fe77"
+      }
+    ]
+  },
+  {
+    "id": "075c5b13-bbfe-475b-90cc-38b11ec5da2b",
+    "word": "forgive",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "fəˈgɪv",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "原谅"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "forgive sb. for",
+        "trans": "原谅某人……",
+        "example": [
+          {
+            "value": "Even if he apologizes to me, I will never forgive him for being rude.",
+            "trans": "即使他向我道歉，我也决不会原谅他的无礼行为。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "da3a5fae-fbce-4264-9ea8-be1969a01d16",
+    "word": "fork",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "fɔːk",
+    "trans": [
+      {
+        "type": "n",
+        "des": "餐叉；（树的）分叉；（路、河等的）分岔"
+      },
+      {
+        "type": "vi",
+        "des": "分岔"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "e9d00e85-2d39-4f8a-bf44-79849efeb199",
+    "word": "form",
+    "sense": 1,
+    "page": 136,
+    "phonetic": "fɔːm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "形式；表格"
+      },
+      {
+        "type": "v",
+        "des": "形成"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the form of",
+        "trans": "以……的形式"
+      },
+      {
+        "type": "word",
+        "word": "formation",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "形成"
+          }
+        ],
+        "id": "aefac7b4-f9df-4710-a5eb-4e2328421efe"
+      },
+      {
+        "type": "word",
+        "word": "formative",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（性格）形成的"
+          }
+        ],
+        "id": "965b0e41-0e34-446c-b1d3-8d77e280505f"
+      }
+    ]
+  },
+  {
+    "id": "589b6961-ee3b-46a6-b3c8-46c337833df7",
+    "word": "formal",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "ˈfɔːməl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "正式的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "informal",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "非正式的"
+          }
+        ],
+        "id": "4d110e77-cee4-49e7-81f1-d5aa67e88893"
+      }
+    ]
+  },
+  {
+    "id": "ed5f21c4-b05f-44d6-b660-63ec8a02f058",
+    "word": "format",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "ˈfɔːmæt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "安排，设计；版式；【计】格式"
+      },
+      {
+        "type": "vt",
+        "des": "格式化；编排……的格式",
+        "form": "-ll-"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c0dc193f-f0bc-4587-aef9-79f152d18664",
+    "word": "former",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "ˈfɔːmə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "以前的"
+      },
+      {
+        "type": "adj",
+        "des": "（用定冠词）（两者中）前者（的）"
+      },
+      {
+        "type": "pron",
+        "des": "（用定冠词）（两者中）前者（的）"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "latter",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "（用定冠词）（两者中）后者（的）"
+          },
+          {
+            "type": "pron",
+            "des": "（用定冠词）（两者中）后者（的）"
+          }
+        ],
+        "id": "42d555a7-c9f6-4b07-89b7-324dd135b52b"
+      }
+    ]
+  },
+  {
+    "id": "8ade2262-31c5-4d7a-ae73-e8152213bee9",
+    "word": "fortunately",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "ˈfɔːtʃənətli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "幸运地"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "unfortunate",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不幸的；令人遗憾的"
+          }
+        ],
+        "id": "e8a196ea-f0d8-4858-9b8c-086c7085fc01"
+      },
+      {
+        "type": "word",
+        "word": "fortune",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "运气，命运；幸运；财产"
+          }
+        ],
+        "id": "830b60d4-bf82-4fc6-b301-64cdb2696740"
+      },
+      {
+        "type": "phrase",
+        "value": "make a fortune",
+        "trans": "发财"
+      },
+      {
+        "type": "word",
+        "word": "misfortune",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "不幸"
+          }
+        ],
+        "id": "27c20dca-2c74-42fe-a7f4-c09854c6d1df"
+      }
+    ]
+  },
+  {
+    "id": "f95b07b0-b992-4e60-a1ac-85f7a88868c2",
+    "word": "forward",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "ˈfɔːwəd",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "向前；提前"
+      },
+      {
+        "type": "adj",
+        "des": "向前的；提前的"
+      },
+      {
+        "type": "vt",
+        "des": "促进；发送；转交"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "0fdf7c92-b73b-43d2-9ef4-9b65a1d45a6e",
+    "word": "found",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "faʊnd",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "建立"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "founder",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "创建者"
+          }
+        ],
+        "id": "c130c364-08fd-4e24-ae5c-160f74a3f4fe"
+      }
+    ]
+  },
+  {
+    "id": "39e81d2d-1a7c-4a17-b339-ade03b95960e",
+    "word": "foundation",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "faʊnˈdeɪʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "建立；基础；基金（会）；（建筑物的）地基"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "lay a solid foundation for",
+        "trans": "为……奠定坚实的基础"
+      }
+    ]
+  },
+  {
+    "id": "d2c265e6-e5f4-4398-93d9-fb1312506680",
+    "word": "fountain",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "ˈfaʊntɪn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "喷泉；泉水；源泉"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "91056768-c753-4452-8aa7-7bfb28efd83c",
+    "word": "fox",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "fɒks",
+    "trans": [
+      {
+        "type": "n",
+        "des": "狐"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "a0ae0877-f4dc-48c6-bbca-4647af3f1cb7",
+    "word": "frank",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "fræŋk",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "坦白的，直率的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "to be frank",
+        "trans": "坦白说"
+      }
+    ]
+  },
+  {
+    "id": "f2056178-4de3-4841-9ccd-0b5e109b740c",
+    "word": "free",
+    "sense": 1,
+    "page": 137,
+    "phonetic": "friː",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "自由的；免费的"
+      },
+      {
+        "type": "adv",
+        "des": "免费地"
+      },
+      {
+        "type": "vt",
+        "des": "使自由，解放；使摆脱，解除"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be free to do sth.",
+        "trans": "可以自由地做某事",
+        "example": [
+          {
+            "value": "Are you free to arrange your leisure time?",
+            "trans": "你可以随意支配自己的业余时间吗？"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "free from/of",
+        "trans": "摆脱……的，没有……的",
+        "example": [
+          {
+            "value": "Many citizens favor the underground because it is free from the traffic jam.",
+            "trans": "许多市民青睐地铁，是因为它不会发生交通拥堵。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "free ... from/of",
+        "trans": "使……摆脱……，使……免除……",
+        "example": [
+          {
+            "value": "The center aims to free teenagers from Internet addiction.",
+            "trans": "这个中心的目的是使青少年戒除网瘾。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "set ... free",
+        "trans": "使……自由，释放"
+      },
+      {
+        "type": "phrase",
+        "value": "for free",
+        "trans": "免费地，无偿地"
+      },
+      {
+        "type": "word",
+        "word": "duty-free",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "免税的（地）"
+          },
+          {
+            "type": "adv",
+            "des": "免税的（地）"
+          }
+        ],
+        "id": "5e971b73-320b-4812-a8dc-e4595d07e09c"
+      },
+      {
+        "type": "word",
+        "word": "trouble-free",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无忧无虑的"
+          }
+        ],
+        "id": "807443db-720b-4d0d-a82f-405b565eaf72"
+      }
+    ]
+  },
+  {
+    "id": "6736f5a9-2472-46b3-9a28-dff8ffb2f159",
+    "word": "freedom",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfriːdəm",
+    "trans": [
+      {
+        "type": "n",
+        "des": "自由"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "freedom to do sth.",
+        "trans": "做某事的自由",
+        "example": [
+          {
+            "value": "The new exam system gives students more freedom to choose subjects and universities.",
+            "trans": "新的考试制度给了学生更多选择科目和大学的自由。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "b0d1c42a-74ae-4660-bca7-fccc5ad2d298",
+    "word": "freeze",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "friːz",
+    "trans": [
+      {
+        "type": "v",
+        "des": "（使）冰冻"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "frozen",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "冰冻的"
+          }
+        ],
+        "id": "64ec1c26-0271-4b7a-a439-9297c6d2522b"
+      },
+      {
+        "type": "word",
+        "word": "freezing",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "冰冷的"
+          },
+          {
+            "type": "n",
+            "des": "冰冻"
+          }
+        ],
+        "id": "bd73db63-7f66-471c-a404-f12ff9f12949"
+      },
+      {
+        "type": "word",
+        "word": "freezer",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "冷冻装置"
+          }
+        ],
+        "id": "6b25e7ec-fc4a-42e2-8e91-3fd930783e71"
+      }
+    ]
+  },
+  {
+    "id": "d2b271c4-513d-4217-a81d-abae93db91f5",
+    "word": "frequency",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfriːkwənsi",
+    "trans": [
+      {
+        "type": "n",
+        "des": "频繁；频率"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "236384af-238f-4fe0-92bd-c0a534487b79",
+    "word": "frequently",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfriːkwəntli",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "频繁地；经常"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "5e09c834-af2d-404d-b0d8-7231c45d2e48",
+    "word": "fresh",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "freʃ",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "新鲜的；新的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "2f049ca5-b067-4b61-8704-64e295b30fbe",
+    "word": "freshman",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfreʃmən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（大学、高中的）新生；新手",
+        "form": "[pl.] -men"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1874381a-4048-4fce-86b3-c726158742bc",
+    "word": "friction",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfrɪkʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "摩擦；摩擦力；冲突，不和"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "1949297e-1048-4f59-8ba8-27569ff33423",
+    "word": "fridge",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "frɪdʒ",
+    "trans": [
+      {
+        "type": "n",
+        "des": "冰箱；冷库"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "690484f5-9b6f-4872-a177-25850a90459a",
+    "word": "friend",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "frend",
+    "trans": [
+      {
+        "type": "n",
+        "des": "朋友"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "6cebdb22-e388-4e7e-ad17-108e3ecd631c",
+    "word": "friendly",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfrendli",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "友好的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "friendliness",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "友好"
+          }
+        ],
+        "id": "1566e7bb-2177-45bc-87e7-161dbe588626"
+      },
+      {
+        "type": "word",
+        "word": "unfriendly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "不友好的"
+          }
+        ],
+        "id": "b06a0108-955c-4796-8c45-24c2a7229bb0"
+      },
+      {
+        "type": "word",
+        "word": "eco-friendly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "生态友好的，环保的"
+          }
+        ],
+        "id": "d7997b17-26f7-4a74-8a95-dba8bb6a475a"
+      },
+      {
+        "type": "word",
+        "word": "user-friendly",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "用户友好的，好用的"
+          }
+        ],
+        "id": "cc04bfa4-bbec-4faa-8ac6-5df160bc95da"
+      }
+    ]
+  },
+  {
+    "id": "479311e3-5cbe-4408-91e4-a6fac94396c2",
+    "word": "friendship",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfrendʃɪp",
+    "trans": [
+      {
+        "type": "n",
+        "des": "友谊"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "enhance/promote friendship",
+        "trans": "增进友谊"
+      }
+    ]
+  },
+  {
+    "id": "eb1b6dd3-cdff-4770-b682-79a6419a2aba",
+    "word": "frightened",
+    "sense": 1,
+    "page": 138,
+    "phonetic": "ˈfraɪtənd",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "受惊的；害怕的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "frightening",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人惊恐的，令人害怕的"
+          }
+        ],
+        "id": "06e6c125-6492-463b-9f42-d3fc7044ed59"
+      },
+      {
+        "type": "word",
+        "word": "frighten",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "使惊恐，使害怕"
+          }
+        ],
+        "id": "d7151c46-4a50-4603-9a03-67804d01b8cd"
+      },
+      {
+        "type": "word",
+        "word": "fright",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "惊恐，害怕"
+          }
+        ],
+        "id": "4718f635-ac07-4409-a3f9-0c5ef59aa46b"
+      }
+    ]
+  },
+  {
+    "id": "033e71f5-488b-436a-93c7-a8b2dd98abca",
+    "word": "frog",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "frɒg",
+    "trans": [
+      {
+        "type": "n",
+        "des": "蛙"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "820af678-8cd8-4d0e-84df-8fb8ed477a51",
+    "word": "from",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "frɒm",
+    "trans": [
+      {
+        "type": "prep",
+        "des": "从……；来自于……"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "61c19805-b506-4d15-b1a0-a0308449b59c",
+    "word": "front",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "frʌnt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "前面；前线"
+      },
+      {
+        "type": "adj",
+        "des": "前面的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f2446fd6-7325-44f4-a255-4c08efda2e23",
+    "word": "frontier",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "ˈfrʌntɪə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "边界，边境；边疆；（知识的）前沿"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "14ade7ec-a086-4761-bf97-70d45cf03604",
+    "word": "frost",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "frɒst",
+    "trans": [
+      {
+        "type": "n",
+        "des": "霜；霜冻，严寒天气"
+      },
+      {
+        "type": "v",
+        "des": "（使）结霜"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "frosty",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "结霜的；霜冻的，严寒的"
+          }
+        ],
+        "id": "3cb5c6d9-ab1f-4ce3-adad-8555eefcf9cb"
+      }
+    ]
+  },
+  {
+    "id": "6ad11e52-6dc8-49b8-817a-2afe9036ca38",
+    "word": "fruit",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "fruːt",
+    "trans": [
+      {
+        "type": "n",
+        "des": "水果；果实；产物；成果"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "fruitful",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "富有成效的"
+          }
+        ],
+        "id": "24f1fa75-0665-420f-8b1f-a22a2ba46927"
+      },
+      {
+        "type": "word",
+        "word": "fruitless",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "无成效的"
+          }
+        ],
+        "id": "3de94976-6eed-45fd-abeb-41b8c8437d89"
+      }
+    ]
+  },
+  {
+    "id": "bb98b8b8-2b3f-4305-98bf-9d7356fd1e0f",
+    "word": "frustrate",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "frʌˈstreɪt",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "使受挫，挫败；使灰心"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "frustrated",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "受挫的；灰心的"
+          }
+        ],
+        "id": "355e3aec-8a1b-4e9a-aef8-8421cb3ce6bf"
+      },
+      {
+        "type": "word",
+        "word": "frustrating",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人受挫的；令人灰心的"
+          }
+        ],
+        "id": "b53406ce-9bba-472a-89cc-88cd8b86dafa"
+      },
+      {
+        "type": "word",
+        "word": "frustration",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "挫折；灰心"
+          }
+        ],
+        "id": "0afcc323-486c-436a-87e3-5e75fd70e6c4"
+      }
+    ]
+  },
+  {
+    "id": "f608937b-4254-4d50-931c-ac2526d7d5a5",
+    "word": "fry",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "fraɪ",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "油炸"
+      },
+      {
+        "type": "n",
+        "des": "油炸食品；（用复数）油炸土豆"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "4cecd158-6a95-4826-993b-aabf5d322600",
+    "word": "fuel",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "ˈfjuːəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "燃料"
+      },
+      {
+        "type": "v",
+        "des": "加燃料，加油；刺激"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "c88bac5f-18ac-4f85-b7bb-5de4d0e42b09",
+    "word": "fulfil(l)",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "fʊlˈfɪl",
+    "trans": [
+      {
+        "type": "vt",
+        "des": "履行；实现；完成；满足",
+        "form": "-ll-"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "fulfill one’s duty/promise",
+        "trans": "履行职责/承诺"
+      },
+      {
+        "type": "word",
+        "word": "fulfilling",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "令人满足的；使人有成就感的"
+          }
+        ],
+        "id": "60075901-004d-4e57-bc64-409679db6560"
+      },
+      {
+        "type": "word",
+        "word": "fulfil(l)ment",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "n",
+            "des": "满足感，成就感；履行，实现，完成，满足"
+          }
+        ],
+        "id": "4f4f364c-a3c4-49ac-8d4a-afed72b740bf"
+      }
+    ]
+  },
+  {
+    "id": "58259c9b-1542-463f-a554-0bf56d475c41",
+    "word": "full",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "fʊl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "充满的；充实的；完全的；饱的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "be full of",
+        "trans": "充满……",
+        "example": [
+          {
+            "value": "I like reading essays by famous people, which are full of man’s wisdom.",
+            "trans": "我喜欢读名家的文章，这些文章充满了人类的智慧。"
+          }
+        ]
+      },
+      {
+        "type": "phrase",
+        "value": "to the full/fullest",
+        "trans": "充分地；尽情地"
+      },
+      {
+        "type": "word",
+        "word": "fully",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adv",
+            "des": "充分地，完全地"
+          }
+        ],
+        "id": "4364c95b-4b41-4c95-8c4b-afa89f2a1b5a"
+      }
+    ]
+  },
+  {
+    "id": "48b7b1a9-d443-42f0-9414-6dc4a36c3883",
+    "word": "fun",
+    "sense": 1,
+    "page": 139,
+    "phonetic": "fʌn",
+    "trans": [
+      {
+        "type": "n",
+        "des": "乐趣；趣事"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "for fun",
+        "trans": "为了取乐；闹着玩"
+      },
+      {
+        "type": "phrase",
+        "value": "have fun (doing ...)",
+        "trans": "玩得开心"
+      },
+      {
+        "type": "phrase",
+        "value": "make fun of",
+        "trans": "取笑……"
+      }
+    ]
+  },
+  {
+    "id": "43899d6f-ffff-44a2-945a-65a5b24aace3",
+    "word": "function",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfʌŋkʃən",
+    "trans": [
+      {
+        "type": "n",
+        "des": "功能；作用"
+      },
+      {
+        "type": "vi",
+        "des": "运转；起作用"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "functional",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "功能的；起作用的"
+          }
+        ],
+        "id": "5af5f52a-63a9-4a21-805f-f804ee41da58"
+      }
+    ]
+  },
+  {
+    "id": "17f0e66b-5e24-4414-a532-071465167be0",
+    "word": "fund",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "fʌnd",
+    "trans": [
+      {
+        "type": "n",
+        "des": "资金；基金"
+      },
+      {
+        "type": "vt",
+        "des": "为……提供资金"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "refund",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "v",
+            "des": "退款"
+          },
+          {
+            "type": "n",
+            "des": "退款"
+          }
+        ],
+        "id": "3a741f9c-6dc3-4d60-8bbf-9fad540fb1a3"
+      },
+      {
+        "type": "word",
+        "word": "refundable",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "adj",
+            "des": "可退款的"
+          }
+        ],
+        "id": "f4137242-eee5-4a94-9994-ad3a01eff2de"
+      }
+    ]
+  },
+  {
+    "id": "6bb04b67-58c0-45e1-95aa-15e5e2e35016",
+    "word": "fundamental",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˌfʌndəˈmentəl",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "基本的，基础的；根本的；主要的，重要的"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "663c0f04-ffec-4779-96c1-f697e4462cf9",
+    "word": "funeral",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfjuːnərəl",
+    "trans": [
+      {
+        "type": "n",
+        "des": "葬礼"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "f87519b9-0649-4a07-a681-5ded719e0de7",
+    "word": "funny",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfʌni",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "滑稽的；好笑的",
+        "form": "funnier, funniest"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "684f29ef-9d2a-4f65-bff1-75da385eb9ce",
+    "word": "furniture",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfɜːnɪtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "（总称）家具"
+      }
+    ],
+    "ext": [
+      {
+        "type": "word",
+        "word": "furnish",
+        "sense": 1,
+        "trans": [
+          {
+            "type": "vt",
+            "des": "为（房间等）配备家具；装设备于；提供"
+          }
+        ],
+        "id": "d5934f64-8b0e-4776-bb08-346c4a7d41bf"
+      },
+      {
+        "type": "phrase",
+        "value": "furnished apartment",
+        "trans": "配有家具的公寓"
+      }
+    ]
+  },
+  {
+    "id": "24b55e14-dcf2-48e9-a233-65250fddec93",
+    "word": "further",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfɜːðə(r)",
+    "trans": [
+      {
+        "type": "adj",
+        "des": "进一步的（地）；更远的（地）"
+      },
+      {
+        "type": "adv",
+        "des": "进一步的（地）；更远的（地）"
+      },
+      {
+        "type": "adv",
+        "des": "此外，而且"
+      },
+      {
+        "type": "vt",
+        "des": "促进，推进"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "dcf2d1d0-ba92-492e-8ff3-31afeeb14fac",
+    "word": "furthermore",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfɜːðəmɔː(r)",
+    "trans": [
+      {
+        "type": "adv",
+        "des": "而且，此外"
+      }
+    ],
+    "ext": []
+  },
+  {
+    "id": "9142f498-2242-48e1-8893-a5fa2691517b",
+    "word": "future",
+    "sense": 1,
+    "page": 140,
+    "phonetic": "ˈfjuːtʃə(r)",
+    "trans": [
+      {
+        "type": "n",
+        "des": "将来，未来（直接用）；前途"
+      },
+      {
+        "type": "adj",
+        "des": "将来的，未来的"
+      }
+    ],
+    "ext": [
+      {
+        "type": "phrase",
+        "value": "in the future",
+        "trans": "在将来"
+      },
+      {
+        "type": "phrase",
+        "value": "in future = in the near future",
+        "trans": "在不久的将来"
+      },
+      {
+        "type": "phrase",
+        "value": "have a bright/brilliant future",
+        "trans": "前程光明"
+      }
+    ]
+  }
+]
