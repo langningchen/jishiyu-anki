@@ -135,17 +135,11 @@
     "des": "种类；多样化"
    }
   ],
-  "ext": [
+  "ext": [],
+  "example": [
    {
-    "type": "phrase",
-    "value": "a (wide/large/great) variety of",
-    "trans": "各种各样的……",
-    "example": [
-     {
-      "value": "There are a wide variety of Christmas cards on the shelf, which makes it hard for us to choose.",
-      "trans": "货架上圣诞卡种类繁多，令我们难以选择。"
-     }
-    ]
+    "value": "There are a wide variety of Christmas cards on the shelf, which makes it hard for us to choose.",
+    "trans": "货架上圣诞卡种类繁多，令我们难以选择。"
    }
   ]
  },
@@ -453,23 +447,12 @@
    {
     "type": "phrase",
     "value": "in view of",
-    "trans": "鉴于，考虑到"
+    "trans": "鉴于，考虑到 (v)"
    },
    {
     "type": "phrase",
     "value": "in one's view = from one's point of view",
     "trans": "依某人看来"
-   },
-   {
-    "type": "phrase",
-    "value": "view ... as",
-    "trans": "把……看作……",
-    "example": [
-     {
-      "value": "Curiosity and imagination are often viewed as the key to success.",
-      "trans": "好奇心和想象力常常被认为是成功的关键。"
-     }
-    ]
    },
    {
     "type": "word",
@@ -522,6 +505,12 @@
       "des": "观点"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "Curiosity and imagination are often viewed as the key to success.",
+    "trans": "好奇心和想象力常常被认为是成功的关键。"
    }
   ]
  },

@@ -66,8 +66,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "back up",
-        "trans": "支持"
+        "value": "back up / in support of",
+        "trans": "支持",
+        "word_ids": [
+          "56ca010c-14d1-4a30-a3f3-348c6fe0bf1f",
+          "ee406d8d-ee50-444f-bdd4-163c06a72d45"
+        ]
       }
     ]
   },
@@ -133,8 +137,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be bad for",
+        "value": "be bad for / do harm to = be harmful to",
         "trans": "对……有害",
+        "word_ids": [
+          "a6c0068d-52c6-4472-8412-36e0dd013f4f",
+          "0725293b-36aa-474c-bb33-0457e2dd16ab"
+        ],
         "example": [
           {
             "value": "Every drug has some side effects which may be bad for ones health.",
@@ -601,17 +609,11 @@
         "des": "障碍（物）；栅栏"
       }
     ],
-    "ext": [
+    "ext": [],
+    "example": [
       {
-        "type": "phrase",
-        "value": "a barrier to",
-        "trans": "对……的障碍",
-        "example": [
-          {
-            "value": "Lack of confidence is a psychological barrier to success.",
-            "trans": "缺乏信心是阻碍成功的心理因素。"
-          }
-        ]
+        "value": "Lack of confidence is a psychological barrier to success.",
+        "trans": "缺乏信心是阻碍成功的心理因素。"
       }
     ]
   },
@@ -742,7 +744,7 @@
       {
         "type": "phrase",
         "value": "on the basis of",
-        "trans": "根据……；基于……",
+        "trans": "根据……；基于…… (b)",
         "example": [
           {
             "value": "On the basis of those facts, we can reach the following conclusion.",
@@ -1191,7 +1193,7 @@
       {
         "type": "phrase",
         "value": "because of",
-        "trans": "因为",
+        "trans": "因为 (b)",
         "example": [
           {
             "value": "Because of the bad weather, the flight from Shanghai to Beijing was delayed nearly two hours.",
@@ -1609,7 +1611,7 @@
       {
         "type": "phrase",
         "value": "come into being",
-        "trans": "形成"
+        "trans": "形成 (b)"
       },
       {
         "type": "word",
@@ -1667,21 +1669,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "It is generally believed/considered/thought that ... = sth./sb. be generally believed/considered/thought to do",
-        "trans": "人们普遍认为……",
-        "example": [
-          {
-            "value": "It is generally believed that smoking does harm to health.",
-            "trans": "人们普遍认为吸烟有害健康。"
-          },
-          {
-            "value": "Smoking is generally believed to do harm to health.",
-            "trans": "人们普遍认为吸烟有害健康。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "believe in",
         "trans": "信任；相信……有价值；相信……的存在，信仰",
         "example": [
@@ -1707,6 +1694,16 @@
           }
         ],
         "id": "70c6f4e4-0612-40ee-966f-8c3fff67e59e"
+      }
+    ],
+    "example": [
+      {
+        "value": "It is generally believed that smoking does harm to health.",
+        "trans": "人们普遍认为吸烟有害健康。"
+      },
+      {
+        "value": "Smoking is generally believed to do harm to health.",
+        "trans": "人们普遍认为吸烟有害健康。"
       }
     ]
   },
@@ -1974,7 +1971,7 @@
       {
         "type": "phrase",
         "value": "at best",
-        "trans": "至多；充其量"
+        "trans": "至多；充其量 (b)"
       },
       {
         "type": "phrase",
@@ -2249,7 +2246,7 @@
       {
         "type": "phrase",
         "value": "give birth to",
-        "trans": "生……；产生……"
+        "trans": "生……；产生…… (b)"
       }
     ]
   },
@@ -2295,11 +2292,6 @@
       }
     ],
     "ext": [
-      {
-        "type": "phrase",
-        "value": "not a bit",
-        "trans": "一点也不"
-      },
       {
         "type": "phrase",
         "value": "do one’s bit",
@@ -2903,7 +2895,7 @@
       {
         "type": "phrase",
         "value": "booking office",
-        "trans": "售票处"
+        "trans": "售票处 (b)"
       },
       {
         "type": "word",
@@ -3379,7 +3371,7 @@
       {
         "type": "phrase",
         "value": "be bound to do",
-        "trans": "一定会……；有义务……"
+        "trans": "一定会……；有义务…… (b)"
       }
     ]
   },
@@ -3675,12 +3667,12 @@
       {
         "type": "phrase",
         "value": "break away from",
-        "trans": "从……逃离；从……脱离，与……断绝关系"
+        "trans": "从……逃离；从……脱离，与……断绝关系 (b)"
       },
       {
         "type": "phrase",
         "value": "break down",
-        "trans": "出故障；垮掉；崩溃"
+        "trans": "出故障；垮掉；崩溃 (b)"
       },
       {
         "type": "phrase",
@@ -3799,12 +3791,7 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "out of breath",
-        "trans": "喘不过气来"
-      },
-      {
-        "type": "phrase",
-        "value": "lose one’s breath",
+        "value": "lose one’s breath / out of breath",
         "trans": "喘不过气来"
       },
       {
@@ -3931,8 +3918,13 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "in brief",
-        "trans": "简言之"
+        "value": "in brief / in short / to put it simply",
+        "trans": "简言之",
+        "word_ids": [
+          "5df33877-b674-46a6-a0cd-7e529f217a0c",
+          "faf64fd5-5cd5-4752-8b9a-54ba364e5ced",
+          "917f9d43-16c2-4a57-bb14-26ff7ae90973"
+        ]
       }
     ]
   },
@@ -4004,7 +3996,7 @@
       {
         "type": "phrase",
         "value": "bring about",
-        "trans": "引起，导致"
+        "trans": "引起，导致 (b)"
       },
       {
         "type": "phrase",
@@ -4357,7 +4349,7 @@
       {
         "type": "phrase",
         "value": "be buried in = bury oneself in",
-        "trans": "埋头于……，专心于……",
+        "trans": "埋头于……，专心于…… (b)",
         "example": [
           {
             "value": "The writer was so buried in his writing that he forgot his serious illness.",
@@ -4459,7 +4451,7 @@
       {
         "type": "phrase",
         "value": "be busy with sth. / be busy doing",
-        "trans": "忙于……",
+        "trans": "忙于…… (b)",
         "example": [
           {
             "value": "Don’t disturb James, as he is busy practicing for the school concert.",
@@ -4519,7 +4511,7 @@
       {
         "type": "phrase",
         "value": "can do nothing but do",
-        "trans": "什么都不能做，只得……",
+        "trans": "什么都不能做，只得…… (b)",
         "example": [
           {
             "value": "We can do nothing but wait for further notice.",

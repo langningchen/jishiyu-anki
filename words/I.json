@@ -168,7 +168,7 @@
       {
         "type": "phrase",
         "value": "identify with",
-        "trans": "认同，与……产生共鸣",
+        "trans": "认同，与……产生共鸣 (i)",
         "example": [
           {
             "value": "She would only play a role if she could identify with the character.",
@@ -1774,18 +1774,13 @@
       {
         "type": "phrase",
         "value": "inquire about/wh-",
-        "trans": "询问，打听",
+        "trans": "询问，打听 (i)",
         "example": [
           {
             "value": "He called them several times to inquire about job possibilities.",
             "trans": "他给他们打了几次电话打听就业的可能性。"
           }
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "inquire into",
-        "trans": "调查"
       },
       {
         "type": "word",
@@ -2058,13 +2053,7 @@
         "des": "例子"
       }
     ],
-    "ext": [
-      {
-        "type": "phrase",
-        "value": "for instance",
-        "trans": "例如"
-      }
-    ]
+    "ext": []
   },
   {
     "id": "b7aa191e-a40d-416e-9ecd-9ab152bfda89",
@@ -2100,7 +2089,7 @@
       {
         "type": "phrase",
         "value": "instead of",
-        "trans": "（介）代替，而不是",
+        "trans": "（介）代替，而不是 (i)",
         "example": [
           {
             "value": "Instead of complaining about the failure, they trained even harder to win the next match.",
@@ -2406,26 +2395,11 @@
       {
         "type": "phrase",
         "value": "intend to do",
-        "trans": "打算做，计划做",
+        "trans": "打算做，计划做 (i)",
         "example": [
           {
             "value": "We intend to advertise our new product on TV.",
             "trans": "我们打算在电视上宣传我们的新产品。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "be intended for / to do",
-        "trans": "旨在……",
-        "example": [
-          {
-            "value": "The dictionary is intended for children, so it’s not suitable for you.",
-            "trans": "这本字典是给小孩用的，不适合你。"
-          },
-          {
-            "value": "This experiment is intended to test the theory that he put forward.",
-            "trans": "这个实验旨在验证他提出的理论。"
           }
         ]
       },
@@ -2440,6 +2414,16 @@
           }
         ],
         "id": "9632e9f4-bf89-420a-93ae-c9530ddd0186"
+      }
+    ],
+    "example": [
+      {
+        "value": "The dictionary is intended for children, so it’s not suitable for you.",
+        "trans": "这本字典是给小孩用的，不适合你。"
+      },
+      {
+        "value": "This experiment is intended to test the theory that he put forward.",
+        "trans": "这个实验旨在验证他提出的理论。"
       }
     ]
   },
@@ -2591,17 +2575,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "have/take/show (an) interest in",
-        "trans": "对……感兴趣",
-        "example": [
-          {
-            "value": "I have no interest in TV plays of this kind as they all follow the same pattern.",
-            "trans": "我对这类电视剧不感兴趣，因为它们千篇一律。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "lose interest in",
         "trans": "对……失去兴趣",
         "example": [
@@ -2650,7 +2623,7 @@
       },
       {
         "type": "phrase",
-        "value": "be/become interested in",
+        "value": "be/become interested in / have/take/show (an) interest in",
         "trans": "对……感兴趣",
         "example": [
           {
@@ -2670,6 +2643,12 @@
           }
         ],
         "id": "49893d79-ddf8-4384-b234-c94926b2e676"
+      }
+    ],
+    "example": [
+      {
+        "value": "I have no interest in TV plays of this kind as they all follow the same pattern.",
+        "trans": "我对这类电视剧不感兴趣，因为它们千篇一律。"
       }
     ]
   },
@@ -2748,8 +2727,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "on the Internet",
-        "trans": "在网上"
+        "value": "on the Internet / on the Web",
+        "trans": "在网上",
+        "word_ids": [
+          "428817c7-5463-4f2d-941f-708f04187b74",
+          "6fc00668-5081-45a1-86bc-ec3aa4549ca4"
+        ]
       }
     ]
   },
@@ -2847,7 +2830,7 @@
       {
         "type": "phrase",
         "value": "at (...) intervals",
-        "trans": "每隔……时间（或距离）；不时；间隔"
+        "trans": "每隔……时间（或距离）；不时；间隔 (i)"
       }
     ]
   },
@@ -3219,7 +3202,7 @@
       {
         "type": "phrase",
         "value": "involve sth. /sb. /doing",
-        "trans": "牵涉，涉及；包含，需要",
+        "trans": "牵涉，涉及；包含，需要 (i)",
         "example": [
           {
             "value": "His work involves examining the car which is damaged in a car accident.",

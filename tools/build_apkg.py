@@ -2,11 +2,11 @@
 """把 words/*.json 词库转成 Anki apkg 数据包。
 
 用法：
-    .venv/bin/python tools/build_apkg.py L 181 190      # 只做 L 字母 181~190 页（按 JSON 内 page 字段）
-    .venv/bin/python tools/build_apkg.py K              # K 字母全部页
-    .venv/bin/python tools/build_apkg.py                # 每个字母按 10 页一段全部生成
+    .venv/bin/python tools/build_apkg.py                # 生成包含全部页段牌组的单个汇总 apkg
+    BUILD_REVIEW_ONLY=1 .venv/bin/python tools/build_apkg.py   # 只写审阅文本
 
-牌组：每 10 页一个牌组，命名 及时雨::<lo>-<hi>（页段两端补足三位）
+汇总包内按每 10 页一个牌组，命名 及时雨::<lo>-<hi>（页段两端补足三位）。
+旧版按页段拆分的 apkg 已冻结保留，本脚本不会再改写它们。
 """
 import json
 import os
@@ -14,12 +14,14 @@ import re
 import shutil
 import sqlite3
 import sys
+import hashlib
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORDS_DIR = os.path.join(BASE, 'words')
 OUT_DIR = os.path.join(BASE, 'apkg')
 TMP_DIR = os.path.join(BASE, '.tmp_anki')
 REVIEW_DIR = os.path.join(BASE, '.review')
+GUID_MAP_PATH = os.path.join(BASE, 'tools', 'note_guids.json')
 # 尚未收全的页段，不整理不打包（当前无；171-180 已收全）
 SKIP_SPANS = []
 BOOK_END = 366
@@ -95,6 +97,32 @@ def ext_word(entry, ext):
 def sentence_chinese(example, word):
     """句子卡中文面：译文末尾附（对应单词）提示。"""
     return '%s（%s）' % (example['trans'], word)
+
+
+def phrase_wordid(entry, ext):
+    """词组卡的 WordID：合并后的词组以逗号连接多个词条 UUID，未合并时仍为主词条 UUID。"""
+    ids = ext.get('word_ids')
+    if ids:
+        return ','.join(ids)
+    return entry['id']
+
+
+def note_key(chinese, english, ctype, page, uid):
+    return '\x1f'.join([chinese, english, ctype, str(page), str(uid)])
+
+
+def load_guid_map():
+    if not os.path.exists(GUID_MAP_PATH):
+        return {}
+    with open(GUID_MAP_PATH, encoding='utf-8') as f:
+        return json.load(f)
+
+
+def guid_for(guids, key):
+    """优先使用既有笔记的 GUID（导入时原地更新、保留复习记录），缺失时给出稳定的兜底 GUID。"""
+    if key in guids:
+        return guids[key], False
+    return 'g' + hashlib.sha1(key.encode('utf-8')).hexdigest()[:10], True
 
 
 def render_txt(letter, data, lo, hi):
@@ -180,17 +208,23 @@ def ensure_notetype(col):
     return mm.by_name('Gaokao Vocabulary')
 
 
-def add_note(col, nt, deck_id, chinese, english, ctype, page, uid):
+def add_note(col, nt, deck_id, chinese, english, ctype, page, uid, guids=None, stats=None):
     note = col.new_note(nt)
     note['Chinese'] = chinese
     note['English'] = english
     note['Type'] = ctype
     note['Page'] = str(page)
     note['WordID'] = uid
+    if guids is not None:
+        key = note_key(chinese, english, ctype, page, uid)
+        guid, missing = guid_for(guids, key)
+        note.guid = guid
+        if stats is not None:
+            stats['guid_ok' if not missing else 'guid_fallback'] += 1
     col.add_note(note, deck_id)
 
 
-def build_span(col, letter, data, lo, hi):
+def build_span(col, letter, data, lo, hi, guids=None, stats=None):
     """letter 为 None 时，把该页段所有字母的词条写进同一个牌组。"""
     nt = ensure_notetype(col)
     if letter is None:
@@ -204,26 +238,26 @@ def build_span(col, letter, data, lo, hi):
         if not (lo <= page <= hi):
             continue
         add_note(col, nt, deck_id, '\n'.join(chinese_lines(entry)),
-                 '\n'.join(english_lines(entry)), 'word', page, entry['id'])
+                 '\n'.join(english_lines(entry)), 'word', page, entry['id'], guids, stats)
         total['word'] += 1
         for ex in entry.get('example', []):
             add_note(col, nt, deck_id, sentence_chinese(ex, entry['word']), ex['value'],
-                     'sentence', page, entry['id'])
+                     'sentence', page, entry['id'], guids, stats)
             total['sentence'] += 1
         for e in entry['ext']:
             if e['type'] == 'phrase':
                 add_note(col, nt, deck_id, e['trans'], e['value'],
-                         'phrase', page, entry['id'])
+                         'phrase', page, phrase_wordid(entry, e), guids, stats)
                 total['phrase'] += 1
             for ex in e.get('example', []):
                 add_note(col, nt, deck_id, sentence_chinese(ex, ext_word(entry, e)), ex['value'],
-                         'sentence', page, entry['id'])
+                         'sentence', page, entry['id'], guids, stats)
                 total['sentence'] += 1
         for e in entry['ext']:
             if e['type'] == 'word':
                 add_note(col, nt, deck_id,
                          '\n'.join('%s %s' % (POS_MAP[t['type']], clean_gloss(t['des'])) for t in e['trans']),
-                         e['word'], 'word', page, e['id'])
+                         e['word'], 'word', page, e['id'], guids, stats)
                 total['word'] += 1
     return deck_name, total
 
@@ -280,8 +314,9 @@ def main(argv):
     from anki import import_export_pb2 as pb
 
     args = argv[1:]
-    lo = int(args[0]) if args else None
-    hi = int(args[1]) if len(args) > 1 else None
+    if args:
+        print('不再支持按页段单独生成；旧版分包已冻结，直接运行即可生成包含全部页段的汇总包。')
+        return 2
 
     os.makedirs(OUT_DIR, exist_ok=True)
     os.makedirs(REVIEW_DIR, exist_ok=True)
@@ -291,17 +326,15 @@ def main(argv):
         print('words/ 下没有数据')
         return
     pages = sorted({e['page'] for e in data} | archived_pages())
-    if lo is None:
-        spans = []
-        for p in range(_span_start(pages[0]), pages[-1] + 1, SPAN):
-            if any(p <= x <= p + SPAN - 1 for x in pages):
-                end = p + SPAN - 1
-                if p <= BOOK_END <= end:
-                    end = BOOK_END
-                spans.append((p, end))
-    else:
-        spans = [(lo, hi)]
+    spans = []
+    for p in range(_span_start(pages[0]), pages[-1] + 1, SPAN):
+        if any(p <= x <= p + SPAN - 1 for x in pages):
+            end = p + SPAN - 1
+            if p <= BOOK_END <= end:
+                end = BOOK_END
+            spans.append((p, end))
 
+    build_spans = []
     for a, b in spans:
         in_span = sorted([e for e in data if a <= e['page'] <= b],
                          key=lambda e: (e['page'], e['word']))
@@ -323,35 +356,54 @@ def main(argv):
         txt_path = os.path.join(REVIEW_DIR, '%d-%d.txt' % (a, b))
         open(txt_path, 'w', encoding='utf-8').write(txt)
         print('review: %s (%d 字符)' % (txt_path, len(txt)))
-        if os.environ.get('BUILD_REVIEW_ONLY') == '1':
-            continue
+        build_spans.append((a, b, in_span))
 
-        workdir = os.path.join(TMP_DIR, '%d_%d' % (a, b))
-        shutil.rmtree(workdir, ignore_errors=True)
-        os.makedirs(workdir)
-        db_path = os.path.join(workdir, 'collection.anki2')
-        col = Collection(db_path)
-        try:
-            deck_name, total = build_span(col, None, in_span, a, b)
-        finally:
-            col.close()
-        pin_notetype_db(db_path)
-        col = Collection(db_path)
-        try:
-            start = _slug(in_span[0]['word'])
-            end = _slug(in_span[-1]['word'])
-            out = os.path.join(OUT_DIR, '%s %s-%s.apkg' % (span_label(a, b), start, end))
-            opts = pb.ExportAnkiPackageOptions()
-            opts.with_scheduling = False
-            opts.with_media = False
-            opts.with_deck_configs = True
-            col.export_anki_package(out_path=out, options=opts, limit=pb.ExportLimit())
-            print('%s: word=%d phrase=%d sentence=%d -> %s' % (
-                deck_name, total['word'], total['phrase'], total['sentence'], out))
-        finally:
-            col.close()
-        shutil.rmtree(workdir, ignore_errors=True)
+    if os.environ.get('BUILD_REVIEW_ONLY') == '1':
+        return 0
+
+    guids = load_guid_map()
+    if not guids:
+        print('提示：未找到 tools/note_guids.json，将使用稳定的兜底 GUID。')
+    stats = {'guid_ok': 0, 'guid_fallback': 0}
+    grand = {'word': 0, 'phrase': 0, 'sentence': 0}
+
+    workdir = os.path.join(TMP_DIR, 'combined')
+    shutil.rmtree(workdir, ignore_errors=True)
+    os.makedirs(workdir)
+    db_path = os.path.join(workdir, 'collection.anki2')
+    col = Collection(db_path)
+    try:
+        for a, b, in_span in build_spans:
+            deck_name, total = build_span(col, None, in_span, a, b, guids, stats)
+            for k in grand:
+                grand[k] += total[k]
+            print('%s: word=%d phrase=%d sentence=%d' % (
+                deck_name, total['word'], total['phrase'], total['sentence']))
+    finally:
+        col.close()
+    pin_notetype_db(db_path)
+    col = Collection(db_path)
+    try:
+        ordered = sorted(data, key=lambda e: (e['page'], e['word']))
+        start = _slug(ordered[0]['word'])
+        end = _slug(ordered[-1]['word'])
+        lo, hi = spans[0][0], spans[-1][1]
+        out = os.path.join(OUT_DIR, '%s %s-%s.apkg' % (span_label(lo, hi), start, end))
+        opts = pb.ExportAnkiPackageOptions()
+        opts.with_scheduling = False
+        opts.with_media = False
+        opts.with_deck_configs = True
+        col.export_anki_package(out_path=out, options=opts, limit=pb.ExportLimit())
+        print('汇总包: word=%d phrase=%d sentence=%d -> %s' % (
+            grand['word'], grand['phrase'], grand['sentence'], out))
+        print('GUID: 复用=%d 兜底=%d' % (stats['guid_ok'], stats['guid_fallback']))
+        if stats['guid_fallback']:
+            print('警告：有 %d 张卡片未在 tools/note_guids.json 中找到 GUID，使用了兜底值。' % stats['guid_fallback'])
+    finally:
+        col.close()
+    shutil.rmtree(workdir, ignore_errors=True)
+    return 0
 
 
 if __name__ == '__main__':
-    main(sys.argv)
+    sys.exit(main(sys.argv) or 0)

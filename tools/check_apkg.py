@@ -29,6 +29,7 @@ EN_WORD = re.compile(r'[A-Za-z]{2,}')
 FW = re.compile(r'[\u3000-\u303f\uff00-\uffef]')
 LATIN_TOKEN = re.compile(r"[A-Za-z][A-Za-z'’-]*")
 UUID4 = re.compile(r'^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$')
+HINT_RE = re.compile(r' \(([a-z])\)$')
 
 errors = []
 warnings = []
@@ -117,7 +118,30 @@ def check_entry(entry, letter, idx):
             if not e.get('trans') or not CN.search(e['trans']):
                 err('%s: phrase 缺中文 %r' % (tag, e.get('value')))
             else:
-                check_phrase_chinese(e['trans'], tag)
+                trans = e['trans']
+                m = HINT_RE.search(trans)
+                if m:
+                    if e.get('word_ids'):
+                        err('%s: 合并词组不应带首字母提示 %r' % (tag, trans))
+                    elif m.group(1) != entry['word'][:1].lower():
+                        err('%s: 词组首字母提示应为 (%s)，实际 %r' % (
+                            tag, entry['word'][:1].lower(), trans))
+                    face_trans = trans[:m.start()]
+                else:
+                    face_trans = trans
+                check_phrase_chinese(face_trans, tag)
+            wids = e.get('word_ids')
+            if wids is not None:
+                if not isinstance(wids, list) or len(wids) < 2:
+                    err('%s: merged 词组 word_ids 至少需要 2 个 id %r' % (tag, wids))
+                else:
+                    if len(set(wids)) != len(wids):
+                        err('%s: merged 词组 word_ids 重复 %r' % (tag, wids))
+                    for wid in wids:
+                        if not UUID4.match(str(wid)):
+                            err('%s: merged 词组 word_ids 含非法 id %r' % (tag, wid))
+                    if entry.get('id') not in wids:
+                        err('%s: merged 词组 word_ids 未包含宿主词条 id' % tag)
         elif e.get('type') == 'word':
             if not e.get('word'):
                 err('%s: 派生词缺 word' % tag)
@@ -181,18 +205,19 @@ def read_apkg(path):
     open(tmp, 'wb').write(raw)
     con = sqlite3.connect(tmp)
     con.create_collation('unicase', lambda a, b: (a > b) - (a < b))
-    rows = [r[0] for r in con.execute('select flds from notes')]
+    rows = [r for r in con.execute(
+        'select n.flds, d.name from notes n join cards c on c.nid=n.id join decks d on d.id=c.did')]
     decks = [r[0] for r in con.execute('select name from decks')]
     con.close()
     os.unlink(tmp)
     notes = []
-    for f in rows:
+    for f, deck in rows:
         p = f.split('\x1f')
         if len(p) < 5:
             err('%s: 字段数不足 %r' % (path, f[:60]))
             continue
         notes.append({'chinese': p[0], 'english': p[1], 'type': p[2],
-                      'page': p[3], 'wordid': p[4]})
+                      'page': p[3], 'wordid': p[4], 'deck': deck})
     return notes, decks
 
 
@@ -317,17 +342,22 @@ def sentence_chinese(example, word):
     return '%s（%s）' % (example['trans'], word)
 
 
-def expected_cards(letter, data, lo, hi):
+def phrase_wordid(entry, ext):
+    ids = ext.get('word_ids')
+    if ids:
+        return ','.join(ids)
+    return entry['id']
+
+
+def expected_cards(data):
     word, phrase, sentence = {}, {}, {}
     for entry in data:
-        if not (lo <= entry['page'] <= hi):
-            continue
         word[entry['id']] = entry
         for ex in entry.get('example', []):
             sentence[(entry['id'], ex['value'])] = (ex, entry['word'])
         for e in entry['ext']:
             if e['type'] == 'phrase':
-                phrase[(entry['id'], e['value'])] = e
+                phrase[(phrase_wordid(entry, e), e['value'], e['trans'])] = (e, entry)
             if e['type'] == 'word':
                 word[e['id']] = e
             for ex in e.get('example', []):
@@ -345,23 +375,34 @@ def span_label(lo, hi):
     return '%03d-%03d' % (lo, hi)
 
 
-def apkg_path(letter, data, lo, hi):
-    in_span = sorted([e for e in data if lo <= e['page'] <= hi], key=lambda e: (e['page'], e['word']))
-    if not in_span:
-        return None
+def page_span(page):
+    lo = ((page - 1) // SPAN) * SPAN + 1
+    hi = lo + SPAN - 1
+    if lo <= 366 <= hi:
+        hi = 366
+    return lo, hi
+
+
+def combined_apkg_path(data):
+    ordered = sorted(data, key=lambda e: (e['page'], e['word']))
+    pages = sorted({e['page'] for e in data} | archived_pages())
+    spans = []
+    for p in range(((pages[0] - 1) // SPAN) * SPAN + 1, pages[-1] + 1, SPAN):
+        if any(p <= x <= p + SPAN - 1 for x in pages):
+            end = min(p + SPAN - 1, 366) if p <= 366 <= p + SPAN - 1 else p + SPAN - 1
+            spans.append((p, end))
+    lo, hi = spans[0][0], spans[-1][1]
     return os.path.join(APKG_DIR, '%s %s-%s.apkg' % (
-        span_label(lo, hi), _slug(in_span[0]['word']), _slug(in_span[-1]['word'])))
+        span_label(lo, hi), _slug(ordered[0]['word']), _slug(ordered[-1]['word'])))
 
 
-def check_apkg(letter, data, lo, hi):
-    path = apkg_path(letter, data, lo, hi)
-    if path is None:
-        return None
+def check_apkg(data):
+    path = combined_apkg_path(data)
     res = read_apkg(path)
     if res is None:
         return None
     notes, decks = res
-    exp_word, exp_phrase, exp_sentence = expected_cards(letter, data, lo, hi)
+    exp_word, exp_phrase, exp_sentence = expected_cards(data)
 
     seen_word, seen_phrase, seen_sentence = set(), set(), set()
     by_type = {'word': 0, 'phrase': 0, 'sentence': 0}
@@ -374,19 +415,34 @@ def check_apkg(letter, data, lo, hi):
         tag = '%s[%s %s]' % (os.path.basename(path), t, n['english'][:30].replace('\n', ' '))
         check_chinese_field(n, tag)
         check_english_field(n, tag)
-        if not UUID4.match(n['wordid']):
+        ids = n['wordid'].split(',')
+        if not all(UUID4.match(x) for x in ids):
             err('%s: WordID 非法 %r' % (tag, n['wordid']))
+        elif t != 'phrase' and len(ids) != 1:
+            err('%s: 非词组卡只能有单个 WordID %r' % (tag, n['wordid']))
+        elif t == 'phrase' and len(set(ids)) != len(ids):
+            err('%s: 词组卡 WordID 重复 %r' % (tag, n['wordid']))
         try:
             page = int(n['page'])
         except ValueError:
             err('%s: Page 非数字 %r' % (tag, n['page']))
             continue
-        if not (lo <= page <= hi):
-            err('%s: Page %d 不在 %d-%d 区间内' % (tag, page, lo, hi))
+        if not (1 <= page <= 366):
+            err('%s: Page %d 不在 1-366 区间内' % (tag, page))
+            continue
+        want_deck = '及时雨\x1f%s' % span_label(*page_span(page))
+        if n.get('deck') != want_deck:
+            err('%s: 卡片所在牌组应为 %r，实际 %r' % (tag, want_deck, n.get('deck')))
         if t == 'word':
             seen_word.add(n['wordid'])
         elif t == 'phrase':
-            seen_phrase.add((n['wordid'], n['english']))
+            key = (n['wordid'], n['english'], n['chinese'])
+            seen_phrase.add(key)
+            exp = exp_phrase.get(key)
+            if exp is not None:
+                e, _entry = exp
+                if n['chinese'] != e['trans']:
+                    err('%s: 词组中文不符，期望 %r，实际 %r' % (tag, e['trans'], n['chinese']))
         else:
             seen_sentence.add((n['wordid'], n['english']))
             exp = exp_sentence.get((n['wordid'], n['english']))
@@ -409,9 +465,14 @@ def check_apkg(letter, data, lo, hi):
     for wid, v in list(set(exp_sentence) - seen_sentence)[:10]:
         err('%s: 缺例句卡 %r' % (os.path.basename(path), v[:40]))
 
-    want_deck = '及时雨\x1f%s' % span_label(lo, hi)
-    if want_deck not in decks:
-        err('%s: 缺牌组 %r' % (os.path.basename(path), want_deck))
+    pages = sorted({e['page'] for e in data} | archived_pages())
+    want_decks = set()
+    for p in pages:
+        want_decks.add('及时雨\x1f%s' % span_label(*page_span(p)))
+    for d in sorted(want_decks - set(decks)):
+        err('%s: 缺牌组 %r' % (os.path.basename(path), d))
+    for d in sorted(set(decks) - want_decks - {'Default', '及时雨'}):
+        err('%s: 多余牌组 %r' % (os.path.basename(path), d))
 
     return {'notes': len(notes), 'by_type': by_type,
             'expected': {'word': len(exp_word), 'phrase': len(exp_phrase),
@@ -423,36 +484,20 @@ SKIP_SPANS = []
 
 def main(argv):
     args = argv[1:]
+    if args:
+        print('已改为校验单个汇总 apkg，不再接受位置参数。')
+        return 2
     for f in sorted(os.listdir(WORDS_DIR)):
         if f.endswith('.json'):
             check_corpus(os.path.splitext(f)[0])
     data = load_all()
     check_archives(data)
     check_global_ids(data)
-    pages = sorted({e['page'] for e in data} | archived_pages())
-    if args:
-        lo = int(args[0])
-        hi = int(args[1]) if len(args) > 1 else lo + SPAN - 1
-        spans = [(lo, hi)]
-    else:
-        spans = []
-        for p in range(((pages[0] - 1) // SPAN) * SPAN + 1, pages[-1] + 1, SPAN):
-            if any(p <= x <= p + SPAN - 1 for x in pages):
-                end = min(p + SPAN - 1, 366) if p <= 366 <= p + SPAN - 1 else p + SPAN - 1
-                spans.append((p, end))
-    for lo, hi in spans:
-        if SKIP_SPANS and any(x <= lo and hi <= y for x, y in SKIP_SPANS):
-            print('%d-%d: 在跳过列表内' % (lo, hi))
-            continue
-        missing = [x for x in range(lo, hi + 1) if x not in pages]
-        if missing:
-            print('%d-%d: 缺页 %s，未拍完，跳过' % (lo, hi, ','.join(map(str, missing))))
-            continue
-        stat = check_apkg(None, data, lo, hi)
-        if stat:
-            print('%d-%d → 卡片 %d (word %d / phrase %d / sentence %d)，期望 %s' % (
-                lo, hi, stat['notes'], stat['by_type']['word'],
-                stat['by_type']['phrase'], stat['by_type']['sentence'], stat['expected']))
+    stat = check_apkg(data)
+    if stat:
+        print('汇总包 → 卡片 %d (word %d / phrase %d / sentence %d)，期望 %s，牌组 %d 个' % (
+            stat['notes'], stat['by_type']['word'], stat['by_type']['phrase'],
+            stat['by_type']['sentence'], stat['expected'], len(stat['decks'])))
     if errors:
         print('\n错误 %d 条：' % len(errors))
         for e in errors[:60]:

@@ -101,8 +101,12 @@
    },
    {
     "type": "phrase",
-    "value": "for lack of",
+    "value": "in the absence of / for lack of",
     "trans": "因缺乏……",
+    "word_ids": [
+     "7fd7f504-906a-4fe5-923f-702493fc623f",
+     "952c129d-6a08-4afc-ab00-ec28a57f131a"
+    ],
     "example": [
      {
       "value": "The building of the subway has to be put off for lack of funds and labor.",
@@ -569,7 +573,7 @@
    {
     "type": "phrase",
     "value": "laugh at",
-    "trans": "嘲笑；因……而发笑；（对于困难等）一笑置之"
+    "trans": "嘲笑；因……而发笑；（对于困难等）一笑置之 (l)"
    },
    {
     "type": "word",
@@ -722,7 +726,7 @@
    {
     "type": "phrase",
     "value": "lay out",
-    "trans": "摊开；布置；设计；列出；阐明"
+    "trans": "摊开；布置；设计；列出；阐明 (l)"
    },
    {
     "type": "word",
@@ -817,7 +821,7 @@
    {
     "type": "phrase",
     "value": "lead to",
-    "trans": "导致；通向",
+    "trans": "导致；通向 (l)",
     "example": [
      {
       "value": "Eating too much sugar can lead to health problems.",
@@ -910,7 +914,7 @@
    {
     "type": "phrase",
     "value": "leaf through",
-    "trans": "匆匆翻阅，浏览"
+    "trans": "匆匆翻阅，浏览 (l)"
    },
    {
     "type": "word",
@@ -1114,8 +1118,13 @@
    },
    {
     "type": "phrase",
-    "value": "not the least / not in the least",
-    "trans": "一点也不"
+    "value": "not ... at all / not a bit / not the least / not in the least",
+    "trans": "一点也不",
+    "word_ids": [
+     "bacd74de-ea03-4d4d-87d0-3b2988b18b2c",
+     "e4d107f4-f946-4ba1-8321-91e9acd502a9",
+     "c549c482-f79e-4e0c-80c9-7a9456fbd5c1"
+    ]
    }
   ]
  },
@@ -1260,7 +1269,7 @@
    {
     "type": "phrase",
     "value": "on leave",
-    "trans": "休假"
+    "trans": "休假 (l)"
    },
    {
     "type": "phrase",
@@ -1571,12 +1580,12 @@
    {
     "type": "phrase",
     "value": "let go (of)",
-    "trans": "松手，放开，释放；放弃，摒弃"
+    "trans": "松手，放开，释放；放弃，摒弃 (l)"
    },
    {
     "type": "phrase",
     "value": "let out",
-    "trans": "放出，释放；发出（声音）；泄露（秘密）；出租"
+    "trans": "放出，释放；发出（声音）；泄露（秘密）；出租 (l)"
    },
    {
     "type": "word",
@@ -1755,8 +1764,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "lie in",
+    "value": "consist in / lie in",
     "trans": "在于……",
+    "word_ids": [
+     "dd4b28c9-cc1c-402b-ab4f-11b5fc5b9e29",
+     "74ca0496-38d7-41d9-beab-9c64c2876408"
+    ],
     "example": [
      {
       "value": "The beauty of life lies not in how happy you are but in how happy others are because of you.",
@@ -1836,7 +1849,7 @@
    {
     "type": "phrase",
     "value": "come to life",
-    "trans": "复苏，苏醒；恢复生气；变得生动",
+    "trans": "复苏，苏醒；恢复生气；变得生动 (l)",
     "example": [
      {
       "value": "Soon, with the return of the farmers and fishermen, the village came to life again.",
@@ -1988,22 +2001,22 @@
    {
     "type": "phrase",
     "value": "in light of",
-    "trans": "根据；鉴于"
+    "trans": "根据；鉴于 (l)"
    },
    {
     "type": "phrase",
     "value": "come to light",
-    "trans": "暴露"
+    "trans": "暴露 (l)"
    },
    {
     "type": "phrase",
     "value": "bring ... to light",
-    "trans": "揭露"
+    "trans": "揭露 (l)"
    },
    {
     "type": "phrase",
     "value": "throw/cast light on",
-    "trans": "阐明"
+    "trans": "阐明 (l)"
    },
    {
     "type": "phrase",
@@ -2170,21 +2183,6 @@
   ],
   "ext": [
    {
-    "type": "phrase",
-    "value": "sth./sb. be likely to do / It is likely that ...",
-    "trans": "很可能……",
-    "example": [
-     {
-      "value": "Only those who face challenges bravely are likely to succeed.",
-      "trans": "只有勇敢面对挑战的人才有可能成功。"
-     },
-     {
-      "value": "It is likely that only those who face challenges bravely will succeed.",
-      "trans": "只有勇敢面对挑战的人才有可能成功。"
-     }
-    ]
-   },
-   {
     "type": "word",
     "word": "unlikely",
     "sense": 1,
@@ -2208,6 +2206,16 @@
     ],
     "id": "17ca6d7e-8c4d-4640-a853-805af665688a"
    }
+  ],
+  "example": [
+   {
+    "value": "Only those who face challenges bravely are likely to succeed.",
+    "trans": "只有勇敢面对挑战的人才有可能成功。"
+   },
+   {
+    "value": "It is likely that only those who face challenges bravely will succeed.",
+    "trans": "只有勇敢面对挑战的人才有可能成功。"
+   }
   ]
  },
  {
@@ -2229,8 +2237,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "limit ... to",
+    "value": "limit ... to / restrict ... to",
     "trans": "把……限定在……内",
+    "word_ids": [
+     "60d17bd6-17cf-4cbb-a73f-4f4342bf2a57",
+     "63cf42b6-edfe-4c8b-9a9c-76dd8acaf253"
+    ],
     "example": [
      {
       "value": "As Senior Three students, we shouldn’t limit our ideals to college education.",
@@ -2314,8 +2326,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "in / out of line with",
-    "trans": "与……一致/不一致"
+    "value": "in / out of line with / in / out of tune with",
+    "trans": "与……一致/不一致",
+    "word_ids": [
+     "cef35c99-3675-4edf-a2ed-95d900caca0a",
+     "73cacfef-19b1-45fe-83cc-434c9e2bf292"
+    ]
    },
    {
     "type": "phrase",
@@ -2372,13 +2388,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "link A to/with B",
-    "trans": "把 A 与 B 连接/联系起来"
-   },
-   {
-    "type": "phrase",
-    "value": "be linked to/with",
-    "trans": "与……有关"
+    "value": "connect A with B / link A to/with B",
+    "trans": "把 A 与 B 连接/联系起来",
+    "word_ids": [
+     "57423d95-0366-4d67-9676-dc497ed78c01",
+     "a4a6ef41-6860-4893-a4c0-42dff73ab1c6"
+    ]
    }
   ]
  },
@@ -2677,7 +2692,7 @@
    {
     "type": "phrase",
     "value": "live up to",
-    "trans": "达到；符合；不辜负",
+    "trans": "达到；符合；不辜负 (l)",
     "example": [
      {
       "value": "He failed to live up to his parents’ expectations.",
@@ -2688,7 +2703,7 @@
    {
     "type": "phrase",
     "value": "live with",
-    "trans": "忍受，容忍"
+    "trans": "忍受，容忍 (l)"
    },
    {
     "type": "word",
@@ -2834,7 +2849,7 @@
    {
     "type": "phrase",
     "value": "a load of = loads of",
-    "trans": "大量，许多"
+    "trans": "大量，许多 (l)"
    },
    {
     "type": "word",
@@ -3158,8 +3173,13 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "long for sth.",
+    "value": "desire sth. / be eager for sth. / long for sth.",
     "trans": "渴望某物",
+    "word_ids": [
+     "99f5b572-6fb2-4cfb-9608-c30091c08a31",
+     "a6e1be51-0aca-47cd-9ea3-9a8677019794",
+     "a26dd7d4-20b5-440d-bf3a-bdba7eef4743"
+    ],
     "example": [
      {
       "value": "Many people who struggle in big cities long for the pleasure of a slow-paced life.",
@@ -3169,8 +3189,12 @@
    },
    {
     "type": "phrase",
-    "value": "long (for sb.) to do",
+    "value": "desire (sh.) to do / long (for sb.) to do",
     "trans": "渴望（某人）做",
+    "word_ids": [
+     "99f5b572-6fb2-4cfb-9608-c30091c08a31",
+     "a26dd7d4-20b5-440d-bf3a-bdba7eef4743"
+    ],
     "example": [
      {
       "value": "He longed to do something for those kids suffering from AIDS.",
@@ -3246,7 +3270,7 @@
    {
     "type": "phrase",
     "value": "look after",
-    "trans": "照顾",
+    "trans": "照顾 (l)",
     "example": [
      {
       "value": "Sit down for a while, and I will look after these six pieces of luggage.",
@@ -3283,8 +3307,12 @@
    },
    {
     "type": "phrase",
-    "value": "look for",
-    "trans": "寻找"
+    "value": "hunt for / look for",
+    "trans": "寻找",
+    "word_ids": [
+     "270f1b9a-7288-4405-ab4e-3c695d6797d8",
+     "c3ad776e-2b05-40d0-8b35-c49ea19bb734"
+    ]
    },
    {
     "type": "phrase",
@@ -3299,8 +3327,12 @@
    },
    {
     "type": "phrase",
-    "value": "look into",
-    "trans": "调查"
+    "value": "inquire into / look into",
+    "trans": "调查",
+    "word_ids": [
+     "2001be92-3d09-471d-a931-2bee51a25fe9",
+     "c3ad776e-2b05-40d0-8b35-c49ea19bb734"
+    ]
    },
    {
     "type": "phrase",
@@ -3309,13 +3341,22 @@
    },
    {
     "type": "phrase",
-    "value": "look on/upon ... as",
-    "trans": "把……看作……"
+    "value": "consider ... (as/to be) ... / look on/upon ... as / regard ... as / see ... as / think of ... as / treat ... as / view ... as",
+    "trans": "把……看作……",
+    "word_ids": [
+     "2446573b-84bc-449a-8e3b-fac663312fe3",
+     "c3ad776e-2b05-40d0-8b35-c49ea19bb734",
+     "c6a9db7b-f2fb-40a6-8a53-1c8424c5ce65",
+     "cdae9c8e-69d1-41b1-9515-a1f7c60ce87d",
+     "42662a08-45e0-45f5-adf1-2db0cb48aed6",
+     "095d4b08-4053-4f88-b152-6f8b89fa0cf6",
+     "7d157b8a-1436-4958-bf17-cef2cf44d3b8"
+    ]
    },
    {
     "type": "phrase",
     "value": "look out",
-    "trans": "注意，小心"
+    "trans": "注意，小心 (l)"
    },
    {
     "type": "phrase",
@@ -3330,12 +3371,12 @@
    {
     "type": "phrase",
     "value": "look through",
-    "trans": "浏览；检查；看穿，识破"
+    "trans": "浏览；检查；看穿，识破 (l)"
    },
    {
     "type": "phrase",
     "value": "look to",
-    "trans": "依靠，指望"
+    "trans": "依靠，指望 (l)"
    },
    {
     "type": "phrase",
@@ -3351,7 +3392,7 @@
    {
     "type": "phrase",
     "value": "look up to",
-    "trans": "尊敬，敬仰"
+    "trans": "尊敬，敬仰 (l)"
    },
    {
     "type": "word",
@@ -3433,7 +3474,7 @@
    {
     "type": "phrase",
     "value": "be lost in",
-    "trans": "沉迷于……",
+    "trans": "沉迷于…… (l)",
     "example": [
      {
       "value": "Lost in thought, she didn’t notice what was going on outside.",

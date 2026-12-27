@@ -153,11 +153,6 @@
         "trans": "兼职/全职（专职）"
       },
       {
-        "type": "phrase",
-        "value": "lose one’s job",
-        "trans": "失业"
-      },
-      {
         "type": "word",
         "word": "jobless",
         "sense": 1,
@@ -202,7 +197,7 @@
       {
         "type": "phrase",
         "value": "join in (vi. /vt.)",
-        "trans": "参加"
+        "trans": "参加 (j)"
       },
       {
         "type": "phrase",
@@ -331,17 +326,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "to one’s (great) joy",
-        "trans": "令某人（大为）高兴的是",
-        "example": [
-          {
-            "value": "To his family’s great joy, he was admitted into a key high school.",
-            "trans": "令家人大为高兴的是，他被一所重点高中录取了。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "word": "joyful",
         "sense": 1,
@@ -352,6 +336,12 @@
           }
         ],
         "id": "a0fdacee-9716-4d54-9f69-3884de902081"
+      }
+    ],
+    "example": [
+      {
+        "value": "To his family’s great joy, he was admitted into a key high school.",
+        "trans": "令家人大为高兴的是，他被一所重点高中录取了。"
       }
     ]
   },

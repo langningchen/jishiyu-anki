@@ -318,7 +318,7 @@
       {
         "type": "phrase",
         "value": "a wide range of",
-        "trans": "一系列广泛的……，各种各样的……"
+        "trans": "一系列广泛的……，各种各样的…… (r)"
       },
       {
         "type": "phrase",
@@ -451,7 +451,7 @@
       {
         "type": "phrase",
         "value": "rather than",
-        "trans": "而不是",
+        "trans": "而不是 (r)",
         "example": [
           {
             "value": "International issues should be settled in a peaceful way rather than in a violent one.",
@@ -705,8 +705,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be/get ready for sth. / to do",
+        "value": "be equipped for sth. / be/get ready for sth. / to do",
         "trans": "为……做好准备",
+        "word_ids": [
+          "a384475a-5840-497c-b55f-602965484002",
+          "2d135754-df6b-4e18-988c-f35380a8e7ea"
+        ],
         "example": [
           {
             "value": "Opportunities and success usually favor those who are ready for them.",
@@ -728,7 +732,7 @@
       {
         "type": "phrase",
         "value": "be ready to do",
-        "trans": "乐意做",
+        "trans": "乐意做 (r)",
         "example": [
           {
             "value": "Everyone should learn to wear a smile and be ready to help others.",
@@ -840,7 +844,7 @@
       {
         "type": "phrase",
         "value": "in reality",
-        "trans": "实际上，事实上"
+        "trans": "实际上，事实上 (r)"
       }
     ]
   },
@@ -1179,8 +1183,12 @@
       },
       {
         "type": "phrase",
-        "value": "recommend doing",
+        "value": "advise doing / recommend doing",
         "trans": "建议做",
+        "word_ids": [
+          "85717714-14c4-4de0-9c1a-bf11b9f638dd",
+          "f69bb5c2-d911-4a91-aa40-bbb6dc0b845c"
+        ],
         "example": [
           {
             "value": "He recommends wearing safety equipment.",
@@ -1190,8 +1198,12 @@
       },
       {
         "type": "phrase",
-        "value": "recommend sb. to do",
+        "value": "advise sb. to do / recommend sb. to do",
         "trans": "建议某人做",
+        "word_ids": [
+          "85717714-14c4-4de0-9c1a-bf11b9f638dd",
+          "f69bb5c2-d911-4a91-aa40-bbb6dc0b845c"
+        ],
         "example": [
           {
             "value": "Professor Li recommends us to study at our own pace every day.",
@@ -1469,7 +1481,7 @@
       {
         "type": "phrase",
         "value": "refer to",
-        "trans": "参考，查阅；提及；涉及；指",
+        "trans": "参考，查阅；提及；涉及；指 (r)",
         "example": [
           {
             "value": "If you don't know how to sort the household wastes, you'd better refer to a relevant website.",
@@ -1513,11 +1525,6 @@
         "type": "phrase",
         "value": "reference book",
         "trans": "参考书"
-      },
-      {
-        "type": "phrase",
-        "value": "with reference to",
-        "trans": "关于……"
       }
     ]
   },
@@ -1673,19 +1680,13 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "regard ... as",
-        "trans": "把……看作……",
-        "example": [
-          {
-            "value": "He has won great honor for us Chinese, and is regarded as a national hero.",
-            "trans": "他为我们中国人赢得了巨大的荣誉，被认为是民族英雄。"
-          }
+        "value": "with reference to / with regard to / with respect to",
+        "trans": "关于……",
+        "word_ids": [
+          "44eb48d4-5c72-4071-8b94-4bcefbebe1bc",
+          "c6a9db7b-f2fb-40a6-8a53-1c8424c5ce65",
+          "1a36f530-6249-4891-8efe-bc9f7f08955c"
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "with regard to",
-        "trans": "关于……"
       },
       {
         "type": "word",
@@ -1698,6 +1699,12 @@
             "des": "关于"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "He has won great honor for us Chinese, and is regarded as a national hero.",
+        "trans": "他为我们中国人赢得了巨大的荣誉，被认为是民族英雄。"
       }
     ]
   },
@@ -1947,12 +1954,12 @@
       {
         "type": "phrase",
         "value": "relate to",
-        "trans": "与……有关；认同，理解，了解"
+        "trans": "与……有关；认同，理解，了解 (r)"
       },
       {
         "type": "phrase",
         "value": "relate A to B",
-        "trans": "把 A 和 B 联系起来",
+        "trans": "把 A 和 B 联系起来 (r)",
         "example": [
           {
             "value": "People often relate beautiful and innocent girls to angels.",
@@ -2010,7 +2017,7 @@
       {
         "type": "phrase",
         "value": "in relation to",
-        "trans": "关于；与……相比"
+        "trans": "关于；与……相比 (r)"
       }
     ]
   },
@@ -2053,7 +2060,7 @@
       {
         "type": "phrase",
         "value": "relative to",
-        "trans": "与……相比；关于"
+        "trans": "与……相比；关于 (r)"
       },
       {
         "type": "word",
@@ -2183,8 +2190,17 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be relevant to",
-        "trans": "与……有关"
+        "value": "be associated with / be concerned with / be connected with / have to do with / be linked to/with / be relevant to / be tied to / be tied up with",
+        "trans": "与……有关",
+        "word_ids": [
+          "be3a6ed9-e4cd-4708-a807-5de3eb8523bd",
+          "81f47581-2396-4bf5-a06b-a0025e06552e",
+          "57423d95-0366-4d67-9676-dc497ed78c01",
+          "e4e8d7a8-473e-45f7-931e-7b18cacc6e1e",
+          "a4a6ef41-6860-4893-a4c0-42dff73ab1c6",
+          "601f6af5-e5d4-4166-b013-e559014fed3f",
+          "fc1515bd-6cbd-4f32-9431-c4ddda3b6da3"
+        ]
       },
       {
         "type": "word",
@@ -2347,8 +2363,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "rely on ... for sth. / to do / as",
+        "value": "depend on ... for sth. /to do/as / rely on ... for sth. / to do / as",
         "trans": "依靠……以获得/做/作为",
+        "word_ids": [
+          "b2570b8c-185f-4eeb-af92-1737a4e15a5e",
+          "91a9ca5e-519d-47e7-8591-22da264f2831"
+        ],
         "example": [
           {
             "value": "High school students needn't rely on their parents for everything.",
@@ -2486,8 +2506,12 @@
       },
       {
         "type": "phrase",
-        "value": "remark on = make remarks on",
-        "trans": "评论……"
+        "value": "comment on = make comments on / remark on = make remarks on",
+        "trans": "评论……",
+        "word_ids": [
+          "25d9bd3c-202b-48b1-8649-e5ce1d3be7fc",
+          "45d4124f-122b-4d9a-8dd0-55f3d36ec92f"
+        ]
       }
     ]
   },
@@ -2831,7 +2855,7 @@
       {
         "type": "phrase",
         "value": "reply to",
-        "trans": "回答；回复",
+        "trans": "回答；回复 (r)",
         "example": [
           {
             "value": "The young man hesitated for a while before he replied to the question.",
@@ -2967,8 +2991,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "have/with a good/bad reputation",
-        "trans": "名声好/坏"
+        "value": "have good/ill fame / have/with a good/bad reputation",
+        "trans": "名声好/坏",
+        "word_ids": [
+          "e578b70e-bb31-463f-90e2-22d1de12bce1",
+          "1d8d2b91-d61a-4adb-9dda-296b8d26dcdc"
+        ]
       },
       {
         "type": "phrase",
@@ -3369,7 +3397,7 @@
       {
         "type": "phrase",
         "value": "show/have respect for",
-        "trans": "尊敬；尊重"
+        "trans": "尊敬；尊重 (r)"
       },
       {
         "type": "phrase",
@@ -3378,13 +3406,13 @@
       },
       {
         "type": "phrase",
-        "value": "in every respect = in all respects",
-        "trans": "在各方面"
-      },
-      {
-        "type": "phrase",
-        "value": "with respect to",
-        "trans": "关于……"
+        "value": "in all aspects = in every aspect / in every respect = in all respects / in every way",
+        "trans": "在各方面",
+        "word_ids": [
+          "432eebc2-a71b-4f23-a781-7ceaedd1734f",
+          "1a36f530-6249-4891-8efe-bc9f7f08955c",
+          "0e336125-50dd-48a7-b690-f64229318964"
+        ]
       },
       {
         "type": "word",
@@ -3483,7 +3511,7 @@
       {
         "type": "phrase",
         "value": "respond to",
-        "trans": "回答；回复；回应",
+        "trans": "回答；回复；回应 (r)",
         "example": [
           {
             "value": "Unexpectedly, the audience responded badly to our talk show.",
@@ -3735,17 +3763,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "restrict ... to",
-        "trans": "把……限定在……内",
-        "example": [
-          {
-            "value": "Access to the club is restricted to members only.",
-            "trans": "俱乐部仅对会员开放。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "id": "0645bf00-8be1-4f16-9dc8-6bb421e98c26",
         "word": "restriction",
@@ -3769,6 +3786,12 @@
           }
         ]
       }
+    ],
+    "example": [
+      {
+        "value": "Access to the club is restricted to members only.",
+        "trans": "俱乐部仅对会员开放。"
+      }
     ]
   },
   {
@@ -3791,7 +3814,7 @@
       {
         "type": "phrase",
         "value": "as a result",
-        "trans": "作为结果，因此"
+        "trans": "作为结果，因此 (r)"
       },
       {
         "type": "phrase",
@@ -3818,7 +3841,7 @@
       {
         "type": "phrase",
         "value": "result in",
-        "trans": "导致，带来",
+        "trans": "导致，带来 (r)",
         "example": [
           {
             "value": "The improvement of the working conditions didn’t result in high efficiency.",
@@ -4253,12 +4276,17 @@
       {
         "type": "phrase",
         "value": "right now",
-        "trans": "现在"
+        "trans": "现在 (r)"
       },
       {
         "type": "phrase",
-        "value": "right away",
-        "trans": "立刻"
+        "value": "right away / straight away / in no time",
+        "trans": "立刻",
+        "word_ids": [
+          "da56b19c-6839-4ca9-920f-bdd86f596a3c",
+          "6e141b95-3341-4006-b615-404413b2826c",
+          "8b1b52e2-c4fd-450a-9495-43d0ef6b21a0"
+        ]
       },
       {
         "type": "phrase",
@@ -4369,7 +4397,7 @@
       {
         "type": "phrase",
         "value": "give rise to",
-        "trans": "引起，使发生",
+        "trans": "引起，使发生 (r)",
         "example": [
           {
             "value": "International aid has given rise to optimism in the company.",
@@ -4878,7 +4906,7 @@
       {
         "type": "phrase",
         "value": "be rooted in",
-        "trans": "扎根于……",
+        "trans": "扎根于…… (r)",
         "example": [
           {
             "value": "His problems are deeply rooted in his childhood experiences.",
@@ -5222,7 +5250,7 @@
       {
         "type": "phrase",
         "value": "as a rule",
-        "trans": "通常"
+        "trans": "通常 (r)"
       },
       {
         "type": "phrase",
@@ -5262,12 +5290,12 @@
       {
         "type": "phrase",
         "value": "run across",
-        "trans": "穿越；偶然碰见"
+        "trans": "穿越；偶然碰见 (r)"
       },
       {
         "type": "phrase",
         "value": "run after",
-        "trans": "追赶，追逐；追求（异性）"
+        "trans": "追赶，追逐；追求（异性） (r)"
       },
       {
         "type": "phrase",
@@ -5277,7 +5305,7 @@
       {
         "type": "phrase",
         "value": "run into",
-        "trans": "（使）撞在……上；偶然碰见；遭遇（困难等）"
+        "trans": "（使）撞在……上；偶然碰见；遭遇（困难等） (r)"
       },
       {
         "type": "phrase",

@@ -47,19 +47,8 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be eager for sth.",
-        "trans": "渴望某物",
-        "example": [
-          {
-            "value": "He was tired of the noisy city and was eager for a quiet country life.",
-            "trans": "他厌倦了喧嚣的城市，而渴望一种宁静的乡村生活。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "be eager (for sb.) to do",
-        "trans": "渴望（某人）做；急于……",
+        "trans": "渴望（某人）做；急于…… (e)",
         "example": [
           {
             "value": "Not only do the young enjoy the sport, but also many middle-aged people are eager to have a try.",
@@ -78,6 +67,12 @@
           }
         ],
         "id": "fe4120ee-61b3-4536-8107-e6b979bf6e8f"
+      }
+    ],
+    "example": [
+      {
+        "value": "He was tired of the noisy city and was eager for a quiet country life.",
+        "trans": "他厌倦了喧嚣的城市，而渴望一种宁静的乡村生活。"
       }
     ]
   },
@@ -391,7 +386,7 @@
       {
         "type": "phrase",
         "value": "eat up",
-        "trans": "吃光；耗尽"
+        "trans": "吃光；耗尽 (e)"
       },
       {
         "type": "word",
@@ -1442,8 +1437,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "lay/place/put emphasis on",
+        "value": "lay/place/put emphasis on / lay/place stress on",
         "trans": "强调……，重视……",
+        "word_ids": [
+          "570650ed-a1db-40fd-963e-03790fc0d690",
+          "bb7ae4a6-f532-4cd9-bcd2-7924ffe7e2f2"
+        ],
         "example": [
           {
             "value": "As society puts too much emphasis on appearance, many young people have changed their original eating habits.",
@@ -1503,8 +1502,13 @@
       },
       {
         "type": "phrase",
-        "value": "out of employment",
-        "trans": "失业"
+        "value": "out of employment / lose one’s job / out of work",
+        "trans": "失业",
+        "word_ids": [
+          "84ddfba6-4fcc-4bfc-979b-27d72a237be5",
+          "a844a467-26ab-4a47-94dc-f1c9b8ce7c4b",
+          "9e8e4b6d-46e5-4325-a8bf-8c92b41378d0"
+        ]
       },
       {
         "type": "word",
@@ -1614,7 +1618,7 @@
       {
         "type": "phrase",
         "value": "enable sb. to do sth.",
-        "trans": "使某人能够做某事",
+        "trans": "使某人能够做某事 (e)",
         "example": [
           {
             "value": "Working with gardeners enables us to obtain a lot of knowledge of flowers.",
@@ -1741,13 +1745,8 @@
       },
       {
         "type": "phrase",
-        "value": "come to an end",
+        "value": "bring ... to an end = put an end to ... / come to an end",
         "trans": "结束"
-      },
-      {
-        "type": "phrase",
-        "value": "bring ... to an end = put an end to ...",
-        "trans": "结束……"
       },
       {
         "type": "phrase",
@@ -1895,7 +1894,7 @@
       {
         "type": "phrase",
         "value": "be engaged in",
-        "trans": "从事，参与；忙于……",
+        "trans": "从事，参与；忙于…… (e)",
         "example": [
           {
             "value": "Recently, he has been engaged in a research on the effects of taking notes on study.",
@@ -1906,7 +1905,7 @@
       {
         "type": "phrase",
         "value": "engage in",
-        "trans": "从事；参与"
+        "trans": "从事；参与 (e)"
       },
       {
         "type": "phrase",
@@ -2214,8 +2213,12 @@
       },
       {
         "type": "phrase",
-        "value": "enter for",
+        "value": "enter for / sign up for",
         "trans": "报名参加",
+        "word_ids": [
+          "c94e4b57-0f1a-438e-930f-30e0f62bf0f7",
+          "2143134a-7f11-48ac-9f7c-47aee0f1ce61"
+        ],
         "example": [
           {
             "value": "She wanted to enter for the model competition, which was strongly opposed by her parents.",
@@ -2566,17 +2569,6 @@
         ]
       },
       {
-        "type": "phrase",
-        "value": "equal ... in ...",
-        "trans": "在……上与……匹敌",
-        "example": [
-          {
-            "value": "Few cars can equal this brand of cars in speed and comfort.",
-            "trans": "很少有轿车能够在速度和舒适程度上与这个品牌的轿车相比。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "word": "equality",
         "sense": 1,
@@ -2623,6 +2615,12 @@
           }
         ],
         "id": "6128fe0b-80a5-445e-bc9d-4ca9063c6894"
+      }
+    ],
+    "example": [
+      {
+        "value": "Few cars can equal this brand of cars in speed and comfort.",
+        "trans": "很少有轿车能够在速度和舒适程度上与这个品牌的轿车相比。"
       }
     ]
   },
@@ -2680,17 +2678,12 @@
             "trans": "这个乡间度假村至今还没有配备无线网络，这给游客带来诸多不便。"
           }
         ]
-      },
+      }
+    ],
+    "example": [
       {
-        "type": "phrase",
-        "value": "be equipped for sth.",
-        "trans": "为……做好准备",
-        "example": [
-          {
-            "value": "She was fully equipped for the climb.",
-            "trans": "她装备齐全，准备登山。"
-          }
-        ]
+        "value": "She was fully equipped for the climb.",
+        "trans": "她装备齐全，准备登山。"
       }
     ]
   },
@@ -2841,7 +2834,7 @@
       {
         "type": "phrase",
         "value": "escape from",
-        "trans": "从……逃离"
+        "trans": "从……逃离 (e)"
       },
       {
         "type": "phrase",
@@ -2916,11 +2909,6 @@
           }
         ],
         "id": "e22dd643-b520-4d24-b9a1-e9eb2c2dffab"
-      },
-      {
-        "type": "phrase",
-        "value": "in essence",
-        "trans": "本质上"
       }
     ]
   },
@@ -3002,7 +2990,7 @@
       {
         "type": "phrase",
         "value": "It is estimated that ...",
-        "trans": "据估计……",
+        "trans": "据估计…… (e)",
         "example": [
           {
             "value": "It is estimated that more than 50 million people have been infected with this disease.",
@@ -3342,8 +3330,12 @@
       },
       {
         "type": "phrase",
-        "value": "It is self-evident that ...",
-        "trans": "不言而喻"
+        "value": "It is self-evident that ... / It goes without saying that ...",
+        "trans": "不言而喻",
+        "word_ids": [
+          "e8eb49bb-95ab-4ba5-9932-8033c6057271",
+          "b42dcb9e-46f3-4a79-9a97-ac987f62ad8b"
+        ]
       }
     ]
   },
@@ -3495,8 +3487,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "for example",
-        "trans": "例如"
+        "value": "for example / for instance",
+        "trans": "例如",
+        "word_ids": [
+          "0b0ff1a1-74e2-4379-91bd-2b297eb5f55a",
+          "5cc9a41c-3026-4338-aa6e-7a8357eec7eb"
+        ]
       },
       {
         "type": "phrase",
@@ -3662,7 +3658,7 @@
       {
         "type": "phrase",
         "value": "exchange A for B",
-        "trans": "用 A 交换 B；把 A 兑换成 B",
+        "trans": "用 A 交换 B；把 A 兑换成 B (e)",
         "example": [
           {
             "value": "You can exchange your old household appliances for new ones in any of our chain stores.",
@@ -3766,8 +3762,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "excuse sb. for",
+        "value": "excuse sb. for / forgive sb. for",
         "trans": "原谅某人……",
+        "word_ids": [
+          "2eb85d6a-8d67-454f-bbd9-026cabb5a13b",
+          "075c5b13-bbfe-475b-90cc-38b11ec5da2b"
+        ],
         "example": [
           {
             "value": "The general manager won’t excuse you for neglecting your duties.",
@@ -3948,7 +3948,7 @@
       {
         "type": "phrase",
         "value": "come into existence",
-        "trans": "产生；成立"
+        "trans": "产生；成立 (e)"
       },
       {
         "type": "word",
@@ -4040,12 +4040,12 @@
       {
         "type": "phrase",
         "value": "expect to do",
-        "trans": "期望做"
+        "trans": "期望做 (e)"
       },
       {
         "type": "phrase",
         "value": "expect ... to do",
-        "trans": "期望……做……；预料……会……",
+        "trans": "期望……做……；预料……会…… (e)",
         "example": [
           {
             "value": "You can’t expect customers to buy your products regardless of the quality.",
@@ -4151,17 +4151,12 @@
         "type": "phrase",
         "value": "living/traveling/school expenses",
         "trans": "生活费/旅费/学费"
-      },
+      }
+    ],
+    "example": [
       {
-        "type": "phrase",
-        "value": "at the expense of",
-        "trans": "以……为代价",
-        "example": [
-          {
-            "value": "The orchestra has more discipline now, but at the expense of spirit.",
-            "trans": "该管弦乐队现在更有纪律了，但却牺牲了士气。"
-          }
-        ]
+        "value": "The orchestra has more discipline now, but at the expense of spirit.",
+        "trans": "该管弦乐队现在更有纪律了，但却牺牲了士气。"
       }
     ]
   },
@@ -4667,18 +4662,8 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "to some / a certain extent",
-        "trans": "在某种程度上"
-      },
-      {
-        "type": "phrase",
-        "value": "to a great/large extent",
-        "trans": "在很大程度上"
-      },
-      {
-        "type": "phrase",
         "value": "to the / such an extent that ...",
-        "trans": "到……程度，如此……以至于……"
+        "trans": "到……程度，如此……以至于…… (e)"
       }
     ]
   },

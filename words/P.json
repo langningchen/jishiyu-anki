@@ -719,7 +719,7 @@
       {
         "type": "phrase",
         "value": "participate in",
-        "trans": "参与……",
+        "trans": "参与…… (p)",
         "example": [
           {
             "value": "Those who participate in track and field events alone add up to 50.",
@@ -769,12 +769,12 @@
       {
         "type": "phrase",
         "value": "in particular",
-        "trans": "特别；尤其"
+        "trans": "特别；尤其 (p)"
       },
       {
         "type": "phrase",
         "value": "be particular about",
-        "trans": "对……挑剔",
+        "trans": "对……挑剔 (p)",
         "example": [
           {
             "value": "The manager was so particular about his work that he had to quit his job.",
@@ -1822,8 +1822,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "permit doing",
+        "value": "allow doing / permit doing",
         "trans": "允许做",
+        "word_ids": [
+          "dc84abf3-cfe1-4adb-b1a1-1c4d0a5538f6",
+          "65b6b5c3-b528-4100-97b1-2bea0581f99b"
+        ],
         "example": [
           {
             "value": "Talking loudly is not permitted in the library.",
@@ -1833,8 +1837,12 @@
       },
       {
         "type": "phrase",
-        "value": "permit sb. to do",
+        "value": "allow sb. to do / permit sb. to do",
         "trans": "允许某人做",
+        "word_ids": [
+          "dc84abf3-cfe1-4adb-b1a1-1c4d0a5538f6",
+          "65b6b5c3-b528-4100-97b1-2bea0581f99b"
+        ],
         "example": [
           {
             "value": "This building has a special entrance, permitting disabled people to come in and out freely.",
@@ -1930,7 +1938,7 @@
       {
         "type": "phrase",
         "value": "persist in",
-        "trans": "坚持……；执意……",
+        "trans": "坚持……；执意…… (p)",
         "example": [
           {
             "value": "No matter how her family tried to persuade her, she persisted in marrying the foreigner.",
@@ -2118,8 +2126,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "persuade sb. to do",
+        "value": "convince sb. to do / persuade sb. to do",
         "trans": "说服某人做",
+        "word_ids": [
+          "da8b2097-5ae3-43a3-99cc-6abeb5e40439",
+          "21884a79-ebc6-4411-8f9b-b4484f3a42cd"
+        ],
         "example": [
           {
             "value": "I tried hard to persuade him not to stay up late, but he didn't listen at all.",
@@ -2841,8 +2853,12 @@
       },
       {
         "type": "phrase",
-        "value": "It is a pity that ... / What a pity (that) ...",
-        "trans": "真遗憾，真可惜"
+        "value": "It is a pity that ... / What a pity (that) ... / It is a shame that ... / What a shame (that) ...",
+        "trans": "真遗憾，真可惜",
+        "word_ids": [
+          "53c4187e-6658-4371-ab85-f3e202d1423b",
+          "32a8c412-3081-4577-9822-94d2d9eaea13"
+        ]
       },
       {
         "type": "word",
@@ -2892,7 +2908,7 @@
       {
         "type": "phrase",
         "value": "take place",
-        "trans": "发生；举行",
+        "trans": "发生；举行 (p)",
         "example": [
           {
             "value": "Great changes have taken place in Shanghai in the past decade.",
@@ -2902,18 +2918,7 @@
       },
       {
         "type": "phrase",
-        "value": "take the place of / take ...'s place",
-        "trans": "代替",
-        "example": [
-          {
-            "value": "Although AI has many advantages, it can't take the place of human beings.",
-            "trans": "尽管人工智能有很多优势，但它不能代替人类。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "in place of / in ...'s place",
+        "value": "in place of / in ...'s place / take the place of / take ...'s place",
         "trans": "代替"
       },
       {
@@ -2942,6 +2947,12 @@
             "des": "把……放错地方"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "Although AI has many advantages, it can't take the place of human beings.",
+        "trans": "尽管人工智能有很多优势，但它不能代替人类。"
       }
     ]
   },
@@ -2985,7 +2996,7 @@
       {
         "type": "phrase",
         "value": "plan to do",
-        "trans": "计划做；打算做",
+        "trans": "计划做；打算做 (p)",
         "example": [
           {
             "value": "My family doesn't agree to my plan to live by myself.",
@@ -3278,7 +3289,7 @@
       {
         "type": "phrase",
         "value": "be pleased with",
-        "trans": "对……感到满意"
+        "trans": "对……感到满意 (p)"
       },
       {
         "type": "word",
@@ -3342,7 +3353,7 @@
       {
         "type": "phrase",
         "value": "plenty of",
-        "trans": "充足的，大量的"
+        "trans": "充足的，大量的 (p)"
       },
       {
         "type": "word",
@@ -3544,17 +3555,6 @@
       },
       {
         "type": "phrase",
-        "value": "There is no point in doing ...",
-        "trans": "做……无意义",
-        "example": [
-          {
-            "value": "As long as you have tried your best, there is no point in being upset about success or failure.",
-            "trans": "只要你尽力了，就没道理为成功或失败而苦恼。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "strong/weak points",
         "trans": "长处（弱点）"
       },
@@ -3574,6 +3574,12 @@
             "des": "无意义的"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "As long as you have tried your best, there is no point in being upset about success or failure.",
+        "trans": "只要你尽力了，就没道理为成功或失败而苦恼。"
       }
     ]
   },
@@ -3911,7 +3917,7 @@
       {
         "type": "phrase",
         "value": "be popular with/among",
-        "trans": "受……欢迎",
+        "trans": "受……欢迎 (p)",
         "example": [
           {
             "value": "Electrical appliances made in China are cheap but good, so they are very popular with the local customers.",
@@ -4227,7 +4233,7 @@
       {
         "type": "phrase",
         "value": "It is possible that / (for sb.) to do",
-        "trans": "可能……",
+        "trans": "可能…… (p)",
         "example": [
           {
             "value": "Is it possible for you to attend my birthday party this evening?",
@@ -4410,8 +4416,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "postpone doing",
+        "value": "delay doing / postpone doing",
         "trans": "推迟做",
+        "word_ids": [
+          "9c255270-b610-4ef5-8d25-c7372f98fb14",
+          "c3c5cf90-2884-46cf-8dcd-29968510e343"
+        ],
         "example": [
           {
             "value": "It was an unpopular decision to postpone building the new hospital.",
@@ -4595,7 +4605,7 @@
       {
         "type": "phrase",
         "value": "empower sb. to do sth.",
-        "trans": "使某人能够做某事；授权某人做某事"
+        "trans": "使某人能够做某事；授权某人做某事 (p)"
       }
     ]
   },
@@ -5098,7 +5108,7 @@
       {
         "type": "phrase",
         "value": "at present",
-        "trans": "现在，目前"
+        "trans": "现在，目前 (p)"
       },
       {
         "type": "word",
@@ -5350,8 +5360,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "prevent/stop ... (from) doing",
+        "value": "keep ... from doing / prevent/stop ... (from) doing",
         "trans": "阻止……做",
+        "word_ids": [
+          "d7f03a9f-fc56-4335-bb7a-21129c49e153",
+          "306fa737-4d9a-45c1-b9b0-e2f44f9b996a"
+        ],
         "example": [
           {
             "value": "Severe action must be taken to prevent the canal being further polluted.",
@@ -5591,7 +5605,7 @@
       {
         "type": "phrase",
         "value": "prior to",
-        "trans": "在……以前；优先于……"
+        "trans": "在……以前；优先于…… (p)"
       }
     ]
   },
@@ -5611,7 +5625,7 @@
       {
         "type": "phrase",
         "value": "have/take priority over",
-        "trans": "优先于……，比……重要",
+        "trans": "优先于……，比……重要 (p)",
         "example": [
           {
             "value": "The search for a new vaccine will take priority over all other medical research.",
@@ -5844,8 +5858,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "in the process of",
+        "value": "in the course of / in the process of",
         "trans": "在……的过程中",
+        "word_ids": [
+          "9e42d1c9-3296-4d2d-8725-35affcd9db12",
+          "d13b1ab7-a91d-4f97-8e51-3fcebea8f723"
+        ],
         "example": [
           {
             "value": "Students should develop good habits in the process of acquiring knowledge.",
@@ -6146,8 +6164,12 @@
       },
       {
         "type": "phrase",
-        "value": "in progress",
-        "trans": "在进行中"
+        "value": "in progress / under way",
+        "trans": "在进行中",
+        "word_ids": [
+          "5a01ebd5-84dd-4980-9cd4-1fff6ef96b6f",
+          "0e336125-50dd-48a7-b690-f64229318964"
+        ]
       },
       {
         "type": "word",
@@ -6707,7 +6729,7 @@
       {
         "type": "phrase",
         "value": "prove (to be) ...",
-        "trans": "证明是……，结果是……（表客观结果，用主动）",
+        "trans": "证明是……，结果是……（表客观结果，用主动） (p)",
         "example": [
           {
             "value": "The task proved to be much more difficult than expected.",
@@ -6937,8 +6959,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "pull down",
-        "trans": "拆毁（建筑物）"
+        "value": "pull down / tear down",
+        "trans": "拆毁（建筑物）",
+        "word_ids": [
+          "4737e952-d407-47ba-9085-6677a0538cb9",
+          "70b77f79-09a7-493f-a2c2-8f70179385f3"
+        ]
       },
       {
         "type": "word",
@@ -7122,7 +7148,7 @@
       {
         "type": "phrase",
         "value": "serve a/the purpose",
-        "trans": "达到目的；有用处"
+        "trans": "达到目的；有用处 (p)"
       },
       {
         "type": "word",
@@ -7192,7 +7218,7 @@
       {
         "type": "phrase",
         "value": "in pursuit of",
-        "trans": "追求；追赶"
+        "trans": "追求；追赶 (p)"
       }
     ]
   },
@@ -7246,7 +7272,7 @@
       {
         "type": "phrase",
         "value": "put off",
-        "trans": "推迟（后接动词的动名词形式）；脱掉；关掉，熄灭；使分心；使反感",
+        "trans": "推迟（后接动词的动名词形式）；脱掉；关掉，熄灭；使分心；使反感 (p)",
         "example": [
           {
             "value": "He never puts off what must be done today till tomorrow.",
@@ -7262,17 +7288,17 @@
       {
         "type": "phrase",
         "value": "put out",
-        "trans": "熄灭，扑灭；出版；公布；伸出（手等）"
+        "trans": "熄灭，扑灭；出版；公布；伸出（手等） (p)"
       },
       {
         "type": "phrase",
         "value": "put up",
-        "trans": "举起；建造，搭建；张贴；提出（建议、问题等）；留宿，宿夜"
+        "trans": "举起；建造，搭建；张贴；提出（建议、问题等）；留宿，宿夜 (p)"
       },
       {
         "type": "phrase",
         "value": "put up with sb. /sth.",
-        "trans": "忍受……",
+        "trans": "忍受…… (p)",
         "example": [
           {
             "value": "You have to put up with many inconveniences when you are camping.",

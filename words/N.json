@@ -332,8 +332,12 @@
    },
    {
     "type": "phrase",
-    "value": "in nature",
-    "trans": "本质上"
+    "value": "in essence / in nature",
+    "trans": "本质上",
+    "word_ids": [
+     "262c19b1-5909-47e1-ad94-403df0688b0c",
+     "b5b5407e-b39c-4b78-8a14-14ff5c21d379"
+    ]
    }
   ]
  },
@@ -419,8 +423,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "not nearly = nowhere near",
-    "trans": "远非"
+    "value": "far from + n./adj. / not nearly = nowhere near",
+    "trans": "远非",
+    "word_ids": [
+     "11a904fa-0ca2-4a9f-9381-31af9c6b983b",
+     "0427e1bf-284c-4ffb-ac06-34bdf8ab7f04"
+    ]
    }
   ]
  },
@@ -579,7 +587,7 @@
    {
     "type": "phrase",
     "value": "needless to say",
-    "trans": "不用说"
+    "trans": "不用说 (n)"
    }
   ]
  },
@@ -1010,7 +1018,7 @@
    {
     "type": "phrase",
     "value": "next to",
-    "trans": "与……相邻；仅次于"
+    "trans": "与……相邻；仅次于 (n)"
    }
   ]
  },
@@ -1112,7 +1120,7 @@
    {
     "type": "phrase",
     "value": "There is no doing ...",
-    "trans": "不可能，无法",
+    "trans": "不可能，无法 (n)",
     "example": [
      {
       "value": "There is no telling when the digital lending service in the library will be put into use.",
@@ -1535,7 +1543,7 @@
    {
     "type": "phrase",
     "value": "for nothing",
-    "trans": "徒然地，白白；免费"
+    "trans": "徒然地，白白；免费 (n)"
    }
   ]
  },

@@ -627,21 +627,6 @@
       },
       {
         "type": "phrase",
-        "value": "in a way",
-        "trans": "在某种程度上"
-      },
-      {
-        "type": "phrase",
-        "value": "in every way",
-        "trans": "在各方面"
-      },
-      {
-        "type": "phrase",
-        "value": "in no way",
-        "trans": "绝不"
-      },
-      {
-        "type": "phrase",
         "value": "in / out of the way",
         "trans": "挡道/不挡道；妨碍/不妨碍"
       },
@@ -658,13 +643,8 @@
       },
       {
         "type": "phrase",
-        "value": "under way",
-        "trans": "在进行中"
-      },
-      {
-        "type": "phrase",
         "value": "give way to",
-        "trans": "给……让路；让位于，被……取代；对……让步",
+        "trans": "给……让路；让位于，被……取代；对……让步 (w)",
         "example": [
           {
             "value": "The storm gave way to bright sunshine.",
@@ -675,7 +655,7 @@
       {
         "type": "phrase",
         "value": "make way for",
-        "trans": "给……让路"
+        "trans": "给……让路 (w)"
       },
       {
         "type": "phrase",
@@ -684,8 +664,12 @@
       },
       {
         "type": "phrase",
-        "value": "to put it another way",
-        "trans": "换句话说"
+        "value": "to put it another way / in other words",
+        "trans": "换句话说",
+        "word_ids": [
+          "0e336125-50dd-48a7-b690-f64229318964",
+          "069a03b1-b871-4dcc-9254-42bb2e936171"
+        ]
       },
       {
         "type": "word",
@@ -786,7 +770,7 @@
       {
         "type": "phrase",
         "value": "a wealth of",
-        "trans": "丰富的，大量的"
+        "trans": "丰富的，大量的 (w)"
       },
       {
         "type": "word",
@@ -955,11 +939,6 @@
             "des": "网络；蜘蛛网"
           }
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "on the Web",
-        "trans": "在网上"
       },
       {
         "type": "phrase",
@@ -1241,7 +1220,7 @@
       {
         "type": "phrase",
         "value": "A as well as B",
-        "trans": "除……之外（还），和……一样，以及；不但……而且……（侧重在前者）",
+        "trans": "除……之外（还），和……一样，以及；不但……而且……（侧重在前者） (w)",
         "example": [
           {
             "value": "Tickets for the fashion show are available on the Internet as well as at the gym.",
@@ -1497,7 +1476,7 @@
       {
         "type": "phrase",
         "value": "be about to do ... when ...",
-        "trans": "正要做某事，这时……",
+        "trans": "正要做某事，这时…… (w)",
         "example": [
           {
             "value": "April, when it gets warmer and flowers start blooming, is the best time to appreciate the beautiful scenery of this southern town.",
@@ -1512,7 +1491,7 @@
       {
         "type": "phrase",
         "value": "be doing ... when ...",
-        "trans": "正在做某事，这时……",
+        "trans": "正在做某事，这时…… (w)",
         "example": [
           {
             "value": "I was wondering how I should do it when I suddenly got a good idea.",
@@ -1880,7 +1859,7 @@
       {
         "type": "phrase",
         "value": "far and wide",
-        "trans": "到处；各处；广泛地"
+        "trans": "到处；各处；广泛地 (w)"
       },
       {
         "type": "phrase",
@@ -1998,7 +1977,7 @@
       {
         "type": "phrase",
         "value": "in the wild",
-        "trans": "在野外；野生的"
+        "trans": "在野外；野生的 (w)"
       },
       {
         "type": "word",
@@ -2091,7 +2070,7 @@
       {
         "type": "phrase",
         "value": "be willing to do",
-        "trans": "愿意做，乐意做",
+        "trans": "愿意做，乐意做 (w)",
         "example": [
           {
             "value": "The famous actor seemed most willing to play a minor part in the play.",
@@ -2549,11 +2528,6 @@
         ]
       },
       {
-        "type": "phrase",
-        "value": "wonder at/that",
-        "trans": "对……感到惊讶"
-      },
-      {
         "type": "word",
         "id": "6a191867-ec52-463e-9335-f3be97fafb13",
         "word": "wonderland",
@@ -2688,16 +2662,6 @@
         "trans": "口头上，经口述"
       },
       {
-        "type": "phrase",
-        "value": "in a word = all in all = to sum up",
-        "trans": "总之"
-      },
-      {
-        "type": "phrase",
-        "value": "in other words",
-        "trans": "换句话说"
-      },
-      {
         "type": "word",
         "id": "18707551-6d4b-47b6-b2b6-a2421336b61b",
         "word": "wording",
@@ -2730,23 +2694,18 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "out of work",
-        "trans": "失业"
-      },
-      {
-        "type": "phrase",
         "value": "work as",
         "trans": "从事……工作"
       },
       {
         "type": "phrase",
         "value": "work at",
-        "trans": "从事；致力于"
+        "trans": "从事；致力于 (w)"
       },
       {
         "type": "phrase",
         "value": "work on",
-        "trans": "继续工作；从事，致力于；对……有影响",
+        "trans": "继续工作；从事，致力于；对……有影响 (w)",
         "example": [
           {
             "value": "The engineer has been working on a design for a more efficient wing.",
@@ -2757,7 +2716,7 @@
       {
         "type": "phrase",
         "value": "work out",
-        "trans": "解决；解出（题目）；算出；制订出；弄懂；锻炼",
+        "trans": "解决；解出（题目）；算出；制订出；弄懂；锻炼 (w)",
         "example": [
           {
             "value": "We'll leave our monitor to work out the details of the plan.",
@@ -2898,7 +2857,7 @@
       {
         "type": "phrase",
         "value": "worry about/that = be worried about/that",
-        "trans": "担心……"
+        "trans": "担心…… (w)"
       },
       {
         "type": "word",
@@ -2946,7 +2905,7 @@
       {
         "type": "phrase",
         "value": "even worse = worse still = to make matters worse",
-        "trans": "更糟糕的是"
+        "trans": "更糟糕的是 (w)"
       },
       {
         "type": "word",
@@ -2982,7 +2941,7 @@
       {
         "type": "phrase",
         "value": "worst of all",
-        "trans": "最糟糕的是"
+        "trans": "最糟糕的是 (w)"
       },
       {
         "type": "phrase",
@@ -3011,7 +2970,7 @@
       {
         "type": "phrase",
         "value": "be worth sth.",
-        "trans": "值某物；值得某物",
+        "trans": "值某物；值得某物 (w)",
         "example": [
           {
             "value": "It never occurred to him that the painting would be worth so much money.",
@@ -3097,28 +3056,23 @@
       {
         "type": "phrase",
         "value": "be worthy of sth.",
-        "trans": "值得某物",
+        "trans": "值得某物 (w)",
         "example": [
           {
             "value": "I think the new project will be worthy of your efforts.",
             "trans": "我觉得这个新项目会值得你努力的。"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "Her behavior is worthy of being highly praised.",
+        "trans": "她的行为值得高度表扬。"
       },
       {
-        "type": "phrase",
-        "value": "be worthy of being done / to be done",
-        "trans": "值得被做",
-        "example": [
-          {
-            "value": "Her behavior is worthy of being highly praised.",
-            "trans": "她的行为值得高度表扬。"
-          },
-          {
-            "value": "Her behavior is worthy to be highly praised.",
-            "trans": "她的行为值得高度表扬。"
-          }
-        ]
+        "value": "Her behavior is worthy to be highly praised.",
+        "trans": "她的行为值得高度表扬。"
       }
     ]
   },
@@ -3380,7 +3334,7 @@
       {
         "type": "phrase",
         "value": "Something is wrong with ... / There is something wrong with ... / ... go wrong",
-        "trans": "坏了，出故障"
+        "trans": "坏了，出故障 (w)"
       },
       {
         "type": "phrase",

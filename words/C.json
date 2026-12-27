@@ -150,7 +150,7 @@
       {
         "type": "phrase",
         "value": "call for",
-        "trans": "要求，需要",
+        "trans": "要求，需要 (c)",
         "example": [
           {
             "value": "Working as a teacher in the kindergarten calls for a lot of patience.",
@@ -790,7 +790,7 @@
       {
         "type": "phrase",
         "value": "take care of",
-        "trans": "照顾，照料；爱护",
+        "trans": "照顾，照料；爱护 (c)",
         "example": [
           {
             "value": "I am very grateful to you for taking good care of my daughter.",
@@ -801,12 +801,12 @@
       {
         "type": "phrase",
         "value": "Take care (not to do ...)",
-        "trans": "小心，注意（不要……）"
+        "trans": "小心，注意（不要……） (c)"
       },
       {
         "type": "phrase",
         "value": "care about",
-        "trans": "关心；介意，在乎",
+        "trans": "关心；介意，在乎 (c)",
         "example": [
           {
             "value": "She doesn’t care about the reward, and what matters to her is her experiment.",
@@ -817,7 +817,7 @@
       {
         "type": "phrase",
         "value": "care for",
-        "trans": "关心；照顾；喜欢",
+        "trans": "关心；照顾；喜欢 (c)",
         "example": [
           {
             "value": "Contrary to your view, I don’t care for the design of the furniture.",
@@ -947,7 +947,7 @@
       {
         "type": "phrase",
         "value": "carry on",
-        "trans": "继续"
+        "trans": "继续 (c)"
       },
       {
         "type": "phrase",
@@ -1026,7 +1026,7 @@
       {
         "type": "phrase",
         "value": "in case",
-        "trans": "（连）以免；万一；（副）以防万一",
+        "trans": "（连）以免；万一；（副）以防万一 (c)",
         "example": [
           {
             "value": "You’d better take more warm clothes with you in case you get a cold.",
@@ -1037,7 +1037,7 @@
       {
         "type": "phrase",
         "value": "in case of sth.",
-        "trans": "以免；万一",
+        "trans": "以免；万一 (c)",
         "example": [
           {
             "value": "In case of bad weather, the wedding will be held indoors.",
@@ -1048,12 +1048,7 @@
       {
         "type": "phrase",
         "value": "in any case",
-        "trans": "无论如何"
-      },
-      {
-        "type": "phrase",
-        "value": "in no case",
-        "trans": "绝不"
+        "trans": "无论如何 (c)"
       },
       {
         "type": "phrase",
@@ -1599,13 +1594,21 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be certain of/that/wh-",
-        "trans": "确信，对……有把握"
+        "value": "be certain of/that/wh- / be sure of/that",
+        "trans": "确信，对……有把握",
+        "word_ids": [
+          "45ab4e12-5951-4099-9fe7-412c3e4cd901",
+          "cd8dae3f-636e-451b-8155-63a967a0c6ce"
+        ]
       },
       {
         "type": "phrase",
-        "value": "be certain to do",
-        "trans": "一定会……"
+        "value": "be certain to do / sb. /sth. be sure to do = sb. /sth. will surely do",
+        "trans": "一定会……",
+        "word_ids": [
+          "45ab4e12-5951-4099-9fe7-412c3e4cd901",
+          "cd8dae3f-636e-451b-8155-63a967a0c6ce"
+        ]
       },
       {
         "type": "phrase",
@@ -1838,22 +1841,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "a chance to do/of doing",
-        "trans": "做……的机会",
-        "example": [
-          {
-            "value": "The singing competition provides me with a rare chance to challenge myself.",
-            "trans": "这次歌咏比赛给了我一次千载难逢的机会挑战自我。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "catch/seize/grasp a chance",
-        "trans": "抓住机会"
-      },
-      {
-        "type": "phrase",
         "value": "miss a chance",
         "trans": "错过机会"
       },
@@ -1861,17 +1848,16 @@
         "type": "phrase",
         "value": "take a chance/chances",
         "trans": "冒险；碰运气"
+      }
+    ],
+    "example": [
+      {
+        "value": "Chances are that he will recover in a week if he receives timely treatment.",
+        "trans": "如果他得到及时的治疗，很可能在一个星期内康复。"
       },
       {
-        "type": "phrase",
-        "value": "(The) chances are (that) ...",
-        "trans": "很可能……",
-        "example": [
-          {
-            "value": "Chances are that he will recover in a week if he receives timely treatment.",
-            "trans": "如果他得到及时的治疗，很可能在一个星期内康复。"
-          }
-        ]
+        "value": "The singing competition provides me with a rare chance to challenge myself.",
+        "trans": "这次歌咏比赛给了我一次千载难逢的机会挑战自我。"
       }
     ]
   },
@@ -2076,7 +2062,7 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "in charge of",
+        "value": "in charge of / take charge of",
         "trans": "负责，掌管"
       },
       {
@@ -2096,13 +2082,8 @@
       },
       {
         "type": "phrase",
-        "value": "take charge of",
-        "trans": "负责，掌管"
-      },
-      {
-        "type": "phrase",
         "value": "free of charge",
-        "trans": "免费"
+        "trans": "免费 (c)"
       },
       {
         "type": "phrase",
@@ -2729,19 +2710,14 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "have no choice but to do",
-        "trans": "别无选择，只得……",
-        "example": [
-          {
-            "value": "At that time the taxi driver had no choice but to turn to the tourist for help.",
-            "trans": "当时，那位出租车司机别无选择，只能求助于游客。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "make a choice",
         "trans": "做选择"
+      }
+    ],
+    "example": [
+      {
+        "value": "At that time the taxi driver had no choice but to turn to the tourist for help.",
+        "trans": "当时，那位出租车司机别无选择，只能求助于游客。"
       }
     ]
   },
@@ -2971,17 +2947,11 @@
         "des": "（常用复数）情况"
       }
     ],
-    "ext": [
+    "ext": [],
+    "example": [
       {
-        "type": "phrase",
-        "value": "under/in no circumstances",
-        "trans": "绝不",
-        "example": [
-          {
-            "value": "Under no circumstances will I break my promise to be honest and faithful.",
-            "trans": "在任何情况下我都不会违背做一个诚实守信人的承诺。（倒装句）"
-          }
-        ]
+        "value": "Under no circumstances will I break my promise to be honest and faithful.",
+        "trans": "在任何情况下我都不会违背做一个诚实守信人的承诺。（倒装句）"
       }
     ]
   },
@@ -3483,7 +3453,7 @@
       {
         "type": "phrase",
         "value": "clear up",
-        "trans": "清理；澄清；解决；放晴"
+        "trans": "清理；澄清；解决；放晴 (c)"
       },
       {
         "type": "word",
@@ -4334,12 +4304,12 @@
       {
         "type": "phrase",
         "value": "come to (oneself)",
-        "trans": "恢复知觉，苏醒"
+        "trans": "恢复知觉，苏醒 (c)"
       },
       {
         "type": "phrase",
         "value": "come to do",
-        "trans": "逐渐……，开始……",
+        "trans": "逐渐……，开始…… (c)",
         "example": [
           {
             "value": "The students have come to realize that friendship is more important than money.",
@@ -4350,7 +4320,7 @@
       {
         "type": "phrase",
         "value": "come up with",
-        "trans": "想出，提出（主意、计划等）",
+        "trans": "想出，提出（主意、计划等） (c)",
         "example": [
           {
             "value": "Everyone was at a loss what to do with it, but Peter came up with an idea at last.",
@@ -4526,7 +4496,7 @@
       {
         "type": "phrase",
         "value": "have a good command of",
-        "trans": "熟练掌握……，精通……",
+        "trans": "熟练掌握……，精通…… (c)",
         "example": [
           {
             "value": "All the volunteers here are expected to have a good command of English.",
@@ -4564,21 +4534,15 @@
         "des": "评论"
       }
     ],
-    "ext": [
+    "ext": [],
+    "example": [
       {
-        "type": "phrase",
-        "value": "comment on = make comments on",
-        "trans": "评论……",
-        "example": [
-          {
-            "value": "Thinking of the victims, he refused to comment on it.",
-            "trans": "为受害者着想，他拒绝对此事发表评论。"
-          },
-          {
-            "value": "Thinking of the victims, he refused to make comments on it.",
-            "trans": "为受害者着想，他拒绝对此事发表评论。"
-          }
-        ]
+        "value": "Thinking of the victims, he refused to comment on it.",
+        "trans": "为受害者着想，他拒绝对此事发表评论。"
+      },
+      {
+        "value": "Thinking of the victims, he refused to make comments on it.",
+        "trans": "为受害者着想，他拒绝对此事发表评论。"
       }
     ]
   },
@@ -4658,8 +4622,13 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "commit oneself to = be committed to",
+        "value": "commit oneself to = be committed to / dedicate oneself to = be dedicated to / dedication to / devote oneself to = be devoted to / devotion to",
         "trans": "献身于；致力于",
+        "word_ids": [
+          "91220951-d43c-4bdd-b722-a54ec0e3e309",
+          "2d5f03cd-edc2-4bb3-9f80-dd3d433be448",
+          "893e52a6-3760-4d20-b781-17a080d18e0a"
+        ],
         "example": [
           {
             "value": "It is everyone's duty to be committed to protecting the endangered rare species.",
@@ -4725,11 +4694,6 @@
         "type": "phrase",
         "value": "common sense",
         "trans": "常识"
-      },
-      {
-        "type": "phrase",
-        "value": "It is common knowledge that ...",
-        "trans": "众所周知"
       },
       {
         "type": "word",
@@ -5099,7 +5063,7 @@
       {
         "type": "phrase",
         "value": "be competent for/in/to do",
-        "trans": "有能力……；胜任……",
+        "trans": "有能力……；胜任…… (c)",
         "example": [
           {
             "value": "Most adults don't feel competent to deal with a medical emergency involving a child.",
@@ -5349,8 +5313,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be composed of",
+        "value": "be composed of / consist of",
         "trans": "由……组成",
+        "word_ids": [
+          "72f2cea6-ee95-422a-97ef-fff711e3cc4d",
+          "dd4b28c9-cc1c-402b-ab4f-11b5fc5b9e29"
+        ],
         "example": [
           {
             "value": "Ba Jin’s complete works are mainly composed of novels and essays.",
@@ -5461,7 +5429,7 @@
       {
         "type": "phrase",
         "value": "be comprised of",
-        "trans": "由……组成，由……构成"
+        "trans": "由……组成，由……构成 (c)"
       }
     ]
   },
@@ -5532,7 +5500,7 @@
       {
         "type": "phrase",
         "value": "concentrate on",
-        "trans": "专心于……",
+        "trans": "专心于…… (c)",
         "example": [
           {
             "value": "He can concentrate on his books even if it is very noisy around him.",
@@ -5542,8 +5510,12 @@
       },
       {
         "type": "phrase",
-        "value": "concentrate ... on",
-        "trans": "集中（注意力、精力等）于……"
+        "value": "concentrate ... on / focus ... on",
+        "trans": "集中（注意力、精力等）于……",
+        "word_ids": [
+          "19562414-9aa1-470e-88fb-006bfe35c460",
+          "87862e97-8e86-4d25-a74b-1944f78d4110"
+        ]
       },
       {
         "type": "word",
@@ -5592,7 +5564,7 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be concerned about",
+        "value": "be concerned about / show concern for",
         "trans": "关心；担心",
         "example": [
           {
@@ -5603,13 +5575,8 @@
       },
       {
         "type": "phrase",
-        "value": "be concerned with",
-        "trans": "与……有关"
-      },
-      {
-        "type": "phrase",
         "value": "as/so far as ... be concerned",
-        "trans": "就……而言",
+        "trans": "就……而言 (c)",
         "example": [
           {
             "value": "As far as I am concerned, I won’t object to your marriage.",
@@ -5621,11 +5588,6 @@
         "type": "phrase",
         "value": "arouse concern",
         "trans": "引起关注"
-      },
-      {
-        "type": "phrase",
-        "value": "show concern for",
-        "trans": "关心；担心"
       },
       {
         "type": "word",
@@ -5718,8 +5680,12 @@
       },
       {
         "type": "phrase",
-        "value": "in conclusion = to conclude",
-        "trans": "总之"
+        "value": "in conclusion = to conclude / in a word = all in all = to sum up",
+        "trans": "总之",
+        "word_ids": [
+          "331df746-816c-4e1d-98ec-334099185c73",
+          "069a03b1-b871-4dcc-9254-42bb2e936171"
+        ]
       },
       {
         "type": "word",
@@ -5799,11 +5765,6 @@
         "type": "phrase",
         "value": "on condition that",
         "trans": "（连）在……条件下，假如"
-      },
-      {
-        "type": "phrase",
-        "value": "on no condition",
-        "trans": "绝不"
       },
       {
         "type": "word",
@@ -5973,7 +5934,7 @@
       {
         "type": "phrase",
         "value": "be confident of/that",
-        "trans": "对……有信心，确信",
+        "trans": "对……有信心，确信 (c)",
         "example": [
           {
             "value": "What has impressed me most is that the Chinese people are fully confident of their future.",
@@ -6228,22 +6189,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "connect A with B",
-        "trans": "把 A 与 B 连接/联系起来",
-        "example": [
-          {
-            "value": "The railway crosses the plain and connects the remote mountain city with the seaport.",
-            "trans": "这条铁路横贯平原，把那个偏远山城与海港连接了起来。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "be connected with",
-        "trans": "与……有关"
-      },
-      {
         "type": "word",
         "word": "connection",
         "sense": 1,
@@ -6278,6 +6223,12 @@
           }
         ],
         "id": "a60f81e0-d06b-45c8-95b5-0c146be65556"
+      }
+    ],
+    "example": [
+      {
+        "value": "The railway crosses the plain and connects the remote mountain city with the seaport.",
+        "trans": "这条铁路横贯平原，把那个偏远山城与海港连接了起来。"
       }
     ]
   },
@@ -6378,17 +6329,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "consider ... (as/to be) ...",
-        "trans": "把……看作……",
-        "example": [
-          {
-            "value": "It’s wrong to consider the young today (as) totally good or completely bad.",
-            "trans": "认为现在的年轻人完美无缺或者一无是处都是错误的。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "consider doing",
         "trans": "考虑做",
         "example": [
@@ -6425,17 +6365,6 @@
           }
         ],
         "id": "3b0d53db-32e6-48c5-9b8a-ddc9e88fcd3c"
-      },
-      {
-        "type": "phrase",
-        "value": "take ... into consideration",
-        "trans": "把……考虑在内",
-        "example": [
-          {
-            "value": "Before a hotel is reserved, its location and facilities should be taken into consideration.",
-            "trans": "预订宾馆前要把地段和设施考虑在内。"
-          }
-        ]
       },
       {
         "type": "word",
@@ -6488,7 +6417,7 @@
       {
         "type": "phrase",
         "value": "be considerate of",
-        "trans": "体谅，体贴；为……着想",
+        "trans": "体谅，体贴；为……着想 (c)",
         "example": [
           {
             "value": "Being considerate of the victims, he expected the society to give them more understanding and help.",
@@ -6508,6 +6437,16 @@
         ],
         "id": "57cfd0e1-9199-414d-8960-19e113020d8e"
       }
+    ],
+    "example": [
+      {
+        "value": "Before a hotel is reserved, its location and facilities should be taken into consideration.",
+        "trans": "预订宾馆前要把地段和设施考虑在内。"
+      },
+      {
+        "value": "It’s wrong to consider the young today (as) totally good or completely bad.",
+        "trans": "认为现在的年轻人完美无缺或者一无是处都是错误的。"
+      }
     ]
   },
   {
@@ -6522,28 +6461,15 @@
         "des": "由……组成；在于"
       }
     ],
-    "ext": [
+    "ext": [],
+    "example": [
       {
-        "type": "phrase",
-        "value": "consist of",
-        "trans": "由……组成",
-        "example": [
-          {
-            "value": "Success consists of three important factors; talent, diligence and luck.",
-            "trans": "成功由三个重要因素组成；天才、勤奋加上运气。"
-          }
-        ]
+        "value": "Success consists of three important factors; talent, diligence and luck.",
+        "trans": "成功由三个重要因素组成；天才、勤奋加上运气。"
       },
       {
-        "type": "phrase",
-        "value": "consist in",
-        "trans": "在于……",
-        "example": [
-          {
-            "value": "The way to relieve stress consists in learning to relax.",
-            "trans": "缓解压力的方法在于学会放松。"
-          }
-        ]
+        "value": "The way to relieve stress consists in learning to relax.",
+        "trans": "缓解压力的方法在于学会放松。"
       }
     ]
   },
@@ -6796,8 +6722,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "keep in contact with sb.",
+        "value": "keep in contact with sb. / keep in touch with sb.",
         "trans": "与某人保持联系",
+        "word_ids": [
+          "f950412d-03d1-400a-8153-1e3cc6bde27b",
+          "36234b99-8bff-4413-b112-c4180311ec28"
+        ],
         "example": [
           {
             "value": "People use greeting cards to express feelings and keep in contact (with each other).",
@@ -6807,8 +6737,12 @@
       },
       {
         "type": "phrase",
-        "value": "get in contact with sb.",
+        "value": "get in contact with sb. / get in touch with sb.",
         "trans": "与某人取得联系",
+        "word_ids": [
+          "f950412d-03d1-400a-8153-1e3cc6bde27b",
+          "36234b99-8bff-4413-b112-c4180311ec28"
+        ],
         "example": [
           {
             "value": "He got in contact with us as soon as he arrived in Shanghai.",
@@ -6819,7 +6753,7 @@
       {
         "type": "phrase",
         "value": "be in contact with",
-        "trans": "与（某人）有联系；与……有接触"
+        "trans": "与（某人）有联系；与……有接触 (c)"
       },
       {
         "type": "phrase",
@@ -6834,8 +6768,12 @@
       },
       {
         "type": "phrase",
-        "value": "lose contact with sb.",
-        "trans": "与某人失去联系（表动作）"
+        "value": "lose contact with sb. / lose touch with sb.",
+        "trans": "与某人失去联系（表动作）",
+        "word_ids": [
+          "f950412d-03d1-400a-8153-1e3cc6bde27b",
+          "36234b99-8bff-4413-b112-c4180311ec28"
+        ]
       },
       {
         "type": "phrase",
@@ -6851,7 +6789,7 @@
       {
         "type": "phrase",
         "value": "have contact with",
-        "trans": "与……有接触；与（某人）有联系",
+        "trans": "与……有接触；与（某人）有联系 (c)",
         "example": [
           {
             "value": "Most children have so little close contact with adults except their parents and teachers that they have little idea of adult life.",
@@ -6944,8 +6882,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be content(ed) with",
+        "value": "be content(ed) with / be satisfied with",
         "trans": "对……感到满意；满足于……",
+        "word_ids": [
+          "3ec85ecd-152c-4389-b4cf-242cdf833a4b",
+          "de603f8b-2b8b-4bc4-b602-c4f7a8e6d1eb"
+        ],
         "example": [
           {
             "value": "The old man seems to be content with the free life after retirement despite his average living conditions.",
@@ -6956,7 +6898,7 @@
       {
         "type": "phrase",
         "value": "to one’s heart’s content",
-        "trans": "尽情地"
+        "trans": "尽情地 (c)"
       },
       {
         "type": "word",
@@ -7081,7 +7023,7 @@
       {
         "type": "phrase",
         "value": "continue doing/to do",
-        "trans": "继续做；持续做"
+        "trans": "继续做；持续做 (c)"
       },
       {
         "type": "word",
@@ -7281,7 +7223,7 @@
       {
         "type": "phrase",
         "value": "make contributions to",
-        "trans": "对……做贡献",
+        "trans": "对……做贡献 (c)",
         "example": [
           {
             "value": "These disabled people long to make their own contributions to the community.",
@@ -7315,7 +7257,7 @@
       {
         "type": "phrase",
         "value": "contribute to",
-        "trans": "对……做贡献；有助于，促成；是……的部分原因",
+        "trans": "对……做贡献；有助于，促成；是……的部分原因 (c)",
         "example": [
           {
             "value": "Taking part in physical exercise regularly contributes to one’s health.",
@@ -7625,7 +7567,7 @@
       {
         "type": "phrase",
         "value": "convince sb. of/that",
-        "trans": "使某人确信……",
+        "trans": "使某人确信…… (c)",
         "example": [
           {
             "value": "His words convinced me that he was innocent.",
@@ -7642,17 +7584,6 @@
           {
             "value": "I’m convinced of his innocence.",
             "trans": "我相信他是清白的。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "convince sb. to do",
-        "trans": "说服某人做",
-        "example": [
-          {
-            "value": "The manager tried to convince him to stay, but he had made up his mind to leave.",
-            "trans": "虽然经理尽力想挽留他，但他去意已决。"
           }
         ]
       },
@@ -7679,6 +7610,12 @@
           }
         ],
         "id": "bf27ead4-648d-4499-99a5-4f356014d627"
+      }
+    ],
+    "example": [
+      {
+        "value": "The manager tried to convince him to stay, but he had made up his mind to leave.",
+        "trans": "虽然经理尽力想挽留他，但他去意已决。"
       }
     ]
   },
@@ -7877,7 +7814,7 @@
       {
         "type": "phrase",
         "value": "around/round the corner",
-        "trans": "在转弯处；即将来临"
+        "trans": "在转弯处；即将来临 (c)"
       }
     ]
   },
@@ -8036,8 +7973,12 @@
       },
       {
         "type": "phrase",
-        "value": "at the cost of",
+        "value": "at the cost of / at the expense of",
         "trans": "以……为代价",
+        "word_ids": [
+          "0e153527-2642-4527-943e-15121368050f",
+          "bb12dd25-a761-403d-9048-6dd363302681"
+        ],
         "example": [
           {
             "value": "We can’t strive for success in our career at the cost of our health.",
@@ -8179,7 +8120,7 @@
       {
         "type": "phrase",
         "value": "count on/upon",
-        "trans": "指望，依赖"
+        "trans": "指望，依赖 (c)"
       },
       {
         "type": "phrase",
@@ -8415,17 +8356,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "in the course of",
-        "trans": "在……的过程中",
-        "example": [
-          {
-            "value": "In the course of a child’s growth, parents mustn’t neglect what kind of friends he is making.",
-            "trans": "在孩子成长的过程中，父母不能忽视他在交什么样的朋友。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "take a course in",
         "trans": "选读一门……课程"
       },
@@ -8433,6 +8363,12 @@
         "type": "phrase",
         "value": "required/optional course",
         "trans": "必修课/选修课"
+      }
+    ],
+    "example": [
+      {
+        "value": "In the course of a child’s growth, parents mustn’t neglect what kind of friends he is making.",
+        "trans": "在孩子成长的过程中，父母不能忽视他在交什么样的朋友。"
       }
     ]
   },
@@ -8892,7 +8828,7 @@
       {
         "type": "phrase",
         "value": "commit a crime",
-        "trans": "犯罪"
+        "trans": "犯罪 (c)"
       },
       {
         "type": "word",
@@ -8963,7 +8899,7 @@
       {
         "type": "phrase",
         "value": "be critical of",
-        "trans": "对……挑剔，对……吹毛求疵；批评，批判",
+        "trans": "对……挑剔，对……吹毛求疵；批评，批判 (c)",
         "example": [
           {
             "value": "Why are you so critical of everything I wear?",

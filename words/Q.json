@@ -44,7 +44,7 @@
    {
     "type": "phrase",
     "value": "qualify as",
-    "trans": "取得……的资格；符合，可称得上，可算作"
+    "trans": "取得……的资格；符合，可称得上，可算作 (q)"
    },
    {
     "type": "word",
@@ -73,7 +73,7 @@
    {
     "type": "phrase",
     "value": "be qualified for sth. / to do / as",
-    "trans": "有资格做……；胜任……",
+    "trans": "有资格做……；胜任…… (q)",
     "example": [
      {
       "value": "The job is so demanding that few people are qualified for it.",
@@ -217,12 +217,12 @@
    {
     "type": "phrase",
     "value": "out of question",
-    "trans": "毫无疑问；不成问题"
+    "trans": "毫无疑问；不成问题 (q)"
    },
    {
     "type": "phrase",
     "value": "out of the question",
-    "trans": "不可能"
+    "trans": "不可能 (q)"
    },
    {
     "type": "phrase",
@@ -309,7 +309,7 @@
    {
     "type": "phrase",
     "value": "quit doing",
-    "trans": "停止做；放弃做",
+    "trans": "停止做；放弃做 (q)",
     "example": [
      {
       "value": "He decided to quit smoking when he realized that his health was going from bad to worse.",

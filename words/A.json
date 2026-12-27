@@ -202,17 +202,12 @@
         "type": "phrase",
         "value": "in one’s absence",
         "trans": "某人不在时；背着某人"
-      },
+      }
+    ],
+    "example": [
       {
-        "type": "phrase",
-        "value": "in the absence of",
-        "trans": "因缺乏……",
-        "example": [
-          {
-            "value": "In the absence of adequate food and water, these animals can’t survive the severe winter.",
-            "trans": "缺乏足够的食物和水让这些动物无法熬过严冬。"
-          }
-        ]
+        "value": "In the absence of adequate food and water, these animals can’t survive the severe winter.",
+        "trans": "缺乏足够的食物和水让这些动物无法熬过严冬。"
       }
     ]
   },
@@ -665,8 +660,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "take ... into account",
+        "value": "take ... into account / take ... into consideration",
         "trans": "把……考虑在内",
+        "word_ids": [
+          "fcfdfe8f-b0d7-4a27-a207-9f1ec30a1c8e",
+          "2446573b-84bc-449a-8e3b-fac663312fe3"
+        ],
         "example": [
           {
             "value": "Please take my feelings into account before you make any decision.",
@@ -677,12 +676,7 @@
       {
         "type": "phrase",
         "value": "on account of",
-        "trans": "由于"
-      },
-      {
-        "type": "phrase",
-        "value": "on no account",
-        "trans": "绝不"
+        "trans": "由于 (a)"
       },
       {
         "type": "phrase",
@@ -929,8 +923,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "It is universally acknowledged that ...",
-        "trans": "人们普遍认为……"
+        "value": "It is universally acknowledged that ... / It is generally believed/considered/thought that ... = sth./sb. be generally believed/considered/thought to do",
+        "trans": "人们普遍认为……",
+        "word_ids": [
+          "f1306039-8aa2-494b-8dc6-4e8af54916fd",
+          "b7991950-c8b6-4413-8020-afd0c5b015de"
+        ]
       }
     ]
   },
@@ -1003,7 +1001,7 @@
       {
         "type": "phrase",
         "value": "act as",
-        "trans": "担任，充当",
+        "trans": "担任，充当 (a)",
         "example": [
           {
             "value": "I’m glad to be employed to act as an interpreter in the Olympics.",
@@ -1311,7 +1309,7 @@
       {
         "type": "phrase",
         "value": "be/become addicted to",
-        "trans": "对……上瘾；沉迷于",
+        "trans": "对……上瘾；沉迷于 (a)",
         "example": [
           {
             "value": "Many people are so addicted to shopping online that they visit shopping websites every day.",
@@ -1366,7 +1364,7 @@
       {
         "type": "phrase",
         "value": "in addition to",
-        "trans": "除……之外（还）",
+        "trans": "除……之外（还） (a)",
         "example": [
           {
             "value": "Generally speaking, one needs some entertainments in addition to his work.",
@@ -1803,7 +1801,7 @@
       {
         "type": "phrase",
         "value": "take (full) advantage of",
-        "trans": "（充分）利用；（趁机）利用",
+        "trans": "（充分）利用；（趁机）利用 (a)",
         "example": [
           {
             "value": "Taking full advantage of solar energy is one of the ways to save energy.",
@@ -1828,8 +1826,12 @@
       },
       {
         "type": "phrase",
-        "value": "to one’s advantage",
-        "trans": "对某人有利"
+        "value": "to one’s advantage / in one’s favor",
+        "trans": "对某人有利",
+        "word_ids": [
+          "751fdb01-606d-4a18-84a9-68e612697191",
+          "766e426b-3d07-42bb-8063-84ce4157e799"
+        ]
       },
       {
         "type": "word",
@@ -2039,28 +2041,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "advise doing",
-        "trans": "建议做",
-        "example": [
-          {
-            "value": "The experts advised carrying out the project in order to benefit future generations.",
-            "trans": "专家们建议实施这项工程以造福子孙后代。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "advise sb. to do",
-        "trans": "建议某人做",
-        "example": [
-          {
-            "value": "The doctor advised him to stay in hospital until he recovered.",
-            "trans": "医生建议他留在医院直到康复。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "word": "advisable",
         "sense": 1,
@@ -2083,6 +2063,16 @@
           }
         ],
         "id": "896ed368-4366-4815-9ea1-cb82be595320"
+      }
+    ],
+    "example": [
+      {
+        "value": "The experts advised carrying out the project in order to benefit future generations.",
+        "trans": "专家们建议实施这项工程以造福子孙后代。"
+      },
+      {
+        "value": "The doctor advised him to stay in hospital until he recovered.",
+        "trans": "医生建议他留在医院直到康复。"
       }
     ]
   },
@@ -2317,7 +2307,7 @@
       {
         "type": "phrase",
         "value": "be against",
-        "trans": "反对；违背；违反",
+        "trans": "反对；违背；违反 (a)",
         "example": [
           {
             "value": "Driving while using cell phone is against the traffic rules.",
@@ -2772,7 +2762,7 @@
       {
         "type": "phrase",
         "value": "sth. be aimed at = sth. aim to do",
-        "trans": "旨在，目的在于",
+        "trans": "旨在，目的在于 (a)",
         "example": [
           {
             "value": "The art festival is aimed at providing an opportunity for students to show their talent.",
@@ -3015,7 +3005,7 @@
       {
         "type": "phrase",
         "value": "all over",
-        "trans": "到处；浑身"
+        "trans": "到处；浑身 (a)"
       },
       {
         "type": "phrase",
@@ -3024,13 +3014,8 @@
       },
       {
         "type": "phrase",
-        "value": "not ... at all",
-        "trans": "一点也不"
-      },
-      {
-        "type": "phrase",
         "value": "above all",
-        "trans": "首先，最重要的是"
+        "trans": "首先，最重要的是 (a)"
       },
       {
         "type": "phrase",
@@ -3054,30 +3039,8 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "allow doing",
-        "trans": "允许做",
-        "example": [
-          {
-            "value": "The boss won’t allow changing the schedule because it will cause much inconvenience.",
-            "trans": "老板不会允许改变日程的，这会带来许多不便。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "allow sb. to do",
-        "trans": "允许某人做",
-        "example": [
-          {
-            "value": "He is so independent that he won’t allow anyone to lead him by the nose.",
-            "trans": "他很独立，所以他不允许任何人牵着他的鼻子走。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "allow for",
-        "trans": "考虑到……"
+        "trans": "考虑到…… (a)"
       },
       {
         "type": "word",
@@ -3090,6 +3053,16 @@
           }
         ],
         "id": "e662631e-b25e-4266-bcb3-64f220b09afd"
+      }
+    ],
+    "example": [
+      {
+        "value": "The boss won’t allow changing the schedule because it will cause much inconvenience.",
+        "trans": "老板不会允许改变日程的，这会带来许多不便。"
+      },
+      {
+        "value": "He is so independent that he won’t allow anyone to lead him by the nose.",
+        "trans": "他很独立，所以他不允许任何人牵着他的鼻子走。"
       }
     ]
   },
@@ -3234,8 +3207,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "have no alternative but to do",
+        "value": "have no alternative but to do / have no choice but to do",
         "trans": "别无选择，只得……",
+        "word_ids": [
+          "d2166ab4-ba7e-49cc-9801-2b86728affb4",
+          "efd733fe-0dd0-4e2e-b538-0cfed806d5e6"
+        ],
         "example": [
           {
             "value": "She is always leaving things here and there and sometimes has no alternative but to buy something new.",
@@ -3477,7 +3454,7 @@
       {
         "type": "phrase",
         "value": "among other things = among others",
-        "trans": "除了别的以外，其中；特别，尤其"
+        "trans": "除了别的以外，其中；特别，尤其 (a)"
       }
     ]
   },
@@ -3665,7 +3642,7 @@
       {
         "type": "phrase",
         "value": "be anchored in/to",
-        "trans": "扎根于……；基于……"
+        "trans": "扎根于……；基于…… (a)"
       }
     ]
   },
@@ -4001,7 +3978,7 @@
       {
         "type": "phrase",
         "value": "It is anticipated that ...",
-        "trans": "据预测……，据估计……"
+        "trans": "据预测……，据估计…… (a)"
       },
       {
         "type": "word",
@@ -4076,7 +4053,7 @@
       {
         "type": "phrase",
         "value": "be anxious for sth. /to do/that",
-        "trans": "渴望……；急于……",
+        "trans": "渴望……；急于…… (a)",
         "example": [
           {
             "value": "The students are anxious to know the result of the final examination.",
@@ -4376,22 +4353,11 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "appear (to be) + adj./n.",
-        "trans": "看起来是……"
-      },
-      {
-        "type": "phrase",
-        "value": "It appears (to sb.) that ... = sth. /sb. appear to do",
-        "trans": "（在某人看来）似乎……",
-        "example": [
-          {
-            "value": "It appears that Xiao Wang is not satisfied with the progress he has made.",
-            "trans": "看来小王并不满足于已取得的进步。"
-          },
-          {
-            "value": "Xiao Wang appears not to be satisfied with the progress he has made.",
-            "trans": "看来小王并不满足于已取得的进步。"
-          }
+        "value": "appear (to be) + adj./n. / seem (to be) + adj./n.",
+        "trans": "看起来是……",
+        "word_ids": [
+          "f0ef7fba-7df1-4df7-827e-ca5885e922ae",
+          "2800ab7b-3484-4ca2-957d-f64918691d0b"
         ]
       },
       {
@@ -4405,6 +4371,16 @@
           }
         ],
         "id": "52f474cd-a83a-40f4-8f6b-08bbc7054d8f"
+      }
+    ],
+    "example": [
+      {
+        "value": "It appears that Xiao Wang is not satisfied with the progress he has made.",
+        "trans": "看来小王并不满足于已取得的进步。"
+      },
+      {
+        "value": "Xiao Wang appears not to be satisfied with the progress he has made.",
+        "trans": "看来小王并不满足于已取得的进步。"
       }
     ]
   },
@@ -4445,7 +4421,7 @@
       {
         "type": "phrase",
         "value": "have an appetite for sth.",
-        "trans": "渴望；爱好，对……感兴趣"
+        "trans": "渴望；爱好，对……感兴趣 (a)"
       }
     ]
   },
@@ -4543,8 +4519,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "the application of ... to ...",
+        "value": "the application of ... to ... / apply ... to",
         "trans": "把……应用于……",
+        "word_ids": [
+          "cc83f610-72d2-4651-89b0-dffa8441799b",
+          "0fc39b48-c661-4f6f-a007-32e132497baa"
+        ],
         "example": [
           {
             "value": "The application of iPad to teaching can bring some benefits, but it will never completely replace the traditional way of learning.",
@@ -4584,24 +4564,13 @@
       },
       {
         "type": "phrase",
-        "value": "apply ... to",
-        "trans": "把……应用于……",
-        "example": [
-          {
-            "value": "Students should be encouraged to apply what they have learned in class to practice.",
-            "trans": "应该鼓励学生将课堂所学知识运用到实践中去。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "apply to",
-        "trans": "适用于……"
+        "trans": "适用于…… (a)"
       },
       {
         "type": "phrase",
         "value": "apply oneself to",
-        "trans": "致力于，专心于"
+        "trans": "致力于，专心于 (a)"
       },
       {
         "type": "word",
@@ -4614,6 +4583,12 @@
           }
         ],
         "id": "7746823c-196d-401f-992e-476a54327cd1"
+      }
+    ],
+    "example": [
+      {
+        "value": "Students should be encouraged to apply what they have learned in class to practice.",
+        "trans": "应该鼓励学生将课堂所学知识运用到实践中去。"
       }
     ]
   },
@@ -4804,7 +4779,7 @@
       {
         "type": "phrase",
         "value": "approve of",
-        "trans": "赞成",
+        "trans": "赞成 (a)",
         "example": [
           {
             "value": "I don't approve of children making commercials, which will make them dream of becoming famous overnight.",
@@ -4855,7 +4830,7 @@
       {
         "type": "phrase",
         "value": "disapprove of",
-        "trans": "不赞成，反对"
+        "trans": "不赞成，反对 (a)"
       },
       {
         "type": "word",
@@ -5378,12 +5353,12 @@
       {
         "type": "phrase",
         "value": "as for",
-        "trans": "至于……"
+        "trans": "至于…… (a)"
       },
       {
         "type": "phrase",
         "value": "as to",
-        "trans": "关于；至于"
+        "trans": "关于；至于 (a)"
       },
       {
         "type": "phrase",
@@ -5494,7 +5469,7 @@
       {
         "type": "phrase",
         "value": "ask (sb.) about",
-        "trans": "（向某人）询问，打听",
+        "trans": "（向某人）询问，打听 (a)",
         "example": [
           {
             "value": "In western countries, never ask (a person) about any private affairs like salary.",
@@ -5505,7 +5480,7 @@
       {
         "type": "phrase",
         "value": "ask (sb.) for sth.",
-        "trans": "（向某人）要……，要求……",
+        "trans": "（向某人）要……，要求…… (a)",
         "example": [
           {
             "value": "If possible, I want to ask Professor Wang for advice on my composition.",
@@ -5541,13 +5516,7 @@
         "des": "方面"
       }
     ],
-    "ext": [
-      {
-        "type": "phrase",
-        "value": "in all aspects = in every aspect",
-        "trans": "在各方面"
-      }
-    ]
+    "ext": []
   },
   {
     "id": "068529e7-e91d-4cc0-a631-77200d6b6686",
@@ -5694,18 +5663,13 @@
       {
         "type": "phrase",
         "value": "associate A with B",
-        "trans": "把 A 和 B 联系起来；把 A 和 B 联想在一起",
+        "trans": "把 A 和 B 联系起来；把 A 和 B 联想在一起 (a)",
         "example": [
           {
             "value": "Through science we've got the idea of associating progress with the future.",
             "trans": "通过科学我们已有了将进步与未来联系起来的观念。"
           }
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "be associated with",
-        "trans": "与……有关"
       }
     ]
   },
@@ -5758,8 +5722,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be astonished at sth. /to do/that",
-        "trans": "对……感到惊讶"
+        "value": "be astonished at sth. /to do/that / wonder at/that",
+        "trans": "对……感到惊讶",
+        "word_ids": [
+          "5de88b67-8764-445e-87ba-6a09ad8804f8",
+          "e4670239-eb29-418b-93f5-a90e033c5434"
+        ]
       },
       {
         "type": "word",
@@ -5992,7 +5960,7 @@
       {
         "type": "phrase",
         "value": "attach importance to",
-        "trans": "重视",
+        "trans": "重视 (a)",
         "example": [
           {
             "value": "Great importance should be attached to the prevention of this common disease.",
@@ -6066,7 +6034,7 @@
       {
         "type": "phrase",
         "value": "attempt (v. /n.) to do",
-        "trans": "企图做；尝试做",
+        "trans": "企图做；尝试做 (a)",
         "example": [
           {
             "value": "He attempted to hide the fact, only to pay a heavy price for it.",
@@ -6101,7 +6069,7 @@
       {
         "type": "phrase",
         "value": "attend to",
-        "trans": "照料；处理"
+        "trans": "照料；处理 (a)"
       },
       {
         "type": "word",
@@ -6162,7 +6130,7 @@
       {
         "type": "phrase",
         "value": "pay attention to",
-        "trans": "注意……",
+        "trans": "注意…… (a)",
         "example": [
           {
             "value": "While developing economy, we must pay special attention to saving resources and preventing pollution.",
@@ -6549,7 +6517,7 @@
       {
         "type": "phrase",
         "value": "on average",
-        "trans": "平均；通常"
+        "trans": "平均；通常 (a)"
       }
     ]
   },

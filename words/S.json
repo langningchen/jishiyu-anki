@@ -446,17 +446,6 @@
   ],
   "ext": [
    {
-    "type": "phrase",
-    "value": "be satisfied with",
-    "trans": "对……感到满意；满足于……",
-    "example": [
-     {
-      "value": "She is never satisfied with what she has achieved.",
-      "trans": "她从不满足自己已经取得的成绩。"
-     }
-    ]
-   },
-   {
     "type": "word",
     "id": "2deb7eae-beb6-41f0-97e3-8f18cbf41d4c",
     "word": "satisfied",
@@ -508,6 +497,12 @@
       "des": "不满的"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "She is never satisfied with what she has achieved.",
+    "trans": "她从不满足自己已经取得的成绩。"
    }
   ]
  },
@@ -644,7 +639,7 @@
    {
     "type": "phrase",
     "value": "It is said that ... = sth. /sb. be said to do",
-    "trans": "据说……",
+    "trans": "据说…… (s)",
     "example": [
      {
       "value": "It is said that the site of an ancient city has been discovered at the bottom of the lake.",
@@ -655,11 +650,6 @@
       "trans": "据说在那个湖底发现了一个古城的遗址。"
      }
     ]
-   },
-   {
-    "type": "phrase",
-    "value": "It goes without saying that ...",
-    "trans": "不言而喻"
    },
    {
     "type": "phrase",
@@ -840,7 +830,7 @@
    {
     "type": "phrase",
     "value": "on the scene",
-    "trans": "在现场"
+    "trans": "在现场 (s)"
    },
    {
     "type": "phrase",
@@ -898,12 +888,16 @@
    {
     "type": "phrase",
     "value": "on schedule",
-    "trans": "准时；如期"
+    "trans": "准时；如期 (s)"
    },
    {
     "type": "phrase",
-    "value": "ahead of/behind schedule",
-    "trans": "提前/推迟"
+    "value": "ahead of/behind schedule / ahead of / behind time",
+    "trans": "提前/推迟",
+    "word_ids": [
+     "cdee968c-8ac5-41af-8930-701ed8c9e025",
+     "8b1b52e2-c4fd-450a-9495-43d0ef6b21a0"
+    ]
    },
    {
     "type": "phrase",
@@ -913,7 +907,7 @@
    {
     "type": "phrase",
     "value": "as scheduled",
-    "trans": "如期"
+    "trans": "如期 (s)"
    },
    {
     "type": "word",
@@ -1130,8 +1124,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "scores of",
-    "trans": "几十个"
+    "value": "dozens of / scores of",
+    "trans": "几十个",
+    "word_ids": [
+     "b92d5df2-5d36-465c-9b8b-f1428b60a675",
+     "98814a1b-fcff-4fea-9949-1136c1e4d854"
+    ]
    }
   ]
  },
@@ -1268,7 +1266,7 @@
    {
     "type": "phrase",
     "value": "in search of",
-    "trans": "寻找；寻求",
+    "trans": "寻找；寻求 (s)",
     "example": [
      {
       "value": "In search of a better life, she went to the southern city after graduation from university.",
@@ -1372,7 +1370,7 @@
    {
     "type": "phrase",
     "value": "be second only to",
-    "trans": "仅次于……",
+    "trans": "仅次于…… (s)",
     "example": [
      {
       "value": "According to the survey, Xi’an is second only to Beijing as a tourist destination in China.",
@@ -1545,17 +1543,6 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "see ... as",
-    "trans": "把……看作……",
-    "example": [
-     {
-      "value": "The second half of the 20th century saw great changes in China.",
-      "trans": "20世纪下半叶，中国发生了巨变。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
     "value": "see sb. off",
     "trans": "为某人送行",
     "example": [
@@ -1568,12 +1555,12 @@
    {
     "type": "phrase",
     "value": "see through",
-    "trans": "看穿，识破"
+    "trans": "看穿，识破 (s)"
    },
    {
     "type": "phrase",
     "value": "see to",
-    "trans": "负责；注意；照料",
+    "trans": "负责；注意；照料 (s)",
     "example": [
      {
       "value": "Do you know who will see to the arrangements for the next class meeting?",
@@ -1604,6 +1591,12 @@
       "des": "监督"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "The second half of the 20th century saw great changes in China.",
+    "trans": "20世纪下半叶，中国发生了巨变。"
    }
   ]
  },
@@ -1660,19 +1653,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "seem (to be) + adj./n.",
-    "trans": "看起来是……",
-    "example": [
-     {
-      "value": "At first sight, their demands seemed reasonable.",
-      "trans": "乍看之下，他们的要求似乎挺合理的。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
-    "value": "It seems (to sb.) that ... = sth. /sb. seem to do",
+    "value": "It appears (to sb.) that ... = sth. /sb. appear to do / It seems (to sb.) that ... = sth. /sb. seem to do",
     "trans": "（在某人看来）似乎……",
+    "word_ids": [
+     "f0ef7fba-7df1-4df7-827e-ca5885e922ae",
+     "2800ab7b-3484-4ca2-957d-f64918691d0b"
+    ],
     "example": [
      {
       "value": "It seems that he hasn’t grasped what I meant.",
@@ -1705,6 +1691,12 @@
       "des": "看起来"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "At first sight, their demands seemed reasonable.",
+    "trans": "乍看之下，他们的要求似乎挺合理的。"
    }
   ]
  },
@@ -1908,12 +1900,16 @@
    {
     "type": "phrase",
     "value": "make sense of",
-    "trans": "理解……"
+    "trans": "理解…… (s)"
    },
    {
     "type": "phrase",
-    "value": "There is no sense in doing ...",
+    "value": "There is no point in doing ... / There is no sense in doing ...",
     "trans": "做……无意义",
+    "word_ids": [
+     "c7e878a7-6c26-450d-bdf9-5494d462703a",
+     "65c8da92-aeec-46c6-b329-949af7f673c0"
+    ],
     "example": [
      {
       "value": "There is no sense in complaining as they take no notice at all.",
@@ -2187,7 +2183,7 @@
    {
     "type": "phrase",
     "value": "serve as",
-    "trans": "担任；充当",
+    "trans": "担任；充当 (s)",
     "example": [
      {
       "value": "Considering the special needs of the athletes, breakfast is served till ten.",
@@ -2644,11 +2640,6 @@
   ],
   "ext": [
    {
-    "type": "phrase",
-    "value": "It is a shame that ... / What a shame (that) ...",
-    "trans": "真遗憾，真可惜"
-   },
-   {
     "type": "word",
     "id": "52b269e8-7334-463a-9977-895a80e65afc",
     "word": "shameful",
@@ -2687,7 +2678,7 @@
    {
     "type": "phrase",
     "value": "take shape",
-    "trans": "成形；形成"
+    "trans": "成形；形成 (s)"
    },
    {
     "type": "word",
@@ -3201,12 +3192,7 @@
    {
     "type": "phrase",
     "value": "fall short of",
-    "trans": "缺乏；未达到"
-   },
-   {
-    "type": "phrase",
-    "value": "in short",
-    "trans": "简言之"
+    "trans": "缺乏；未达到 (s)"
    },
    {
     "type": "word",
@@ -3397,7 +3383,7 @@
    {
     "type": "phrase",
     "value": "show up",
-    "trans": "出现，露面；揭露，暴露；（使）显眼"
+    "trans": "出现，露面；揭露，暴露；（使）显眼 (s)"
    },
    {
     "type": "phrase",
@@ -3513,8 +3499,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "be sick of",
-    "trans": "对……厌烦"
+    "value": "be sick of / be tired of",
+    "trans": "对……厌烦",
+    "word_ids": [
+     "2f6a020c-877b-429f-ab62-1158204bf6f9",
+     "388de0dd-10ef-4137-afd8-d7dd4a02cecc"
+    ]
    },
    {
     "type": "word",
@@ -3655,17 +3645,6 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "at first sight",
-    "trans": "乍一看",
-    "example": [
-     {
-      "value": "At first sight, there is nothing special about the watch, but in fact it is a mobile phone.",
-      "trans": "乍一看，这块手表没有什么特别之处，但实际上它是一部手机。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
     "value": "at the sight of",
     "trans": "一看见……",
     "example": [
@@ -3683,7 +3662,7 @@
    {
     "type": "phrase",
     "value": "out of sight",
-    "trans": "看不见"
+    "trans": "看不见 (s)"
    },
    {
     "type": "phrase",
@@ -3693,7 +3672,7 @@
    {
     "type": "phrase",
     "value": "lose sight of",
-    "trans": "看不见；忽略，忘记"
+    "trans": "看不见；忽略，忘记 (s)"
    },
    {
     "type": "phrase",
@@ -3741,6 +3720,12 @@
     "value": "go sightseeing",
     "trans": "去观光，去游览"
    }
+  ],
+  "example": [
+   {
+    "value": "At first sight, there is nothing special about the watch, but in fact it is a mobile phone.",
+    "trans": "乍一看，这块手表没有什么特别之处，但实际上它是一部手机。"
+   }
   ]
  },
  {
@@ -3760,17 +3745,6 @@
    }
   ],
   "ext": [
-   {
-    "type": "phrase",
-    "value": "sign up for",
-    "trans": "报名参加",
-    "example": [
-     {
-      "value": "How many of you are going to sign up for the school sports meeting next week?",
-      "trans": "你们将有多少人报名参加下周的校运会？"
-     }
-    ]
-   },
    {
     "type": "phrase",
     "value": "show signs of",
@@ -3810,6 +3784,12 @@
       "des": "表示，表明"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "How many of you are going to sign up for the school sports meeting next week?",
+    "trans": "你们将有多少人报名参加下周的校运会？"
    }
   ]
  },
@@ -4032,11 +4012,6 @@
     "type": "phrase",
     "value": "simply because",
     "trans": "（连）仅仅因为"
-   },
-   {
-    "type": "phrase",
-    "value": "to put it simply",
-    "trans": "简言之"
    },
    {
     "type": "word",
@@ -5032,7 +5007,7 @@
    {
     "type": "phrase",
     "value": "so that",
-    "trans": "（连）为了……；因此",
+    "trans": "（连）为了……；因此 (s)",
     "example": [
      {
       "value": "Every holiday, we go camping in the suburbs so that we can enjoy relaxing and pleasant moments.",
@@ -5047,8 +5022,12 @@
    },
    {
     "type": "phrase",
-    "value": "so ... that",
+    "value": "so ... that / such ... that",
     "trans": "（连）如此……以至于……",
+    "word_ids": [
+     "bf4de888-7664-4018-8d6d-2025c4a0947c",
+     "c0ed2e96-321f-4a6a-a386-b1fec60fe0cd"
+    ],
     "example": [
      {
       "value": "The child is so naughty that he often upsets his parents.",
@@ -5062,8 +5041,12 @@
    },
    {
     "type": "phrase",
-    "value": "so ... as to do",
+    "value": "so ... as to do / such ... as to do",
     "trans": "如此……以至于……",
+    "word_ids": [
+     "bf4de888-7664-4018-8d6d-2025c4a0947c",
+     "c0ed2e96-321f-4a6a-a386-b1fec60fe0cd"
+    ],
     "example": [
      {
       "value": "We enjoyed the beautiful scenery and delicious food in Suzhou so much as to forget to go home.",
@@ -5561,7 +5544,7 @@
    {
     "type": "phrase",
     "value": "sooner or later",
-    "trans": "迟早"
+    "trans": "迟早 (s)"
    }
   ]
  },
@@ -6397,7 +6380,7 @@
    {
     "type": "phrase",
     "value": "on the spot",
-    "trans": "在现场；当场"
+    "trans": "在现场；当场 (s)"
    },
    {
     "type": "word",
@@ -7203,7 +7186,7 @@
    {
     "type": "phrase",
     "value": "stick to",
-    "trans": "坚持……",
+    "trans": "坚持…… (s)",
     "example": [
      {
       "value": "If you stick to reviewing what you have learned in class, you'll certainly succeed.",
@@ -7214,7 +7197,7 @@
    {
     "type": "phrase",
     "value": "be/get stuck (in ...)",
-    "trans": "被困住；陷入……",
+    "trans": "被困住；陷入…… (s)",
     "example": [
      {
       "value": "I got stuck when I misspelled a word in a crossword puzzle.",
@@ -7433,7 +7416,7 @@
    {
     "type": "phrase",
     "value": "stop doing",
-    "trans": "停止做",
+    "trans": "停止做 (s)",
     "example": [
      {
       "value": "Stop making trouble out of nothing, or I will call the police.",
@@ -7566,7 +7549,7 @@
    {
     "type": "phrase",
     "value": "The story goes that ... = As the story goes, ...",
-    "trans": "据说；传闻；谣传"
+    "trans": "据说；传闻；谣传 (s)"
    },
    {
     "type": "word",
@@ -7599,11 +7582,6 @@
    }
   ],
   "ext": [
-   {
-    "type": "phrase",
-    "value": "straight away",
-    "trans": "立刻"
-   },
    {
     "type": "phrase",
     "value": "get straight A's",
@@ -7858,11 +7836,6 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "lay/place stress on",
-    "trans": "强调……，重视……"
-   },
-   {
-    "type": "phrase",
     "value": "be/feel stressed (out)",
     "trans": "紧张，焦虑不安；饱受压力，疲惫不堪"
    },
@@ -7951,28 +7924,6 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "It struck sb. that/wh- ...",
-    "trans": "某人突然想到……",
-    "example": [
-     {
-      "value": "It struck him that honor was not important, and what he really cared about was the happiness of his family.",
-      "trans": "他突然领悟到荣誉是无足轻重的，而他真正在意的是家庭幸福。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
-    "value": "sth. struck sb.",
-    "trans": "某人突然想到……",
-    "example": [
-     {
-      "value": "The idea struck him in a dream.",
-      "trans": "这个主意是他在梦中想到的。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
     "value": "strike a balance between A and B",
     "trans": "在A与B之间找到平衡"
    },
@@ -8004,6 +7955,16 @@
       "des": "受侵袭的（常构成复合词）"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "It struck him that honor was not important, and what he really cared about was the happiness of his family.",
+    "trans": "他突然领悟到荣誉是无足轻重的，而他真正在意的是家庭幸福。"
+   },
+   {
+    "value": "The idea struck him in a dream.",
+    "trans": "这个主意是他在梦中想到的。"
    }
   ]
  },
@@ -8097,19 +8058,8 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "struggle (v. /n.) against",
-    "trans": "与……作斗争",
-    "example": [
-     {
-      "value": "Self-perfection is an abstract ideal, incapable of motivating some students to actually struggle against laziness.",
-      "trans": "完善自我是一个抽象的理想，无法激励一些学生真正对抗惰性。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
     "value": "struggle to do",
-    "trans": "努力……；挣扎着……",
+    "trans": "努力……；挣扎着…… (s)",
     "example": [
      {
       "value": "He has been struggling to succeed in his business.",
@@ -8120,6 +8070,12 @@
       "trans": "他一直在为生意的成功而努力奋斗。"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "Self-perfection is an abstract ideal, incapable of motivating some students to actually struggle against laziness.",
+    "trans": "完善自我是一个抽象的理想，无法激励一些学生真正对抗惰性。"
    }
   ]
  },
@@ -8274,7 +8230,7 @@
    {
     "type": "phrase",
     "value": "be subject to",
-    "trans": "易遭受；受……支配，服从于；取决于",
+    "trans": "易遭受；受……支配，服从于；取决于 (s)",
     "example": [
      {
       "value": "That area of the city is subject to floods because it's below sea level.",
@@ -8515,8 +8471,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "succeed in",
+    "value": "succeed in / be successful in",
     "trans": "在……上成功",
+    "word_ids": [
+     "dce7175c-7515-412f-90d5-505ee73743ad",
+     "f0d14666-37c4-4bcb-ad6f-709689bcb33a"
+    ],
     "example": [
      {
       "value": "So long as you concentrate on your studies, you'll succeed in passing the exam.",
@@ -8589,11 +8549,6 @@
   ],
   "ext": [
    {
-    "type": "phrase",
-    "value": "be successful in",
-    "trans": "在……上成功"
-   },
-   {
     "type": "word",
     "id": "c94630af-8486-4c9b-aaff-f07fce340fc6",
     "word": "unsuccessful",
@@ -8623,32 +8578,22 @@
    {
     "type": "phrase",
     "value": "such as",
-    "trans": "例如；诸如……之类"
+    "trans": "例如；诸如……之类 (s)"
    },
    {
     "type": "phrase",
     "value": "such ... as",
     "trans": "诸如……之类的"
+   }
+  ],
+  "example": [
+   {
+    "value": "She is such a warm-hearted person that she devotes much of her spare time to the volunteer work.",
+    "trans": "她是一个热心肠的人，把大量的业余时间花在了志愿者工作上。"
    },
    {
-    "type": "phrase",
-    "value": "such ... that",
-    "trans": "（连）如此……以至于……",
-    "example": [
-     {
-      "value": "She is such a warm-hearted person that she devotes much of her spare time to the volunteer work.",
-      "trans": "她是一个热心肠的人，把大量的业余时间花在了志愿者工作上。"
-     },
-     {
-      "value": "Such a warm-hearted person is she that she devotes much of her spare time to the volunteer work.",
-      "trans": "她是一个热心肠的人，把大量的业余时间花在了志愿者工作上。（倒装句）"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
-    "value": "such ... as to do",
-    "trans": "如此……以至于……"
+    "value": "Such a warm-hearted person is she that she devotes much of her spare time to the volunteer work.",
+    "trans": "她是一个热心肠的人，把大量的业余时间花在了志愿者工作上。（倒装句）"
    }
   ]
  },
@@ -8907,21 +8852,6 @@
   ],
   "ext": [
    {
-    "type": "phrase",
-    "value": "be suitable for / to do",
-    "trans": "适合……",
-    "example": [
-     {
-      "value": "These toys are not suitable for so little a baby, so you’d better put them away.",
-      "trans": "这些玩具不适合这么小的婴儿玩，你最好将它们收起来。"
-     },
-     {
-      "value": "Would now be a suitable moment to discuss my report?",
-      "trans": "现在讨论我的报告合适不合适？"
-     }
-    ]
-   },
-   {
     "type": "word",
     "id": "a817e006-1bf7-4b8c-9109-ba13d5077644",
     "word": "unsuitable",
@@ -8932,6 +8862,16 @@
       "des": "不适合的"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "These toys are not suitable for so little a baby, so you’d better put them away.",
+    "trans": "这些玩具不适合这么小的婴儿玩，你最好将它们收起来。"
+   },
+   {
+    "value": "Would now be a suitable moment to discuss my report?",
+    "trans": "现在讨论我的报告合适不合适？"
    }
   ]
  },
@@ -9274,11 +9214,6 @@
   ],
   "ext": [
    {
-    "type": "phrase",
-    "value": "in support of",
-    "trans": "支持……"
-   },
-   {
     "type": "word",
     "id": "eb7fd3e6-c58d-4d3e-b494-6a847f7cb1bc",
     "word": "supportive",
@@ -9353,36 +9288,6 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "be sure of/that",
-    "trans": "确信，对……有把握",
-    "example": [
-     {
-      "value": "We are sure of his innocence.",
-      "trans": "我们确信他无辜。"
-     },
-     {
-      "value": "We are sure that he is innocent.",
-      "trans": "我们确信他无辜。"
-     },
-     {
-      "value": "Most ordinary people are not sure whether the house price will go up or not.",
-      "trans": "大多数老百姓不清楚房价是否会上涨。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
-    "value": "sb. /sth. be sure to do = sb. /sth. will surely do",
-    "trans": "一定会……",
-    "example": [
-     {
-      "value": "With enough nutrition, exercise and sleep, people are sure to work energetically.",
-      "trans": "有了充分的营养、锻炼和睡眠，人们就一定能精力充沛地工作。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
     "value": "Be sure to do",
     "trans": "一定要做，务必做",
     "example": [
@@ -9430,7 +9335,7 @@
    {
     "type": "phrase",
     "value": "assure sb. that / of sth.",
-    "trans": "向某人保证……；使某人确信……",
+    "trans": "向某人保证……；使某人确信…… (s)",
     "example": [
      {
       "value": "I assure you of the success of the project.",
@@ -9465,6 +9370,24 @@
       "des": "使安心"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "We are sure of his innocence.",
+    "trans": "我们确信他无辜。"
+   },
+   {
+    "value": "We are sure that he is innocent.",
+    "trans": "我们确信他无辜。"
+   },
+   {
+    "value": "Most ordinary people are not sure whether the house price will go up or not.",
+    "trans": "大多数老百姓不清楚房价是否会上涨。"
+   },
+   {
+    "value": "With enough nutrition, exercise and sleep, people are sure to work energetically.",
+    "trans": "有了充分的营养、锻炼和睡眠，人们就一定能精力充沛地工作。"
    }
   ]
  },

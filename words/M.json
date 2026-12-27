@@ -284,7 +284,7 @@
       {
         "type": "phrase",
         "value": "make for sth./sb.",
-        "trans": "走向；有助于；造就",
+        "trans": "走向；有助于；造就 (m)",
         "example": [
           {
             "value": "I saw him put on the hiking shoes and make for the lawn.",
@@ -336,7 +336,7 @@
       {
         "type": "phrase",
         "value": "make it",
-        "trans": "做成，成功"
+        "trans": "做成，成功 (m)"
       },
       {
         "type": "phrase",
@@ -346,7 +346,7 @@
       {
         "type": "phrase",
         "value": "make out",
-        "trans": "辨认出；理解；填写",
+        "trans": "辨认出；理解；填写 (m)",
         "example": [
           {
             "value": "You made so many changes in your composition that I could hardly make it out.",
@@ -616,8 +616,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "as many as",
-        "trans": "多达"
+        "value": "as many as / up to",
+        "trans": "多达",
+        "word_ids": [
+          "a77369e9-9618-49e7-9649-444948ccd20a",
+          "559704e3-acb8-4035-ba19-b22756bd06e9"
+        ]
       }
     ]
   },
@@ -642,7 +646,7 @@
       {
         "type": "phrase",
         "value": "map out",
-        "trans": "规划；设计"
+        "trans": "规划；设计 (m)"
       }
     ]
   },
@@ -901,7 +905,7 @@
       {
         "type": "phrase",
         "value": "a mass of / masses of",
-        "trans": "许多"
+        "trans": "许多 (m)"
       }
     ]
   },
@@ -1029,8 +1033,12 @@
       },
       {
         "type": "phrase",
-        "value": "match ... in ...",
+        "value": "equal ... in ... / match ... in ...",
         "trans": "在……上与……匹敌",
+        "word_ids": [
+          "a7872665-2126-490a-872e-5d36ac708064",
+          "6ee86f6c-1506-47e6-8c3b-5d9f90f19853"
+        ],
         "example": [
           {
             "value": "No one can match John in the knowledge of classical music.",
@@ -1163,7 +1171,7 @@
       {
         "type": "phrase",
         "value": "What matters is ...",
-        "trans": "重要的是……",
+        "trans": "重要的是…… (m)",
         "example": [
           {
             "value": "What matters to us is not to win but to take part.",
@@ -1311,8 +1319,13 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "may/might well",
-        "trans": "很可能"
+        "value": "(The) chances are (that) ... / sth./sb. be likely to do / It is likely that ... / may/might well",
+        "trans": "很可能",
+        "word_ids": [
+          "13d49752-ca4e-4ad2-bddf-0cb124baf9a9",
+          "717fe407-60b0-4ccb-b9aa-2dd37586cf48",
+          "81a49370-5332-4fc6-92a4-5ddb1c84eaec"
+        ]
       },
       {
         "type": "phrase",
@@ -1408,7 +1421,7 @@
       {
         "type": "phrase",
         "value": "mean to do",
-        "trans": "打算做",
+        "trans": "打算做 (m)",
         "example": [
           {
             "value": "He meant to please the audience and draw their attention, but failed.",
@@ -1418,8 +1431,12 @@
       },
       {
         "type": "phrase",
-        "value": "be meant for / to do",
+        "value": "be intended for / to do / be meant for / to do",
         "trans": "旨在……",
+        "word_ids": [
+          "53c951aa-06f1-467b-9c93-97e8461bf21e",
+          "f03d5af1-9e8a-4576-a612-f69c7abeef54"
+        ],
         "example": [
           {
             "value": "The magazine is meant for young girls who like fashion.",
@@ -1504,8 +1521,16 @@
       },
       {
         "type": "phrase",
-        "value": "by no means",
+        "value": "on no account / in no case / under/in no circumstances / on no condition / by no means / in no way",
         "trans": "绝不",
+        "word_ids": [
+          "fcfdfe8f-b0d7-4a27-a207-9f1ec30a1c8e",
+          "37473f72-cc80-4410-bd8b-9abf5b79311c",
+          "4c8d2685-d14c-4178-a803-08be4fe1971b",
+          "bad50901-1a67-4308-a224-ca97742346bc",
+          "a5ac22d5-093b-42d5-9b0c-66306b43117c",
+          "0e336125-50dd-48a7-b690-f64229318964"
+        ],
         "example": [
           {
             "value": "By no means can parents force their kids to do what is beyond their ability.",
@@ -1516,7 +1541,7 @@
       {
         "type": "phrase",
         "value": "by all means",
-        "trans": "无论如何，务必"
+        "trans": "无论如何，务必 (m)"
       },
       {
         "type": "phrase",
@@ -1553,7 +1578,7 @@
       {
         "type": "phrase",
         "value": "in the meantime",
-        "trans": "在此期间；同时"
+        "trans": "在此期间；同时 (m)"
       }
     ]
   },
@@ -1938,7 +1963,7 @@
       {
         "type": "phrase",
         "value": "not to mention = to say nothing of",
-        "trans": "更别提，更不用说"
+        "trans": "更别提，更不用说 (m)"
       }
     ]
   },
@@ -2054,7 +2079,7 @@
       {
         "type": "phrase",
         "value": "be in a mess",
-        "trans": "一团糟；陷入困境"
+        "trans": "一团糟；陷入困境 (m)"
       },
       {
         "type": "phrase",
@@ -2189,7 +2214,7 @@
       {
         "type": "phrase",
         "value": "be in the middle of",
-        "trans": "正忙于……"
+        "trans": "正忙于…… (m)"
       }
     ]
   },
@@ -3080,8 +3105,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "the moment/instant（连）",
+        "value": "the moment/instant（连） / On/Upon doing ...",
         "trans": "一……就",
+        "word_ids": [
+          "4dfb9757-fbfd-42e2-9854-3f247ed30792",
+          "0fed2490-ac89-4559-953a-42cc6e40e293"
+        ],
         "example": [
           {
             "value": "The moment/The instant he stepped on the foreign land, Li Hua realized that it was important to follow the local customs.",
@@ -3434,7 +3463,7 @@
       {
         "type": "phrase",
         "value": "at most",
-        "trans": "至多"
+        "trans": "至多 (m)"
       },
       {
         "type": "word",
@@ -3451,7 +3480,7 @@
       {
         "type": "phrase",
         "value": "first and foremost",
-        "trans": "首要的是，首先"
+        "trans": "首要的是，首先 (m)"
       }
     ]
   },
@@ -3849,7 +3878,7 @@
       {
         "type": "phrase",
         "value": "as much as",
-        "trans": "多达；如……那种程度"
+        "trans": "多达；如……那种程度 (m)"
       }
     ]
   },

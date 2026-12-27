@@ -287,7 +287,7 @@
       {
         "type": "phrase",
         "value": "date from = date back to",
-        "trans": "追溯到，始于（用一般现在时）",
+        "trans": "追溯到，始于（用一般现在时） (d)",
         "example": [
           {
             "value": "These well-preserved historical buildings date back to the 1560s.",
@@ -359,7 +359,7 @@
       },
       {
         "type": "phrase",
-        "value": "It dawned on sb. that/wh- ...",
+        "value": "It dawned on sb. that/wh- ... / sth. dawned on sb.",
         "trans": "某人开始明白、领悟……",
         "example": [
           {
@@ -367,17 +367,12 @@
             "trans": "我到第一站时，突然发觉自己坐错火车了。"
           }
         ]
-      },
+      }
+    ],
+    "example": [
       {
-        "type": "phrase",
-        "value": "sth. dawned on sb.",
-        "trans": "某人开始明白、领悟……",
-        "example": [
-          {
-            "value": "The awful truth dawned on him.",
-            "trans": "他开始认识到可怕的事实。"
-          }
-        ]
+        "value": "The awful truth dawned on him.",
+        "trans": "他开始认识到可怕的事实。"
       }
     ]
   },
@@ -578,7 +573,7 @@
       {
         "type": "phrase",
         "value": "deal with",
-        "trans": "处理，对付（常用于疑问句）；与……打交道；涉及，论及",
+        "trans": "处理，对付（常用于疑问句）；与……打交道；涉及，论及 (d)",
         "example": [
           {
             "value": "He didn’t know how to deal with the situation because of his inexperience.",
@@ -948,23 +943,16 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "dedicate ... to",
+        "value": "dedicate ... to / devote ... to",
         "trans": "把……奉献给……",
+        "word_ids": [
+          "2d5f03cd-edc2-4bb3-9f80-dd3d433be448",
+          "893e52a6-3760-4d20-b781-17a080d18e0a"
+        ],
         "example": [
           {
             "value": "After filming, the director dedicated six months to editing his movie.",
             "trans": "拍摄完成后，导演花了六个月剪辑影片。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "dedicate oneself to = be dedicated to",
-        "trans": "献身于；致力于",
-        "example": [
-          {
-            "value": "The surgeon immediately dedicated himself to the next operation before he could take a good rest.",
-            "trans": "这位外科医生还没来得及好好休息就立即投入到下一场手术中。"
           }
         ]
       },
@@ -991,11 +979,12 @@
           }
         ],
         "id": "78d33ee5-5d99-48b7-83ca-354c0f807df7"
-      },
+      }
+    ],
+    "example": [
       {
-        "type": "phrase",
-        "value": "dedication to",
-        "trans": "献身于；致力于"
+        "value": "The surgeon immediately dedicated himself to the next operation before he could take a good rest.",
+        "trans": "这位外科医生还没来得及好好休息就立即投入到下一场手术中。"
       }
     ]
   },
@@ -1192,13 +1181,22 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "to some/a certain degree",
-        "trans": "在某种程度上"
+        "value": "to some/a certain degree / to some / a certain extent / in a way",
+        "trans": "在某种程度上",
+        "word_ids": [
+          "dd978305-c900-4e9a-965a-7e2af762b85e",
+          "e1d3d539-e8bb-4a5a-95f6-1eeb8280dd15",
+          "0e336125-50dd-48a7-b690-f64229318964"
+        ]
       },
       {
         "type": "phrase",
-        "value": "to a great/large degree",
-        "trans": "在很大程度上"
+        "value": "to a great/large degree / to a great/large extent",
+        "trans": "在很大程度上",
+        "word_ids": [
+          "dd978305-c900-4e9a-965a-7e2af762b85e",
+          "e1d3d539-e8bb-4a5a-95f6-1eeb8280dd15"
+        ]
       },
       {
         "type": "phrase",
@@ -1226,19 +1224,14 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "delay doing",
-        "trans": "推迟做",
-        "example": [
-          {
-            "value": "As the book needs further revising, he has delayed publishing the book until next year.",
-            "trans": "由于需要作进一步修改，他将书推迟到明年出版。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "without delay",
         "trans": "毫不迟延地；不容耽搁"
+      }
+    ],
+    "example": [
+      {
+        "value": "As the book needs further revising, he has delayed publishing the book until next year.",
+        "trans": "由于需要作进一步修改，他将书推迟到明年出版。"
       }
     ]
   },
@@ -1303,8 +1296,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "to one’s (great) delight",
-        "trans": "令某人（大为）高兴的是"
+        "value": "to one’s (great) delight / to one’s (great) joy",
+        "trans": "令某人（大为）高兴的是",
+        "word_ids": [
+          "87711d8c-d689-44d6-8667-e0892bfd3253",
+          "3e2af52f-4b99-49f4-b033-93b5da688d32"
+        ]
       },
       {
         "type": "word",
@@ -1630,17 +1627,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "depend on ... for sth. /to do/as",
-        "trans": "依靠……以获得/做/作为",
-        "example": [
-          {
-            "value": "Human beings depend on fish for protein/to get protein/as a source of protein.",
-            "trans": "人类依靠鱼作为蛋白质的来源。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "depend (mainly) on",
         "trans": "（主要）取决于……",
         "example": [
@@ -1670,7 +1656,7 @@
       {
         "type": "phrase",
         "value": "be dependent on",
-        "trans": "依靠；取决于",
+        "trans": "依靠；取决于 (d)",
         "example": [
           {
             "value": "Whoever wants to survive must be dependent on society.",
@@ -1713,6 +1699,12 @@
           }
         ],
         "id": "f079bf17-7b7d-46f5-93cb-835e8e07a5fa"
+      }
+    ],
+    "example": [
+      {
+        "value": "Human beings depend on fish for protein/to get protein/as a source of protein.",
+        "trans": "人类依靠鱼作为蛋白质的来源。"
       }
     ]
   },
@@ -1933,8 +1925,12 @@
       },
       {
         "type": "phrase",
-        "value": "deserve doing/to be done",
+        "value": "deserve doing/to be done / be worthy of being done / to be done",
         "trans": "值得被做",
+        "word_ids": [
+          "3868fda2-dc03-4396-bda0-50d4574e9812",
+          "32bcb860-2f00-41b9-8b69-4fcefa355137"
+        ],
         "example": [
           {
             "value": "Those scientists who devote all their life to the outer space exploration deserve learning from.",
@@ -2011,26 +2007,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "desire sth.",
-        "trans": "渴望某物"
-      },
-      {
-        "type": "phrase",
-        "value": "desire (sh.) to do",
-        "trans": "渴望（某人）做",
-        "example": [
-          {
-            "value": "We desire you to reply to our letter early.",
-            "trans": "希望你早点给我们回信。"
-          },
-          {
-            "value": "We desire your early reply to our letter.",
-            "trans": "希望你早点给我们回信。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "a/one’s desire for sth. /to do",
         "trans": "……的渴望",
         "example": [
@@ -2055,6 +2031,16 @@
           }
         ],
         "id": "aacab6a6-d03b-4250-bb49-89c38e444f27"
+      }
+    ],
+    "example": [
+      {
+        "value": "We desire you to reply to our letter early.",
+        "trans": "希望你早点给我们回信。"
+      },
+      {
+        "value": "We desire your early reply to our letter.",
+        "trans": "希望你早点给我们回信。"
       }
     ]
   },
@@ -2117,7 +2103,7 @@
       {
         "type": "phrase",
         "value": "be desperate for sth. /to do",
-        "trans": "很渴望……",
+        "trans": "很渴望…… (d)",
         "example": [
           {
             "value": "He was so desperate for a job that he would have done anything.",
@@ -2479,28 +2465,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "devote ... to",
-        "trans": "把……奉献给……",
-        "example": [
-          {
-            "value": "She devotes all her energy to teaching, which is admirable.",
-            "trans": "她把全部精力花在教学上，令人肃然起敬。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "devote oneself to = be devoted to",
-        "trans": "献身于；致力于",
-        "example": [
-          {
-            "value": "Those who are devoted to science have promoted the development of society.",
-            "trans": "那些为科学献身的人们推动了社会的发展。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "word": "devoted",
         "sense": 1,
@@ -2523,11 +2487,16 @@
           }
         ],
         "id": "0091c00d-6508-4427-ae72-78ff777790c9"
+      }
+    ],
+    "example": [
+      {
+        "value": "Those who are devoted to science have promoted the development of society.",
+        "trans": "那些为科学献身的人们推动了社会的发展。"
       },
       {
-        "type": "phrase",
-        "value": "devotion to",
-        "trans": "献身于；致力于"
+        "value": "She devotes all her energy to teaching, which is admirable.",
+        "trans": "她把全部精力花在教学上，令人肃然起敬。"
       }
     ]
   },
@@ -2667,8 +2636,12 @@
       },
       {
         "type": "phrase",
-        "value": "be dying for sth. /to do",
-        "trans": "渴望……"
+        "value": "be dying for sth. /to do / be thirsty for sth.",
+        "trans": "渴望……",
+        "word_ids": [
+          "c4107cba-ad92-4327-9e4d-cf2713c0b960",
+          "bb4839de-d3a8-4668-b194-1127910d1e0f"
+        ]
       },
       {
         "type": "word",
@@ -4013,11 +3986,6 @@
           }
         ],
         "id": "7b8c237b-70f5-4eb8-8232-99dde937d0f1"
-      },
-      {
-        "type": "phrase",
-        "value": "a (great/wide/rich) diversity of",
-        "trans": "各种各样的……"
       }
     ]
   },
@@ -4138,7 +4106,7 @@
       {
         "type": "phrase",
         "value": "do with",
-        "trans": "处理，对待（常与疑问词连用）；以……将就",
+        "trans": "处理，对待（常与疑问词连用）；以……将就 (d)",
         "example": [
           {
             "value": "The doctors only have a rough idea of what to do with this disease.",
@@ -4149,7 +4117,7 @@
       {
         "type": "phrase",
         "value": "do without",
-        "trans": "没有……也行，没有……而将就"
+        "trans": "没有……也行，没有……而将就 (d)"
       },
       {
         "type": "phrase",
@@ -4540,7 +4508,7 @@
       {
         "type": "phrase",
         "value": "There is no doubt that ... = No/Without/Beyond doubt ...",
-        "trans": "毫无疑问",
+        "trans": "毫无疑问 (d)",
         "example": [
           {
             "value": "There is no doubt that taking a plane is safer than taking a car.",
@@ -4743,11 +4711,6 @@
       }
     ],
     "ext": [
-      {
-        "type": "phrase",
-        "value": "dozens of",
-        "trans": "几十个"
-      },
       {
         "type": "phrase",
         "value": "by the dozen/hour",

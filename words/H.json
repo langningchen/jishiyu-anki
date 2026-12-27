@@ -307,7 +307,7 @@
       {
         "type": "phrase",
         "value": "hand in",
-        "trans": "上交"
+        "trans": "上交 (h)"
       },
       {
         "type": "word",
@@ -324,7 +324,7 @@
       {
         "type": "phrase",
         "value": "come in handy",
-        "trans": "有用处，派上用场"
+        "trans": "有用处，派上用场 (h)"
       },
       {
         "type": "word",
@@ -593,7 +593,7 @@
       {
         "type": "phrase",
         "value": "hard work",
-        "trans": "努力，勤奋"
+        "trans": "努力，勤奋 (h)"
       },
       {
         "type": "phrase",
@@ -707,21 +707,6 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "do harm to = be harmful to",
-        "trans": "对……有害",
-        "example": [
-          {
-            "value": "Reading in the sun does harm to one’s eyes.",
-            "trans": "在太阳底下看书对眼睛有害。"
-          },
-          {
-            "value": "Eating sweets occasionally does no harm to children’s health.",
-            "trans": "偶尔吃点糖果对儿童的健康并没有什么害处。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "do sb. harm = do harm to sb.",
         "trans": "对某人有害；伤害某人"
       },
@@ -729,6 +714,16 @@
         "type": "phrase",
         "value": "mean no harm",
         "trans": "没有恶意"
+      }
+    ],
+    "example": [
+      {
+        "value": "Reading in the sun does harm to one’s eyes.",
+        "trans": "在太阳底下看书对眼睛有害。"
+      },
+      {
+        "value": "Eating sweets occasionally does no harm to children’s health.",
+        "trans": "偶尔吃点糖果对儿童的健康并没有什么害处。"
       }
     ]
   },
@@ -926,11 +921,6 @@
             "trans": "没人料到这件事与那个沉默寡言的人有关。"
           }
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "have to do with",
-        "trans": "与……有关"
       }
     ]
   },
@@ -2155,17 +2145,17 @@
       {
         "type": "phrase",
         "value": "hold on",
-        "trans": "别挂断；抓牢（与介词连用）；坚持"
+        "trans": "别挂断；抓牢（与介词连用）；坚持 (h)"
       },
       {
         "type": "phrase",
         "value": "hold out",
-        "trans": "伸出（手等）；提供；坚持"
+        "trans": "伸出（手等）；提供；坚持 (h)"
       },
       {
         "type": "phrase",
         "value": "hold up",
-        "trans": "举起；支撑住；阻碍，使延迟",
+        "trans": "举起；支撑住；阻碍，使延迟 (h)",
         "example": [
           {
             "value": "Thanks to the doctor, the patient’s operation was not held up.",
@@ -2215,7 +2205,7 @@
       {
         "type": "phrase",
         "value": "be/go on holiday/vacation",
-        "trans": "休假；（去）度假"
+        "trans": "休假；（去）度假 (h)"
       }
     ]
   },
@@ -2335,7 +2325,7 @@
       {
         "type": "phrase",
         "value": "to be honest",
-        "trans": "老实说，坦白说"
+        "trans": "老实说，坦白说 (h)"
       },
       {
         "type": "word",
@@ -2486,7 +2476,7 @@
       {
         "type": "phrase",
         "value": "be/get hooked on sth.",
-        "trans": "对……着迷；对……上瘾",
+        "trans": "对……着迷；对……上瘾 (h)",
         "example": [
           {
             "value": "I was required to read the book in college and was hooked on the author’s optimism from that moment on.",
@@ -2601,7 +2591,7 @@
       {
         "type": "phrase",
         "value": "on the horizon",
-        "trans": "在地平线上；即将来临"
+        "trans": "在地平线上；即将来临 (h)"
       },
       {
         "type": "phrase",
@@ -2751,7 +2741,7 @@
       {
         "type": "phrase",
         "value": "a host of/hosts of",
-        "trans": "许多，大量（修饰可数名词复数）"
+        "trans": "许多，大量（修饰可数名词复数） (h)"
       },
       {
         "type": "word",
@@ -3147,11 +3137,6 @@
       }
     ],
     "ext": [
-      {
-        "type": "phrase",
-        "value": "hunt for",
-        "trans": "寻找"
-      },
       {
         "type": "phrase",
         "value": "job hunting/hunter",

@@ -74,7 +74,7 @@
    {
     "type": "phrase",
     "value": "keep on doing",
-    "trans": "继续做",
+    "trans": "继续做 (k)",
     "example": [
      {
       "value": "Keep on trying and your dream will come true.",
@@ -99,17 +99,6 @@
    },
    {
     "type": "phrase",
-    "value": "keep ... from doing",
-    "trans": "阻止……做",
-    "example": [
-     {
-      "value": "His advice kept me from making a serious mistake.",
-      "trans": "他的建议使我没有犯严重的错误。"
-     }
-    ]
-   },
-   {
-    "type": "phrase",
     "value": "keep sth. from sb.",
     "trans": "不让某人知道某事",
     "example": [
@@ -122,7 +111,7 @@
    {
     "type": "phrase",
     "value": "keep to",
-    "trans": "遵守；坚持；坚守；不离开",
+    "trans": "遵守；坚持；坚守；不离开 (k)",
     "example": [
      {
       "value": "No matter how hard the rain falls and the wind blows, the police keep to their posts.",
@@ -145,6 +134,12 @@
       "trans": "人们发现越来越难跟上现代科学的发展。"
      }
     ]
+   }
+  ],
+  "example": [
+   {
+    "value": "His advice kept me from making a serious mistake.",
+    "trans": "他的建议使我没有犯严重的错误。"
    }
   ]
  },
@@ -226,7 +221,7 @@
    {
     "type": "phrase",
     "value": "kick off",
-    "trans": "（足球比赛）开球；开始"
+    "trans": "（足球比赛）开球；开始 (k)"
    },
    {
     "type": "phrase",
@@ -398,8 +393,13 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "all kinds/sorts of",
-    "trans": "各种各样的……"
+    "value": "a (great/wide/rich) diversity of / all kinds/sorts of / a (wide/large/great) variety of",
+    "trans": "各种各样的……",
+    "word_ids": [
+     "da8a3ed3-f098-4398-8c44-1717a22b6ad4",
+     "85303b4e-06df-4a74-a9e8-901e660e4720",
+     "ab605923-cd40-475f-90c3-07e6a129fe49"
+    ]
    },
    {
     "type": "phrase",
@@ -598,7 +598,7 @@
    {
     "type": "phrase",
     "value": "knock down",
-    "trans": "撞倒；击倒"
+    "trans": "撞倒；击倒 (k)"
    },
    {
     "type": "phrase",
@@ -608,7 +608,7 @@
    {
     "type": "phrase",
     "value": "knock over",
-    "trans": "打翻；撞倒"
+    "trans": "打翻；撞倒 (k)"
    }
   ]
  },
@@ -628,7 +628,7 @@
    {
     "type": "phrase",
     "value": "know about",
-    "trans": "了解",
+    "trans": "了解 (k)",
     "example": [
      {
       "value": "I know little about the life background of the poet.",
@@ -649,8 +649,12 @@
    },
    {
     "type": "phrase",
-    "value": "As we all know, ... = As is known to all, ... = It is known to all that ...",
+    "value": "It is common knowledge that ... / As we all know, ... = As is known to all, ... = It is known to all that ...",
     "trans": "众所周知",
+    "word_ids": [
+     "14cfcd27-5310-454a-8758-158a0f172ec2",
+     "c405e8ab-c0b3-4d9b-9f9c-aee58359f00a"
+    ],
     "example": [
      {
       "value": "As we all know, there is no shortcut in study.",
@@ -720,7 +724,7 @@
    {
     "type": "phrase",
     "value": "have a good knowledge of",
-    "trans": "精通，通晓"
+    "trans": "精通，通晓 (k)"
    },
    {
     "type": "word",

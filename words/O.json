@@ -19,7 +19,7 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "object to",
+    "value": "object to / objection to",
     "trans": "反对……",
     "example": [
      {
@@ -39,17 +39,12 @@
       "des": "反对"
      }
     ]
-   },
+   }
+  ],
+  "example": [
    {
-    "type": "phrase",
-    "value": "objection to",
-    "trans": "反对……",
-    "example": [
-     {
-      "value": "His objection to going camping at the weekend disappointed me.",
-      "trans": "他反对周末去野营，让我很失望。"
-     }
-    ]
+    "value": "His objection to going camping at the weekend disappointed me.",
+    "trans": "他反对周末去野营，让我很失望。"
    }
   ]
  },
@@ -125,8 +120,12 @@
   "ext": [
    {
     "type": "phrase",
-    "value": "an obstacle to",
+    "value": "a barrier to / an obstacle to",
     "trans": "对……的障碍",
+    "word_ids": [
+     "95d32ce9-230e-4959-93f9-4669115c5501",
+     "d83dcdea-01c1-4785-981f-f996473b1464"
+    ],
     "example": [
      {
       "value": "Lack of confidence is the biggest obstacle to investment in the region.",
@@ -201,11 +200,6 @@
     ]
    },
    {
-    "type": "phrase",
-    "value": "on occasion",
-    "trans": "偶尔"
-   },
-   {
     "type": "word",
     "word": "occasional",
     "id": "46b4c4c3-f77c-490c-945f-b16527e1eabd",
@@ -249,7 +243,7 @@
    {
     "type": "phrase",
     "value": "be occupied with sth. / in doing = occupy oneself with sth. / in doing",
-    "trans": "忙于；从事；专心于",
+    "trans": "忙于；从事；专心于 (o)",
     "example": [
      {
       "value": "These days Jack is occupied in preparing for his wedding.",
@@ -290,8 +284,12 @@
    },
    {
     "type": "phrase",
-    "value": "sth. occurred to sb.",
+    "value": "sth. occurred to sb. / It struck sb. that/wh- ... / sth. struck sb.",
     "trans": "某人突然想到……",
+    "word_ids": [
+     "8883b850-ac4c-46ab-be6f-7a0e666f7569",
+     "4cca4aca-d1ae-4743-8beb-f0fd655efc8b"
+    ],
     "example": [
      {
       "value": "A wonderful idea occurred to me when I woke up this morning.",
@@ -460,7 +458,7 @@
    {
     "type": "phrase",
     "value": "box office",
-    "trans": "售票处；票房"
+    "trans": "售票处；票房 (o)"
    },
    {
     "type": "phrase",
@@ -522,7 +520,7 @@
    {
     "type": "phrase",
     "value": "more often than not",
-    "trans": "往往；多半；通常"
+    "trans": "往往；多半；通常 (o)"
    }
   ]
  },
@@ -643,17 +641,11 @@
     "des": "（穿、戴）上；继续；（灯等）开着"
    }
   ],
-  "ext": [
+  "ext": [],
+  "example": [
    {
-    "type": "phrase",
-    "value": "On/Upon doing ...",
-    "trans": "一……就",
-    "example": [
-     {
-      "value": "On/Upon handing in the paper, I realized that I missed a question.",
-      "trans": "我刚交卷就意识到少回答了一个问题。"
-     }
-    ]
+    "value": "On/Upon handing in the paper, I realized that I missed a question.",
+    "trans": "我刚交卷就意识到少回答了一个问题。"
    }
   ]
  },
@@ -677,17 +669,21 @@
    {
     "type": "phrase",
     "value": "all at once",
-    "trans": "突然；同时"
+    "trans": "突然；同时 (o)"
    },
    {
     "type": "phrase",
     "value": "once and for all",
-    "trans": "一劳永逸地，彻底地"
+    "trans": "一劳永逸地，彻底地 (o)"
    },
    {
     "type": "phrase",
-    "value": "once in a while",
-    "trans": "偶尔"
+    "value": "on occasion / once in a while",
+    "trans": "偶尔",
+    "word_ids": [
+     "4613d0ec-ac7b-4415-b117-94e6450d557e",
+     "01367416-f78e-432a-962d-7204f702945b"
+    ]
    },
    {
     "type": "phrase",
@@ -865,7 +861,7 @@
    {
     "type": "phrase",
     "value": "in the open (air)",
-    "trans": "在户外；在野外"
+    "trans": "在户外；在野外 (o)"
    },
    {
     "type": "word",
@@ -1041,8 +1037,12 @@
    },
    {
     "type": "phrase",
-    "value": "an opportunity to do / of doing",
+    "value": "a chance to do/of doing / an opportunity to do / of doing",
     "trans": "做……的机会",
+    "word_ids": [
+     "13d49752-ca4e-4ad2-bddf-0cb124baf9a9",
+     "7dacc873-4aa6-4a53-b35e-a845310e4222"
+    ],
     "example": [
      {
       "value": "The annual tourist festival gives the city an opportunity to show its unique charm to the world.",
@@ -1052,8 +1052,12 @@
    },
    {
     "type": "phrase",
-    "value": "catch/seize/grasp an opportunity",
-    "trans": "抓住机会"
+    "value": "catch/seize/grasp a chance / catch/seize/grasp an opportunity",
+    "trans": "抓住机会",
+    "word_ids": [
+     "13d49752-ca4e-4ad2-bddf-0cb124baf9a9",
+     "7dacc873-4aa6-4a53-b35e-a845310e4222"
+    ]
    }
   ]
  },
@@ -1073,7 +1077,7 @@
    {
     "type": "phrase",
     "value": "be opposed to",
-    "trans": "反对；与……相反",
+    "trans": "反对；与……相反 (o)",
     "example": [
      {
       "value": "My family are strongly opposed to my plan to live by myself.",
@@ -1088,7 +1092,7 @@
    {
     "type": "phrase",
     "value": "as opposed to",
-    "trans": "与……相反；与……对照"
+    "trans": "与……相反；与……对照 (o)"
    },
    {
     "type": "word",
@@ -1346,7 +1350,7 @@
    {
     "type": "phrase",
     "value": "in order that",
-    "trans": "（连）为了……",
+    "trans": "（连）为了…… (o)",
     "example": [
      {
       "value": "Teachers should listen to students more attentively in order that they can meet their needs better.",
@@ -1373,7 +1377,7 @@
    {
     "type": "phrase",
     "value": "out of order",
-    "trans": "杂乱；状况不好，出故障",
+    "trans": "杂乱；状况不好，出故障 (o)",
     "example": [
      {
       "value": "Yesterday afternoon the lift was out of order suddenly, and three people were trapped in it for half an hour.",
@@ -1736,7 +1740,7 @@
    {
     "type": "phrase",
     "value": "out of",
-    "trans": "出于；缺乏，没有",
+    "trans": "出于；缺乏，没有 (o)",
     "example": [
      {
       "value": "Out of curiosity he began to follow a magic career at an early age.",
@@ -2071,7 +2075,7 @@
    {
     "type": "phrase",
     "value": "owing to",
-    "trans": "（介）由于，因为",
+    "trans": "（介）由于，因为 (o)",
     "example": [
      {
       "value": "Owing to the rising oil price, more people are using public transport.",

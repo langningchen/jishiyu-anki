@@ -146,12 +146,12 @@
       {
         "type": "phrase",
         "value": "take in",
-        "trans": "吸收；接纳；理解；欺骗"
+        "trans": "吸收；接纳；理解；欺骗 (t)"
       },
       {
         "type": "phrase",
         "value": "take off",
-        "trans": "起飞；成功，受欢迎；脱下"
+        "trans": "起飞；成功，受欢迎；脱下 (t)"
       },
       {
         "type": "phrase",
@@ -172,7 +172,7 @@
       {
         "type": "phrase",
         "value": "take up",
-        "trans": "开始从事；继续；占去（地方、时间、注意力等）",
+        "trans": "开始从事；继续；占去（地方、时间、注意力等） (t)",
         "example": [
           {
             "value": "If you want to take up this job, you must first be trained for three months.",
@@ -430,11 +430,6 @@
       }
     ],
     "ext": [
-      {
-        "type": "phrase",
-        "value": "meet/achieve/reach the target",
-        "trans": "达到、实现目标"
-      },
       {
         "type": "phrase",
         "value": "the target audience/group",
@@ -730,13 +725,7 @@
         "des": "撕（开）；撕裂"
       }
     ],
-    "ext": [
-      {
-        "type": "phrase",
-        "value": "tear down",
-        "trans": "拆毁（建筑物）"
-      }
-    ]
+    "ext": []
   },
   {
     "id": "c350cb00-280b-47aa-960f-9e8b695c0a30",
@@ -1156,7 +1145,7 @@
       {
         "type": "phrase",
         "value": "tend to do",
-        "trans": "往往；易于",
+        "trans": "往往；易于 (t)",
         "example": [
           {
             "value": "If a person lives under great pressure for a long time, he tends to suffer from different diseases.",
@@ -1262,7 +1251,7 @@
       {
         "type": "phrase",
         "value": "in terms of",
-        "trans": "在……方面，就……而言",
+        "trans": "在……方面，就……而言 (t)",
         "example": [
           {
             "value": "In terms of facilities, the restaurant may not be ranked first.",
@@ -1470,7 +1459,7 @@
       {
         "type": "phrase",
         "value": "thanks to",
-        "trans": "多亏；由于",
+        "trans": "多亏；由于 (t)",
         "example": [
           {
             "value": "Thanks to a series of new inventions, doctors can cure the disease.",
@@ -1888,22 +1877,17 @@
       {
         "type": "phrase",
         "value": "think about",
-        "trans": "考虑"
+        "trans": "考虑 (t)"
       },
       {
         "type": "phrase",
         "value": "think of",
-        "trans": "想起，想到；考虑；为……着想"
-      },
-      {
-        "type": "phrase",
-        "value": "think of ... as",
-        "trans": "把……看作……"
+        "trans": "想起，想到；考虑；为……着想 (t)"
       },
       {
         "type": "phrase",
         "value": "think over",
-        "trans": "仔细考虑"
+        "trans": "仔细考虑 (t)"
       },
       {
         "type": "phrase",
@@ -1967,11 +1951,6 @@
       }
     ],
     "ext": [
-      {
-        "type": "phrase",
-        "value": "be thirsty for sth.",
-        "trans": "渴望……"
-      },
       {
         "type": "word",
         "id": "5a1f7545-124f-47ea-89fc-e36e8d779e0e",
@@ -2432,13 +2411,7 @@
         "des": "领带，领结；（常用复数）关系；（比赛等的）平局，等分"
       }
     ],
-    "ext": [
-      {
-        "type": "phrase",
-        "value": "be tied to / be tied up with",
-        "trans": "与……有关"
-      }
-    ]
+    "ext": []
   },
   {
     "id": "46d4bb98-dbb4-471e-9b4e-923f43b182ff",
@@ -2516,17 +2489,6 @@
       },
       {
         "type": "phrase",
-        "value": "ahead of / behind time",
-        "trans": "提前/推迟",
-        "example": [
-          {
-            "value": "Considering his poor health, he retired two years ahead of time.",
-            "trans": "考虑到身体不好，他提前两年退休。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "in time of",
         "trans": "在……的时候",
         "example": [
@@ -2544,7 +2506,7 @@
       {
         "type": "phrase",
         "value": "at the same time",
-        "trans": "同时"
+        "trans": "同时 (t)"
       },
       {
         "type": "phrase",
@@ -2554,22 +2516,17 @@
       {
         "type": "phrase",
         "value": "at times",
-        "trans": "有时"
+        "trans": "有时 (t)"
       },
       {
         "type": "phrase",
         "value": "at one time",
-        "trans": "曾经，一度；一次，同时"
+        "trans": "曾经，一度；一次，同时 (t)"
       },
       {
         "type": "phrase",
         "value": "at no time",
         "trans": "决不"
-      },
-      {
-        "type": "phrase",
-        "value": "in no time",
-        "trans": "立刻"
       },
       {
         "type": "phrase",
@@ -2653,12 +2610,12 @@
       {
         "type": "phrase",
         "value": "from time to time",
-        "trans": "有时，不时"
+        "trans": "有时，不时 (t)"
       },
       {
         "type": "phrase",
         "value": "in time",
-        "trans": "及时；迟早",
+        "trans": "及时；迟早 (t)",
         "example": [
           {
             "value": "I’ll be home in time for the TV program.",
@@ -2673,7 +2630,7 @@
       {
         "type": "phrase",
         "value": "on time",
-        "trans": "准时"
+        "trans": "准时 (t)"
       },
       {
         "type": "phrase",
@@ -2773,6 +2730,12 @@
           }
         ]
       }
+    ],
+    "example": [
+      {
+        "value": "Considering his poor health, he retired two years ahead of time.",
+        "trans": "考虑到身体不好，他提前两年退休。"
+      }
     ]
   },
   {
@@ -2857,17 +2820,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "be tired of",
-        "trans": "对……厌烦",
-        "example": [
-          {
-            "value": "He was tired of answering his little daughter’s continual questions.",
-            "trans": "他小女儿不断问问题，他回答得都烦了。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "id": "8add7430-43e0-4e59-8131-b1b49de8402a",
         "word": "tiredness",
@@ -2947,6 +2899,12 @@
             "des": "令人厌烦的；讨厌的"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "He was tired of answering his little daughter’s continual questions.",
+        "trans": "他小女儿不断问问题，他回答得都烦了。"
       }
     ]
   },
@@ -3401,7 +3359,7 @@
       {
         "type": "phrase",
         "value": "from top to bottom",
-        "trans": "从上到下；彻底地"
+        "trans": "从上到下；彻底地 (t)"
       },
       {
         "type": "phrase",
@@ -3471,38 +3429,8 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "keep in touch with sb.",
-        "trans": "与某人保持联系",
-        "example": [
-          {
-            "value": "We were touched by the kindness of the local villagers.",
-            "trans": "当地村民的善良感动了我们。"
-          },
-          {
-            "value": "The kindness of the local villagers touched us.",
-            "trans": "当地村民的善良感动了我们。"
-          },
-          {
-            "value": "It is fast and convenient for us to keep in touch with friends by mobile phone.",
-            "trans": "用手机与朋友保持联系对我们来讲既快又方便。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
-        "value": "get in touch with sb.",
-        "trans": "与某人取得联系",
-        "example": [
-          {
-            "value": "With a lot of difficulty, I finally got in touch with her.",
-            "trans": "我费了九牛二虎之力，终于和她取得了联系。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "be in touch with",
-        "trans": "与（某人）有联系；了解……"
+        "trans": "与（某人）有联系；了解…… (t)"
       },
       {
         "type": "phrase",
@@ -3511,13 +3439,8 @@
       },
       {
         "type": "phrase",
-        "value": "lose touch with sb.",
-        "trans": "与某人失去联系（表动作）"
-      },
-      {
-        "type": "phrase",
         "value": "touch on/upon",
-        "trans": "涉及"
+        "trans": "涉及 (t)"
       },
       {
         "type": "word",
@@ -3542,6 +3465,24 @@
             "des": "未受影响的；未受损害的；原封未动的；未被提及的"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "With a lot of difficulty, I finally got in touch with her.",
+        "trans": "我费了九牛二虎之力，终于和她取得了联系。"
+      },
+      {
+        "value": "We were touched by the kindness of the local villagers.",
+        "trans": "当地村民的善良感动了我们。"
+      },
+      {
+        "value": "The kindness of the local villagers touched us.",
+        "trans": "当地村民的善良感动了我们。"
+      },
+      {
+        "value": "It is fast and convenient for us to keep in touch with friends by mobile phone.",
+        "trans": "用手机与朋友保持联系对我们来讲既快又方便。"
       }
     ]
   },
@@ -3579,7 +3520,7 @@
       {
         "type": "phrase",
         "value": "on a tour of/round/around",
-        "trans": "游览，参观；在（某地）巡回演出（或比赛）"
+        "trans": "游览，参观；在（某地）巡回演出（或比赛） (t)"
       },
       {
         "type": "word",
@@ -3729,7 +3670,7 @@
       {
         "type": "phrase",
         "value": "be traced (back) to",
-        "trans": "追溯到……",
+        "trans": "追溯到…… (t)",
         "example": [
           {
             "value": "Her fear of water can be traced back to a childhood accident.",
@@ -3806,7 +3747,7 @@
       {
         "type": "phrase",
         "value": "trade A for B",
-        "trans": "用 A 交换 B"
+        "trans": "用 A 交换 B (t)"
       },
       {
         "type": "word",
@@ -4142,7 +4083,7 @@
       {
         "type": "phrase",
         "value": "be trapped in",
-        "trans": "被困在……中；陷入……",
+        "trans": "被困在……中；陷入…… (t)",
         "example": [
           {
             "value": "They were trapped in the burning building, and it was uncertain whether they were alive.",
@@ -4220,17 +4161,6 @@
     ],
     "ext": [
       {
-        "type": "phrase",
-        "value": "treat ... as",
-        "trans": "把……看作……",
-        "example": [
-          {
-            "value": "I can’t stand being still treated as a child by my father.",
-            "trans": "我不能忍受父亲还像对小孩一样对待我。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "id": "80b10f91-e28c-4acb-bb07-79272da272fb",
         "word": "ill-treat",
@@ -4242,6 +4172,12 @@
             "form": "= mistreat"
           }
         ]
+      }
+    ],
+    "example": [
+      {
+        "value": "I can’t stand being still treated as a child by my father.",
+        "trans": "我不能忍受父亲还像对小孩一样对待我。"
       }
     ]
   },
@@ -4449,7 +4385,7 @@
       {
         "type": "phrase",
         "value": "get into trouble",
-        "trans": "陷入困境"
+        "trans": "陷入困境 (t)"
       },
       {
         "type": "phrase",
@@ -4567,7 +4503,7 @@
       {
         "type": "phrase",
         "value": "be true of",
-        "trans": "适用于，符合"
+        "trans": "适用于，符合 (t)"
       },
       {
         "type": "phrase",
@@ -4676,7 +4612,7 @@
       {
         "type": "phrase",
         "value": "to tell (you) the truth",
-        "trans": "说实话，老实说"
+        "trans": "说实话，老实说 (t)"
       },
       {
         "type": "word",
@@ -4712,12 +4648,12 @@
       {
         "type": "phrase",
         "value": "try to do",
-        "trans": "努力做；企图做"
+        "trans": "努力做；企图做 (t)"
       },
       {
         "type": "phrase",
         "value": "try doing",
-        "trans": "尝试做",
+        "trans": "尝试做 (t)",
         "example": [
           {
             "value": "Can you try retelling the article in your own words?",
@@ -4793,11 +4729,6 @@
         "type": "phrase",
         "value": "in / out of tune",
         "trans": "合调/走调"
-      },
-      {
-        "type": "phrase",
-        "value": "in / out of tune with",
-        "trans": "与……一致/不一致"
       }
     ]
   },
@@ -4864,12 +4795,12 @@
       {
         "type": "phrase",
         "value": "turn up",
-        "trans": "调高……的音量等；出现"
+        "trans": "调高……的音量等；出现 (t)"
       },
       {
         "type": "phrase",
         "value": "turn in",
-        "trans": "上交；拐弯进入"
+        "trans": "上交；拐弯进入 (t)"
       },
       {
         "type": "phrase",
@@ -4890,12 +4821,12 @@
       {
         "type": "phrase",
         "value": "turn out",
-        "trans": "关掉；生产，制造；结果"
+        "trans": "关掉；生产，制造；结果 (t)"
       },
       {
         "type": "phrase",
         "value": "sth. /sb. turned out to be ... = It turned out that ...",
-        "trans": "结果是，原来是，证明是",
+        "trans": "结果是，原来是，证明是 (t)",
         "example": [
           {
             "value": "The holiday intended to relax myself turned out to be a disaster.",
@@ -4906,12 +4837,12 @@
       {
         "type": "phrase",
         "value": "turn over",
-        "trans": "翻转；翻阅；移交；仔细考虑"
+        "trans": "翻转；翻阅；移交；仔细考虑 (t)"
       },
       {
         "type": "phrase",
         "value": "turn to",
-        "trans": "求助于，求教于，查阅；（把注意力）转向",
+        "trans": "求助于，求教于，查阅；（把注意力）转向 (t)",
         "example": [
           {
             "value": "As far as I can see, he is a man you can trust and turn to when in trouble.",

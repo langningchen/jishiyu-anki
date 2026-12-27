@@ -568,7 +568,7 @@
       {
         "type": "phrase",
         "value": "get through",
-        "trans": "通过；完成"
+        "trans": "通过；完成 (g)"
       },
       {
         "type": "phrase",
@@ -705,7 +705,7 @@
       {
         "type": "phrase",
         "value": "give up",
-        "trans": "放弃；献出（生命、时间等）",
+        "trans": "放弃；献出（生命、时间等） (g)",
         "example": [
           {
             "value": "For lack of money, they had to give up developing the new software.",
@@ -716,7 +716,7 @@
       {
         "type": "phrase",
         "value": "given sth. /that",
-        "trans": "考虑到；如果有（作状语）",
+        "trans": "考虑到；如果有（作状语） (g)",
         "example": [
           {
             "value": "Usually, I am sensible with money, as I have to be, given that I don’t earn that much.",
@@ -792,8 +792,12 @@
       },
       {
         "type": "phrase",
-        "value": "at first glance",
-        "trans": "乍一看"
+        "value": "at first glance / at first sight",
+        "trans": "乍一看",
+        "word_ids": [
+          "dc530396-da13-4eb6-822d-6846a1635908",
+          "c18923d6-7f23-41e2-bd38-89cb1b0b1762"
+        ]
       }
     ]
   },
@@ -942,12 +946,12 @@
       {
         "type": "phrase",
         "value": "go/be after",
-        "trans": "追赶；追求"
+        "trans": "追赶；追求 (g)"
       },
       {
         "type": "phrase",
         "value": "go around/round",
-        "trans": "参观，访问；顺便走访；足够分配；（疾病）传播"
+        "trans": "参观，访问；顺便走访；足够分配；（疾病）传播 (g)"
       },
       {
         "type": "phrase",
@@ -962,12 +966,12 @@
       {
         "type": "phrase",
         "value": "go in for",
-        "trans": "参加；爱好"
+        "trans": "参加；爱好 (g)"
       },
       {
         "type": "phrase",
         "value": "go on",
-        "trans": "继续；发生，进行"
+        "trans": "继续；发生，进行 (g)"
       },
       {
         "type": "phrase",
@@ -977,7 +981,7 @@
       {
         "type": "phrase",
         "value": "go over",
-        "trans": "复习；仔细检查",
+        "trans": "复习；仔细检查 (g)",
         "example": [
           {
             "value": "He sets aside some time every day to go over his lessons.",
@@ -988,7 +992,7 @@
       {
         "type": "phrase",
         "value": "go through",
-        "trans": "通过；经历；仔细检查",
+        "trans": "通过；经历；仔细检查 (g)",
         "example": [
           {
             "value": "Only those who have gone through hardships understand the true meaning of life.",
@@ -999,7 +1003,7 @@
       {
         "type": "phrase",
         "value": "go through with",
-        "trans": "完成"
+        "trans": "完成 (g)"
       },
       {
         "type": "phrase",
@@ -1014,7 +1018,7 @@
       {
         "type": "phrase",
         "value": "go without",
-        "trans": "没有……而将就"
+        "trans": "没有……而将就 (g)"
       },
       {
         "type": "word",
@@ -1062,8 +1066,12 @@
       },
       {
         "type": "phrase",
-        "value": "achieve/reach one’s goal",
+        "value": "achieve/reach one’s goal / meet/achieve/reach the target",
         "trans": "达到、实现目标",
+        "word_ids": [
+          "05dbcec1-1fab-41ec-99c4-8d57284d56c4",
+          "8e0cd622-ebe9-4c53-8995-ee46b38cde1b"
+        ],
         "example": [
           {
             "value": "We are determined to achieve our common goal.",
@@ -1435,7 +1443,7 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "graduate from",
+        "value": "graduate from / graduation from",
         "trans": "从……毕业",
         "example": [
           {
@@ -1462,17 +1470,6 @@
         "id": "e2f4fa10-9dfb-439a-8052-6b608daca999"
       },
       {
-        "type": "phrase",
-        "value": "graduation from",
-        "trans": "从……毕业",
-        "example": [
-          {
-            "value": "After graduation from high school, he was sent to the countryside to experience the life there.",
-            "trans": "高中毕业后，他被送去农村体验生活。"
-          }
-        ]
-      },
-      {
         "type": "word",
         "word": "undergraduate",
         "sense": 1,
@@ -1495,6 +1492,12 @@
           }
         ],
         "id": "1b2916b7-b0c2-49a4-b052-cf739dc3f5e2"
+      }
+    ],
+    "example": [
+      {
+        "value": "After graduation from high school, he was sent to the countryside to experience the life there.",
+        "trans": "高中毕业后，他被送去农村体验生活。"
       }
     ]
   },
@@ -2259,7 +2262,7 @@
       {
         "type": "phrase",
         "value": "be guilty of",
-        "trans": "犯……罪；有……过失",
+        "trans": "犯……罪；有……过失 (g)",
         "example": [
           {
             "value": "In court, they insisted that they were not guilty of robbery.",

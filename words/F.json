@@ -134,7 +134,7 @@
       {
         "type": "phrase",
         "value": "in fact = as a matter of fact",
-        "trans": "事实上；其实"
+        "trans": "事实上；其实 (f)"
       },
       {
         "type": "word",
@@ -417,7 +417,7 @@
       {
         "type": "phrase",
         "value": "fall apart = fall to pieces",
-        "trans": "破碎；破裂；解体；崩溃"
+        "trans": "破碎；破裂；解体；崩溃 (f)"
       },
       {
         "type": "phrase",
@@ -603,11 +603,6 @@
           }
         ],
         "id": "b0d33069-4f2c-4bd4-b7b3-2a0fef924733"
-      },
-      {
-        "type": "phrase",
-        "value": "have good/ill fame",
-        "trans": "名声好/坏"
       }
     ]
   },
@@ -715,23 +710,8 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "far from + n./adj.",
-        "trans": "远非……",
-        "example": [
-          {
-            "value": "Animals are usually believed to be stupid and simple, but it is far from the truth.",
-            "trans": "动物通常被认为是愚昧和简单的，但事实远非如此。"
-          },
-          {
-            "value": "Despite the fact that the disease is spreading fast, treatment is still far from satisfactory.",
-            "trans": "尽管疾病肆虐，治疗却远不尽如人意。"
-          }
-        ]
-      },
-      {
-        "type": "phrase",
         "value": "as far as",
-        "trans": "（连）到……程度，就……而言"
+        "trans": "（连）到……程度，就……而言 (f)"
       },
       {
         "type": "phrase",
@@ -797,6 +777,16 @@
           }
         ],
         "id": "f6a6f25d-7b57-4d9a-b50f-1d02b3c57c4c"
+      }
+    ],
+    "example": [
+      {
+        "value": "Animals are usually believed to be stupid and simple, but it is far from the truth.",
+        "trans": "动物通常被认为是愚昧和简单的，但事实远非如此。"
+      },
+      {
+        "value": "Despite the fact that the disease is spreading fast, treatment is still far from satisfactory.",
+        "trans": "尽管疾病肆虐，治疗却远不尽如人意。"
       }
     ]
   },
@@ -1080,7 +1070,7 @@
       {
         "type": "phrase",
         "value": "find fault with",
-        "trans": "找……的茬，挑……的毛病，对……吹毛求疵",
+        "trans": "找……的茬，挑……的毛病，对……吹毛求疵 (f)",
         "example": [
           {
             "value": "He is always finding fault with the way I do things.",
@@ -1138,18 +1128,13 @@
       {
         "type": "phrase",
         "value": "in favor of",
-        "trans": "支持，赞同；有利于",
+        "trans": "支持，赞同；有利于 (f)",
         "example": [
           {
             "value": "Most students are in favor of the suggestion he put forward.",
             "trans": "大多数学生都支持他提出的建议。"
           }
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "in one’s favor",
-        "trans": "对某人有利"
       },
       {
         "type": "word",
@@ -1215,7 +1200,7 @@
       {
         "type": "phrase",
         "value": "for fear of/that",
-        "trans": "唯恐，以免",
+        "trans": "唯恐，以免 (f)",
         "example": [
           {
             "value": "He went into the room on tiptoe for fear of waking up the sleeping child.",
@@ -1672,8 +1657,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "fight (v. /n.) against",
+        "value": "fight (v. /n.) against / struggle (v. /n.) against",
         "trans": "与……作斗争",
+        "word_ids": [
+          "9d4d9f88-4201-4b95-a4cd-9439ab130dd9",
+          "f6fc035e-38ee-4716-9602-e733798a8b7f"
+        ],
         "example": [
           {
             "value": "He has been fighting against the disease for years.",
@@ -1713,7 +1702,7 @@
       {
         "type": "phrase",
         "value": "figure out",
-        "trans": "理解，弄清，想出；算出",
+        "trans": "理解，弄清，想出；算出 (f)",
         "example": [
           {
             "value": "Only by your own experience can you figure out how important volunteer work is!",
@@ -2008,7 +1997,7 @@
       {
         "type": "phrase",
         "value": "finish off",
-        "trans": "完成；结束；完全吃光"
+        "trans": "完成；结束；完全吃光 (f)"
       },
       {
         "type": "word",
@@ -2147,7 +2136,7 @@
       {
         "type": "phrase",
         "value": "first of all = to begin with = in the first place",
-        "trans": "首先，第一（用于列举理由）"
+        "trans": "首先，第一（用于列举理由） (f)"
       },
       {
         "type": "phrase",
@@ -2236,8 +2225,12 @@
     "ext": [
       {
         "type": "phrase",
-        "value": "be fit for / to do",
+        "value": "be fit for / to do / be suitable for / to do",
         "trans": "适合……",
+        "word_ids": [
+          "67c8fac9-362d-48a3-b15d-8894ee09de49",
+          "71feb25c-c1f7-4818-8aff-fb03b4050c76"
+        ],
         "example": [
           {
             "value": "Not everyone is fit for the position as a salesman.",
@@ -2702,11 +2695,6 @@
             "trans": "学校应该注重培养学生对科学的热爱。"
           }
         ]
-      },
-      {
-        "type": "phrase",
-        "value": "focus ... on",
-        "trans": "集中（注意力、精力等）于……"
       }
     ]
   },
@@ -2865,7 +2853,7 @@
       {
         "type": "phrase",
         "value": "be fond of",
-        "trans": "喜欢，爱好",
+        "trans": "喜欢，爱好 (f)",
         "example": [
           {
             "value": "He is fond of chatting on the Internet in his spare time.",
@@ -2934,7 +2922,7 @@
       {
         "type": "phrase",
         "value": "make a fool of",
-        "trans": "愚弄，嘲笑"
+        "trans": "愚弄，嘲笑 (f)"
       },
       {
         "type": "phrase",
@@ -3010,7 +2998,7 @@
       {
         "type": "phrase",
         "value": "be for",
-        "trans": "赞成，支持",
+        "trans": "赞成，支持 (f)",
         "example": [
           {
             "value": "Most of the people who attended the meeting were not for the plan.",
@@ -3269,17 +3257,11 @@
         "des": "原谅"
       }
     ],
-    "ext": [
+    "ext": [],
+    "example": [
       {
-        "type": "phrase",
-        "value": "forgive sb. for",
-        "trans": "原谅某人……",
-        "example": [
-          {
-            "value": "Even if he apologizes to me, I will never forgive him for being rude.",
-            "trans": "即使他向我道歉，我也决不会原谅他的无礼行为。"
-          }
-        ]
+        "value": "Even if he apologizes to me, I will never forgive him for being rude.",
+        "trans": "即使他向我道歉，我也决不会原谅他的无礼行为。"
       }
     ]
   },
@@ -3603,7 +3585,7 @@
       {
         "type": "phrase",
         "value": "to be frank",
-        "trans": "坦白说"
+        "trans": "坦白说 (f)"
       }
     ]
   },
@@ -3664,7 +3646,7 @@
       {
         "type": "phrase",
         "value": "set ... free",
-        "trans": "使……自由，释放"
+        "trans": "使……自由，释放 (f)"
       },
       {
         "type": "phrase",
@@ -4304,7 +4286,7 @@
       {
         "type": "phrase",
         "value": "to the full/fullest",
-        "trans": "充分地；尽情地"
+        "trans": "充分地；尽情地 (f)"
       },
       {
         "type": "word",

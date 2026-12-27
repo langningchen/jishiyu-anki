@@ -394,11 +394,6 @@
    },
    {
     "type": "phrase",
-    "value": "up to",
-    "trans": "多达"
-   },
-   {
-    "type": "phrase",
     "value": "It's up to sb. to do / wh-",
     "trans": "……是某人的责任；……取决于某人",
     "example": [
@@ -669,7 +664,7 @@
    {
     "type": "phrase",
     "value": "use up",
-    "trans": "用完，耗尽"
+    "trans": "用完，耗尽 (u)"
    },
    {
     "type": "phrase",
@@ -679,7 +674,7 @@
    {
     "type": "phrase",
     "value": "make (full/good) use of",
-    "trans": "（充分）利用……",
+    "trans": "（充分）利用…… (u)",
     "example": [
      {
       "value": "Making full use of time doesn't mean keeping reading books from morning till night.",
